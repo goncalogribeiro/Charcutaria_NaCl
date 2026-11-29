@@ -14,7 +14,737 @@
       "status": "metadata_verified",
       "rights": "Todos os direitos reservados; acesso aberto não implica licença de redistribuição",
       "checked": "2026-11-29"
+    },
+    {
+      "id": "FAO-1991",
+      "author": "FAO",
+      "year": 1991,
+      "title": "Guidelines for slaughtering, meat cutting and further processing",
+      "url": "https://www.fao.org/4/t0279e/T0279E06.htm",
+      "status": "table_verified",
+      "checked": "2026-11-29"
     }
   ],
-  "claims": []
+  "claims": [
+    {
+      "id": "FAO1991-T7-allspice-0",
+      "sourceId": "FAO-1991",
+      "locator": "Tabela 7",
+      "kind": "manual",
+      "ingredient": "Pimenta-da-jamaica",
+      "originalValue": [
+        0.5,
+        1
+      ],
+      "originalUnit": "g/kg",
+      "denominator": "mistura do embutido",
+      "normalizedValue": [
+        0.5,
+        1
+      ],
+      "species": null,
+      "product": "Embutido seco",
+      "conditions": "Referência de tempero; não é protocolo de cura",
+      "curingAgents": "desconhecidos",
+      "applicability": "sensorial",
+      "verificationStatus": "table_verified",
+      "safetyValidation": "não demonstrada"
+    },
+    {
+      "id": "FAO1991-T7-allspice-1",
+      "sourceId": "FAO-1991",
+      "locator": "Tabela 7",
+      "kind": "manual",
+      "ingredient": "Pimenta-da-jamaica",
+      "originalValue": [
+        0.3,
+        0.5
+      ],
+      "originalUnit": "g/kg",
+      "denominator": "mistura do embutido",
+      "normalizedValue": [
+        0.3,
+        0.5
+      ],
+      "species": null,
+      "product": "Embutido de matéria-prima pré-cozida",
+      "conditions": "Referência de tempero; não é protocolo de cura",
+      "curingAgents": "desconhecidos",
+      "applicability": "sensorial",
+      "verificationStatus": "table_verified",
+      "safetyValidation": "não demonstrada"
+    },
+    {
+      "id": "FAO1991-T7-allspice-2",
+      "sourceId": "FAO-1991",
+      "locator": "Tabela 7",
+      "kind": "manual",
+      "ingredient": "Pimenta-da-jamaica",
+      "originalValue": [
+        0.1,
+        1
+      ],
+      "originalUnit": "g/kg",
+      "denominator": "mistura do embutido",
+      "normalizedValue": [
+        0.1,
+        1
+      ],
+      "species": null,
+      "product": "Embutido de matéria-prima não cozida",
+      "conditions": "Referência de tempero; não é protocolo de cura",
+      "curingAgents": "desconhecidos",
+      "applicability": "sensorial",
+      "verificationStatus": "table_verified",
+      "safetyValidation": "não demonstrada"
+    },
+    {
+      "id": "FAO1991-T7-cardamom-0",
+      "sourceId": "FAO-1991",
+      "locator": "Tabela 7",
+      "kind": "manual",
+      "ingredient": "Cardamomo",
+      "originalValue": [
+        0.1,
+        0.5
+      ],
+      "originalUnit": "g/kg",
+      "denominator": "mistura do embutido",
+      "normalizedValue": [
+        0.1,
+        0.5
+      ],
+      "species": null,
+      "product": "Embutido seco",
+      "conditions": "Referência de tempero; não é protocolo de cura",
+      "curingAgents": "desconhecidos",
+      "applicability": "sensorial",
+      "verificationStatus": "table_verified",
+      "safetyValidation": "não demonstrada"
+    },
+    {
+      "id": "FAO1991-T7-cardamom-1",
+      "sourceId": "FAO-1991",
+      "locator": "Tabela 7",
+      "kind": "manual",
+      "ingredient": "Cardamomo",
+      "originalValue": [
+        0.2,
+        0.5
+      ],
+      "originalUnit": "g/kg",
+      "denominator": "mistura do embutido",
+      "normalizedValue": [
+        0.2,
+        0.5
+      ],
+      "species": null,
+      "product": "Embutido de matéria-prima pré-cozida",
+      "conditions": "Referência de tempero; não é protocolo de cura",
+      "curingAgents": "desconhecidos",
+      "applicability": "sensorial",
+      "verificationStatus": "table_verified",
+      "safetyValidation": "não demonstrada"
+    },
+    {
+      "id": "FAO1991-T7-cardamom-2",
+      "sourceId": "FAO-1991",
+      "locator": "Tabela 7",
+      "kind": "manual",
+      "ingredient": "Cardamomo",
+      "originalValue": [
+        0.3,
+        0.5
+      ],
+      "originalUnit": "g/kg",
+      "denominator": "mistura do embutido",
+      "normalizedValue": [
+        0.3,
+        0.5
+      ],
+      "species": null,
+      "product": "Embutido de matéria-prima não cozida",
+      "conditions": "Referência de tempero; não é protocolo de cura",
+      "curingAgents": "desconhecidos",
+      "applicability": "sensorial",
+      "verificationStatus": "table_verified",
+      "safetyValidation": "não demonstrada"
+    },
+    {
+      "id": "FAO1991-T7-clove-0",
+      "sourceId": "FAO-1991",
+      "locator": "Tabela 7",
+      "kind": "manual",
+      "ingredient": "Cravo",
+      "originalValue": [
+        0.2,
+        0.5
+      ],
+      "originalUnit": "g/kg",
+      "denominator": "mistura do embutido",
+      "normalizedValue": [
+        0.2,
+        0.5
+      ],
+      "species": null,
+      "product": "Embutido seco",
+      "conditions": "Referência de tempero; não é protocolo de cura",
+      "curingAgents": "desconhecidos",
+      "applicability": "sensorial",
+      "verificationStatus": "table_verified",
+      "safetyValidation": "não demonstrada"
+    },
+    {
+      "id": "FAO1991-T7-clove-1",
+      "sourceId": "FAO-1991",
+      "locator": "Tabela 7",
+      "kind": "manual",
+      "ingredient": "Cravo",
+      "originalValue": [
+        0.1,
+        0.3
+      ],
+      "originalUnit": "g/kg",
+      "denominator": "mistura do embutido",
+      "normalizedValue": [
+        0.1,
+        0.3
+      ],
+      "species": null,
+      "product": "Embutido de matéria-prima pré-cozida",
+      "conditions": "Referência de tempero; não é protocolo de cura",
+      "curingAgents": "desconhecidos",
+      "applicability": "sensorial",
+      "verificationStatus": "table_verified",
+      "safetyValidation": "não demonstrada"
+    },
+    {
+      "id": "FAO1991-T7-clove-2",
+      "sourceId": "FAO-1991",
+      "locator": "Tabela 7",
+      "kind": "manual",
+      "ingredient": "Cravo",
+      "originalValue": [
+        0.3,
+        0.5
+      ],
+      "originalUnit": "g/kg",
+      "denominator": "mistura do embutido",
+      "normalizedValue": [
+        0.3,
+        0.5
+      ],
+      "species": null,
+      "product": "Embutido de matéria-prima não cozida",
+      "conditions": "Referência de tempero; não é protocolo de cura",
+      "curingAgents": "desconhecidos",
+      "applicability": "sensorial",
+      "verificationStatus": "table_verified",
+      "safetyValidation": "não demonstrada"
+    },
+    {
+      "id": "FAO1991-T7-coriander-0",
+      "sourceId": "FAO-1991",
+      "locator": "Tabela 7",
+      "kind": "manual",
+      "ingredient": "Coentro",
+      "originalValue": [
+        0.3,
+        0.5
+      ],
+      "originalUnit": "g/kg",
+      "denominator": "mistura do embutido",
+      "normalizedValue": [
+        0.3,
+        0.5
+      ],
+      "species": null,
+      "product": "Embutido seco",
+      "conditions": "Referência de tempero; não é protocolo de cura",
+      "curingAgents": "desconhecidos",
+      "applicability": "sensorial",
+      "verificationStatus": "table_verified",
+      "safetyValidation": "não demonstrada"
+    },
+    {
+      "id": "FAO1991-T7-coriander-1",
+      "sourceId": "FAO-1991",
+      "locator": "Tabela 7",
+      "kind": "manual",
+      "ingredient": "Coentro",
+      "originalValue": [
+        0.3,
+        1
+      ],
+      "originalUnit": "g/kg",
+      "denominator": "mistura do embutido",
+      "normalizedValue": [
+        0.3,
+        1
+      ],
+      "species": null,
+      "product": "Embutido de matéria-prima pré-cozida",
+      "conditions": "Referência de tempero; não é protocolo de cura",
+      "curingAgents": "desconhecidos",
+      "applicability": "sensorial",
+      "verificationStatus": "table_verified",
+      "safetyValidation": "não demonstrada"
+    },
+    {
+      "id": "FAO1991-T7-coriander-2",
+      "sourceId": "FAO-1991",
+      "locator": "Tabela 7",
+      "kind": "manual",
+      "ingredient": "Coentro",
+      "originalValue": [
+        0.2,
+        1
+      ],
+      "originalUnit": "g/kg",
+      "denominator": "mistura do embutido",
+      "normalizedValue": [
+        0.2,
+        1
+      ],
+      "species": null,
+      "product": "Embutido de matéria-prima não cozida",
+      "conditions": "Referência de tempero; não é protocolo de cura",
+      "curingAgents": "desconhecidos",
+      "applicability": "sensorial",
+      "verificationStatus": "table_verified",
+      "safetyValidation": "não demonstrada"
+    },
+    {
+      "id": "FAO1991-T7-cumin-0",
+      "sourceId": "FAO-1991",
+      "locator": "Tabela 7",
+      "kind": "manual",
+      "ingredient": "Cominho",
+      "originalValue": [
+        0.1,
+        0.5
+      ],
+      "originalUnit": "g/kg",
+      "denominator": "mistura do embutido",
+      "normalizedValue": [
+        0.1,
+        0.5
+      ],
+      "species": null,
+      "product": "Embutido seco",
+      "conditions": "Referência de tempero; não é protocolo de cura",
+      "curingAgents": "desconhecidos",
+      "applicability": "sensorial",
+      "verificationStatus": "table_verified",
+      "safetyValidation": "não demonstrada"
+    },
+    {
+      "id": "FAO1991-T7-cumin-1",
+      "sourceId": "FAO-1991",
+      "locator": "Tabela 7",
+      "kind": "manual",
+      "ingredient": "Cominho",
+      "originalValue": [
+        0.2,
+        1.5
+      ],
+      "originalUnit": "g/kg",
+      "denominator": "mistura do embutido",
+      "normalizedValue": [
+        0.2,
+        1.5
+      ],
+      "species": null,
+      "product": "Embutido de matéria-prima pré-cozida",
+      "conditions": "Referência de tempero; não é protocolo de cura",
+      "curingAgents": "desconhecidos",
+      "applicability": "sensorial",
+      "verificationStatus": "table_verified",
+      "safetyValidation": "não demonstrada"
+    },
+    {
+      "id": "FAO1991-T7-cumin-2",
+      "sourceId": "FAO-1991",
+      "locator": "Tabela 7",
+      "kind": "manual",
+      "ingredient": "Cominho",
+      "originalValue": [
+        0.2,
+        0.7
+      ],
+      "originalUnit": "g/kg",
+      "denominator": "mistura do embutido",
+      "normalizedValue": [
+        0.2,
+        0.7
+      ],
+      "species": null,
+      "product": "Embutido de matéria-prima não cozida",
+      "conditions": "Referência de tempero; não é protocolo de cura",
+      "curingAgents": "desconhecidos",
+      "applicability": "sensorial",
+      "verificationStatus": "table_verified",
+      "safetyValidation": "não demonstrada"
+    },
+    {
+      "id": "FAO1991-T7-ginger-0",
+      "sourceId": "FAO-1991",
+      "locator": "Tabela 7",
+      "kind": "manual",
+      "ingredient": "Gengibre",
+      "originalValue": [
+        0.1,
+        0.3
+      ],
+      "originalUnit": "g/kg",
+      "denominator": "mistura do embutido",
+      "normalizedValue": [
+        0.1,
+        0.3
+      ],
+      "species": null,
+      "product": "Embutido seco",
+      "conditions": "Referência de tempero; não é protocolo de cura",
+      "curingAgents": "desconhecidos",
+      "applicability": "sensorial",
+      "verificationStatus": "table_verified",
+      "safetyValidation": "não demonstrada"
+    },
+    {
+      "id": "FAO1991-T7-ginger-1",
+      "sourceId": "FAO-1991",
+      "locator": "Tabela 7",
+      "kind": "manual",
+      "ingredient": "Gengibre",
+      "originalValue": [
+        0.3,
+        1
+      ],
+      "originalUnit": "g/kg",
+      "denominator": "mistura do embutido",
+      "normalizedValue": [
+        0.3,
+        1
+      ],
+      "species": null,
+      "product": "Embutido de matéria-prima pré-cozida",
+      "conditions": "Referência de tempero; não é protocolo de cura",
+      "curingAgents": "desconhecidos",
+      "applicability": "sensorial",
+      "verificationStatus": "table_verified",
+      "safetyValidation": "não demonstrada"
+    },
+    {
+      "id": "FAO1991-T7-ginger-2",
+      "sourceId": "FAO-1991",
+      "locator": "Tabela 7",
+      "kind": "manual",
+      "ingredient": "Gengibre",
+      "originalValue": [
+        0.3,
+        0.5
+      ],
+      "originalUnit": "g/kg",
+      "denominator": "mistura do embutido",
+      "normalizedValue": [
+        0.3,
+        0.5
+      ],
+      "species": null,
+      "product": "Embutido de matéria-prima não cozida",
+      "conditions": "Referência de tempero; não é protocolo de cura",
+      "curingAgents": "desconhecidos",
+      "applicability": "sensorial",
+      "verificationStatus": "table_verified",
+      "safetyValidation": "não demonstrada"
+    },
+    {
+      "id": "FAO1991-T7-nutmeg-0",
+      "sourceId": "FAO-1991",
+      "locator": "Tabela 7",
+      "kind": "manual",
+      "ingredient": "Noz-moscada",
+      "originalValue": [
+        0.2,
+        0.5
+      ],
+      "originalUnit": "g/kg",
+      "denominator": "mistura do embutido",
+      "normalizedValue": [
+        0.2,
+        0.5
+      ],
+      "species": null,
+      "product": "Embutido seco",
+      "conditions": "Referência de tempero; não é protocolo de cura",
+      "curingAgents": "desconhecidos",
+      "applicability": "sensorial",
+      "verificationStatus": "table_verified",
+      "safetyValidation": "não demonstrada"
+    },
+    {
+      "id": "FAO1991-T7-nutmeg-1",
+      "sourceId": "FAO-1991",
+      "locator": "Tabela 7",
+      "kind": "manual",
+      "ingredient": "Noz-moscada",
+      "originalValue": [
+        0.3,
+        1
+      ],
+      "originalUnit": "g/kg",
+      "denominator": "mistura do embutido",
+      "normalizedValue": [
+        0.3,
+        1
+      ],
+      "species": null,
+      "product": "Embutido de matéria-prima pré-cozida",
+      "conditions": "Referência de tempero; não é protocolo de cura",
+      "curingAgents": "desconhecidos",
+      "applicability": "sensorial",
+      "verificationStatus": "table_verified",
+      "safetyValidation": "não demonstrada"
+    },
+    {
+      "id": "FAO1991-T7-nutmeg-2",
+      "sourceId": "FAO-1991",
+      "locator": "Tabela 7",
+      "kind": "manual",
+      "ingredient": "Noz-moscada",
+      "originalValue": [
+        0.3,
+        1
+      ],
+      "originalUnit": "g/kg",
+      "denominator": "mistura do embutido",
+      "normalizedValue": [
+        0.3,
+        1
+      ],
+      "species": null,
+      "product": "Embutido de matéria-prima não cozida",
+      "conditions": "Referência de tempero; não é protocolo de cura",
+      "curingAgents": "desconhecidos",
+      "applicability": "sensorial",
+      "verificationStatus": "table_verified",
+      "safetyValidation": "não demonstrada"
+    },
+    {
+      "id": "FAO1991-T7-paprika-0",
+      "sourceId": "FAO-1991",
+      "locator": "Tabela 7",
+      "kind": "manual",
+      "ingredient": "Páprica não especificada",
+      "originalValue": [
+        0.1,
+        1
+      ],
+      "originalUnit": "g/kg",
+      "denominator": "mistura do embutido",
+      "normalizedValue": [
+        0.1,
+        1
+      ],
+      "species": null,
+      "product": "Embutido seco",
+      "conditions": "Referência de tempero; não é protocolo de cura",
+      "curingAgents": "desconhecidos",
+      "applicability": "sensorial",
+      "verificationStatus": "table_verified",
+      "safetyValidation": "não demonstrada"
+    },
+    {
+      "id": "FAO1991-T7-paprika-1",
+      "sourceId": "FAO-1991",
+      "locator": "Tabela 7",
+      "kind": "manual",
+      "ingredient": "Páprica não especificada",
+      "originalValue": [
+        0.4,
+        1
+      ],
+      "originalUnit": "g/kg",
+      "denominator": "mistura do embutido",
+      "normalizedValue": [
+        0.4,
+        1
+      ],
+      "species": null,
+      "product": "Embutido de matéria-prima pré-cozida",
+      "conditions": "Referência de tempero; não é protocolo de cura",
+      "curingAgents": "desconhecidos",
+      "applicability": "sensorial",
+      "verificationStatus": "table_verified",
+      "safetyValidation": "não demonstrada"
+    },
+    {
+      "id": "FAO1991-T7-paprika-2",
+      "sourceId": "FAO-1991",
+      "locator": "Tabela 7",
+      "kind": "manual",
+      "ingredient": "Páprica não especificada",
+      "originalValue": [
+        0.5,
+        2
+      ],
+      "originalUnit": "g/kg",
+      "denominator": "mistura do embutido",
+      "normalizedValue": [
+        0.5,
+        2
+      ],
+      "species": null,
+      "product": "Embutido de matéria-prima não cozida",
+      "conditions": "Referência de tempero; não é protocolo de cura",
+      "curingAgents": "desconhecidos",
+      "applicability": "sensorial",
+      "verificationStatus": "table_verified",
+      "safetyValidation": "não demonstrada"
+    },
+    {
+      "id": "FAO1991-T7-pepper-0",
+      "sourceId": "FAO-1991",
+      "locator": "Tabela 7",
+      "kind": "manual",
+      "ingredient": "Pimenta não especificada",
+      "originalValue": [
+        1,
+        4
+      ],
+      "originalUnit": "g/kg",
+      "denominator": "mistura do embutido",
+      "normalizedValue": [
+        1,
+        4
+      ],
+      "species": null,
+      "product": "Embutido seco",
+      "conditions": "Referência de tempero; não é protocolo de cura",
+      "curingAgents": "desconhecidos",
+      "applicability": "sensorial",
+      "verificationStatus": "table_verified",
+      "safetyValidation": "não demonstrada"
+    },
+    {
+      "id": "FAO1991-T7-pepper-1",
+      "sourceId": "FAO-1991",
+      "locator": "Tabela 7",
+      "kind": "manual",
+      "ingredient": "Pimenta não especificada",
+      "originalValue": [
+        1.5,
+        3
+      ],
+      "originalUnit": "g/kg",
+      "denominator": "mistura do embutido",
+      "normalizedValue": [
+        1.5,
+        3
+      ],
+      "species": null,
+      "product": "Embutido de matéria-prima pré-cozida",
+      "conditions": "Referência de tempero; não é protocolo de cura",
+      "curingAgents": "desconhecidos",
+      "applicability": "sensorial",
+      "verificationStatus": "table_verified",
+      "safetyValidation": "não demonstrada"
+    },
+    {
+      "id": "FAO1991-T7-pepper-2",
+      "sourceId": "FAO-1991",
+      "locator": "Tabela 7",
+      "kind": "manual",
+      "ingredient": "Pimenta não especificada",
+      "originalValue": [
+        1,
+        4
+      ],
+      "originalUnit": "g/kg",
+      "denominator": "mistura do embutido",
+      "normalizedValue": [
+        1,
+        4
+      ],
+      "species": null,
+      "product": "Embutido de matéria-prima não cozida",
+      "conditions": "Referência de tempero; não é protocolo de cura",
+      "curingAgents": "desconhecidos",
+      "applicability": "sensorial",
+      "verificationStatus": "table_verified",
+      "safetyValidation": "não demonstrada"
+    },
+    {
+      "id": "FAO1991-T7-sage-0",
+      "sourceId": "FAO-1991",
+      "locator": "Tabela 7",
+      "kind": "manual",
+      "ingredient": "Sálvia",
+      "originalValue": [
+        0.05,
+        0.5
+      ],
+      "originalUnit": "g/kg",
+      "denominator": "mistura do embutido",
+      "normalizedValue": [
+        0.05,
+        0.5
+      ],
+      "species": null,
+      "product": "Embutido seco",
+      "conditions": "Referência de tempero; não é protocolo de cura",
+      "curingAgents": "desconhecidos",
+      "applicability": "sensorial",
+      "verificationStatus": "table_verified",
+      "safetyValidation": "não demonstrada"
+    },
+    {
+      "id": "FAO1991-T7-sage-1",
+      "sourceId": "FAO-1991",
+      "locator": "Tabela 7",
+      "kind": "manual",
+      "ingredient": "Sálvia",
+      "originalValue": [
+        0.1,
+        0.3
+      ],
+      "originalUnit": "g/kg",
+      "denominator": "mistura do embutido",
+      "normalizedValue": [
+        0.1,
+        0.3
+      ],
+      "species": null,
+      "product": "Embutido de matéria-prima pré-cozida",
+      "conditions": "Referência de tempero; não é protocolo de cura",
+      "curingAgents": "desconhecidos",
+      "applicability": "sensorial",
+      "verificationStatus": "table_verified",
+      "safetyValidation": "não demonstrada"
+    },
+    {
+      "id": "FAO1991-T7-sage-2",
+      "sourceId": "FAO-1991",
+      "locator": "Tabela 7",
+      "kind": "manual",
+      "ingredient": "Sálvia",
+      "originalValue": [
+        0.05,
+        0.5
+      ],
+      "originalUnit": "g/kg",
+      "denominator": "mistura do embutido",
+      "normalizedValue": [
+        0.05,
+        0.5
+      ],
+      "species": null,
+      "product": "Embutido de matéria-prima não cozida",
+      "conditions": "Referência de tempero; não é protocolo de cura",
+      "curingAgents": "desconhecidos",
+      "applicability": "sensorial",
+      "verificationStatus": "table_verified",
+      "safetyValidation": "não demonstrada"
+    }
+  ]
 }
