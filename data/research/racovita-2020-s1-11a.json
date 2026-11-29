@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "stage": "11A",
-  "status": "research_only",
+  "status": "quarantined",
   "sources": [
     {
       "id": "RAC2020",
       "doi": "10.1021/acs.jafc.0c04116",
       "url": "https://pubs.acs.org/doi/10.1021/acs.jafc.0c04116",
-      "verification": "S1 table available in publisher indexed text; original supplement PDF not independently inspected"
+      "verification": "Artigo principal recuperado; valores S1 não confirmados independentemente no suplemento original."
     }
   ],
   "records": [
@@ -28,7 +28,9 @@
       "chamberC": 75,
       "durationHours": 2,
       "method": "QuEChERS GC-MS/SIM",
-      "safetyValidation": false
+      "safetyValidation": false,
+      "verificationStatus": "unverified_supplement",
+      "operationalUse": false
     },
     {
       "id": "RAC2020-S1-Beech-1",
@@ -47,7 +49,9 @@
       "chamberC": 75,
       "durationHours": 2,
       "method": "QuEChERS GC-MS/SIM",
-      "safetyValidation": false
+      "safetyValidation": false,
+      "verificationStatus": "unverified_supplement",
+      "operationalUse": false
     },
     {
       "id": "RAC2020-S1-Beech-2",
@@ -66,7 +70,9 @@
       "chamberC": 75,
       "durationHours": 2,
       "method": "QuEChERS GC-MS/SIM",
-      "safetyValidation": false
+      "safetyValidation": false,
+      "verificationStatus": "unverified_supplement",
+      "operationalUse": false
     },
     {
       "id": "RAC2020-S1-Beech-3",
@@ -85,7 +91,9 @@
       "chamberC": 75,
       "durationHours": 2,
       "method": "QuEChERS GC-MS/SIM",
-      "safetyValidation": false
+      "safetyValidation": false,
+      "verificationStatus": "unverified_supplement",
+      "operationalUse": false
     },
     {
       "id": "RAC2020-S1-Beech-4",
@@ -104,7 +112,9 @@
       "chamberC": 75,
       "durationHours": 2,
       "method": "QuEChERS GC-MS/SIM",
-      "safetyValidation": false
+      "safetyValidation": false,
+      "verificationStatus": "unverified_supplement",
+      "operationalUse": false
     },
     {
       "id": "RAC2020-S1-Oak-0",
@@ -123,7 +133,9 @@
       "chamberC": 75,
       "durationHours": 2,
       "method": "QuEChERS GC-MS/SIM",
-      "safetyValidation": false
+      "safetyValidation": false,
+      "verificationStatus": "unverified_supplement",
+      "operationalUse": false
     },
     {
       "id": "RAC2020-S1-Oak-1",
@@ -142,7 +154,9 @@
       "chamberC": 75,
       "durationHours": 2,
       "method": "QuEChERS GC-MS/SIM",
-      "safetyValidation": false
+      "safetyValidation": false,
+      "verificationStatus": "unverified_supplement",
+      "operationalUse": false
     },
     {
       "id": "RAC2020-S1-Oak-2",
@@ -161,7 +175,9 @@
       "chamberC": 75,
       "durationHours": 2,
       "method": "QuEChERS GC-MS/SIM",
-      "safetyValidation": false
+      "safetyValidation": false,
+      "verificationStatus": "unverified_supplement",
+      "operationalUse": false
     },
     {
       "id": "RAC2020-S1-Oak-3",
@@ -180,7 +196,9 @@
       "chamberC": 75,
       "durationHours": 2,
       "method": "QuEChERS GC-MS/SIM",
-      "safetyValidation": false
+      "safetyValidation": false,
+      "verificationStatus": "unverified_supplement",
+      "operationalUse": false
     },
     {
       "id": "RAC2020-S1-Oak-4",
@@ -199,7 +217,9 @@
       "chamberC": 75,
       "durationHours": 2,
       "method": "QuEChERS GC-MS/SIM",
-      "safetyValidation": false
+      "safetyValidation": false,
+      "verificationStatus": "unverified_supplement",
+      "operationalUse": false
     },
     {
       "id": "RAC2020-S1-Alder-0",
@@ -218,7 +238,9 @@
       "chamberC": 75,
       "durationHours": 2,
       "method": "QuEChERS GC-MS/SIM",
-      "safetyValidation": false
+      "safetyValidation": false,
+      "verificationStatus": "unverified_supplement",
+      "operationalUse": false
     },
     {
       "id": "RAC2020-S1-Alder-1",
@@ -237,7 +259,9 @@
       "chamberC": 75,
       "durationHours": 2,
       "method": "QuEChERS GC-MS/SIM",
-      "safetyValidation": false
+      "safetyValidation": false,
+      "verificationStatus": "unverified_supplement",
+      "operationalUse": false
     },
     {
       "id": "RAC2020-S1-Alder-2",
@@ -256,7 +280,9 @@
       "chamberC": 75,
       "durationHours": 2,
       "method": "QuEChERS GC-MS/SIM",
-      "safetyValidation": false
+      "safetyValidation": false,
+      "verificationStatus": "unverified_supplement",
+      "operationalUse": false
     },
     {
       "id": "RAC2020-S1-Alder-3",
@@ -275,7 +301,9 @@
       "chamberC": 75,
       "durationHours": 2,
       "method": "QuEChERS GC-MS/SIM",
-      "safetyValidation": false
+      "safetyValidation": false,
+      "verificationStatus": "unverified_supplement",
+      "operationalUse": false
     },
     {
       "id": "RAC2020-S1-Alder-4",
@@ -294,7 +322,9 @@
       "chamberC": 75,
       "durationHours": 2,
       "method": "QuEChERS GC-MS/SIM",
-      "safetyValidation": false
+      "safetyValidation": false,
+      "verificationStatus": "unverified_supplement",
+      "operationalUse": false
     },
     {
       "id": "RAC2020-S1-Birch-0",
@@ -313,7 +343,9 @@
       "chamberC": 75,
       "durationHours": 2,
       "method": "QuEChERS GC-MS/SIM",
-      "safetyValidation": false
+      "safetyValidation": false,
+      "verificationStatus": "unverified_supplement",
+      "operationalUse": false
     },
     {
       "id": "RAC2020-S1-Birch-1",
@@ -332,7 +364,9 @@
       "chamberC": 75,
       "durationHours": 2,
       "method": "QuEChERS GC-MS/SIM",
-      "safetyValidation": false
+      "safetyValidation": false,
+      "verificationStatus": "unverified_supplement",
+      "operationalUse": false
     },
     {
       "id": "RAC2020-S1-Birch-2",
@@ -351,7 +385,9 @@
       "chamberC": 75,
       "durationHours": 2,
       "method": "QuEChERS GC-MS/SIM",
-      "safetyValidation": false
+      "safetyValidation": false,
+      "verificationStatus": "unverified_supplement",
+      "operationalUse": false
     },
     {
       "id": "RAC2020-S1-Birch-3",
@@ -370,7 +406,9 @@
       "chamberC": 75,
       "durationHours": 2,
       "method": "QuEChERS GC-MS/SIM",
-      "safetyValidation": false
+      "safetyValidation": false,
+      "verificationStatus": "unverified_supplement",
+      "operationalUse": false
     },
     {
       "id": "RAC2020-S1-Birch-4",
@@ -389,7 +427,9 @@
       "chamberC": 75,
       "durationHours": 2,
       "method": "QuEChERS GC-MS/SIM",
-      "safetyValidation": false
+      "safetyValidation": false,
+      "verificationStatus": "unverified_supplement",
+      "operationalUse": false
     },
     {
       "id": "RAC2020-S1-Walnut-0",
@@ -408,7 +448,9 @@
       "chamberC": 75,
       "durationHours": 2,
       "method": "QuEChERS GC-MS/SIM",
-      "safetyValidation": false
+      "safetyValidation": false,
+      "verificationStatus": "unverified_supplement",
+      "operationalUse": false
     },
     {
       "id": "RAC2020-S1-Walnut-1",
@@ -427,7 +469,9 @@
       "chamberC": 75,
       "durationHours": 2,
       "method": "QuEChERS GC-MS/SIM",
-      "safetyValidation": false
+      "safetyValidation": false,
+      "verificationStatus": "unverified_supplement",
+      "operationalUse": false
     },
     {
       "id": "RAC2020-S1-Walnut-2",
@@ -446,7 +490,9 @@
       "chamberC": 75,
       "durationHours": 2,
       "method": "QuEChERS GC-MS/SIM",
-      "safetyValidation": false
+      "safetyValidation": false,
+      "verificationStatus": "unverified_supplement",
+      "operationalUse": false
     },
     {
       "id": "RAC2020-S1-Walnut-3",
@@ -465,7 +511,9 @@
       "chamberC": 75,
       "durationHours": 2,
       "method": "QuEChERS GC-MS/SIM",
-      "safetyValidation": false
+      "safetyValidation": false,
+      "verificationStatus": "unverified_supplement",
+      "operationalUse": false
     },
     {
       "id": "RAC2020-S1-Walnut-4",
@@ -484,7 +532,9 @@
       "chamberC": 75,
       "durationHours": 2,
       "method": "QuEChERS GC-MS/SIM",
-      "safetyValidation": false
+      "safetyValidation": false,
+      "verificationStatus": "unverified_supplement",
+      "operationalUse": false
     },
     {
       "id": "RAC2020-S1-Plum-0",
@@ -503,7 +553,9 @@
       "chamberC": 75,
       "durationHours": 2,
       "method": "QuEChERS GC-MS/SIM",
-      "safetyValidation": false
+      "safetyValidation": false,
+      "verificationStatus": "unverified_supplement",
+      "operationalUse": false
     },
     {
       "id": "RAC2020-S1-Plum-1",
@@ -522,7 +574,9 @@
       "chamberC": 75,
       "durationHours": 2,
       "method": "QuEChERS GC-MS/SIM",
-      "safetyValidation": false
+      "safetyValidation": false,
+      "verificationStatus": "unverified_supplement",
+      "operationalUse": false
     },
     {
       "id": "RAC2020-S1-Plum-2",
@@ -541,7 +595,9 @@
       "chamberC": 75,
       "durationHours": 2,
       "method": "QuEChERS GC-MS/SIM",
-      "safetyValidation": false
+      "safetyValidation": false,
+      "verificationStatus": "unverified_supplement",
+      "operationalUse": false
     },
     {
       "id": "RAC2020-S1-Plum-3",
@@ -560,7 +616,9 @@
       "chamberC": 75,
       "durationHours": 2,
       "method": "QuEChERS GC-MS/SIM",
-      "safetyValidation": false
+      "safetyValidation": false,
+      "verificationStatus": "unverified_supplement",
+      "operationalUse": false
     },
     {
       "id": "RAC2020-S1-Plum-4",
@@ -579,7 +637,9 @@
       "chamberC": 75,
       "durationHours": 2,
       "method": "QuEChERS GC-MS/SIM",
-      "safetyValidation": false
+      "safetyValidation": false,
+      "verificationStatus": "unverified_supplement",
+      "operationalUse": false
     },
     {
       "id": "RAC2020-S1-Apple-0",
@@ -598,7 +658,9 @@
       "chamberC": 75,
       "durationHours": 2,
       "method": "QuEChERS GC-MS/SIM",
-      "safetyValidation": false
+      "safetyValidation": false,
+      "verificationStatus": "unverified_supplement",
+      "operationalUse": false
     },
     {
       "id": "RAC2020-S1-Apple-1",
@@ -617,7 +679,9 @@
       "chamberC": 75,
       "durationHours": 2,
       "method": "QuEChERS GC-MS/SIM",
-      "safetyValidation": false
+      "safetyValidation": false,
+      "verificationStatus": "unverified_supplement",
+      "operationalUse": false
     },
     {
       "id": "RAC2020-S1-Apple-2",
@@ -636,7 +700,9 @@
       "chamberC": 75,
       "durationHours": 2,
       "method": "QuEChERS GC-MS/SIM",
-      "safetyValidation": false
+      "safetyValidation": false,
+      "verificationStatus": "unverified_supplement",
+      "operationalUse": false
     },
     {
       "id": "RAC2020-S1-Apple-3",
@@ -655,7 +721,9 @@
       "chamberC": 75,
       "durationHours": 2,
       "method": "QuEChERS GC-MS/SIM",
-      "safetyValidation": false
+      "safetyValidation": false,
+      "verificationStatus": "unverified_supplement",
+      "operationalUse": false
     },
     {
       "id": "RAC2020-S1-Apple-4",
@@ -674,7 +742,10 @@
       "chamberC": 75,
       "durationHours": 2,
       "method": "QuEChERS GC-MS/SIM",
-      "safetyValidation": false
+      "safetyValidation": false,
+      "verificationStatus": "unverified_supplement",
+      "operationalUse": false
     }
-  ]
+  ],
+  "limitations": "Preservação histórica apenas. Excluir de agregações, calibração, recomendações e comparações legais até conferência da tabela S1 original."
 }
