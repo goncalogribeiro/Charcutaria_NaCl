@@ -73,3 +73,36 @@ const rep10=report;report=function(){rep10();$('report').textContent+='\n\nRASTR
 $('mix10').oninput=report;$('evidence10').onchange=report;
 Array.from(document.querySelectorAll('#editor > section')).forEach((el,i)=>{if(!el.id)el.id='sec10_'+i;let a=document.createElement('a');a.href='#'+el.id;a.textContent=el.querySelector('h2')?.textContent||'Seção '+i;$('nav10').append(a);});
 showSources10();report();
+
+/* Guia culinário qualitativo: hipóteses sensoriais, não intensidades medidas. */
+const culinaryProfiles = [
+['Zimbro','Resinoso, pinheiro, madeira e toque cítrico',['Resinoso','Amadeirado','Cítrico']],
+['Coentro','Se em grão: floral e cítrico; folhas têm perfil diferente',['Floral','Cítrico']],
+['Cardamomo','Floral, fresco e especiado',['Floral','Cítrico','Especiado']],
+['Cravo','Quente, aroma característico de cravo',['Especiado']],
+['Canela','Quente, amadeirado, impressão adocicada',['Especiado','Amadeirado']],
+['Cominho','Terroso, quente e especiado',['Terroso','Especiado']],
+['Alecrim','Herbal, resinoso e fresco',['Herbal','Resinoso']],
+['Tomilho','Herbal e especiado',['Herbal','Especiado']],
+['Orégano','Herbal, típico de orégano',['Herbal']],
+['Manjerona','Herbal e floral',['Herbal','Floral']],
+['Sálvia','Herbal e balsâmico',['Herbal']],
+['Louro','Herbal, balsâmico',['Herbal']],
+['Anis','Anisado, impressão adocicada',['Anisado']],
+['Erva-doce','Anisado, impressão adocicada',['Anisado']],
+['Estragão','Herbal e anisado',['Herbal','Anisado']],
+['Alcaravia','Especiado, herbal e toque cítrico',['Especiado','Cítrico']],
+['Noz-moscada','Quente, amadeirado e especiado',['Amadeirado','Especiado']],
+['Macis','Quente e especiado',['Especiado']],
+['Pimenta-da-jamaica','Quente, lembra cravo e canela',['Especiado']],
+['Casca de laranja','Cítrico, casca de laranja',['Cítrico']],
+['Páprica defumada','Defumado, aroma de pimentão',['Defumado']],
+['Alho fresco','Sulfuroso, aroma de alho',['Sulfuroso']],
+['Alho seco','Sulfuroso, aroma de alho seco',['Sulfuroso']],
+['Alho','Sulfuroso; processamento não especificado',['Sulfuroso']],
+['Cebola','Sulfuroso, aroma de cebola',['Sulfuroso']],
+['Pimenta-do-reino','Amadeirado e especiado; pungência separada',['Amadeirado','Especiado']],
+['Pimenta-branca','Especiado; pungência separada',['Especiado']],
+['Gengibre','Cítrico e especiado; pungência separada',['Cítrico','Especiado']]
+];
+(()=>{const table=$('ingredients');const host=document.createElement('div');const label=document.createElement('label');label.textContent='Explorar ingredientes por aroma (guia preliminar) ';const select=document.createElement('select');select.setAttribute('aria-label','Família aromática');select.add(new Option('Todas as famílias',''));for(const name of [...new Set(culinaryProfiles.flatMap(r=>r[2]))].sort())select.add(new Option(name,name));label.append(select);const mode=document.createElement('label'),check=document.createElement('input');check.type='checkbox';check.checked=true;mode.append(check,document.createTextNode(' Mostrar descrições culinárias'));const result=document.createElement('div');host.append(label,mode,result);table.closest('table').before(host);function draw(){result.replaceChildren();const matches=culinaryProfiles.filter(r=>!select.value||r[2].includes(select.value));for(const [name,description] of matches){const p=document.createElement('p');p.textContent=name+(check.checked?' — '+description:'');result.append(p);} }select.addEventListener('change',draw);check.addEventListener('change',draw);draw();})();
