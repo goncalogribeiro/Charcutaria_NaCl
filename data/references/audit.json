@@ -22,7 +22,9 @@
       "title": "Guidelines for slaughtering, meat cutting and further processing",
       "url": "https://www.fao.org/4/t0279e/T0279E06.htm",
       "status": "table_verified",
-      "checked": "2026-11-29"
+      "checked": "2026-11-29",
+      "fullTextStatus": "obtained",
+      "verificationNote": "Tabela 7 conferida diretamente na edição HTML em 2026-11-29; alho e cebola sem valores numéricos; lacunas não equivalem a zero."
     },
     {
       "id": "EP-33",
@@ -85,7 +87,7 @@
       ],
       "species": null,
       "product": "Embutido seco",
-      "conditions": "Referência de tempero; não é protocolo de cura",
+      "conditions": "Transcrição conferida na tabela 7 original em 2026-11-29; referência sensorial, não protocolo de cura.",
       "curingAgents": "desconhecidos",
       "applicability": "sensorial",
       "verificationStatus": "table_verified",
@@ -109,7 +111,7 @@
       ],
       "species": null,
       "product": "Embutido de matéria-prima pré-cozida",
-      "conditions": "Referência de tempero; não é protocolo de cura",
+      "conditions": "Transcrição conferida na tabela 7 original em 2026-11-29; referência sensorial, não protocolo de cura.",
       "curingAgents": "desconhecidos",
       "applicability": "sensorial",
       "verificationStatus": "table_verified",
@@ -133,7 +135,7 @@
       ],
       "species": null,
       "product": "Embutido de matéria-prima não cozida",
-      "conditions": "Referência de tempero; não é protocolo de cura",
+      "conditions": "Transcrição conferida na tabela 7 original em 2026-11-29; referência sensorial, não protocolo de cura.",
       "curingAgents": "desconhecidos",
       "applicability": "sensorial",
       "verificationStatus": "table_verified",
@@ -157,7 +159,7 @@
       ],
       "species": null,
       "product": "Embutido seco",
-      "conditions": "Referência de tempero; não é protocolo de cura",
+      "conditions": "Transcrição conferida na tabela 7 original em 2026-11-29; referência sensorial, não protocolo de cura.",
       "curingAgents": "desconhecidos",
       "applicability": "sensorial",
       "verificationStatus": "table_verified",
@@ -181,7 +183,7 @@
       ],
       "species": null,
       "product": "Embutido de matéria-prima pré-cozida",
-      "conditions": "Referência de tempero; não é protocolo de cura",
+      "conditions": "Transcrição conferida na tabela 7 original em 2026-11-29; referência sensorial, não protocolo de cura.",
       "curingAgents": "desconhecidos",
       "applicability": "sensorial",
       "verificationStatus": "table_verified",
@@ -205,7 +207,7 @@
       ],
       "species": null,
       "product": "Embutido de matéria-prima não cozida",
-      "conditions": "Referência de tempero; não é protocolo de cura",
+      "conditions": "Transcrição conferida na tabela 7 original em 2026-11-29; referência sensorial, não protocolo de cura.",
       "curingAgents": "desconhecidos",
       "applicability": "sensorial",
       "verificationStatus": "table_verified",
@@ -229,7 +231,7 @@
       ],
       "species": null,
       "product": "Embutido seco",
-      "conditions": "Referência de tempero; não é protocolo de cura",
+      "conditions": "Transcrição conferida na tabela 7 original em 2026-11-29; referência sensorial, não protocolo de cura.",
       "curingAgents": "desconhecidos",
       "applicability": "sensorial",
       "verificationStatus": "table_verified",
@@ -253,7 +255,7 @@
       ],
       "species": null,
       "product": "Embutido de matéria-prima pré-cozida",
-      "conditions": "Referência de tempero; não é protocolo de cura",
+      "conditions": "Transcrição conferida na tabela 7 original em 2026-11-29; referência sensorial, não protocolo de cura.",
       "curingAgents": "desconhecidos",
       "applicability": "sensorial",
       "verificationStatus": "table_verified",
@@ -277,7 +279,7 @@
       ],
       "species": null,
       "product": "Embutido de matéria-prima não cozida",
-      "conditions": "Referência de tempero; não é protocolo de cura",
+      "conditions": "Transcrição conferida na tabela 7 original em 2026-11-29; referência sensorial, não protocolo de cura.",
       "curingAgents": "desconhecidos",
       "applicability": "sensorial",
       "verificationStatus": "table_verified",
@@ -301,7 +303,7 @@
       ],
       "species": null,
       "product": "Embutido seco",
-      "conditions": "Referência de tempero; não é protocolo de cura",
+      "conditions": "Transcrição conferida na tabela 7 original em 2026-11-29; referência sensorial, não protocolo de cura.",
       "curingAgents": "desconhecidos",
       "applicability": "sensorial",
       "verificationStatus": "table_verified",
@@ -325,7 +327,7 @@
       ],
       "species": null,
       "product": "Embutido de matéria-prima pré-cozida",
-      "conditions": "Referência de tempero; não é protocolo de cura",
+      "conditions": "Transcrição conferida na tabela 7 original em 2026-11-29; referência sensorial, não protocolo de cura.",
       "curingAgents": "desconhecidos",
       "applicability": "sensorial",
       "verificationStatus": "table_verified",
@@ -349,7 +351,7 @@
       ],
       "species": null,
       "product": "Embutido de matéria-prima não cozida",
-      "conditions": "Referência de tempero; não é protocolo de cura",
+      "conditions": "Transcrição conferida na tabela 7 original em 2026-11-29; referência sensorial, não protocolo de cura.",
       "curingAgents": "desconhecidos",
       "applicability": "sensorial",
       "verificationStatus": "table_verified",
@@ -373,7 +375,7 @@
       ],
       "species": null,
       "product": "Embutido seco",
-      "conditions": "Referência de tempero; não é protocolo de cura",
+      "conditions": "Transcrição conferida na tabela 7 original em 2026-11-29; referência sensorial, não protocolo de cura.",
       "curingAgents": "desconhecidos",
       "applicability": "sensorial",
       "verificationStatus": "table_verified",
@@ -397,7 +399,7 @@
       ],
       "species": null,
       "product": "Embutido de matéria-prima pré-cozida",
-      "conditions": "Referência de tempero; não é protocolo de cura",
+      "conditions": "Transcrição conferida na tabela 7 original em 2026-11-29; referência sensorial, não protocolo de cura.",
       "curingAgents": "desconhecidos",
       "applicability": "sensorial",
       "verificationStatus": "table_verified",
@@ -421,7 +423,7 @@
       ],
       "species": null,
       "product": "Embutido de matéria-prima não cozida",
-      "conditions": "Referência de tempero; não é protocolo de cura",
+      "conditions": "Transcrição conferida na tabela 7 original em 2026-11-29; referência sensorial, não protocolo de cura.",
       "curingAgents": "desconhecidos",
       "applicability": "sensorial",
       "verificationStatus": "table_verified",
@@ -445,7 +447,7 @@
       ],
       "species": null,
       "product": "Embutido seco",
-      "conditions": "Referência de tempero; não é protocolo de cura",
+      "conditions": "Transcrição conferida na tabela 7 original em 2026-11-29; referência sensorial, não protocolo de cura.",
       "curingAgents": "desconhecidos",
       "applicability": "sensorial",
       "verificationStatus": "table_verified",
@@ -469,7 +471,7 @@
       ],
       "species": null,
       "product": "Embutido de matéria-prima pré-cozida",
-      "conditions": "Referência de tempero; não é protocolo de cura",
+      "conditions": "Transcrição conferida na tabela 7 original em 2026-11-29; referência sensorial, não protocolo de cura.",
       "curingAgents": "desconhecidos",
       "applicability": "sensorial",
       "verificationStatus": "table_verified",
@@ -493,7 +495,7 @@
       ],
       "species": null,
       "product": "Embutido de matéria-prima não cozida",
-      "conditions": "Referência de tempero; não é protocolo de cura",
+      "conditions": "Transcrição conferida na tabela 7 original em 2026-11-29; referência sensorial, não protocolo de cura.",
       "curingAgents": "desconhecidos",
       "applicability": "sensorial",
       "verificationStatus": "table_verified",
@@ -517,7 +519,7 @@
       ],
       "species": null,
       "product": "Embutido seco",
-      "conditions": "Referência de tempero; não é protocolo de cura",
+      "conditions": "Transcrição conferida na tabela 7 original em 2026-11-29; referência sensorial, não protocolo de cura.",
       "curingAgents": "desconhecidos",
       "applicability": "sensorial",
       "verificationStatus": "table_verified",
@@ -541,7 +543,7 @@
       ],
       "species": null,
       "product": "Embutido de matéria-prima pré-cozida",
-      "conditions": "Referência de tempero; não é protocolo de cura",
+      "conditions": "Transcrição conferida na tabela 7 original em 2026-11-29; referência sensorial, não protocolo de cura.",
       "curingAgents": "desconhecidos",
       "applicability": "sensorial",
       "verificationStatus": "table_verified",
@@ -565,7 +567,7 @@
       ],
       "species": null,
       "product": "Embutido de matéria-prima não cozida",
-      "conditions": "Referência de tempero; não é protocolo de cura",
+      "conditions": "Transcrição conferida na tabela 7 original em 2026-11-29; referência sensorial, não protocolo de cura.",
       "curingAgents": "desconhecidos",
       "applicability": "sensorial",
       "verificationStatus": "table_verified",
@@ -589,7 +591,7 @@
       ],
       "species": null,
       "product": "Embutido seco",
-      "conditions": "Referência de tempero; não é protocolo de cura",
+      "conditions": "Transcrição conferida na tabela 7 original em 2026-11-29; referência sensorial, não protocolo de cura.",
       "curingAgents": "desconhecidos",
       "applicability": "sensorial",
       "verificationStatus": "table_verified",
@@ -613,7 +615,7 @@
       ],
       "species": null,
       "product": "Embutido de matéria-prima pré-cozida",
-      "conditions": "Referência de tempero; não é protocolo de cura",
+      "conditions": "Transcrição conferida na tabela 7 original em 2026-11-29; referência sensorial, não protocolo de cura.",
       "curingAgents": "desconhecidos",
       "applicability": "sensorial",
       "verificationStatus": "table_verified",
@@ -637,7 +639,7 @@
       ],
       "species": null,
       "product": "Embutido de matéria-prima não cozida",
-      "conditions": "Referência de tempero; não é protocolo de cura",
+      "conditions": "Transcrição conferida na tabela 7 original em 2026-11-29; referência sensorial, não protocolo de cura.",
       "curingAgents": "desconhecidos",
       "applicability": "sensorial",
       "verificationStatus": "table_verified",
@@ -661,7 +663,7 @@
       ],
       "species": null,
       "product": "Embutido seco",
-      "conditions": "Referência de tempero; não é protocolo de cura",
+      "conditions": "Transcrição conferida na tabela 7 original em 2026-11-29; referência sensorial, não protocolo de cura.",
       "curingAgents": "desconhecidos",
       "applicability": "sensorial",
       "verificationStatus": "table_verified",
@@ -685,7 +687,7 @@
       ],
       "species": null,
       "product": "Embutido de matéria-prima pré-cozida",
-      "conditions": "Referência de tempero; não é protocolo de cura",
+      "conditions": "Transcrição conferida na tabela 7 original em 2026-11-29; referência sensorial, não protocolo de cura.",
       "curingAgents": "desconhecidos",
       "applicability": "sensorial",
       "verificationStatus": "table_verified",
@@ -709,7 +711,7 @@
       ],
       "species": null,
       "product": "Embutido de matéria-prima não cozida",
-      "conditions": "Referência de tempero; não é protocolo de cura",
+      "conditions": "Transcrição conferida na tabela 7 original em 2026-11-29; referência sensorial, não protocolo de cura.",
       "curingAgents": "desconhecidos",
       "applicability": "sensorial",
       "verificationStatus": "table_verified",
@@ -733,7 +735,7 @@
       ],
       "species": null,
       "product": "Embutido seco",
-      "conditions": "Referência de tempero; não é protocolo de cura",
+      "conditions": "Transcrição conferida na tabela 7 original em 2026-11-29; referência sensorial, não protocolo de cura.",
       "curingAgents": "desconhecidos",
       "applicability": "sensorial",
       "verificationStatus": "table_verified",
@@ -757,7 +759,7 @@
       ],
       "species": null,
       "product": "Embutido de matéria-prima pré-cozida",
-      "conditions": "Referência de tempero; não é protocolo de cura",
+      "conditions": "Transcrição conferida na tabela 7 original em 2026-11-29; referência sensorial, não protocolo de cura.",
       "curingAgents": "desconhecidos",
       "applicability": "sensorial",
       "verificationStatus": "table_verified",
@@ -781,7 +783,439 @@
       ],
       "species": null,
       "product": "Embutido de matéria-prima não cozida",
-      "conditions": "Referência de tempero; não é protocolo de cura",
+      "conditions": "Transcrição conferida na tabela 7 original em 2026-11-29; referência sensorial, não protocolo de cura.",
+      "curingAgents": "desconhecidos",
+      "applicability": "sensorial",
+      "verificationStatus": "table_verified",
+      "safetyValidation": "não demonstrada"
+    },
+    {
+      "id": "FAO1991-T7-anise-1",
+      "sourceId": "FAO-1991",
+      "locator": "Tabela 7",
+      "kind": "manual",
+      "ingredient": "Anis",
+      "originalValue": [
+        0.1,
+        0.3
+      ],
+      "originalUnit": "g/kg",
+      "denominator": "mistura do embutido",
+      "normalizedValue": [
+        0.1,
+        0.3
+      ],
+      "species": null,
+      "product": "Embutido de matéria-prima pré-cozida",
+      "conditions": "Transcrição conferida na tabela 7 original em 2026-11-29; referência sensorial, não protocolo de cura.",
+      "curingAgents": "desconhecidos",
+      "applicability": "sensorial",
+      "verificationStatus": "table_verified",
+      "safetyValidation": "não demonstrada"
+    },
+    {
+      "id": "FAO1991-T7-bay-0",
+      "sourceId": "FAO-1991",
+      "locator": "Tabela 7",
+      "kind": "manual",
+      "ingredient": "Louro",
+      "originalValue": [
+        0.01,
+        0.01
+      ],
+      "originalUnit": "g/kg",
+      "denominator": "mistura do embutido",
+      "normalizedValue": [
+        0.01,
+        0.01
+      ],
+      "species": null,
+      "product": "Embutido seco",
+      "conditions": "Transcrição conferida na tabela 7 original em 2026-11-29; referência sensorial, não protocolo de cura.",
+      "curingAgents": "desconhecidos",
+      "applicability": "sensorial",
+      "verificationStatus": "table_verified",
+      "safetyValidation": "não demonstrada"
+    },
+    {
+      "id": "FAO1991-T7-bay-1",
+      "sourceId": "FAO-1991",
+      "locator": "Tabela 7",
+      "kind": "manual",
+      "ingredient": "Louro",
+      "originalValue": [
+        0.05,
+        0.1
+      ],
+      "originalUnit": "g/kg",
+      "denominator": "mistura do embutido",
+      "normalizedValue": [
+        0.05,
+        0.1
+      ],
+      "species": null,
+      "product": "Embutido de matéria-prima pré-cozida",
+      "conditions": "Transcrição conferida na tabela 7 original em 2026-11-29; referência sensorial, não protocolo de cura.",
+      "curingAgents": "desconhecidos",
+      "applicability": "sensorial",
+      "verificationStatus": "table_verified",
+      "safetyValidation": "não demonstrada"
+    },
+    {
+      "id": "FAO1991-T7-caraway-0",
+      "sourceId": "FAO-1991",
+      "locator": "Tabela 7",
+      "kind": "manual",
+      "ingredient": "Alcaravia",
+      "originalValue": [
+        0.2,
+        1.5
+      ],
+      "originalUnit": "g/kg",
+      "denominator": "mistura do embutido",
+      "normalizedValue": [
+        0.2,
+        1.5
+      ],
+      "species": null,
+      "product": "Embutido seco",
+      "conditions": "Transcrição conferida na tabela 7 original em 2026-11-29; referência sensorial, não protocolo de cura.",
+      "curingAgents": "desconhecidos",
+      "applicability": "sensorial",
+      "verificationStatus": "table_verified",
+      "safetyValidation": "não demonstrada"
+    },
+    {
+      "id": "FAO1991-T7-caraway-1",
+      "sourceId": "FAO-1991",
+      "locator": "Tabela 7",
+      "kind": "manual",
+      "ingredient": "Alcaravia",
+      "originalValue": [
+        0.2,
+        0.7
+      ],
+      "originalUnit": "g/kg",
+      "denominator": "mistura do embutido",
+      "normalizedValue": [
+        0.2,
+        0.7
+      ],
+      "species": null,
+      "product": "Embutido de matéria-prima pré-cozida",
+      "conditions": "Transcrição conferida na tabela 7 original em 2026-11-29; referência sensorial, não protocolo de cura.",
+      "curingAgents": "desconhecidos",
+      "applicability": "sensorial",
+      "verificationStatus": "table_verified",
+      "safetyValidation": "não demonstrada"
+    },
+    {
+      "id": "FAO1991-T7-cinnamon-1",
+      "sourceId": "FAO-1991",
+      "locator": "Tabela 7",
+      "kind": "manual",
+      "ingredient": "Canela",
+      "originalValue": [
+        0.05,
+        0.2
+      ],
+      "originalUnit": "g/kg",
+      "denominator": "mistura do embutido",
+      "normalizedValue": [
+        0.05,
+        0.2
+      ],
+      "species": null,
+      "product": "Embutido de matéria-prima pré-cozida",
+      "conditions": "Transcrição conferida na tabela 7 original em 2026-11-29; referência sensorial, não protocolo de cura.",
+      "curingAgents": "desconhecidos",
+      "applicability": "sensorial",
+      "verificationStatus": "table_verified",
+      "safetyValidation": "não demonstrada"
+    },
+    {
+      "id": "FAO1991-T7-mace-0",
+      "sourceId": "FAO-1991",
+      "locator": "Tabela 7",
+      "kind": "manual",
+      "ingredient": "Macis",
+      "originalValue": [
+        0.1,
+        1.1
+      ],
+      "originalUnit": "g/kg",
+      "denominator": "mistura do embutido",
+      "normalizedValue": [
+        0.1,
+        1.1
+      ],
+      "species": null,
+      "product": "Embutido seco",
+      "conditions": "Transcrição conferida na tabela 7 original em 2026-11-29; referência sensorial, não protocolo de cura.",
+      "curingAgents": "desconhecidos",
+      "applicability": "sensorial",
+      "verificationStatus": "table_verified",
+      "safetyValidation": "não demonstrada"
+    },
+    {
+      "id": "FAO1991-T7-mace-1",
+      "sourceId": "FAO-1991",
+      "locator": "Tabela 7",
+      "kind": "manual",
+      "ingredient": "Macis",
+      "originalValue": [
+        0.3,
+        1
+      ],
+      "originalUnit": "g/kg",
+      "denominator": "mistura do embutido",
+      "normalizedValue": [
+        0.3,
+        1
+      ],
+      "species": null,
+      "product": "Embutido de matéria-prima pré-cozida",
+      "conditions": "Transcrição conferida na tabela 7 original em 2026-11-29; referência sensorial, não protocolo de cura.",
+      "curingAgents": "desconhecidos",
+      "applicability": "sensorial",
+      "verificationStatus": "table_verified",
+      "safetyValidation": "não demonstrada"
+    },
+    {
+      "id": "FAO1991-T7-mace-2",
+      "sourceId": "FAO-1991",
+      "locator": "Tabela 7",
+      "kind": "manual",
+      "ingredient": "Macis",
+      "originalValue": [
+        0.3,
+        2
+      ],
+      "originalUnit": "g/kg",
+      "denominator": "mistura do embutido",
+      "normalizedValue": [
+        0.3,
+        2
+      ],
+      "species": null,
+      "product": "Embutido de matéria-prima não cozida",
+      "conditions": "Transcrição conferida na tabela 7 original em 2026-11-29; referência sensorial, não protocolo de cura.",
+      "curingAgents": "desconhecidos",
+      "applicability": "sensorial",
+      "verificationStatus": "table_verified",
+      "safetyValidation": "não demonstrada"
+    },
+    {
+      "id": "FAO1991-T7-marjoram-0",
+      "sourceId": "FAO-1991",
+      "locator": "Tabela 7",
+      "kind": "manual",
+      "ingredient": "Manjerona",
+      "originalValue": [
+        0.2,
+        0.3
+      ],
+      "originalUnit": "g/kg",
+      "denominator": "mistura do embutido",
+      "normalizedValue": [
+        0.2,
+        0.3
+      ],
+      "species": null,
+      "product": "Embutido seco",
+      "conditions": "Transcrição conferida na tabela 7 original em 2026-11-29; referência sensorial, não protocolo de cura.",
+      "curingAgents": "desconhecidos",
+      "applicability": "sensorial",
+      "verificationStatus": "table_verified",
+      "safetyValidation": "não demonstrada"
+    },
+    {
+      "id": "FAO1991-T7-marjoram-1",
+      "sourceId": "FAO-1991",
+      "locator": "Tabela 7",
+      "kind": "manual",
+      "ingredient": "Manjerona",
+      "originalValue": [
+        0.5,
+        2
+      ],
+      "originalUnit": "g/kg",
+      "denominator": "mistura do embutido",
+      "normalizedValue": [
+        0.5,
+        2
+      ],
+      "species": null,
+      "product": "Embutido de matéria-prima pré-cozida",
+      "conditions": "Transcrição conferida na tabela 7 original em 2026-11-29; referência sensorial, não protocolo de cura.",
+      "curingAgents": "desconhecidos",
+      "applicability": "sensorial",
+      "verificationStatus": "table_verified",
+      "safetyValidation": "não demonstrada"
+    },
+    {
+      "id": "FAO1991-T7-marjoram-2",
+      "sourceId": "FAO-1991",
+      "locator": "Tabela 7",
+      "kind": "manual",
+      "ingredient": "Manjerona",
+      "originalValue": [
+        0.2,
+        1
+      ],
+      "originalUnit": "g/kg",
+      "denominator": "mistura do embutido",
+      "normalizedValue": [
+        0.2,
+        1
+      ],
+      "species": null,
+      "product": "Embutido de matéria-prima não cozida",
+      "conditions": "Transcrição conferida na tabela 7 original em 2026-11-29; referência sensorial, não protocolo de cura.",
+      "curingAgents": "desconhecidos",
+      "applicability": "sensorial",
+      "verificationStatus": "table_verified",
+      "safetyValidation": "não demonstrada"
+    },
+    {
+      "id": "FAO1991-T7-tarragon-1",
+      "sourceId": "FAO-1991",
+      "locator": "Tabela 7",
+      "kind": "manual",
+      "ingredient": "Estragão",
+      "originalValue": [
+        0.1,
+        0.3
+      ],
+      "originalUnit": "g/kg",
+      "denominator": "mistura do embutido",
+      "normalizedValue": [
+        0.1,
+        0.3
+      ],
+      "species": null,
+      "product": "Embutido de matéria-prima pré-cozida",
+      "conditions": "Transcrição conferida na tabela 7 original em 2026-11-29; referência sensorial, não protocolo de cura.",
+      "curingAgents": "desconhecidos",
+      "applicability": "sensorial",
+      "verificationStatus": "table_verified",
+      "safetyValidation": "não demonstrada"
+    },
+    {
+      "id": "FAO1991-T7-tarragon-2",
+      "sourceId": "FAO-1991",
+      "locator": "Tabela 7",
+      "kind": "manual",
+      "ingredient": "Estragão",
+      "originalValue": [
+        0.05,
+        0.5
+      ],
+      "originalUnit": "g/kg",
+      "denominator": "mistura do embutido",
+      "normalizedValue": [
+        0.05,
+        0.5
+      ],
+      "species": null,
+      "product": "Embutido de matéria-prima não cozida",
+      "conditions": "Transcrição conferida na tabela 7 original em 2026-11-29; referência sensorial, não protocolo de cura.",
+      "curingAgents": "desconhecidos",
+      "applicability": "sensorial",
+      "verificationStatus": "table_verified",
+      "safetyValidation": "não demonstrada"
+    },
+    {
+      "id": "FAO1991-T7-thyme-1",
+      "sourceId": "FAO-1991",
+      "locator": "Tabela 7",
+      "kind": "manual",
+      "ingredient": "Tomilho",
+      "originalValue": [
+        0.1,
+        0.3
+      ],
+      "originalUnit": "g/kg",
+      "denominator": "mistura do embutido",
+      "normalizedValue": [
+        0.1,
+        0.3
+      ],
+      "species": null,
+      "product": "Embutido de matéria-prima pré-cozida",
+      "conditions": "Transcrição conferida na tabela 7 original em 2026-11-29; referência sensorial, não protocolo de cura.",
+      "curingAgents": "desconhecidos",
+      "applicability": "sensorial",
+      "verificationStatus": "table_verified",
+      "safetyValidation": "não demonstrada"
+    },
+    {
+      "id": "FAO1991-T7-thyme-2",
+      "sourceId": "FAO-1991",
+      "locator": "Tabela 7",
+      "kind": "manual",
+      "ingredient": "Tomilho",
+      "originalValue": [
+        0.1,
+        0.3
+      ],
+      "originalUnit": "g/kg",
+      "denominator": "mistura do embutido",
+      "normalizedValue": [
+        0.1,
+        0.3
+      ],
+      "species": null,
+      "product": "Embutido de matéria-prima não cozida",
+      "conditions": "Transcrição conferida na tabela 7 original em 2026-11-29; referência sensorial, não protocolo de cura.",
+      "curingAgents": "desconhecidos",
+      "applicability": "sensorial",
+      "verificationStatus": "table_verified",
+      "safetyValidation": "não demonstrada"
+    },
+    {
+      "id": "FAO1991-T7-mustard-0",
+      "sourceId": "FAO-1991",
+      "locator": "Tabela 7",
+      "kind": "manual",
+      "ingredient": "Mostarda em semente",
+      "originalValue": [
+        0.5,
+        2
+      ],
+      "originalUnit": "g/kg",
+      "denominator": "mistura do embutido",
+      "normalizedValue": [
+        0.5,
+        2
+      ],
+      "species": null,
+      "product": "Embutido seco",
+      "conditions": "Transcrição conferida na tabela 7 original em 2026-11-29; referência sensorial, não protocolo de cura.",
+      "curingAgents": "desconhecidos",
+      "applicability": "sensorial",
+      "verificationStatus": "table_verified",
+      "safetyValidation": "não demonstrada"
+    },
+    {
+      "id": "FAO1991-T7-mustard-1",
+      "sourceId": "FAO-1991",
+      "locator": "Tabela 7",
+      "kind": "manual",
+      "ingredient": "Mostarda em semente",
+      "originalValue": [
+        0.1,
+        0.2
+      ],
+      "originalUnit": "g/kg",
+      "denominator": "mistura do embutido",
+      "normalizedValue": [
+        0.1,
+        0.2
+      ],
+      "species": null,
+      "product": "Embutido de matéria-prima pré-cozida",
+      "conditions": "Transcrição conferida na tabela 7 original em 2026-11-29; referência sensorial, não protocolo de cura.",
       "curingAgents": "desconhecidos",
       "applicability": "sensorial",
       "verificationStatus": "table_verified",
