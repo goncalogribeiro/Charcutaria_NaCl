@@ -1,0 +1,136 @@
+{
+  "schemaVersion": 1,
+  "status": "research_only",
+  "source": {
+    "doi": "10.3390/foods9020206",
+    "filename": "foods-09-00206-s001.xlsx",
+    "sha256": "8f0a4b1d53eda40d1794b71c37ae879963f946abfb8c3e8cc6e3805ba21e86dd",
+    "access": "user_supplied_workbook_read"
+  },
+  "safetyValidation": false,
+  "hedonic": {
+    "sheet": "CONSUMERS",
+    "nPerTreatment": 82,
+    "rows": 574,
+    "publishedRows": 492,
+    "columns": [
+      "treatment",
+      "mean",
+      "sampleSD",
+      "populationSD"
+    ],
+    "values": [
+      [
+        "Control",
+        5.317073170731708,
+        1.6546085940542608,
+        1.6445
+      ],
+      [
+        "Nitrite",
+        5.219512195121951,
+        1.714314391581304,
+        1.7038
+      ],
+      [
+        "Nitrate",
+        5.463414634146342,
+        1.4840312295075089,
+        1.475
+      ],
+      [
+        "Nitrite plus Nitrate",
+        5.670731707317073,
+        1.3793438952818728,
+        1.3709
+      ],
+      [
+        "Wine",
+        5.878048780487805,
+        1.5427268138858692,
+        1.5333
+      ],
+      [
+        "Wine plus garlic",
+        5.951219512195122,
+        1.5784227087557403,
+        1.5688
+      ],
+      [
+        "Colorau",
+        5.329268292682927,
+        1.7217194825270168,
+        1.7112
+      ]
+    ],
+    "note": "Population SD rounded to four decimals reproduces published Table 5; Colorau unpublished, quarantine; repeated consumer design."
+  },
+  "waterActivity": {
+    "sheet": "MICR-AW-PH-color-nitrite",
+    "n": 18,
+    "columns": [
+      "TIME",
+      "mean",
+      "sampleSD"
+    ],
+    "values": [
+      [
+        1,
+        0.9710555555555556,
+        0.005141065605062377
+      ],
+      [
+        2,
+        0.9413931388888889,
+        0.005094309852829317
+      ],
+      [
+        3,
+        0.9175,
+        0.010182164337125751
+      ],
+      [
+        4,
+        0.9022222222222223,
+        0.008164165283189823
+      ],
+      [
+        5,
+        0.8827222222222222,
+        0.012241710547312547
+      ]
+    ],
+    "note": "TIME 4 day 14/15 unresolved."
+  },
+  "microbiology": {
+    "sheet": "MICR-AW-PH-color-nitrite",
+    "rows": 90,
+    "zeros": {
+      "Salmonella": 8,
+      "Clostridium_sporogenes": 19
+    },
+    "finalClostridiumMeans": [
+      0.18549208443762497,
+      0.05884192360989964,
+      0.026451666197737488,
+      0,
+      0.25358999617146244,
+      0.052903332395474977
+    ],
+    "order": [
+      "CONTROL",
+      "NITRITTE",
+      "NITRATE",
+      "NITRITE PLUS NITRATE",
+      "WINE",
+      "WINE PLUS GARLIC"
+    ],
+    "note": "Positive values in groups reported below LD; preserve censoring and raw values separately. No toxin validation."
+  },
+  "limitations": [
+    "Folha1 additional treatments and ambiguous labels not interpreted",
+    "No individual consumer demographics exported",
+    "Raw workbook not archived in repository",
+    "Global deduplication and full reanalysis pending"
+  ]
+}
