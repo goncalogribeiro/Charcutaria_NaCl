@@ -85,6 +85,24 @@
       "url": "https://asianpubs.org/index.php/ajchem/article/download/11618/11600",
       "year": 2010,
       "locator": "Tabela 2, p. 3839"
+    },
+    {
+      "id": "PIP-KOREA-71",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7914320/",
+      "n": 71,
+      "locator": "Tabela 2"
+    },
+    {
+      "id": "PIP-VIETNAM-160",
+      "url": "https://www.mdpi.com/2304-8158/9/10/1437",
+      "n": 160,
+      "locator": "Seção 3.1"
+    },
+    {
+      "id": "PIP-THAI-28",
+      "url": "https://ph03.tci-thaijo.org/index.php/BAS/article/download/3026/2910",
+      "n": 28,
+      "locator": "Resumo"
     }
   ],
   "records": [
@@ -1019,6 +1037,87 @@
       "extractionYield": null,
       "massFraction": null,
       "verificationStatus": "Conferido no trecho original recuperado; unidade mássica não demonstrada",
+      "sensoryValidation": null
+    },
+    {
+      "id": "PIP-KOREA-71-1",
+      "ingredient": "Pimenta-do-reino",
+      "taxon": "Piper nigrum",
+      "plantPart": "fruto",
+      "matrix": "pimenta-do-reino integral analisada",
+      "method": "HPLC",
+      "compound": "Piperina",
+      "value": null,
+      "range": [
+        25310,
+        80730
+      ],
+      "unit": "mg/kg",
+      "mean": 44180,
+      "sd": 9460,
+      "originalValue": [
+        2531,
+        8073
+      ],
+      "originalUnit": "mg/100 g",
+      "sourceId": "PIP-KOREA-71",
+      "extractionYield": null,
+      "massFraction": null,
+      "verificationStatus": "Conferido no trecho original recuperado; faixa observada entre amostras, não especificação universal",
+      "sensoryValidation": null
+    },
+    {
+      "id": "PIP-VIETNAM-160-1",
+      "ingredient": "Pimenta-do-reino",
+      "taxon": "Piper nigrum",
+      "plantPart": "fruto",
+      "matrix": "pimenta-do-reino integral analisada",
+      "method": "HPLC",
+      "compound": "Piperina",
+      "value": null,
+      "range": [
+        31280,
+        64940
+      ],
+      "unit": "mg/kg",
+      "mean": null,
+      "sd": null,
+      "originalValue": [
+        3.128,
+        6.494
+      ],
+      "originalUnit": "g/100 g",
+      "sourceId": "PIP-VIETNAM-160",
+      "extractionYield": null,
+      "massFraction": null,
+      "verificationStatus": "Conferido no trecho original recuperado; faixa observada entre amostras, não especificação universal",
+      "sensoryValidation": null
+    },
+    {
+      "id": "PIP-THAI-28-1",
+      "ingredient": "Pimenta-do-reino",
+      "taxon": "Piper nigrum",
+      "plantPart": "fruto",
+      "matrix": "pimenta-do-reino integral analisada",
+      "method": "HPLC",
+      "compound": "Piperina",
+      "value": null,
+      "range": [
+        31500,
+        64100
+      ],
+      "unit": "mg/kg",
+      "mean": null,
+      "sd": null,
+      "originalValue": [
+        3.15,
+        6.41
+      ],
+      "originalUnit": "% m/m",
+      "sourceId": "PIP-THAI-28",
+      "extractionYield": null,
+      "massFraction": null,
+      "verificationStatus": "Conferido no trecho original recuperado; faixa observada entre amostras, não especificação universal",
       "sensoryValidation": null
     }
   ],
