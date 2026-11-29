@@ -1,4 +1,4 @@
-const CACHE="charcutaria-v1.1-research-r19";
+const CACHE="charcutaria-v1.1-research-r20";
 const ASSETS=["./index.html","./src/styles.css","./src/catalog.js","./src/app.js","./src/db.js","./src/persistence.js","./src/navigation.js","./src/pwa.js","./src/evidence.js","./data/references/audit.json","./data/references/taxonomy.json","./data/references/phytochemistry.json","./manifest.webmanifest","./icons/app.svg","./data/references/fontes.json","./docs/Biblioteca.md"];
 self.addEventListener("install",e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(ASSETS))));
 self.addEventListener("activate",e=>e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith("charcutaria-")&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
