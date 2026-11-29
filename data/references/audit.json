@@ -23,6 +23,47 @@
       "url": "https://www.fao.org/4/t0279e/T0279E06.htm",
       "status": "table_verified",
       "checked": "2026-11-29"
+    },
+    {
+      "id": "EP-33",
+      "author": "Epagri",
+      "year": 1999,
+      "title": "Curso profissionalizante de processamento de carne suína - 1: informações técnicas",
+      "edition": 2,
+      "pages": 45,
+      "series": "Boletim didático 33",
+      "url": "https://biblioteca.epagri.sc.gov.br/consulta/busca?b=ad&biblioteca=vazio&busca=%28autoria%3A%22EPAGRI+%28Florianopolis%2C+SC.%22%29&id=15722&paginaAtual=3&paginacao=t&qFacets=%28autoria%3A%22EPAGRI+%28Florianopolis%2C+SC.%22%29&sort=autoria-sort",
+      "status": "metadata_verified",
+      "fullTextStatus": "not_obtained",
+      "topics": [
+        "salame colonial",
+        "copa",
+        "codeguim",
+        "defumação"
+      ],
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "EP-38",
+      "author": "Pigozzi et al.",
+      "year": 2000,
+      "publicationNote": "Catálogo informa ano 2000 e imprenta 1999; conferir exemplar",
+      "title": "Curso profissionalizante de processamento da carne suína - 2: informações técnicas",
+      "edition": 2,
+      "pages": 38,
+      "series": "Boletim didático 38",
+      "url": "https://biblioteca.epagri.sc.gov.br/consulta/busca?b=pc&biblioteca=vazio&busca=%28autoria%3A%22SANTOS%2C+J.+M.%22%29&id=15723&paginaAtual=1&paginacao=t&qFacets=%28autoria%3A%22SANTOS%2C+J.+M.%22%29&sort=autoria-sort",
+      "status": "metadata_verified",
+      "fullTextStatus": "restricted",
+      "topics": [
+        "linguiça Blumenau",
+        "calabresa",
+        "toscana",
+        "salame Cracóvia",
+        "salame italiano",
+        "salame Milano"
+      ],
+      "checked": "2026-11-29"
     }
   ],
   "claims": [
