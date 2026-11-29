@@ -1,0 +1,29 @@
+const {test,expect}=require('@playwright/test');
+test('navegação, biblioteca, recarga e offline',async({page,context})=>{
+ const errors=[];page.on('pageerror',e=>errors.push(e.message));
+ await page.goto('http://localhost:8000/index.html');
+ await expect(page.locator('#nav10 a')).toHaveCount(6);
+ await page.locator('#nav10 a[href="#lotes"]').click();
+ await expect(page.locator('#recipe8')).toBeVisible();
+ await expect(page.locator('#libStatus8')).toContainText('IndexedDB ativa');
+ page.once('dialog',d=>d.accept('Receita teste'));
+ await page.locator('#recipe8').click();
+ await expect(page.locator('#libStatus8')).toContainText('salva no IndexedDB');
+ await page.reload();
+ await expect(page.locator('#library8 option')).toContainText('Receita teste');
+ await page.evaluate(async()=>{await navigator.serviceWorker.ready;});
+ await page.reload();
+ await expect.poll(()=>page.evaluate(()=>!!navigator.serviceWorker.controller)).toBe(true);
+ await context.setOffline(true);
+ await page.reload();
+ await expect(page.locator('#nav10 a')).toHaveCount(6);
+ expect(errors).toEqual([]);
+});
+test('migração de biblioteca legada e conflito de revisão',async({page})=>{
+ await page.goto('http://localhost:8000/archive/v1.0/index.html');
+ await page.evaluate(()=>localStorage.setItem('charcutaria-library-v8',JSON.stringify([{kind:'receita',name:'Legado',data:snapshot8('receita')}]))); 
+ await page.goto('http://localhost:8000/index.html#lotes');
+ await expect(page.locator('#library8 option')).toContainText('Legado');
+ const result=await page.evaluate(async()=>{const a=await CharcutariaDB.get('settings','library');await CharcutariaDB.saveLibrary(a.records,a.revision);try{await CharcutariaDB.saveLibrary(a.records,a.revision);return false;}catch(e){return e.message.includes('outra aba');}});
+ expect(result).toBe(true);
+});
