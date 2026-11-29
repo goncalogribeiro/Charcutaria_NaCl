@@ -1,0 +1,152 @@
+{
+  "schemaVersion": 1,
+  "stage": "09K",
+  "status": "research_only",
+  "sources": [
+    {
+      "id": "CAM2015",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4553883/"
+    },
+    {
+      "id": "FSIS2023",
+      "url": "https://www.fsis.usda.gov/guidelines/2023-0002"
+    }
+  ],
+  "records": [
+    {
+      "id": "G01",
+      "sourceId": "CAM2015",
+      "claim": "Lignina Runkel em ramos",
+      "locator": "Results and discussion",
+      "kind": "experimento",
+      "originalValue": [
+        17.87,
+        19.54
+      ],
+      "originalUnit": "%",
+      "denominator": null,
+      "normalizedValue": null,
+      "species": "Psidium guajava",
+      "product": null,
+      "conditions": "ramos de poda; base de massa a conferir",
+      "curingAgents": "desconhecidos",
+      "applicability": "Documental; não valida uso alimentar da madeira nem receita NaCl",
+      "verificationStatus": "trecho_conferido",
+      "safetyValidation": false
+    },
+    {
+      "id": "G02",
+      "sourceId": "CAM2015",
+      "claim": "Lignina Runkel em folhas",
+      "locator": "Results and discussion",
+      "kind": "experimento",
+      "originalValue": [
+        17.77,
+        35.26
+      ],
+      "originalUnit": "%",
+      "denominator": null,
+      "normalizedValue": null,
+      "species": "Psidium guajava",
+      "product": null,
+      "conditions": "folhas; não madeira",
+      "curingAgents": "desconhecidos",
+      "applicability": "Documental; não valida uso alimentar da madeira nem receita NaCl",
+      "verificationStatus": "trecho_conferido",
+      "safetyValidation": false
+    },
+    {
+      "id": "G03",
+      "sourceId": "CAM2015",
+      "claim": "Extrativos totais",
+      "locator": "Abstract",
+      "kind": "experimento",
+      "originalValue": [
+        15.21,
+        46.6
+      ],
+      "originalUnit": "%",
+      "denominator": null,
+      "normalizedValue": null,
+      "species": "Psidium guajava",
+      "product": null,
+      "conditions": "intervalo agregado ramos e folhas",
+      "curingAgents": "desconhecidos",
+      "applicability": "Documental; não valida uso alimentar da madeira nem receita NaCl",
+      "verificationStatus": "trecho_conferido",
+      "safetyValidation": false
+    },
+    {
+      "id": "M01",
+      "sourceId": "FSIS2023",
+      "claim": "Salmonella redução recomendada",
+      "locator": "Tabela 5 p.20",
+      "kind": "diretriz",
+      "originalValue": 5,
+      "originalUnit": "log",
+      "denominator": null,
+      "normalizedValue": null,
+      "species": null,
+      "product": "RTE desidratados",
+      "conditions": "produtos cárneos desidratados RTE; meta de validação",
+      "curingAgents": "desconhecidos",
+      "applicability": "Documental; não valida uso alimentar da madeira nem receita NaCl",
+      "verificationStatus": "trecho_conferido",
+      "safetyValidation": false
+    },
+    {
+      "id": "M02",
+      "sourceId": "FSIS2023",
+      "claim": "STEC redução recomendada",
+      "locator": "Tabela 5 p.20",
+      "kind": "diretriz",
+      "originalValue": 5,
+      "originalUnit": "log",
+      "denominator": null,
+      "normalizedValue": null,
+      "species": null,
+      "product": "RTE desidratados",
+      "conditions": "carne bovina desidratada RTE; meta de validação",
+      "curingAgents": "desconhecidos",
+      "applicability": "Documental; não valida uso alimentar da madeira nem receita NaCl",
+      "verificationStatus": "trecho_conferido",
+      "safetyValidation": false
+    },
+    {
+      "id": "M03",
+      "sourceId": "FSIS2023",
+      "claim": "Listeria monocytogenes redução recomendada",
+      "locator": "Tabela 5 p.20",
+      "kind": "diretriz",
+      "originalValue": 3,
+      "originalUnit": "log",
+      "denominator": null,
+      "normalizedValue": null,
+      "species": null,
+      "product": "RTE desidratados",
+      "conditions": "produtos cárneos desidratados RTE; meta de validação",
+      "curingAgents": "desconhecidos",
+      "applicability": "Documental; não valida uso alimentar da madeira nem receita NaCl",
+      "verificationStatus": "trecho_conferido",
+      "safetyValidation": false
+    },
+    {
+      "id": "M04",
+      "sourceId": "FSIS2023",
+      "claim": "C. botulinum multiplicação não admitida",
+      "locator": "Tabela 5 p.20",
+      "kind": "diretriz",
+      "originalValue": null,
+      "originalUnit": null,
+      "denominator": null,
+      "normalizedValue": null,
+      "species": null,
+      "product": "RTE desidratados",
+      "conditions": "meta de controle; não protocolo de cura",
+      "curingAgents": "desconhecidos",
+      "applicability": "Documental; não valida uso alimentar da madeira nem receita NaCl",
+      "verificationStatus": "trecho_conferido",
+      "safetyValidation": false
+    }
+  ]
+}
