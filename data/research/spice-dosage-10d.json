@@ -1,0 +1,844 @@
+{
+  "schemaVersion": 1,
+  "status": "research_only",
+  "sources": [
+    {
+      "id": "FAO1991",
+      "url": "https://www.fao.org/4/T0279E/T0279E06.htm"
+    }
+  ],
+  "limitations": [
+    "Historical formulation guide, not toxicity or safety limits.",
+    "Pepper and paprika unspecified; do not automatically map to specific species or variants."
+  ],
+  "records": [
+    {
+      "id": "D0-0",
+      "ingredient": "Pimenta-da-jamaica",
+      "originalValue": [
+        0.5,
+        1
+      ],
+      "originalUnit": "g/kg sausage mixture",
+      "product": "dry sausages",
+      "sourceId": "FAO1991",
+      "locator": "Table 7",
+      "qualifier": null,
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false
+    },
+    {
+      "id": "D0-1",
+      "ingredient": "Pimenta-da-jamaica",
+      "originalValue": [
+        0.3,
+        0.5
+      ],
+      "originalUnit": "g/kg sausage mixture",
+      "product": "precooked raw material",
+      "sourceId": "FAO1991",
+      "locator": "Table 7",
+      "qualifier": null,
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false
+    },
+    {
+      "id": "D0-2",
+      "ingredient": "Pimenta-da-jamaica",
+      "originalValue": [
+        0.1,
+        1
+      ],
+      "originalUnit": "g/kg sausage mixture",
+      "product": "uncooked raw material",
+      "sourceId": "FAO1991",
+      "locator": "Table 7",
+      "qualifier": null,
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false
+    },
+    {
+      "id": "D1-0",
+      "ingredient": "Anis",
+      "originalValue": null,
+      "originalUnit": "g/kg sausage mixture",
+      "product": "dry sausages",
+      "sourceId": "FAO1991",
+      "locator": "Table 7",
+      "qualifier": "not reported",
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false
+    },
+    {
+      "id": "D1-1",
+      "ingredient": "Anis",
+      "originalValue": [
+        0.1,
+        0.3
+      ],
+      "originalUnit": "g/kg sausage mixture",
+      "product": "precooked raw material",
+      "sourceId": "FAO1991",
+      "locator": "Table 7",
+      "qualifier": null,
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false
+    },
+    {
+      "id": "D1-2",
+      "ingredient": "Anis",
+      "originalValue": null,
+      "originalUnit": "g/kg sausage mixture",
+      "product": "uncooked raw material",
+      "sourceId": "FAO1991",
+      "locator": "Table 7",
+      "qualifier": "not reported",
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false
+    },
+    {
+      "id": "D2-0",
+      "ingredient": "Louro",
+      "originalValue": [
+        0.01,
+        0.01
+      ],
+      "originalUnit": "g/kg sausage mixture",
+      "product": "dry sausages",
+      "sourceId": "FAO1991",
+      "locator": "Table 7",
+      "qualifier": null,
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false
+    },
+    {
+      "id": "D2-1",
+      "ingredient": "Louro",
+      "originalValue": [
+        0.05,
+        0.1
+      ],
+      "originalUnit": "g/kg sausage mixture",
+      "product": "precooked raw material",
+      "sourceId": "FAO1991",
+      "locator": "Table 7",
+      "qualifier": null,
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false
+    },
+    {
+      "id": "D2-2",
+      "ingredient": "Louro",
+      "originalValue": null,
+      "originalUnit": "g/kg sausage mixture",
+      "product": "uncooked raw material",
+      "sourceId": "FAO1991",
+      "locator": "Table 7",
+      "qualifier": "not reported",
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false
+    },
+    {
+      "id": "D3-0",
+      "ingredient": "Alcaravia",
+      "originalValue": [
+        0.2,
+        1.5
+      ],
+      "originalUnit": "g/kg sausage mixture",
+      "product": "dry sausages",
+      "sourceId": "FAO1991",
+      "locator": "Table 7",
+      "qualifier": null,
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false
+    },
+    {
+      "id": "D3-1",
+      "ingredient": "Alcaravia",
+      "originalValue": [
+        0.2,
+        0.7
+      ],
+      "originalUnit": "g/kg sausage mixture",
+      "product": "precooked raw material",
+      "sourceId": "FAO1991",
+      "locator": "Table 7",
+      "qualifier": null,
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false
+    },
+    {
+      "id": "D3-2",
+      "ingredient": "Alcaravia",
+      "originalValue": null,
+      "originalUnit": "g/kg sausage mixture",
+      "product": "uncooked raw material",
+      "sourceId": "FAO1991",
+      "locator": "Table 7",
+      "qualifier": "not reported",
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false
+    },
+    {
+      "id": "D4-0",
+      "ingredient": "Cardamomo",
+      "originalValue": [
+        0.1,
+        0.5
+      ],
+      "originalUnit": "g/kg sausage mixture",
+      "product": "dry sausages",
+      "sourceId": "FAO1991",
+      "locator": "Table 7",
+      "qualifier": null,
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false
+    },
+    {
+      "id": "D4-1",
+      "ingredient": "Cardamomo",
+      "originalValue": [
+        0.2,
+        0.5
+      ],
+      "originalUnit": "g/kg sausage mixture",
+      "product": "precooked raw material",
+      "sourceId": "FAO1991",
+      "locator": "Table 7",
+      "qualifier": null,
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false
+    },
+    {
+      "id": "D4-2",
+      "ingredient": "Cardamomo",
+      "originalValue": [
+        0.3,
+        0.5
+      ],
+      "originalUnit": "g/kg sausage mixture",
+      "product": "uncooked raw material",
+      "sourceId": "FAO1991",
+      "locator": "Table 7",
+      "qualifier": null,
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false
+    },
+    {
+      "id": "D5-0",
+      "ingredient": "Canela",
+      "originalValue": null,
+      "originalUnit": "g/kg sausage mixture",
+      "product": "dry sausages",
+      "sourceId": "FAO1991",
+      "locator": "Table 7",
+      "qualifier": "not reported",
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false
+    },
+    {
+      "id": "D5-1",
+      "ingredient": "Canela",
+      "originalValue": [
+        0.05,
+        0.2
+      ],
+      "originalUnit": "g/kg sausage mixture",
+      "product": "precooked raw material",
+      "sourceId": "FAO1991",
+      "locator": "Table 7",
+      "qualifier": null,
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false
+    },
+    {
+      "id": "D5-2",
+      "ingredient": "Canela",
+      "originalValue": null,
+      "originalUnit": "g/kg sausage mixture",
+      "product": "uncooked raw material",
+      "sourceId": "FAO1991",
+      "locator": "Table 7",
+      "qualifier": "not reported",
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false
+    },
+    {
+      "id": "D6-0",
+      "ingredient": "Cravo",
+      "originalValue": [
+        0.2,
+        0.5
+      ],
+      "originalUnit": "g/kg sausage mixture",
+      "product": "dry sausages",
+      "sourceId": "FAO1991",
+      "locator": "Table 7",
+      "qualifier": null,
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false
+    },
+    {
+      "id": "D6-1",
+      "ingredient": "Cravo",
+      "originalValue": [
+        0.1,
+        0.3
+      ],
+      "originalUnit": "g/kg sausage mixture",
+      "product": "precooked raw material",
+      "sourceId": "FAO1991",
+      "locator": "Table 7",
+      "qualifier": null,
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false
+    },
+    {
+      "id": "D6-2",
+      "ingredient": "Cravo",
+      "originalValue": [
+        0.3,
+        0.5
+      ],
+      "originalUnit": "g/kg sausage mixture",
+      "product": "uncooked raw material",
+      "sourceId": "FAO1991",
+      "locator": "Table 7",
+      "qualifier": null,
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false
+    },
+    {
+      "id": "D7-0",
+      "ingredient": "Coentro",
+      "originalValue": [
+        0.3,
+        0.5
+      ],
+      "originalUnit": "g/kg sausage mixture",
+      "product": "dry sausages",
+      "sourceId": "FAO1991",
+      "locator": "Table 7",
+      "qualifier": null,
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false
+    },
+    {
+      "id": "D7-1",
+      "ingredient": "Coentro",
+      "originalValue": [
+        0.3,
+        1
+      ],
+      "originalUnit": "g/kg sausage mixture",
+      "product": "precooked raw material",
+      "sourceId": "FAO1991",
+      "locator": "Table 7",
+      "qualifier": null,
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false
+    },
+    {
+      "id": "D7-2",
+      "ingredient": "Coentro",
+      "originalValue": [
+        0.2,
+        1
+      ],
+      "originalUnit": "g/kg sausage mixture",
+      "product": "uncooked raw material",
+      "sourceId": "FAO1991",
+      "locator": "Table 7",
+      "qualifier": null,
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false
+    },
+    {
+      "id": "D8-0",
+      "ingredient": "Cominho",
+      "originalValue": [
+        0.1,
+        0.5
+      ],
+      "originalUnit": "g/kg sausage mixture",
+      "product": "dry sausages",
+      "sourceId": "FAO1991",
+      "locator": "Table 7",
+      "qualifier": null,
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false
+    },
+    {
+      "id": "D8-1",
+      "ingredient": "Cominho",
+      "originalValue": [
+        0.2,
+        1.5
+      ],
+      "originalUnit": "g/kg sausage mixture",
+      "product": "precooked raw material",
+      "sourceId": "FAO1991",
+      "locator": "Table 7",
+      "qualifier": null,
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false
+    },
+    {
+      "id": "D8-2",
+      "ingredient": "Cominho",
+      "originalValue": [
+        0.2,
+        0.7
+      ],
+      "originalUnit": "g/kg sausage mixture",
+      "product": "uncooked raw material",
+      "sourceId": "FAO1991",
+      "locator": "Table 7",
+      "qualifier": null,
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false
+    },
+    {
+      "id": "D9-0",
+      "ingredient": "Gengibre",
+      "originalValue": [
+        0.1,
+        0.3
+      ],
+      "originalUnit": "g/kg sausage mixture",
+      "product": "dry sausages",
+      "sourceId": "FAO1991",
+      "locator": "Table 7",
+      "qualifier": null,
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false
+    },
+    {
+      "id": "D9-1",
+      "ingredient": "Gengibre",
+      "originalValue": [
+        0.3,
+        1
+      ],
+      "originalUnit": "g/kg sausage mixture",
+      "product": "precooked raw material",
+      "sourceId": "FAO1991",
+      "locator": "Table 7",
+      "qualifier": null,
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false
+    },
+    {
+      "id": "D9-2",
+      "ingredient": "Gengibre",
+      "originalValue": [
+        0.3,
+        0.5
+      ],
+      "originalUnit": "g/kg sausage mixture",
+      "product": "uncooked raw material",
+      "sourceId": "FAO1991",
+      "locator": "Table 7",
+      "qualifier": null,
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false
+    },
+    {
+      "id": "D10-0",
+      "ingredient": "Macis",
+      "originalValue": [
+        0.1,
+        1.1
+      ],
+      "originalUnit": "g/kg sausage mixture",
+      "product": "dry sausages",
+      "sourceId": "FAO1991",
+      "locator": "Table 7",
+      "qualifier": null,
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false
+    },
+    {
+      "id": "D10-1",
+      "ingredient": "Macis",
+      "originalValue": [
+        0.3,
+        1
+      ],
+      "originalUnit": "g/kg sausage mixture",
+      "product": "precooked raw material",
+      "sourceId": "FAO1991",
+      "locator": "Table 7",
+      "qualifier": null,
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false
+    },
+    {
+      "id": "D10-2",
+      "ingredient": "Macis",
+      "originalValue": [
+        0.3,
+        2
+      ],
+      "originalUnit": "g/kg sausage mixture",
+      "product": "uncooked raw material",
+      "sourceId": "FAO1991",
+      "locator": "Table 7",
+      "qualifier": null,
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false
+    },
+    {
+      "id": "D11-0",
+      "ingredient": "Manjerona",
+      "originalValue": [
+        0.2,
+        0.3
+      ],
+      "originalUnit": "g/kg sausage mixture",
+      "product": "dry sausages",
+      "sourceId": "FAO1991",
+      "locator": "Table 7",
+      "qualifier": null,
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false
+    },
+    {
+      "id": "D11-1",
+      "ingredient": "Manjerona",
+      "originalValue": [
+        0.5,
+        2
+      ],
+      "originalUnit": "g/kg sausage mixture",
+      "product": "precooked raw material",
+      "sourceId": "FAO1991",
+      "locator": "Table 7",
+      "qualifier": null,
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false
+    },
+    {
+      "id": "D11-2",
+      "ingredient": "Manjerona",
+      "originalValue": [
+        0.2,
+        1
+      ],
+      "originalUnit": "g/kg sausage mixture",
+      "product": "uncooked raw material",
+      "sourceId": "FAO1991",
+      "locator": "Table 7",
+      "qualifier": null,
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false
+    },
+    {
+      "id": "D12-0",
+      "ingredient": "Noz-moscada",
+      "originalValue": [
+        0.2,
+        0.5
+      ],
+      "originalUnit": "g/kg sausage mixture",
+      "product": "dry sausages",
+      "sourceId": "FAO1991",
+      "locator": "Table 7",
+      "qualifier": null,
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false
+    },
+    {
+      "id": "D12-1",
+      "ingredient": "Noz-moscada",
+      "originalValue": [
+        0.3,
+        1
+      ],
+      "originalUnit": "g/kg sausage mixture",
+      "product": "precooked raw material",
+      "sourceId": "FAO1991",
+      "locator": "Table 7",
+      "qualifier": null,
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false
+    },
+    {
+      "id": "D12-2",
+      "ingredient": "Noz-moscada",
+      "originalValue": [
+        0.3,
+        1
+      ],
+      "originalUnit": "g/kg sausage mixture",
+      "product": "uncooked raw material",
+      "sourceId": "FAO1991",
+      "locator": "Table 7",
+      "qualifier": null,
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false
+    },
+    {
+      "id": "D13-0",
+      "ingredient": "Páprica",
+      "originalValue": [
+        0.1,
+        1
+      ],
+      "originalUnit": "g/kg sausage mixture",
+      "product": "dry sausages",
+      "sourceId": "FAO1991",
+      "locator": "Table 7",
+      "qualifier": null,
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false
+    },
+    {
+      "id": "D13-1",
+      "ingredient": "Páprica",
+      "originalValue": [
+        0.4,
+        1
+      ],
+      "originalUnit": "g/kg sausage mixture",
+      "product": "precooked raw material",
+      "sourceId": "FAO1991",
+      "locator": "Table 7",
+      "qualifier": null,
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false
+    },
+    {
+      "id": "D13-2",
+      "ingredient": "Páprica",
+      "originalValue": [
+        0.5,
+        2
+      ],
+      "originalUnit": "g/kg sausage mixture",
+      "product": "uncooked raw material",
+      "sourceId": "FAO1991",
+      "locator": "Table 7",
+      "qualifier": null,
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false
+    },
+    {
+      "id": "D14-0",
+      "ingredient": "Pimenta",
+      "originalValue": [
+        1,
+        4
+      ],
+      "originalUnit": "g/kg sausage mixture",
+      "product": "dry sausages",
+      "sourceId": "FAO1991",
+      "locator": "Table 7",
+      "qualifier": null,
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false
+    },
+    {
+      "id": "D14-1",
+      "ingredient": "Pimenta",
+      "originalValue": [
+        1.5,
+        3
+      ],
+      "originalUnit": "g/kg sausage mixture",
+      "product": "precooked raw material",
+      "sourceId": "FAO1991",
+      "locator": "Table 7",
+      "qualifier": null,
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false
+    },
+    {
+      "id": "D14-2",
+      "ingredient": "Pimenta",
+      "originalValue": [
+        1,
+        4
+      ],
+      "originalUnit": "g/kg sausage mixture",
+      "product": "uncooked raw material",
+      "sourceId": "FAO1991",
+      "locator": "Table 7",
+      "qualifier": null,
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false
+    },
+    {
+      "id": "D15-0",
+      "ingredient": "Sálvia",
+      "originalValue": [
+        0.05,
+        0.5
+      ],
+      "originalUnit": "g/kg sausage mixture",
+      "product": "dry sausages",
+      "sourceId": "FAO1991",
+      "locator": "Table 7",
+      "qualifier": null,
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false
+    },
+    {
+      "id": "D15-1",
+      "ingredient": "Sálvia",
+      "originalValue": [
+        0.1,
+        0.3
+      ],
+      "originalUnit": "g/kg sausage mixture",
+      "product": "precooked raw material",
+      "sourceId": "FAO1991",
+      "locator": "Table 7",
+      "qualifier": null,
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false
+    },
+    {
+      "id": "D15-2",
+      "ingredient": "Sálvia",
+      "originalValue": [
+        0.05,
+        0.5
+      ],
+      "originalUnit": "g/kg sausage mixture",
+      "product": "uncooked raw material",
+      "sourceId": "FAO1991",
+      "locator": "Table 7",
+      "qualifier": null,
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false
+    },
+    {
+      "id": "D16-0",
+      "ingredient": "Estragão",
+      "originalValue": null,
+      "originalUnit": "g/kg sausage mixture",
+      "product": "dry sausages",
+      "sourceId": "FAO1991",
+      "locator": "Table 7",
+      "qualifier": "not reported",
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false
+    },
+    {
+      "id": "D16-1",
+      "ingredient": "Estragão",
+      "originalValue": [
+        0.1,
+        0.3
+      ],
+      "originalUnit": "g/kg sausage mixture",
+      "product": "precooked raw material",
+      "sourceId": "FAO1991",
+      "locator": "Table 7",
+      "qualifier": null,
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false
+    },
+    {
+      "id": "D16-2",
+      "ingredient": "Estragão",
+      "originalValue": [
+        0.05,
+        0.5
+      ],
+      "originalUnit": "g/kg sausage mixture",
+      "product": "uncooked raw material",
+      "sourceId": "FAO1991",
+      "locator": "Table 7",
+      "qualifier": null,
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false
+    },
+    {
+      "id": "D17-0",
+      "ingredient": "Tomilho",
+      "originalValue": null,
+      "originalUnit": "g/kg sausage mixture",
+      "product": "dry sausages",
+      "sourceId": "FAO1991",
+      "locator": "Table 7",
+      "qualifier": "not reported",
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false
+    },
+    {
+      "id": "D17-1",
+      "ingredient": "Tomilho",
+      "originalValue": [
+        0.1,
+        0.3
+      ],
+      "originalUnit": "g/kg sausage mixture",
+      "product": "precooked raw material",
+      "sourceId": "FAO1991",
+      "locator": "Table 7",
+      "qualifier": null,
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false
+    },
+    {
+      "id": "D17-2",
+      "ingredient": "Tomilho",
+      "originalValue": [
+        0.1,
+        0.3
+      ],
+      "originalUnit": "g/kg sausage mixture",
+      "product": "uncooked raw material",
+      "sourceId": "FAO1991",
+      "locator": "Table 7",
+      "qualifier": null,
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false
+    },
+    {
+      "id": "D18-0",
+      "ingredient": "Mostarda em semente",
+      "originalValue": [
+        0.5,
+        2
+      ],
+      "originalUnit": "g/kg sausage mixture",
+      "product": "dry sausages",
+      "sourceId": "FAO1991",
+      "locator": "Table 7",
+      "qualifier": null,
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false
+    },
+    {
+      "id": "D18-1",
+      "ingredient": "Mostarda em semente",
+      "originalValue": [
+        0.1,
+        0.2
+      ],
+      "originalUnit": "g/kg sausage mixture",
+      "product": "precooked raw material",
+      "sourceId": "FAO1991",
+      "locator": "Table 7",
+      "qualifier": null,
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false
+    },
+    {
+      "id": "D18-2",
+      "ingredient": "Mostarda em semente",
+      "originalValue": null,
+      "originalUnit": "g/kg sausage mixture",
+      "product": "uncooked raw material",
+      "sourceId": "FAO1991",
+      "locator": "Table 7",
+      "qualifier": "not reported",
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false
+    }
+  ]
+}
