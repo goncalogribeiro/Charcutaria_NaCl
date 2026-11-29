@@ -6,7 +6,13 @@
     {
       "id": "ONDER2024",
       "url": "https://doi.org/10.1038/s41598-024-60810-3",
-      "fullText": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11066118/"
+      "fullText": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11066118/",
+      "correction": {
+        "doi": "10.1038/s41598-024-64032-5",
+        "url": "https://www.nature.com/articles/s41598-024-64032-5",
+        "date": "2024-06-25",
+        "scope": "Posicionamento de valores nas classes químicas da Tabela 1"
+      }
     }
   ],
   "records": [
@@ -30,8 +36,9 @@
       },
       "curingAgents": "não aplicável",
       "applicability": "óleo essencial; não extrapolar para carne ou concentração absoluta na especiaria",
-      "verificationStatus": "texto_integral_conferido",
-      "safetyValidation": false
+      "verificationStatus": "publisher_results_rechecked",
+      "safetyValidation": false,
+      "operationalUse": false
     },
     {
       "id": "API11A-2",
@@ -53,8 +60,9 @@
       },
       "curingAgents": "não aplicável",
       "applicability": "óleo essencial; não extrapolar para carne ou concentração absoluta na especiaria",
-      "verificationStatus": "texto_integral_conferido",
-      "safetyValidation": false
+      "verificationStatus": "publisher_results_rechecked",
+      "safetyValidation": false,
+      "operationalUse": false
     },
     {
       "id": "API11A-3",
@@ -77,8 +85,9 @@
       },
       "curingAgents": "não aplicável",
       "applicability": "óleo essencial; não extrapolar para carne ou concentração absoluta na especiaria",
-      "verificationStatus": "texto_integral_conferido",
-      "safetyValidation": false
+      "verificationStatus": "previous_extraction_reaudit_pending",
+      "safetyValidation": false,
+      "operationalUse": false
     },
     {
       "id": "API11A-4",
@@ -101,8 +110,9 @@
       },
       "curingAgents": "não aplicável",
       "applicability": "óleo essencial; não extrapolar para carne ou concentração absoluta na especiaria",
-      "verificationStatus": "texto_integral_conferido",
-      "safetyValidation": false
+      "verificationStatus": "previous_extraction_reaudit_pending",
+      "safetyValidation": false,
+      "operationalUse": false
     },
     {
       "id": "API11A-5",
@@ -124,8 +134,9 @@
       },
       "curingAgents": "não aplicável",
       "applicability": "óleo essencial; não extrapolar para carne ou concentração absoluta na especiaria",
-      "verificationStatus": "texto_integral_conferido",
-      "safetyValidation": false
+      "verificationStatus": "publisher_results_rechecked",
+      "safetyValidation": false,
+      "operationalUse": false
     },
     {
       "id": "API11A-6",
@@ -147,8 +158,9 @@
       },
       "curingAgents": "não aplicável",
       "applicability": "óleo essencial; não extrapolar para carne ou concentração absoluta na especiaria",
-      "verificationStatus": "texto_integral_conferido",
-      "safetyValidation": false
+      "verificationStatus": "publisher_results_rechecked",
+      "safetyValidation": false,
+      "operationalUse": false
     },
     {
       "id": "API11A-7",
@@ -170,8 +182,9 @@
       },
       "curingAgents": "não aplicável",
       "applicability": "óleo essencial; não extrapolar para carne ou concentração absoluta na especiaria",
-      "verificationStatus": "texto_integral_conferido",
-      "safetyValidation": false
+      "verificationStatus": "publisher_results_rechecked",
+      "safetyValidation": false,
+      "operationalUse": false
     },
     {
       "id": "API11A-8",
@@ -194,8 +207,9 @@
       },
       "curingAgents": "não aplicável",
       "applicability": "óleo essencial; não extrapolar para carne ou concentração absoluta na especiaria",
-      "verificationStatus": "texto_integral_conferido",
-      "safetyValidation": false
+      "verificationStatus": "previous_extraction_reaudit_pending",
+      "safetyValidation": false,
+      "operationalUse": false
     },
     {
       "id": "API11A-9",
@@ -218,8 +232,9 @@
       },
       "curingAgents": "não aplicável",
       "applicability": "óleo essencial; não extrapolar para carne ou concentração absoluta na especiaria",
-      "verificationStatus": "texto_integral_conferido",
-      "safetyValidation": false
+      "verificationStatus": "previous_extraction_reaudit_pending",
+      "safetyValidation": false,
+      "operationalUse": false
     },
     {
       "id": "API11A-10",
@@ -241,8 +256,9 @@
       },
       "curingAgents": "não aplicável",
       "applicability": "óleo essencial; não extrapolar para carne ou concentração absoluta na especiaria",
-      "verificationStatus": "texto_integral_conferido",
-      "safetyValidation": false
+      "verificationStatus": "publisher_results_rechecked",
+      "safetyValidation": false,
+      "operationalUse": false
     },
     {
       "id": "API11A-11",
@@ -264,8 +280,9 @@
       },
       "curingAgents": "não aplicável",
       "applicability": "óleo essencial; não extrapolar para carne ou concentração absoluta na especiaria",
-      "verificationStatus": "texto_integral_conferido",
-      "safetyValidation": false
+      "verificationStatus": "publisher_results_rechecked",
+      "safetyValidation": false,
+      "operationalUse": false
     },
     {
       "id": "API11A-12",
@@ -287,8 +304,9 @@
       },
       "curingAgents": "não aplicável",
       "applicability": "óleo essencial; não extrapolar para carne ou concentração absoluta na especiaria",
-      "verificationStatus": "texto_integral_conferido",
-      "safetyValidation": false
+      "verificationStatus": "publisher_results_rechecked",
+      "safetyValidation": false,
+      "operationalUse": false
     },
     {
       "id": "API11A-13",
@@ -311,8 +329,9 @@
       },
       "curingAgents": "não aplicável",
       "applicability": "óleo essencial; não extrapolar para carne ou concentração absoluta na especiaria",
-      "verificationStatus": "texto_integral_conferido",
-      "safetyValidation": false
+      "verificationStatus": "previous_extraction_reaudit_pending",
+      "safetyValidation": false,
+      "operationalUse": false
     },
     {
       "id": "API11A-14",
@@ -335,8 +354,9 @@
       },
       "curingAgents": "não aplicável",
       "applicability": "óleo essencial; não extrapolar para carne ou concentração absoluta na especiaria",
-      "verificationStatus": "texto_integral_conferido",
-      "safetyValidation": false
+      "verificationStatus": "previous_extraction_reaudit_pending",
+      "safetyValidation": false,
+      "operationalUse": false
     },
     {
       "id": "API11A-15",
@@ -358,8 +378,9 @@
       },
       "curingAgents": "não aplicável",
       "applicability": "óleo essencial; não extrapolar para carne ou concentração absoluta na especiaria",
-      "verificationStatus": "texto_integral_conferido",
-      "safetyValidation": false
+      "verificationStatus": "publisher_results_rechecked",
+      "safetyValidation": false,
+      "operationalUse": false
     },
     {
       "id": "API11A-16",
@@ -381,8 +402,9 @@
       },
       "curingAgents": "não aplicável",
       "applicability": "óleo essencial; não extrapolar para carne ou concentração absoluta na especiaria",
-      "verificationStatus": "texto_integral_conferido",
-      "safetyValidation": false
+      "verificationStatus": "publisher_results_rechecked",
+      "safetyValidation": false,
+      "operationalUse": false
     },
     {
       "id": "API11A-17",
@@ -404,8 +426,9 @@
       },
       "curingAgents": "não aplicável",
       "applicability": "óleo essencial; não extrapolar para carne ou concentração absoluta na especiaria",
-      "verificationStatus": "texto_integral_conferido",
-      "safetyValidation": false
+      "verificationStatus": "publisher_results_rechecked",
+      "safetyValidation": false,
+      "operationalUse": false
     },
     {
       "id": "API11A-18",
@@ -427,8 +450,9 @@
       },
       "curingAgents": "não aplicável",
       "applicability": "óleo essencial; não extrapolar para carne ou concentração absoluta na especiaria",
-      "verificationStatus": "texto_integral_conferido",
-      "safetyValidation": false
+      "verificationStatus": "publisher_results_rechecked",
+      "safetyValidation": false,
+      "operationalUse": false
     },
     {
       "id": "API11A-19",
@@ -451,8 +475,9 @@
       },
       "curingAgents": "não aplicável",
       "applicability": "óleo essencial; não extrapolar para carne ou concentração absoluta na especiaria",
-      "verificationStatus": "texto_integral_conferido",
-      "safetyValidation": false
+      "verificationStatus": "previous_extraction_reaudit_pending",
+      "safetyValidation": false,
+      "operationalUse": false
     },
     {
       "id": "API11A-20",
@@ -475,8 +500,9 @@
       },
       "curingAgents": "não aplicável",
       "applicability": "óleo essencial; não extrapolar para carne ou concentração absoluta na especiaria",
-      "verificationStatus": "texto_integral_conferido",
-      "safetyValidation": false
+      "verificationStatus": "previous_extraction_reaudit_pending",
+      "safetyValidation": false,
+      "operationalUse": false
     },
     {
       "id": "API11A-21",
@@ -498,8 +524,9 @@
       },
       "curingAgents": "não aplicável",
       "applicability": "óleo essencial; não extrapolar para carne ou concentração absoluta na especiaria",
-      "verificationStatus": "texto_integral_conferido",
-      "safetyValidation": false
+      "verificationStatus": "publisher_results_rechecked",
+      "safetyValidation": false,
+      "operationalUse": false
     },
     {
       "id": "API11A-22",
@@ -521,8 +548,9 @@
       },
       "curingAgents": "não aplicável",
       "applicability": "óleo essencial; não extrapolar para carne ou concentração absoluta na especiaria",
-      "verificationStatus": "texto_integral_conferido",
-      "safetyValidation": false
+      "verificationStatus": "publisher_results_rechecked",
+      "safetyValidation": false,
+      "operationalUse": false
     },
     {
       "id": "API11A-23",
@@ -544,8 +572,9 @@
       },
       "curingAgents": "não aplicável",
       "applicability": "óleo essencial; não extrapolar para carne ou concentração absoluta na especiaria",
-      "verificationStatus": "texto_integral_conferido",
-      "safetyValidation": false
+      "verificationStatus": "publisher_results_rechecked",
+      "safetyValidation": false,
+      "operationalUse": false
     },
     {
       "id": "API11A-24",
@@ -567,8 +596,9 @@
       },
       "curingAgents": "não aplicável",
       "applicability": "óleo essencial; não extrapolar para carne ou concentração absoluta na especiaria",
-      "verificationStatus": "texto_integral_conferido",
-      "safetyValidation": false
+      "verificationStatus": "publisher_results_rechecked",
+      "safetyValidation": false,
+      "operationalUse": false
     },
     {
       "id": "API11A-25",
@@ -590,8 +620,9 @@
       },
       "curingAgents": "não aplicável",
       "applicability": "óleo essencial; não extrapolar para carne ou concentração absoluta na especiaria",
-      "verificationStatus": "texto_integral_conferido",
-      "safetyValidation": false
+      "verificationStatus": "publisher_results_rechecked",
+      "safetyValidation": false,
+      "operationalUse": false
     },
     {
       "id": "API11A-26",
@@ -613,8 +644,9 @@
       },
       "curingAgents": "não aplicável",
       "applicability": "óleo essencial; não extrapolar para carne ou concentração absoluta na especiaria",
-      "verificationStatus": "texto_integral_conferido",
-      "safetyValidation": false
+      "verificationStatus": "publisher_results_rechecked",
+      "safetyValidation": false,
+      "operationalUse": false
     },
     {
       "id": "API11A-27",
@@ -637,8 +669,9 @@
       },
       "curingAgents": "não aplicável",
       "applicability": "óleo essencial; não extrapolar para carne ou concentração absoluta na especiaria",
-      "verificationStatus": "texto_integral_conferido",
-      "safetyValidation": false
+      "verificationStatus": "previous_extraction_reaudit_pending",
+      "safetyValidation": false,
+      "operationalUse": false
     },
     {
       "id": "API11A-28",
@@ -661,9 +694,10 @@
       },
       "curingAgents": "não aplicável",
       "applicability": "óleo essencial; não extrapolar para carne ou concentração absoluta na especiaria",
-      "verificationStatus": "texto_integral_conferido",
-      "safetyValidation": false
+      "verificationStatus": "previous_extraction_reaudit_pending",
+      "safetyValidation": false,
+      "operationalUse": false
     }
   ],
-  "limitations": "Extração seletiva do texto de resultados e tabela 2; tabela 1 integral e correção editorial ainda precisam de auditoria. Deduplicação global pendente. Não usar como validação antimicrobiana nem converter área em massa."
+  "limitations": "Extração seletiva do texto de resultados e tabela 2; tabela 1 integral e correção editorial ainda precisam de auditoria. Deduplicação global pendente. Não usar como validação antimicrobiana nem converter área em massa. Errata conferida na editora; valores de rendimento e componentes predominantes reconferidos na seção Results da versão corrigida. Tabela 2 e tabela 1 integral ainda pendentes de nova conferência."
 }
