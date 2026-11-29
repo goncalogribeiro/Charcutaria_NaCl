@@ -12,7 +12,8 @@
         "url": "https://www.nature.com/articles/s41598-024-64032-5",
         "date": "2024-06-25",
         "scope": "Posicionamento de valores nas classes químicas da Tabela 1"
-      }
+      },
+      "table2AuditUrl": "https://www.researchgate.net/publication/380319385_Chemical_composition_and_biological_activities_of_essential_oils_of_seven_Cultivated_Apiaceae_species"
     }
   ],
   "records": [
@@ -81,11 +82,13 @@
         "part": "sementes conforme autores",
         "extraction": "Neo-Clevenger 3 h",
         "replicates": 3,
-        "reportedUncertainty": 0.06
+        "reportedUncertainty": 0.06,
+        "significanceGroup": "c",
+        "assayReplicates": 3
       },
       "curingAgents": "não aplicável",
       "applicability": "óleo essencial; não extrapolar para carne ou concentração absoluta na especiaria",
-      "verificationStatus": "previous_extraction_reaudit_pending",
+      "verificationStatus": "table2_published_copy_rechecked",
       "safetyValidation": false,
       "operationalUse": false
     },
@@ -106,11 +109,13 @@
         "part": "sementes conforme autores",
         "extraction": "Neo-Clevenger 3 h",
         "replicates": 3,
-        "reportedUncertainty": 0.02
+        "reportedUncertainty": 0.02,
+        "significanceGroup": "d",
+        "assayReplicates": 3
       },
       "curingAgents": "não aplicável",
       "applicability": "óleo essencial; não extrapolar para carne ou concentração absoluta na especiaria",
-      "verificationStatus": "previous_extraction_reaudit_pending",
+      "verificationStatus": "table2_published_copy_rechecked",
       "safetyValidation": false,
       "operationalUse": false
     },
@@ -203,11 +208,13 @@
         "part": "sementes conforme autores",
         "extraction": "Neo-Clevenger 3 h",
         "replicates": 3,
-        "reportedUncertainty": 0.52
+        "reportedUncertainty": 0.52,
+        "significanceGroup": "b",
+        "assayReplicates": 3
       },
       "curingAgents": "não aplicável",
       "applicability": "óleo essencial; não extrapolar para carne ou concentração absoluta na especiaria",
-      "verificationStatus": "previous_extraction_reaudit_pending",
+      "verificationStatus": "table2_published_copy_rechecked",
       "safetyValidation": false,
       "operationalUse": false
     },
@@ -228,11 +235,13 @@
         "part": "sementes conforme autores",
         "extraction": "Neo-Clevenger 3 h",
         "replicates": 3,
-        "reportedUncertainty": 0.07
+        "reportedUncertainty": 0.07,
+        "significanceGroup": "b",
+        "assayReplicates": 3
       },
       "curingAgents": "não aplicável",
       "applicability": "óleo essencial; não extrapolar para carne ou concentração absoluta na especiaria",
-      "verificationStatus": "previous_extraction_reaudit_pending",
+      "verificationStatus": "table2_published_copy_rechecked",
       "safetyValidation": false,
       "operationalUse": false
     },
@@ -325,11 +334,13 @@
         "part": "sementes conforme autores",
         "extraction": "Neo-Clevenger 3 h",
         "replicates": 3,
-        "reportedUncertainty": 0.11
+        "reportedUncertainty": 0.11,
+        "significanceGroup": "c",
+        "assayReplicates": 3
       },
       "curingAgents": "não aplicável",
       "applicability": "óleo essencial; não extrapolar para carne ou concentração absoluta na especiaria",
-      "verificationStatus": "previous_extraction_reaudit_pending",
+      "verificationStatus": "table2_published_copy_rechecked",
       "safetyValidation": false,
       "operationalUse": false
     },
@@ -350,11 +361,13 @@
         "part": "sementes conforme autores",
         "extraction": "Neo-Clevenger 3 h",
         "replicates": 3,
-        "reportedUncertainty": 0.06
+        "reportedUncertainty": 0.06,
+        "significanceGroup": "e",
+        "assayReplicates": 3
       },
       "curingAgents": "não aplicável",
       "applicability": "óleo essencial; não extrapolar para carne ou concentração absoluta na especiaria",
-      "verificationStatus": "previous_extraction_reaudit_pending",
+      "verificationStatus": "table2_published_copy_rechecked",
       "safetyValidation": false,
       "operationalUse": false
     },
@@ -471,11 +484,13 @@
         "part": "sementes conforme autores",
         "extraction": "Neo-Clevenger 3 h",
         "replicates": 3,
-        "reportedUncertainty": 0.24
+        "reportedUncertainty": 0.24,
+        "significanceGroup": "c",
+        "assayReplicates": 3
       },
       "curingAgents": "não aplicável",
       "applicability": "óleo essencial; não extrapolar para carne ou concentração absoluta na especiaria",
-      "verificationStatus": "previous_extraction_reaudit_pending",
+      "verificationStatus": "table2_published_copy_rechecked",
       "safetyValidation": false,
       "operationalUse": false
     },
@@ -496,11 +511,13 @@
         "part": "sementes conforme autores",
         "extraction": "Neo-Clevenger 3 h",
         "replicates": 3,
-        "reportedUncertainty": 0.15
+        "reportedUncertainty": 0.15,
+        "significanceGroup": "d",
+        "assayReplicates": 3
       },
       "curingAgents": "não aplicável",
       "applicability": "óleo essencial; não extrapolar para carne ou concentração absoluta na especiaria",
-      "verificationStatus": "previous_extraction_reaudit_pending",
+      "verificationStatus": "table2_published_copy_rechecked",
       "safetyValidation": false,
       "operationalUse": false
     },
@@ -665,11 +682,13 @@
         "part": "sementes conforme autores",
         "extraction": "Neo-Clevenger 3 h",
         "replicates": 3,
-        "reportedUncertainty": 2
+        "reportedUncertainty": 2,
+        "significanceGroup": "a",
+        "assayReplicates": 3
       },
       "curingAgents": "não aplicável",
       "applicability": "óleo essencial; não extrapolar para carne ou concentração absoluta na especiaria",
-      "verificationStatus": "previous_extraction_reaudit_pending",
+      "verificationStatus": "table2_published_copy_rechecked",
       "safetyValidation": false,
       "operationalUse": false
     },
@@ -690,14 +709,16 @@
         "part": "sementes conforme autores",
         "extraction": "Neo-Clevenger 3 h",
         "replicates": 3,
-        "reportedUncertainty": 0.08
+        "reportedUncertainty": 0.08,
+        "significanceGroup": "c",
+        "assayReplicates": 3
       },
       "curingAgents": "não aplicável",
       "applicability": "óleo essencial; não extrapolar para carne ou concentração absoluta na especiaria",
-      "verificationStatus": "previous_extraction_reaudit_pending",
+      "verificationStatus": "table2_published_copy_rechecked",
       "safetyValidation": false,
       "operationalUse": false
     }
   ],
-  "limitations": "Extração seletiva do texto de resultados e tabela 2; tabela 1 integral e correção editorial ainda precisam de auditoria. Deduplicação global pendente. Não usar como validação antimicrobiana nem converter área em massa. Errata conferida na editora; valores de rendimento e componentes predominantes reconferidos na seção Results da versão corrigida. Tabela 2 e tabela 1 integral ainda pendentes de nova conferência."
+  "limitations": "Tabela 2 reconferida em cópia publicada; métodos reconferidos na editora. Tabela 1 integral corrigida e deduplicação global pendentes. Áreas GC sem fatores de correção; não converter em concentração absoluta. Não operacional."
 }
