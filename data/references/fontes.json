@@ -1,0 +1,137 @@
+[
+  {
+    "id": "FAO-1991",
+    "titulo": "FAO (1991) — Guidelines for slaughtering, meat cutting and further processing",
+    "tipo": "Manual",
+    "status": "Tabela 7 conferida",
+    "url": "https://www.fao.org/4/t0279e/T0279E06.htm",
+    "contexto": "Embutidos; especiarias",
+    "sintese": "Dosagens por massa da mistura; não são limites de segurança."
+  },
+  {
+    "id": "BR-92",
+    "titulo": "MAPA IN 92/2020",
+    "tipo": "Norma",
+    "status": "Art. 7 conferido; vigência consolidada pendente",
+    "url": "https://www.gov.br/agricultura/pt-br/assuntos/inspecao/produtos-animal/legislacao",
+    "contexto": "Charque",
+    "sintese": "Identidade físico-química: Aw ≤ 0,80; umidade ≤ 50%; cinzas ≤ 23%; NaCl ≥ 12% no produto acabado. Não é liberação sanitária."
+  },
+  {
+    "id": "AN-724",
+    "titulo": "Anvisa RDC 724/2022 e IN 161/2022",
+    "tipo": "Norma",
+    "status": "Objeto conferido; anexos e alterações pendentes",
+    "url": "https://www.gov.br/anvisa/pt-br/assuntos/alimentos/contaminantes",
+    "contexto": "Microbiologia; todos",
+    "sintese": "Critérios microbiológicos específicos por categoria; consultar plano de amostragem."
+  },
+  {
+    "id": "AN-722",
+    "titulo": "Anvisa RDC 722/2022 e IN 160/2022",
+    "tipo": "Norma",
+    "status": "Objeto conferido; anexos pendentes",
+    "url": "https://www.gov.br/anvisa/pt-br/assuntos/alimentos/contaminantes",
+    "contexto": "Contaminantes; defumação",
+    "sintese": "Limites de contaminantes dependem da categoria."
+  },
+  {
+    "id": "EM-1996",
+    "titulo": "Rocco (1996) — Embutidos, frios e defumados",
+    "tipo": "Livro",
+    "status": "Ficha institucional conferida; íntegra não extraída",
+    "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/handle/doc/114148",
+    "contexto": "Bacon; Coppa; Pancetta; Pastrami; Bresaola; aves; defumação",
+    "sintese": "Manual de 94 páginas; inclui formulações e cura convencional."
+  },
+  {
+    "id": "EP-33",
+    "titulo": "Epagri — Boletim Didático 33 (1999)",
+    "tipo": "Manual",
+    "status": "Catalogado anteriormente; íntegra pendente",
+    "url": "https://biblioteca.epagri.sc.gov.br/",
+    "contexto": "Suína; salame; copa",
+    "sintese": "Processamento regional de carne suína."
+  },
+  {
+    "id": "EP-38",
+    "titulo": "Epagri — Boletim Didático 38 (2000)",
+    "tipo": "Manual",
+    "status": "Catalogado anteriormente; íntegra pendente",
+    "url": "https://biblioteca.epagri.sc.gov.br/",
+    "contexto": "Suína; linguiça; salame",
+    "sintese": "Formulações regionais; composição a conferir."
+  },
+  {
+    "id": "EP-25",
+    "titulo": "Epagri — Boletim Técnico 25 (1998)",
+    "tipo": "Manual",
+    "status": "Catalogado anteriormente; íntegra pendente",
+    "url": "https://biblioteca.epagri.sc.gov.br/",
+    "contexto": "Ovina",
+    "sintese": "Processamento de carne ovina."
+  },
+  {
+    "id": "EM-CURA",
+    "titulo": "Embrapa Ageitec — Cura",
+    "tipo": "Manual",
+    "status": "Indicado; texto pendente",
+    "url": "https://www.embrapa.br/web/agencia-de-informacao-tecnologica/tematicas/tecnologia-de-alimentos/processos/grupos-de-alimentos/carneos/fabricacao-de-produtos-carneos/cura",
+    "contexto": "Cura; salga",
+    "sintese": "Consultar texto original."
+  },
+  {
+    "id": "FSIS-23",
+    "titulo": "USDA FSIS (2023) — Fermented, Salt-Cured and Dried Products",
+    "tipo": "Diretriz",
+    "status": "Referência anterior; não reconferida",
+    "url": "https://fsistraining.fsis.usda.gov/pluginfile.php/34201/mod_resource/content/1/FSIS%20Ready-to-Eat%20Fermented%2C%20Salt-Cured%2C%20and%20Dried%20Products%20Guideline%20.pdf",
+    "contexto": "Maturação; fermentação; segurança",
+    "sintese": "Validação de processo, não norma brasileira."
+  },
+  {
+    "id": "PAT-20",
+    "titulo": "Patarata et al. (2020), Foods 9:206",
+    "tipo": "Artigo",
+    "status": "Referência anterior; não reconferida",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7073624/",
+    "contexto": "Chouriço; alho; vinho",
+    "sintese": "Estudo específico; não extrapolar substituição de nitrito."
+  },
+  {
+    "id": "ISO-13299",
+    "titulo": "ISO 13299:2016",
+    "tipo": "Norma técnica",
+    "status": "Identificada; íntegra pendente",
+    "url": "https://www.iso.org/search.html?q=13299",
+    "contexto": "Sensorial",
+    "sintese": "Perfil sensorial."
+  },
+  {
+    "id": "ISO-11136",
+    "titulo": "ISO 11136:2014",
+    "tipo": "Norma técnica",
+    "status": "Identificada; íntegra pendente",
+    "url": "https://www.iso.org/search.html?q=11136",
+    "contexto": "Sensorial",
+    "sintese": "Testes hedônicos."
+  },
+  {
+    "id": "FAO-51",
+    "titulo": "Norman e Corte (1985) — FAO 51",
+    "tipo": "Manual",
+    "status": "Referência anterior; não reconferida",
+    "url": "https://www.fao.org/4/x6555e/X6555E00.htm",
+    "contexto": "Charque; Carne-de-sol",
+    "sintese": "Tecnologia histórica; não substitui norma atual."
+  },
+  {
+    "id": "PARMA",
+    "titulo": "Consorzio del Prosciutto di Parma",
+    "tipo": "Especificação",
+    "status": "Referência anterior; não reconferida",
+    "url": "https://www.prosciuttodiparma.com/en/making-parma-ham/",
+    "contexto": "Prosciutto di Parma",
+    "sintese": "Processo específico; não extrapolar."
+  }
+]
