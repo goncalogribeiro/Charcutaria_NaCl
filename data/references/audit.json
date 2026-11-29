@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "sources": [
+    {
+      "id": "EM-1996",
+      "author": "Rocco, Sylvio Cesar",
+      "year": 1996,
+      "title": "Embutidos, frios e defumados",
+      "publisher": "Embrapa-SPI; Embrapa-CNPMF",
+      "pages": 94,
+      "isbn": "85-85007-95-8",
+      "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/handle/doc/114148",
+      "fullText": "https://www.infoteca.cnptia.embrapa.br/bitstream/doc/114148/1/Embutidosfriosedefumados.pdf",
+      "status": "metadata_verified",
+      "rights": "Todos os direitos reservados; acesso aberto não implica licença de redistribuição",
+      "checked": "2026-11-29"
+    }
+  ],
+  "claims": []
+}
