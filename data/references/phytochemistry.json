@@ -1085,6 +1085,55 @@
       "sourceId": "ODOR-2021",
       "modality": "olfação",
       "status": "descritor qualitativo; intensidade no produto não validada"
+    },
+    {
+      "compound": "Carvona",
+      "plain": "Aroma característico de alcaravia; depende do enantiômero",
+      "sourceId": null,
+      "modality": "olfação",
+      "status": "hipótese culinária; referência sensorial específica pendente"
+    },
+    {
+      "compound": "Estragol",
+      "plain": "Anisado, lembra estragão",
+      "sourceId": null,
+      "modality": "olfação",
+      "status": "hipótese culinária; referência sensorial específica pendente"
+    },
+    {
+      "compound": "α-pineno",
+      "plain": "Pinheiro e resina",
+      "sourceId": null,
+      "modality": "olfação",
+      "status": "hipótese culinária; referência sensorial específica pendente"
+    },
+    {
+      "compound": "Timol",
+      "plain": "Herbal, fenólico, lembra tomilho",
+      "sourceId": null,
+      "modality": "olfação",
+      "status": "hipótese culinária; referência sensorial específica pendente"
+    },
+    {
+      "compound": "Carvacrol",
+      "plain": "Herbal, lembra orégano",
+      "sourceId": null,
+      "modality": "olfação",
+      "status": "hipótese culinária; referência sensorial específica pendente"
+    },
+    {
+      "compound": "1,8-cineol",
+      "plain": "Eucalipto, canforado",
+      "sourceId": null,
+      "modality": "olfação",
+      "status": "hipótese culinária; referência sensorial específica pendente"
+    },
+    {
+      "compound": "Miristicina",
+      "plain": "Associação preliminar ao perfil especiado da noz-moscada",
+      "sourceId": null,
+      "modality": "olfação",
+      "status": "hipótese culinária; referência sensorial específica pendente"
     }
   ]
 }
