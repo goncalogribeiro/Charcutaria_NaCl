@@ -27,3 +27,5 @@ test('migração de biblioteca legada e conflito de revisão',async({page})=>{
  const result=await page.evaluate(async()=>{const a=await CharcutariaDB.get('settings','library');await CharcutariaDB.saveLibrary(a.records,a.revision);try{await CharcutariaDB.saveLibrary(a.records,a.revision);return false;}catch(e){return e.message.includes('outra aba');}});
  expect(result).toBe(true);
 });
+
+test('consulta científica e cache offline',async({page,context})=>{await page.goto('http://localhost:8000/index.html#biblioteca');await expect(page.locator('#auditResults > div')).toHaveCount(30);await page.locator('#auditQuery').fill('cardamomo');await expect(page.locator('#auditResults > div')).toHaveCount(3);await page.locator('#auditProduct').selectOption('Embutido seco');await expect(page.locator('#auditResults > div')).toHaveCount(1);await page.evaluate(async()=>{await navigator.serviceWorker.ready;});await page.reload();await expect.poll(()=>page.evaluate(()=>!!navigator.serviceWorker.controller)).toBe(true);await context.setOffline(true);await page.reload();await expect(page.locator('#auditResults > div')).toHaveCount(30);});
