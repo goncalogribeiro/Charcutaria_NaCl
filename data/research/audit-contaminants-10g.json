@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "stage": "10G",
+  "status": "research_only",
+  "deduplication": {
+    "source": "10.3390/foods9020206",
+    "paths": [
+      "data/research/chourico-patarata-10e.json",
+      "data/research/patarata-2020-tables.json"
+    ],
+    "matched": 36,
+    "conflicts": [],
+    "canonicalPreference": "Use original 10E observations plus 10F metadata only after source verification; never count both."
+  },
+  "sources": [
+    {
+      "id": "Z2023",
+      "doi": "10.1016/j.lwt.2023.114971"
+    }
+  ],
+  "records": [
+    {
+      "id": "Z2023-0",
+      "sourceId": "Z2023",
+      "claim": "OPAH4",
+      "locator": "Abstract",
+      "kind": "experimento",
+      "originalValue": 31,
+      "originalUnit": "µg/kg",
+      "denominator": "meat",
+      "normalizedValue": 31,
+      "species": null,
+      "product": "home smoked meat",
+      "conditions": {
+        "statistic": "median",
+        "device": "offset smoker",
+        "fuel": "logs",
+        "pretreatment": "salted",
+        "replicates": 4
+      },
+      "curingAgents": "desconhecidos",
+      "applicability": "Specific treatment; not general safety or legal compliance",
+      "verificationStatus": "abstract_conferido",
+      "safetyValidation": false
+    },
+    {
+      "id": "Z2023-1",
+      "sourceId": "Z2023",
+      "claim": "PAH4",
+      "locator": "Abstract",
+      "kind": "experimento",
+      "originalValue": 68,
+      "originalUnit": "µg/kg",
+      "denominator": "meat",
+      "normalizedValue": 68,
+      "species": null,
+      "product": "home smoked meat",
+      "conditions": {
+        "statistic": "median",
+        "device": "offset smoker",
+        "fuel": "logs",
+        "pretreatment": "salted",
+        "replicates": 4
+      },
+      "curingAgents": "desconhecidos",
+      "applicability": "Specific treatment; not general safety or legal compliance",
+      "verificationStatus": "abstract_conferido",
+      "safetyValidation": false
+    },
+    {
+      "id": "Z2023-2",
+      "sourceId": "Z2023",
+      "claim": "3-MCPD",
+      "locator": "Abstract",
+      "kind": "experimento",
+      "originalValue": 98,
+      "originalUnit": "µg/kg",
+      "denominator": "meat",
+      "normalizedValue": 98,
+      "species": null,
+      "product": "home smoked meat",
+      "conditions": {
+        "statistic": "median",
+        "device": "offset smoker",
+        "fuel": "logs",
+        "pretreatment": "salted",
+        "replicates": 4
+      },
+      "curingAgents": "desconhecidos",
+      "applicability": "Specific treatment; not general safety or legal compliance",
+      "verificationStatus": "abstract_conferido",
+      "safetyValidation": false
+    },
+    {
+      "id": "Z2023-3",
+      "sourceId": "Z2023",
+      "claim": "2-MCPD",
+      "locator": "Abstract",
+      "kind": "experimento",
+      "originalValue": 7,
+      "originalUnit": "µg/kg",
+      "denominator": "meat",
+      "normalizedValue": 7,
+      "species": null,
+      "product": "home smoked meat",
+      "conditions": {
+        "statistic": "median",
+        "device": "offset smoker",
+        "fuel": "logs",
+        "pretreatment": "salted",
+        "replicates": 4
+      },
+      "curingAgents": "desconhecidos",
+      "applicability": "Specific treatment; not general safety or legal compliance",
+      "verificationStatus": "abstract_conferido",
+      "safetyValidation": false
+    }
+  ]
+}
