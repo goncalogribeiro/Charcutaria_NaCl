@@ -66,6 +66,22 @@
         "salame Milano"
       ],
       "checked": "2026-11-29"
+    },
+    {
+      "id": "FAO-SSSP",
+      "author": "FAO",
+      "year": 1985,
+      "title": "Small-scale sausage production",
+      "url": "https://www.fao.org/4/x6556e/X6556E02.htm",
+      "status": "table_verified"
+    },
+    {
+      "id": "EU-2016-JUN",
+      "author": "Comissão Europeia",
+      "year": 2016,
+      "title": "Kiełbasa jałowcowa — publicação de especificação",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX%3A52016XC0527%2801%29",
+      "status": "table_verified"
     }
   ],
   "claims": [
@@ -1220,6 +1236,54 @@
       "applicability": "sensorial",
       "verificationStatus": "table_verified",
       "safetyValidation": "não demonstrada"
+    },
+    {
+      "sourceId": "FAO-SSSP",
+      "id": "FAO-SSSP-T4-juniper",
+      "locator": "Tabela 4",
+      "originalValue": [
+        0.2,
+        0.2
+      ],
+      "originalUnit": "g/kg",
+      "denominator": "formulação",
+      "product": "Embutido emulsionado de pequeno diâmetro",
+      "kind": "manual",
+      "curingAgents": "desconhecidos",
+      "species": null,
+      "normalizedValue": [
+        0.2,
+        0.2
+      ],
+      "ingredient": "Zimbro",
+      "conditions": "Referência sensorial contextual; não aplicar como protocolo de cura",
+      "applicability": "sensorial",
+      "verificationStatus": "table_verified",
+      "safetyValidation": "não demonstrada para NaCl isolado"
+    },
+    {
+      "sourceId": "EU-2016-JUN",
+      "id": "EU-2016-JUN-36",
+      "locator": "Seção 3.6",
+      "originalValue": [
+        0.12,
+        0.12
+      ],
+      "originalUnit": "kg/100 kg",
+      "denominator": "carne",
+      "product": "Kiełbasa jałowcowa",
+      "kind": "norma",
+      "curingAgents": "nitrito presente",
+      "species": "suíno; bovino opcional",
+      "normalizedValue": [
+        1.2,
+        1.2
+      ],
+      "ingredient": "Zimbro",
+      "conditions": "Referência sensorial contextual; não aplicar como protocolo de cura",
+      "applicability": "sensorial",
+      "verificationStatus": "table_verified",
+      "safetyValidation": "não demonstrada para NaCl isolado"
     }
   ]
 }
