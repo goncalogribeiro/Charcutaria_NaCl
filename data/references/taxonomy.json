@@ -1,0 +1,349 @@
+{
+  "schemaVersion": 1,
+  "records": [
+    {
+      "name": "Pimenta-do-reino preta ou branca",
+      "taxon": "Piper nigrum",
+      "family": "Piperaceae",
+      "part": "fruto",
+      "processing": null,
+      "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes"
+    },
+    {
+      "name": "Pimenta-do-reino",
+      "taxon": "Piper nigrum",
+      "family": "Piperaceae",
+      "part": "fruto",
+      "processing": null,
+      "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes"
+    },
+    {
+      "name": "Pimenta-branca",
+      "taxon": "Piper nigrum",
+      "family": "Piperaceae",
+      "part": "fruto",
+      "processing": null,
+      "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes"
+    },
+    {
+      "name": "Semente de aipo",
+      "taxon": "Apium graveolens",
+      "family": "Apiaceae",
+      "part": "fruto seco comercializado como semente",
+      "processing": null,
+      "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes"
+    },
+    {
+      "name": "Cebola",
+      "taxon": "Allium cepa",
+      "family": "Amaryllidaceae",
+      "part": "bulbo",
+      "processing": null,
+      "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes"
+    },
+    {
+      "name": "Alho",
+      "taxon": "Allium sativum",
+      "family": "Amaryllidaceae",
+      "part": "bulbo",
+      "processing": null,
+      "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes"
+    },
+    {
+      "name": "Alho seco",
+      "taxon": "Allium sativum",
+      "family": "Amaryllidaceae",
+      "part": "bulbo",
+      "processing": "seco",
+      "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes"
+    },
+    {
+      "name": "Alho fresco",
+      "taxon": "Allium sativum",
+      "family": "Amaryllidaceae",
+      "part": "bulbo",
+      "processing": "fresco",
+      "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes"
+    },
+    {
+      "name": "Cardamomo",
+      "taxon": "Elettaria cardamomum",
+      "family": "Zingiberaceae",
+      "part": "fruto/semente",
+      "processing": null,
+      "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes"
+    },
+    {
+      "name": "Anis",
+      "taxon": "Pimpinella anisum",
+      "family": "Apiaceae",
+      "part": "fruto",
+      "processing": null,
+      "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes"
+    },
+    {
+      "name": "Alcaravia",
+      "taxon": "Carum carvi",
+      "family": "Apiaceae",
+      "part": "fruto",
+      "processing": null,
+      "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes"
+    },
+    {
+      "name": "Macis",
+      "taxon": "Myristica fragrans",
+      "family": "Myristicaceae",
+      "part": "arilo",
+      "processing": null,
+      "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes"
+    },
+    {
+      "name": "Noz-moscada",
+      "taxon": "Myristica fragrans",
+      "family": "Myristicaceae",
+      "part": "semente",
+      "processing": null,
+      "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes"
+    },
+    {
+      "name": "Manjerona",
+      "taxon": "Origanum majorana",
+      "family": "Lamiaceae",
+      "part": "partes aéreas",
+      "processing": null,
+      "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes"
+    },
+    {
+      "name": "Estragão",
+      "taxon": "Artemisia dracunculus",
+      "family": "Asteraceae",
+      "part": "partes aéreas",
+      "processing": null,
+      "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes"
+    },
+    {
+      "name": "Mostarda em semente",
+      "taxon": "Sinapis / Brassica",
+      "family": "Brassicaceae",
+      "part": "semente",
+      "processing": null,
+      "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes"
+    },
+    {
+      "name": "Mostarda",
+      "taxon": "Sinapis / Brassica",
+      "family": "Brassicaceae",
+      "part": "semente",
+      "processing": null,
+      "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes"
+    },
+    {
+      "name": "Páprica não especificada",
+      "taxon": "Capsicum spp.",
+      "family": "Solanaceae",
+      "part": "fruto",
+      "processing": null,
+      "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes"
+    },
+    {
+      "name": "Páprica doce",
+      "taxon": "Capsicum spp.",
+      "family": "Solanaceae",
+      "part": "fruto",
+      "processing": null,
+      "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes"
+    },
+    {
+      "name": "Páprica defumada",
+      "taxon": "Capsicum spp.",
+      "family": "Solanaceae",
+      "part": "fruto",
+      "processing": "defumada",
+      "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes"
+    },
+    {
+      "name": "Pimenta-calabresa",
+      "taxon": "Capsicum spp.",
+      "family": "Solanaceae",
+      "part": "fruto",
+      "processing": null,
+      "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes"
+    },
+    {
+      "name": "Alecrim",
+      "taxon": "Salvia rosmarinus",
+      "family": "Lamiaceae",
+      "part": "folhas",
+      "processing": null,
+      "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes"
+    },
+    {
+      "name": "Tomilho",
+      "taxon": "Thymus vulgaris",
+      "family": "Lamiaceae",
+      "part": "partes aéreas",
+      "processing": null,
+      "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes"
+    },
+    {
+      "name": "Louro",
+      "taxon": "Laurus nobilis",
+      "family": "Lauraceae",
+      "part": "folhas",
+      "processing": null,
+      "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes"
+    },
+    {
+      "name": "Zimbro",
+      "taxon": "Juniperus communis",
+      "family": "Cupressaceae",
+      "part": "gálbulo",
+      "processing": null,
+      "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes"
+    },
+    {
+      "name": "Coentro",
+      "taxon": "Coriandrum sativum",
+      "family": "Apiaceae",
+      "part": "fruto ou folha não especificado",
+      "processing": null,
+      "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes"
+    },
+    {
+      "name": "Erva-doce",
+      "taxon": "Foeniculum vulgare",
+      "family": "Apiaceae",
+      "part": "fruto",
+      "processing": null,
+      "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes"
+    },
+    {
+      "name": "Cominho",
+      "taxon": "Cuminum cyminum",
+      "family": "Apiaceae",
+      "part": "fruto",
+      "processing": null,
+      "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes"
+    },
+    {
+      "name": "Cravo",
+      "taxon": "Syzygium aromaticum",
+      "family": "Myrtaceae",
+      "part": "botão floral",
+      "processing": null,
+      "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes"
+    },
+    {
+      "name": "Canela",
+      "taxon": "Cinnamomum spp.",
+      "family": "Lauraceae",
+      "part": "casca",
+      "processing": null,
+      "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes"
+    },
+    {
+      "name": "Gengibre",
+      "taxon": "Zingiber officinale",
+      "family": "Zingiberaceae",
+      "part": "rizoma",
+      "processing": null,
+      "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes"
+    },
+    {
+      "name": "Orégano",
+      "taxon": "Origanum spp.",
+      "family": "Lamiaceae",
+      "part": "partes aéreas",
+      "processing": null,
+      "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes"
+    },
+    {
+      "name": "Pimenta-da-jamaica",
+      "taxon": "Pimenta dioica",
+      "family": "Myrtaceae",
+      "part": "fruto",
+      "processing": null,
+      "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes"
+    },
+    {
+      "name": "Feno-grego",
+      "taxon": "Trigonella foenum-graecum",
+      "family": "Fabaceae",
+      "part": "semente",
+      "processing": null,
+      "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes"
+    },
+    {
+      "name": "Sálvia",
+      "taxon": "Salvia officinalis",
+      "family": "Lamiaceae",
+      "part": "folhas",
+      "processing": null,
+      "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes"
+    },
+    {
+      "name": "Casca de laranja",
+      "taxon": "Citrus spp.",
+      "family": "Rutaceae",
+      "part": "casca",
+      "processing": null,
+      "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes"
+    },
+    {
+      "name": "Açúcar mascavo",
+      "taxon": "Saccharum spp.",
+      "family": "Poaceae",
+      "part": "derivado processado",
+      "processing": "processado",
+      "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes"
+    },
+    {
+      "name": "Pimenta não especificada",
+      "taxon": null,
+      "family": null,
+      "part": null,
+      "processing": null,
+      "status": "identidade botânica indeterminada ou não aplicável"
+    },
+    {
+      "name": "Mel",
+      "taxon": null,
+      "family": null,
+      "part": null,
+      "processing": null,
+      "status": "identidade botânica indeterminada ou não aplicável"
+    },
+    {
+      "name": "NaCl",
+      "taxon": null,
+      "family": null,
+      "part": null,
+      "processing": null,
+      "status": "identidade botânica indeterminada ou não aplicável"
+    },
+    {
+      "name": "Água",
+      "taxon": null,
+      "family": null,
+      "part": null,
+      "processing": null,
+      "status": "identidade botânica indeterminada ou não aplicável"
+    },
+    {
+      "name": "Vinho",
+      "taxon": null,
+      "family": null,
+      "part": null,
+      "processing": null,
+      "status": "identidade botânica indeterminada ou não aplicável"
+    },
+    {
+      "name": "Vinagre",
+      "taxon": null,
+      "family": null,
+      "part": null,
+      "processing": null,
+      "status": "identidade botânica indeterminada ou não aplicável"
+    }
+  ]
+}
