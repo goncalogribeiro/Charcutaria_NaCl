@@ -1,0 +1,173 @@
+{
+  "schemaVersion": 1,
+  "stage": "09K",
+  "date": "2026-11-29",
+  "status": "research_only",
+  "sources": [
+    {
+      "id": "ZHU2012",
+      "url": "https://doi.org/10.1016/j.jfca.2012.07.002",
+      "access": "abstract"
+    },
+    {
+      "id": "FS2012",
+      "url": "https://www.spkx.net.cn/EN/abstract/abstract28472.shtml",
+      "access": "abstract"
+    },
+    {
+      "id": "MA2024",
+      "url": "https://doi.org/10.1016/j.ijbiomac.2024.129574",
+      "access": "abstract"
+    },
+    {
+      "id": "KANUKA2020",
+      "url": "https://doi.org/10.1016/j.jaap.2019.104769",
+      "access": "abstract"
+    },
+    {
+      "id": "LIN2023",
+      "url": "https://agris.fao.org/search/en/providers/122436/records/675ac2480ce2cede71d06343",
+      "access": "abstract"
+    }
+  ],
+  "records": [
+    {
+      "id": "F01",
+      "sourceId": "FS2012",
+      "claim": "Formaldeído superficial",
+      "locator": "Abstract",
+      "kind": "experimento",
+      "originalValue": [
+        21,
+        124
+      ],
+      "originalUnit": "mg/kg",
+      "denominator": "produto; base não especificada",
+      "normalizedValue": null,
+      "species": null,
+      "product": "carne defumada tradicional",
+      "conditions": "Amostras e base de massa pendentes",
+      "curingAgents": "desconhecidos",
+      "applicability": "Pesquisa documental; não usar para previsão de dose ou segurança",
+      "verificationStatus": "resumo_conferido_integral_pendente",
+      "safetyValidation": false
+    },
+    {
+      "id": "F02",
+      "sourceId": "FS2012",
+      "claim": "Formaldeído interior",
+      "locator": "Abstract",
+      "kind": "experimento",
+      "originalValue": [
+        8,
+        22
+      ],
+      "originalUnit": "mg/kg",
+      "denominator": "produto; base não especificada",
+      "normalizedValue": null,
+      "species": null,
+      "product": "carne defumada tradicional",
+      "conditions": "Possível sobreposição com ZHU2012",
+      "curingAgents": "desconhecidos",
+      "applicability": "Pesquisa documental; não usar para previsão de dose ou segurança",
+      "verificationStatus": "resumo_conferido_integral_pendente",
+      "safetyValidation": false
+    },
+    {
+      "id": "F03",
+      "sourceId": "ZHU2012",
+      "claim": "Formaldeído máximo",
+      "locator": "Abstract",
+      "kind": "experimento",
+      "originalValue": 125,
+      "originalUnit": "mg/kg",
+      "denominator": "massa úmida",
+      "normalizedValue": null,
+      "species": null,
+      "product": "carne defumada tradicional",
+      "conditions": "Máximo, não média",
+      "curingAgents": "desconhecidos",
+      "applicability": "Pesquisa documental; não usar para previsão de dose ou segurança",
+      "verificationStatus": "resumo_conferido_integral_pendente",
+      "safetyValidation": false
+    },
+    {
+      "id": "F04",
+      "sourceId": "ZHU2012",
+      "claim": "LOD formaldeído",
+      "locator": "Abstract",
+      "kind": "experimento",
+      "originalValue": 0.4602,
+      "originalUnit": "mg/kg",
+      "denominator": "produto",
+      "normalizedValue": null,
+      "species": null,
+      "product": "carne defumada",
+      "conditions": "Destilação a vapor; parâmetro analítico",
+      "curingAgents": "desconhecidos",
+      "applicability": "Pesquisa documental; não usar para previsão de dose ou segurança",
+      "verificationStatus": "resumo_conferido_integral_pendente",
+      "safetyValidation": false
+    },
+    {
+      "id": "L01",
+      "sourceId": "MA2024",
+      "claim": "Lignina G favoreceu HAP versus G/S",
+      "locator": "Abstract",
+      "kind": "experimento",
+      "originalValue": null,
+      "originalUnit": null,
+      "denominator": null,
+      "normalizedValue": null,
+      "species": null,
+      "product": "modelo cárneo",
+      "conditions": "Resultado qualitativo; precursores isolados S apresentaram efeito inverso",
+      "curingAgents": "desconhecidos",
+      "applicability": "Pesquisa documental; não usar para previsão de dose ou segurança",
+      "verificationStatus": "resumo_conferido_integral_pendente",
+      "safetyValidation": false
+    },
+    {
+      "id": "L02",
+      "sourceId": "LIN2023",
+      "claim": "Faixa principal de pirólise da lignina",
+      "locator": "Abstract",
+      "kind": "experimento",
+      "originalValue": [
+        200,
+        500
+      ],
+      "originalUnit": "°C",
+      "denominator": "temperatura de pirólise",
+      "normalizedValue": null,
+      "species": null,
+      "product": null,
+      "conditions": "Pinheiro, choupo, faia, jujubeira e macieira; não temperatura da câmara",
+      "curingAgents": "desconhecidos",
+      "applicability": "Pesquisa documental; não usar para previsão de dose ou segurança",
+      "verificationStatus": "resumo_conferido_integral_pendente",
+      "safetyValidation": false
+    },
+    {
+      "id": "T01",
+      "sourceId": "KANUKA2020",
+      "claim": "Faixa experimental de geração de fumaça",
+      "locator": "Abstract",
+      "kind": "experimento",
+      "originalValue": [
+        180,
+        480
+      ],
+      "originalUnit": "°C",
+      "denominator": "temperatura de geração",
+      "normalizedValue": null,
+      "species": "Kunzea ericoides",
+      "product": null,
+      "conditions": "Quatro temperaturas; ar ou nitrogênio; SBSE-GC-MS; não temperatura da carne",
+      "curingAgents": "desconhecidos",
+      "applicability": "Pesquisa documental; não usar para previsão de dose ou segurança",
+      "verificationStatus": "resumo_conferido_integral_pendente",
+      "safetyValidation": false
+    }
+  ]
+}
