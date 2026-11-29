@@ -7,6 +7,23 @@
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7466274/",
       "year": 2020,
       "locator": "Tabela 1; seção 2.1"
+    },
+    {
+      "id": "SPICES-2021",
+      "year": 2021,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8708095/",
+      "locator": "Tabela 2; seção 2.1"
+    },
+    {
+      "id": "ODOR-2021",
+      "year": 2021,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7865210/",
+      "locator": "Tabela de descritores de odor"
+    },
+    {
+      "id": "PROSEA-ODOR",
+      "url": "https://plantuse.plantnet.org/en/PROSEA%2C_Introduction_to_Spices",
+      "locator": "Benzenoids"
     }
   ],
   "records": [
@@ -137,6 +154,183 @@
       "massFraction": null,
       "verificationStatus": "conferido na tabela 1",
       "sensoryValidation": null
+    },
+    {
+      "id": "SP21-8",
+      "ingredient": "Cravo",
+      "taxon": null,
+      "matrix": "óleo essencial hidrodestilado de material seco",
+      "plantPart": null,
+      "method": "GC-MS / GC-FID",
+      "compound": "Eugenol",
+      "value": 74.34,
+      "unit": "% relativo",
+      "sourceId": "SPICES-2021",
+      "extractionYield": null,
+      "massFraction": null,
+      "verificationStatus": "valor na publicação; cuminaldeído usa tabela 2, não narrativa",
+      "sensoryValidation": null
+    },
+    {
+      "id": "SP21-9",
+      "ingredient": "Canela",
+      "taxon": null,
+      "matrix": "óleo essencial hidrodestilado de material seco",
+      "plantPart": null,
+      "method": "GC-MS / GC-FID",
+      "compound": "Cinamaldeído",
+      "value": 64.2,
+      "unit": "% relativo",
+      "sourceId": "SPICES-2021",
+      "extractionYield": null,
+      "massFraction": null,
+      "verificationStatus": "valor na publicação; cuminaldeído usa tabela 2, não narrativa",
+      "sensoryValidation": null
+    },
+    {
+      "id": "SP21-10",
+      "ingredient": "Canela",
+      "taxon": null,
+      "matrix": "óleo essencial hidrodestilado de material seco",
+      "plantPart": null,
+      "method": "GC-MS / GC-FID",
+      "compound": "Linalol",
+      "value": 2.83,
+      "unit": "% relativo",
+      "sourceId": "SPICES-2021",
+      "extractionYield": null,
+      "massFraction": null,
+      "verificationStatus": "valor na publicação; cuminaldeído usa tabela 2, não narrativa",
+      "sensoryValidation": null
+    },
+    {
+      "id": "SP21-11",
+      "ingredient": "Cominho",
+      "taxon": null,
+      "matrix": "óleo essencial hidrodestilado de material seco",
+      "plantPart": null,
+      "method": "GC-MS / GC-FID",
+      "compound": "Cuminaldeído",
+      "value": 30.93,
+      "unit": "% relativo",
+      "sourceId": "SPICES-2021",
+      "extractionYield": null,
+      "massFraction": null,
+      "verificationStatus": "valor na publicação; cuminaldeído usa tabela 2, não narrativa",
+      "sensoryValidation": null
+    },
+    {
+      "id": "SP21-12",
+      "ingredient": "Cominho",
+      "taxon": null,
+      "matrix": "óleo essencial hidrodestilado de material seco",
+      "plantPart": null,
+      "method": "GC-MS / GC-FID",
+      "compound": "Safranal",
+      "value": 29.59,
+      "unit": "% relativo",
+      "sourceId": "SPICES-2021",
+      "extractionYield": null,
+      "massFraction": null,
+      "verificationStatus": "valor na publicação; cuminaldeído usa tabela 2, não narrativa",
+      "sensoryValidation": null
+    },
+    {
+      "id": "SP21-13",
+      "ingredient": "Louro",
+      "taxon": null,
+      "matrix": "óleo essencial hidrodestilado de material seco",
+      "plantPart": null,
+      "method": "GC-MS / GC-FID",
+      "compound": "Eucaliptol",
+      "value": 48.05,
+      "unit": "% relativo",
+      "sourceId": "SPICES-2021",
+      "extractionYield": null,
+      "massFraction": null,
+      "verificationStatus": "valor na publicação; cuminaldeído usa tabela 2, não narrativa",
+      "sensoryValidation": null
+    },
+    {
+      "id": "SP21-14",
+      "ingredient": "Pimenta-do-reino",
+      "taxon": null,
+      "matrix": "óleo essencial hidrodestilado de material seco",
+      "plantPart": null,
+      "method": "GC-MS / GC-FID",
+      "compound": "Limoneno",
+      "value": 19.9,
+      "unit": "% relativo",
+      "sourceId": "SPICES-2021",
+      "extractionYield": null,
+      "massFraction": null,
+      "verificationStatus": "valor na publicação; cuminaldeído usa tabela 2, não narrativa",
+      "sensoryValidation": null
+    }
+  ],
+  "descriptors": [
+    {
+      "compound": "Linalol",
+      "plain": "Flores, ervas frescas e toque cítrico",
+      "sourceId": "ODOR-2021",
+      "modality": "olfação",
+      "status": "descritor qualitativo; intensidade no produto não validada"
+    },
+    {
+      "compound": "d,l-limoneno",
+      "plain": "Aroma cítrico; lembra casca de laranja (descritor do limoneno, sem distinção de isômeros)",
+      "sourceId": "ODOR-2021",
+      "modality": "olfação",
+      "status": "descritor qualitativo; intensidade no produto não validada"
+    },
+    {
+      "compound": "Limoneno",
+      "plain": "Cítrico, lembra casca de laranja",
+      "sourceId": "ODOR-2021",
+      "modality": "olfação",
+      "status": "descritor qualitativo; intensidade no produto não validada"
+    },
+    {
+      "compound": "Sabineno",
+      "plain": "Madeira, resina e toque cítrico",
+      "sourceId": "ODOR-2021",
+      "modality": "olfação",
+      "status": "descritor qualitativo; intensidade no produto não validada"
+    },
+    {
+      "compound": "β-pineno",
+      "plain": "Madeira e resina",
+      "sourceId": "ODOR-2021",
+      "modality": "olfação",
+      "status": "descritor qualitativo; intensidade no produto não validada"
+    },
+    {
+      "compound": "p-cimeno",
+      "plain": "Cítrico, amadeirado e especiado",
+      "sourceId": "ODOR-2021",
+      "modality": "olfação",
+      "status": "descritor qualitativo; intensidade no produto não validada"
+    },
+    {
+      "compound": "Cuminaldeído",
+      "plain": "Aroma característico de cominho",
+      "sourceId": "PROSEA-ODOR",
+      "modality": "olfação",
+      "status": "descritor qualitativo; intensidade no produto não validada"
+    },
+    {
+      "compound": "Cinamaldeído",
+      "plain": "Aroma característico de canela",
+      "sourceId": "PROSEA-ODOR",
+      "modality": "olfação",
+      "status": "descritor qualitativo; intensidade no produto não validada"
+    },
+    {
+      "compound": "Anetol",
+      "plain": "Aroma de anis",
+      "sourceId": "ODOR-2021",
+      "modality": "olfação",
+      "status": "descritor qualitativo; intensidade no produto não validada"
     }
   ]
 }
