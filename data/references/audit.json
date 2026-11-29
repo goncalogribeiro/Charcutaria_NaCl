@@ -82,6 +82,16 @@
       "title": "Kiełbasa jałowcowa — publicação de especificação",
       "url": "https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX%3A52016XC0527%2801%29",
       "status": "table_verified"
+    },
+    {
+      "id": "HH-2007",
+      "author": "Heinz, G.; Hautzinger, P.",
+      "year": 2007,
+      "title": "Meat Processing Technology for Small- to Medium-Scale Producers",
+      "url": "https://www.fao.org/4/ai407e/ai407e.pdf",
+      "isbn": "978-974-7946-99-4",
+      "status": "table_verified",
+      "fullTextStatus": "obtained"
     }
   ],
   "claims": [
@@ -1284,6 +1294,342 @@
       "applicability": "sensorial",
       "verificationStatus": "table_verified",
       "safetyValidation": "não demonstrada para NaCl isolado"
+    },
+    {
+      "id": "HH2007-T3-pepper",
+      "sourceId": "HH-2007",
+      "locator": "p. 85, tabela 3",
+      "kind": "manual",
+      "ingredient": "Pimenta-do-reino preta ou branca",
+      "originalValue": [
+        1,
+        2.5
+      ],
+      "originalUnit": "g/kg",
+      "denominator": "produto",
+      "normalizedValue": [
+        1,
+        2.5
+      ],
+      "species": null,
+      "product": "Produtos cárneos diversos",
+      "conditions": "Massa de produto conforme cabeçalho; estágio da pesagem não explicitado.",
+      "curingAgents": "desconhecidos",
+      "applicability": "sensorial",
+      "verificationStatus": "table_verified",
+      "safetyValidation": "não demonstrada"
+    },
+    {
+      "id": "HH2007-T3-paprika",
+      "sourceId": "HH-2007",
+      "locator": "p. 85, tabela 3",
+      "kind": "manual",
+      "ingredient": "Páprica não especificada",
+      "originalValue": [
+        1,
+        5
+      ],
+      "originalUnit": "g/kg",
+      "denominator": "produto",
+      "normalizedValue": [
+        1,
+        5
+      ],
+      "species": null,
+      "product": "Embutidos e carnes trituradas",
+      "conditions": "Massa de produto conforme cabeçalho; estágio da pesagem não explicitado.",
+      "curingAgents": "desconhecidos",
+      "applicability": "sensorial",
+      "verificationStatus": "table_verified",
+      "safetyValidation": "não demonstrada"
+    },
+    {
+      "id": "HH2007-T3-allspice",
+      "sourceId": "HH-2007",
+      "locator": "p. 85, tabela 3",
+      "kind": "manual",
+      "ingredient": "Pimenta-da-jamaica",
+      "originalValue": [
+        0.3,
+        3
+      ],
+      "originalUnit": "g/kg",
+      "denominator": "produto",
+      "normalizedValue": [
+        0.3,
+        3
+      ],
+      "species": null,
+      "product": "Embutidos diversos",
+      "conditions": "Massa de produto conforme cabeçalho; estágio da pesagem não explicitado.",
+      "curingAgents": "desconhecidos",
+      "applicability": "sensorial",
+      "verificationStatus": "table_verified",
+      "safetyValidation": "não demonstrada"
+    },
+    {
+      "id": "HH2007-T3-mace",
+      "sourceId": "HH-2007",
+      "locator": "p. 85, tabela 3",
+      "kind": "manual",
+      "ingredient": "Macis",
+      "originalValue": [
+        0.4,
+        1
+      ],
+      "originalUnit": "g/kg",
+      "denominator": "produto",
+      "normalizedValue": [
+        0.4,
+        1
+      ],
+      "species": null,
+      "product": "Embutidos cozidos",
+      "conditions": "Massa de produto conforme cabeçalho; estágio da pesagem não explicitado.",
+      "curingAgents": "desconhecidos",
+      "applicability": "sensorial",
+      "verificationStatus": "table_verified",
+      "safetyValidation": "não demonstrada"
+    },
+    {
+      "id": "HH2007-T3-ginger",
+      "sourceId": "HH-2007",
+      "locator": "p. 85, tabela 3",
+      "kind": "manual",
+      "ingredient": "Gengibre",
+      "originalValue": [
+        0.3,
+        0.5
+      ],
+      "originalUnit": "g/kg",
+      "denominator": "produto",
+      "normalizedValue": [
+        0.3,
+        0.5
+      ],
+      "species": null,
+      "product": "Frankfurter e similares",
+      "conditions": "Massa de produto conforme cabeçalho; estágio da pesagem não explicitado.",
+      "curingAgents": "desconhecidos",
+      "applicability": "sensorial",
+      "verificationStatus": "table_verified",
+      "safetyValidation": "não demonstrada"
+    },
+    {
+      "id": "HH2007-T3-nutmeg",
+      "sourceId": "HH-2007",
+      "locator": "p. 85, tabela 3",
+      "kind": "manual",
+      "ingredient": "Noz-moscada",
+      "originalValue": [
+        0.3,
+        1
+      ],
+      "originalUnit": "g/kg",
+      "denominator": "produto",
+      "normalizedValue": [
+        0.3,
+        1
+      ],
+      "species": null,
+      "product": "Embutidos e misturas gelatinosas",
+      "conditions": "Massa de produto conforme cabeçalho; estágio da pesagem não explicitado.",
+      "curingAgents": "desconhecidos",
+      "applicability": "sensorial",
+      "verificationStatus": "table_verified",
+      "safetyValidation": "não demonstrada"
+    },
+    {
+      "id": "HH2007-T3-clove",
+      "sourceId": "HH-2007",
+      "locator": "p. 85, tabela 3",
+      "kind": "manual",
+      "ingredient": "Cravo",
+      "originalValue": [
+        0.3,
+        0.5
+      ],
+      "originalUnit": "g/kg",
+      "denominator": "produto",
+      "normalizedValue": [
+        0.3,
+        0.5
+      ],
+      "species": null,
+      "product": "Embutidos cozidos",
+      "conditions": "Massa de produto conforme cabeçalho; estágio da pesagem não explicitado.",
+      "curingAgents": "desconhecidos",
+      "applicability": "sensorial",
+      "verificationStatus": "table_verified",
+      "safetyValidation": "não demonstrada"
+    },
+    {
+      "id": "HH2007-T3-cinnamon",
+      "sourceId": "HH-2007",
+      "locator": "p. 85, tabela 3",
+      "kind": "manual",
+      "ingredient": "Canela",
+      "originalValue": [
+        0.1,
+        0.2
+      ],
+      "originalUnit": "g/kg",
+      "denominator": "produto",
+      "normalizedValue": [
+        0.1,
+        0.2
+      ],
+      "species": null,
+      "product": "Mortadela e Bologna",
+      "conditions": "Massa de produto conforme cabeçalho; estágio da pesagem não explicitado.",
+      "curingAgents": "desconhecidos",
+      "applicability": "sensorial",
+      "verificationStatus": "table_verified",
+      "safetyValidation": "não demonstrada"
+    },
+    {
+      "id": "HH2007-T3-cardamom",
+      "sourceId": "HH-2007",
+      "locator": "p. 85, tabela 3",
+      "kind": "manual",
+      "ingredient": "Cardamomo",
+      "originalValue": [
+        0.3,
+        5
+      ],
+      "originalUnit": "g/kg",
+      "denominator": "produto",
+      "normalizedValue": [
+        0.3,
+        5
+      ],
+      "species": null,
+      "product": "Embutidos de fígado e misturas gelatinosas",
+      "conditions": "Massa de produto conforme cabeçalho; estágio da pesagem não explicitado.",
+      "curingAgents": "desconhecidos",
+      "applicability": "sensorial",
+      "verificationStatus": "table_verified",
+      "safetyValidation": "não demonstrada"
+    },
+    {
+      "id": "HH2007-T3-celery",
+      "sourceId": "HH-2007",
+      "locator": "p. 85, tabela 3",
+      "kind": "manual",
+      "ingredient": "Semente de aipo",
+      "originalValue": [
+        0.3,
+        2
+      ],
+      "originalUnit": "g/kg",
+      "denominator": "produto",
+      "normalizedValue": [
+        0.3,
+        2
+      ],
+      "species": null,
+      "product": "Linguiça suína fresca",
+      "conditions": "Massa de produto conforme cabeçalho; estágio da pesagem não explicitado.",
+      "curingAgents": "desconhecidos",
+      "applicability": "sensorial",
+      "verificationStatus": "table_verified",
+      "safetyValidation": "não demonstrada"
+    },
+    {
+      "id": "HH2007-T3-coriander",
+      "sourceId": "HH-2007",
+      "locator": "p. 85, tabela 3",
+      "kind": "manual",
+      "ingredient": "Coentro",
+      "originalValue": [
+        0.3,
+        1
+      ],
+      "originalUnit": "g/kg",
+      "denominator": "produto",
+      "normalizedValue": [
+        0.3,
+        1
+      ],
+      "species": null,
+      "product": "Embutidos cozidos",
+      "conditions": "Massa de produto conforme cabeçalho; estágio da pesagem não explicitado.",
+      "curingAgents": "desconhecidos",
+      "applicability": "sensorial",
+      "verificationStatus": "table_verified",
+      "safetyValidation": "não demonstrada"
+    },
+    {
+      "id": "HH2007-T3-cumin",
+      "sourceId": "HH-2007",
+      "locator": "p. 85, tabela 3",
+      "kind": "manual",
+      "ingredient": "Cominho",
+      "originalValue": [
+        0.2,
+        0.3
+      ],
+      "originalUnit": "g/kg",
+      "denominator": "produto",
+      "normalizedValue": [
+        0.2,
+        0.3
+      ],
+      "species": null,
+      "product": "Especialidades cárneas",
+      "conditions": "Massa de produto conforme cabeçalho; estágio da pesagem não explicitado.",
+      "curingAgents": "desconhecidos",
+      "applicability": "sensorial",
+      "verificationStatus": "table_verified",
+      "safetyValidation": "não demonstrada"
+    },
+    {
+      "id": "HH2007-T3-onion",
+      "sourceId": "HH-2007",
+      "locator": "p. 85, tabela 3",
+      "kind": "manual",
+      "ingredient": "Cebola",
+      "originalValue": [
+        2,
+        10
+      ],
+      "originalUnit": "g/kg",
+      "denominator": "produto",
+      "normalizedValue": [
+        2,
+        10
+      ],
+      "species": null,
+      "product": "Embutidos e massas cárneas",
+      "conditions": "Massa de produto conforme cabeçalho; estágio da pesagem não explicitado.",
+      "curingAgents": "desconhecidos",
+      "applicability": "sensorial",
+      "verificationStatus": "table_verified",
+      "safetyValidation": "não demonstrada"
+    },
+    {
+      "id": "HH2007-T3-garlic",
+      "sourceId": "HH-2007",
+      "locator": "p. 85, tabela 3",
+      "kind": "manual",
+      "ingredient": "Alho",
+      "originalValue": [
+        0.1,
+        0.2
+      ],
+      "originalUnit": "g/kg",
+      "denominator": "produto",
+      "normalizedValue": [
+        0.1,
+        0.2
+      ],
+      "species": null,
+      "product": "Embutidos crus submetidos a cocção",
+      "conditions": "Massa de produto conforme cabeçalho; estágio da pesagem não explicitado.",
+      "curingAgents": "desconhecidos",
+      "applicability": "sensorial",
+      "verificationStatus": "table_verified",
+      "safetyValidation": "não demonstrada"
     }
   ]
 }
