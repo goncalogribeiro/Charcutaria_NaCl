@@ -55,3 +55,6 @@ Workflow 467 aprovado. Cadastro data/catalog/meats.js: 4 grupos, 16 matérias-pr
 
 ### 12A.02B.09 — integração documental na interface
 P33 aplicado; workflow 469 aprovado. Painel expansível da seleção de produto mostra nota, escopo, fontes, região anatômica e limitações, candidatos não automáticos e compatibilidade documental com NaCl. Relatório recebe as mesmas ressalvas; formulação livre não herda identidade. Não há nova auditoria externa nesta rodada: notas selecionadas anteriormente mantidas, inclusive lacunas e escopos parciais. Sem alteração de receitas ou dados, cache R44; CI pendente.
+
+### 12A.02B.10 — consistência funcional
+P33 aplicado; workflow 471 aprovado, logs confirmam 36/36 browser e static. Corrigidos três pontos identificados por inspeção do código: corte manual não disparava atualização imediata da nota; classificação não considerava corte alterado ou modo livre; referência complementar herdava produto oculto no modo livre. Rótulo Espécie substituído por Grupo de carne, chave species preservada para compatibilidade. Teste adicional cobre edição e recuperação de snapshot, retorno ao corte legado e modo livre. Cache R45, CI pendente. Nenhuma nova auditoria de fontes externas ou alteração cadastral.
