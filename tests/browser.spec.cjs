@@ -28,7 +28,7 @@ test('migração de biblioteca legada e conflito de revisão',async({page})=>{
  expect(result).toBe(true);
 });
 
-test('consulta científica e cache offline',async({page,context})=>{await page.goto('http://localhost:8000/index.html#biblioteca');await expect(page.locator('#auditResults > div')).toHaveCount(64);await page.locator('#auditQuery').fill('cardamomo');await expect(page.locator('#auditResults > div')).toHaveCount(4);await page.locator('#auditProduct').selectOption('Embutido seco');await expect(page.locator('#auditResults > div')).toHaveCount(1);await page.evaluate(async()=>{await navigator.serviceWorker.ready;});await page.reload();await expect.poll(()=>page.evaluate(()=>!!navigator.serviceWorker.controller)).toBe(true);await context.setOffline(true);await page.reload();await expect(page.locator('#auditResults > div')).toHaveCount(64);});
+test('consulta científica e cache offline',async({page,context})=>{await page.goto('http://localhost:8000/index.html#biblioteca');await expect(page.locator('#auditResults > div')).toHaveCount(76);await page.locator('#auditQuery').fill('cardamomo');await expect(page.locator('#auditResults > div')).toHaveCount(4);await page.locator('#auditProduct').selectOption('Embutido seco');await expect(page.locator('#auditResults > div')).toHaveCount(1);await page.evaluate(async()=>{await navigator.serviceWorker.ready;});await page.reload();await expect.poll(()=>page.evaluate(()=>!!navigator.serviceWorker.controller)).toBe(true);await context.setOffline(true);await page.reload();await expect(page.locator('#auditResults > div')).toHaveCount(76);});
 
 test('indicadores documentais: denominador e correspondência exata',async({page})=>{await page.goto('http://localhost:8000/index.html');await expect.poll(()=>page.evaluate(()=>!!window.CharcutariaEvidence)).toBe(true);const result=await page.evaluate(()=>{ingredients=[{n:'Coentro',d:1,on:true},{n:'Pimenta-branca',d:2,on:true}];$('mass').value='1000';$('mix10').value='2000';$('rangeContext').value='dry';const valid=indicators();$('mix10').value='999';const invalid=indicators();$('mix10').value='2000';$('rangeContext').value='precooked';const pre=indicators();return {valid,invalid,pre,pepper:!!CharcutariaEvidence.range('dry','Pimenta-branca')};});expect(result.valid).toContain('FAO1991-T7-coriander-0');expect(result.valid).toContain('Dentro da faixa');expect(result.invalid).not.toContain('FAO1991-T7');expect(result.pre).toContain('FAO1991-T7-coriander-1');expect(result.pepper).toBe(false);});
 
@@ -68,7 +68,7 @@ test('adaptador científico central resolve referências exatas e funciona offli
  await page.goto('http://localhost:8000/index.html');
  await expect.poll(()=>page.evaluate(()=>!!window.CharcutariaEvidence)).toBe(true);
  const check=()=>page.evaluate(async()=>{const a=await ingredientEvidence.load(),b=await ingredientEvidence.load();return {same:a===b,claims:a.audit.claims.length,compounds:a.phytochemistry.records.length,taxonomy:a.taxonomy.records.length,links:ingredientCatalog.entries.every(e=>JSON.stringify(a.claimsFor(e.name).map(x=>x.id))===JSON.stringify(e.documentaryClaimIds)&&JSON.stringify(a.compoundsFor(e.name).map(x=>x.id))===JSON.stringify(e.phytochemistryIds)),unknown:a.claimsFor('desconhecido').length,pepper:!!CharcutariaEvidence.range('dry','Pimenta-branca')};});
- const expected={same:true,claims:64,compounds:58,taxonomy:43,links:true,unknown:0,pepper:false};
+ const expected={same:true,claims:76,compounds:58,taxonomy:43,links:true,unknown:0,pepper:false};
  expect(await check()).toEqual(expected);
  await page.evaluate(async()=>{await navigator.serviceWorker.ready;});
  await page.reload();await expect.poll(()=>page.evaluate(()=>!!navigator.serviceWorker.controller)).toBe(true);
@@ -76,3 +76,5 @@ test('adaptador científico central resolve referências exatas e funciona offli
  await expect.poll(()=>page.evaluate(()=>!!window.CharcutariaEvidence)).toBe(true);
  expect(await check()).toEqual(expected);
 });
+
+test('dosagens FAO 1985 preservam contexto e forma não especificada',async({page})=>{await page.goto('http://localhost:8000/index.html');await expect.poll(()=>page.evaluate(()=>!!window.CharcutariaEvidence)).toBe(true);const result=await page.evaluate(()=>({fen:CharcutariaEvidence.forIngredient('Feno-grego'),white:CharcutariaEvidence.forIngredient('Pimenta-branca'),dry:CharcutariaEvidence.range('dry','Pimenta-branca'),mustard:CharcutariaEvidence.forIngredient('Mostarda em semente')}));expect(result.fen[0].originalValue).toEqual([0.5,1]);expect(result.fen[0].denominator).toBe('formulação');expect(result.fen[0].commercialForm).toBeNull();expect(result.white).toHaveLength(2);expect(result.dry).toBeUndefined();expect(result.mustard.every(x=>x.sourceId!=='FAO-SSSP')).toBe(true);});
