@@ -450,7 +450,11 @@ const ingredientCatalog = {
         "status": "legacy_preliminary_not_validated",
         "order": 25
       },
-      "documentaryClaimIds": [],
+      "documentaryClaimIds": [
+        "FAO-SSSP-T4-black-pepper",
+        "FAO-SSSP-T5-black-pepper",
+        "FAO-SSSP-T6-black-pepper"
+      ],
       "phytochemistryIds": [
         "SP21-14",
         "PIP-KOREA-71-1",
@@ -488,7 +492,10 @@ const ingredientCatalog = {
         "status": "legacy_preliminary_not_validated",
         "order": 26
       },
-      "documentaryClaimIds": [],
+      "documentaryClaimIds": [
+        "FAO-SSSP-T4-white-pepper",
+        "FAO-SSSP-T6-white-pepper"
+      ],
       "phytochemistryIds": [],
       "historicalCoverageId": "COVER11A-15",
       "safetyValidation": false,
@@ -639,7 +646,11 @@ const ingredientCatalog = {
         "status": "legacy_preliminary_not_validated",
         "order": 6
       },
-      "documentaryClaimIds": [],
+      "documentaryClaimIds": [
+        "FAO-SSSP-T3-rosemary",
+        "FAO-SSSP-T5-rosemary",
+        "FAO-SSSP-T6-rosemary"
+      ],
       "phytochemistryIds": [
         "PLANTS-2023-RO-33",
         "PLANTS-2023-RO-34",
@@ -1090,7 +1101,9 @@ const ingredientCatalog = {
         "status": "legacy_preliminary_not_validated",
         "order": 8
       },
-      "documentaryClaimIds": [],
+      "documentaryClaimIds": [
+        "FAO-SSSP-T5-oregano"
+      ],
       "phytochemistryIds": [
         "FFT-2021-77-28",
         "FFT-2021-77-29",
@@ -1120,7 +1133,10 @@ const ingredientCatalog = {
         "Pungente"
       ],
       "preliminaryCulinary": null,
-      "documentaryClaimIds": [],
+      "documentaryClaimIds": [
+        "FAO-SSSP-T3-mustard",
+        "FAO-SSSP-T5-mustard"
+      ],
       "phytochemistryIds": [],
       "historicalCoverageId": "COVER11A-32",
       "safetyValidation": false,
@@ -1180,7 +1196,9 @@ const ingredientCatalog = {
       },
       "preliminaryChemistry": null,
       "preliminaryCulinary": null,
-      "documentaryClaimIds": [],
+      "documentaryClaimIds": [
+        "FAO-SSSP-T3-fenugreek"
+      ],
       "phytochemistryIds": [],
       "historicalCoverageId": "COVER11A-34",
       "safetyValidation": false,
