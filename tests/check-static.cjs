@@ -42,7 +42,7 @@ for(const [id,target] of researchSupersession){
   while(next){assert.ok(!seen.has(next),'supersession cycle: '+id);seen.add(next);next=researchSupersession.get(next);}
   if(researchIds.has(target))replaced.add(target);else missing.push([id,target]);
 }
-console.log('Canonical candidate IDs: '+(researchIds.size-replaced.size)+'; missing targets: '+JSON.stringify(missing));
+console.log('Non-superseded IDs before quarantine: '+(researchIds.size-replaced.size)+'; missing targets: '+JSON.stringify(missing));
 
 const {buildIndex}=require('../scripts/build-research-index.cjs');
 const index=buildIndex(researchDir);
@@ -57,6 +57,11 @@ try {
  write([{id:'a'},{id:'b',supersedes:'a'}]);
  assert.equal(buildIndex(tmp).counts.canonicalCandidates,1);
  write([{id:'a'}],'quarantined');assert.equal(buildIndex(tmp).counts.canonicalCandidates,0);
+ write([{id:'a',status:'quarantined'},{id:'b',verificationStatus:'source_conflict'},{id:'c',quarantined:true},{id:'d'}]);
+ assert.equal(buildIndex(tmp).counts.canonicalCandidates,1);
+ assert.equal(buildIndex(tmp).counts.quarantined,3);
+ write([{id:'a'},{id:'b',supersedes:'a',status:'quarantined'}]);
+ assert.equal(buildIndex(tmp).counts.canonicalCandidates,0);
  write([{id:'a'},{id:'a'}]);assert.throws(()=>buildIndex(tmp),/duplicate id/);
  write([{id:'a',supersedes:'b'}]);assert.throws(()=>buildIndex(tmp),/missing target/);
  write([{id:'a',supersedes:'b'},{id:'b',supersedes:'a'}]);assert.throws(()=>buildIndex(tmp),/cycle/);
