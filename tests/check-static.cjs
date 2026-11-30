@@ -43,3 +43,23 @@ for(const [id,target] of researchSupersession){
   if(researchIds.has(target))replaced.add(target);else missing.push([id,target]);
 }
 console.log('Canonical candidate IDs: '+(researchIds.size-replaced.size)+'; missing targets: '+JSON.stringify(missing));
+
+const {buildIndex}=require('../scripts/build-research-index.cjs');
+const index=buildIndex(researchDir);
+assert.equal(index.counts.identified,researchIds.size);
+assert.equal(index.counts.superseded,replaced.size);
+assert.deepEqual(index,buildIndex(researchDir));
+assert.ok(index.entries.every(e=>!e.safetyValidation&&!e.operationalUse));
+const os=require('node:os'), path=require('node:path');
+const tmp=fs.mkdtempSync(path.join(os.tmpdir(),'research-index-'));
+try {
+ const write=(records,status='research_only')=>fs.writeFileSync(path.join(tmp,'fixture-11b.json'),JSON.stringify({status,records}));
+ write([{id:'a'},{id:'b',supersedes:'a'}]);
+ assert.equal(buildIndex(tmp).counts.canonicalCandidates,1);
+ write([{id:'a'}],'quarantined');assert.equal(buildIndex(tmp).counts.canonicalCandidates,0);
+ write([{id:'a'},{id:'a'}]);assert.throws(()=>buildIndex(tmp),/duplicate id/);
+ write([{id:'a',supersedes:'b'}]);assert.throws(()=>buildIndex(tmp),/missing target/);
+ write([{id:'a',supersedes:'b'},{id:'b',supersedes:'a'}]);assert.throws(()=>buildIndex(tmp),/cycle/);
+ write([{id:'a'},{id:'b',supersedes:'a'},{id:'c',supersedes:'a'}]);assert.throws(()=>buildIndex(tmp),/ambiguous successors/);
+}finally{fs.rmSync(tmp,{recursive:true,force:true});}
+console.log('Research index tests passed: '+JSON.stringify(index.counts));
