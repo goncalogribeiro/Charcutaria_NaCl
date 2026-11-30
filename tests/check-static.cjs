@@ -68,3 +68,14 @@ try {
  write([{id:'a'},{id:'b',supersedes:'a'},{id:'c',supersedes:'a'}]);assert.throws(()=>buildIndex(tmp),/ambiguous successors/);
 }finally{fs.rmSync(tmp,{recursive:true,force:true});}
 console.log('Research index tests passed: '+JSON.stringify(index.counts));
+
+/* Verify persistent CLI output against the in-memory index. */
+const outputDir=fs.mkdtempSync(path.join(os.tmpdir(),'research-index-output-'));
+try {
+ const output=path.join(outputDir,'research-index.json');
+ execFileSync(process.execPath,['scripts/build-research-index.cjs',researchDir,output]);
+ assert.deepEqual(JSON.parse(fs.readFileSync(output,'utf8')),index);
+ assert.equal(fs.readFileSync(output,'utf8'),JSON.stringify(index,null,2)+'\n');
+ assert.equal(index.counts.identified,index.counts.superseded+index.counts.excludedNonSuperseded+index.counts.canonicalCandidates);
+ console.log('Persistent research index CLI verified');
+} finally {fs.rmSync(outputDir,{recursive:true,force:true});}
