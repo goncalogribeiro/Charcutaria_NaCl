@@ -1,0 +1,55 @@
+# Marco 12A — escopo e matriz inicial (12A.01)
+
+30/11/2026. Baseline: e9b9793b7599280bcd5f83a730a4ac96832bce4c. Branch exclusiva research/base-cientifica-v1.1; PR #2 draft. Não alterar main, publicar ou mesclar sem autorização.
+
+## Mandato
+Máximo rigor científico na fundamentação, mínima complexidade necessária na utilização prática. Priorizar dosagens documentadas, perfis sensoriais em linguagem comum, harmonizações fundamentadas e funcionalidades úteis. Suspender extração individual dos 345 VOCs de Merlo, matriz integral de Antonio, aminoácidos livres, TBARS, peróxidos, índices de retenção, íons e validação instrumental sem impacto prático. Preservar integralmente registros, IDs, conflitos, supersessões, quarentenas e flags. Segurança e legislação são exceções ao filtro de utilidade instrumental e frentes transversais. NaCl único sal de conservação intencionalmente adicionado não demonstra segurança. Nunca inferir aw ou liberação sanitária por perda de massa, aparência ou concentração nominal de sal. Não promover registros research_only automaticamente. Separar observação experimental, prática documentada, orientação validada e hipótese. Ausência de dados é null, não zero. Exigir fonte, localizador, forma, matriz, unidade, denominador, agentes de cura, limitações e status. Não converter óleo essencial em dose de especiaria. Harmonização tradicional não é sinergia demonstrada.
+
+## Matriz transversal de presença documental
+Fonte: arquivos reais no baseline: src/catalog.js, data/references/audit.json, taxonomy.json, phytochemistry.json. P = proposta/presença, L = lacuna no arquivo consultado, não ausência universal; números nas colunas FAO/audit e fitoquímica são contagens de registros, não validação. Default = valor legado do catálogo, não dose recomendada ou segura. Zero é valor de software, não evidência. P* = ocorrência textual no bloco R (triagem por substring, pode ser falso positivo; não comprova harmonização). Todas as restrições, fontes primárias e aplicabilidade por forma/matriz permanecem pendentes de reauditoria 12A. Identidade proposta não equivale a espécie confirmada. Nenhum perfil promovido nesta rodada.
+
+| Nº | Entrada | Default legado | Taxonomia | Audit (n) | Perfil preliminar | Fitoquímica (n) | Receita (triagem) |
+|---:|---|---:|---|---|---|---|---|
+| 1 | Pimenta-do-reino preta ou branca | 0 | P | 1 | L | L | L |
+| 2 | Semente de aipo | 0 | P | 1 | L | L | L |
+| 3 | Cebola | 0 | P | 1 | L | L | L |
+| 4 | Alho | 0 | P | 1 | L | L | P* |
+| 5 | Cardamomo | 0 | P | 4 | L | 5 | L |
+| 6 | Anis | 0 | P | 1 | L | 2 | L |
+| 7 | Alcaravia | 0 | P | 2 | L | 2 | L |
+| 8 | Macis | 0 | P | 4 | L | 5 | L |
+| 9 | Manjerona | 0 | P | 3 | L | L | L |
+| 10 | Estragão | 0 | P | 2 | L | 4 | L |
+| 11 | Mostarda em semente | 0 | P | 2 | L | L | L |
+| 12 | Páprica não especificada | 0 | P | 4 | L | L | L |
+| 13 | Pimenta não especificada | 0 | P | 3 | L | L | L |
+| 14 | Pimenta-do-reino | 3 | P | L | P | 4 | P* |
+| 15 | Pimenta-branca | 2 | P | L | P | L | L |
+| 16 | Alho seco | 3 | P | L | P | L | P* |
+| 17 | Alho fresco | 8 | P | L | P | L | P* |
+| 18 | Páprica doce | 5 | P | L | L | L | P* |
+| 19 | Páprica defumada | 3 | P | L | L | L | L |
+| 20 | Alecrim | 1 | P | L | P | 3 | P* |
+| 21 | Tomilho | 1 | P | 2 | P | 6 | P* |
+| 22 | Louro | 0.5 | P | 2 | P | 1 | P* |
+| 23 | Zimbro | 2 | P | 2 | P | 8 | P* |
+| 24 | Coentro | 3 | P | 4 | P | 4 | P* |
+| 25 | Erva-doce | 2 | P | L | P | 2 | P* |
+| 26 | Cominho | 1 | P | 4 | P | 2 | L |
+| 27 | Noz-moscada | 0.5 | P | 4 | P | 4 | P* |
+| 28 | Cravo | 0.2 | P | 4 | P | 1 | L |
+| 29 | Canela | 0.3 | P | 2 | P | 2 | L |
+| 30 | Gengibre | 1 | P | 4 | P | L | L |
+| 31 | Orégano | 1 | P | L | P | 3 | L |
+| 32 | Mostarda | 2 | P | L | P | L | P* |
+| 33 | Pimenta-da-jamaica | 0.5 | P | 4 | P | L | L |
+| 34 | Feno-grego | 3 | P | L | L | L | P* |
+| 35 | Sálvia | 1 | P | 3 | P | L | P* |
+| 36 | Pimenta-calabresa | 1.5 | P | L | P | L | L |
+| 37 | Casca de laranja | 1 | P | L | L | L | L |
+
+## Baseline verificado
+Workflow 343 (46423349980), jobs static e browser aprovados; checkout do merge virtual dfe889020fa8a829ba371011630a67222775c317; 19 testes Playwright aprovados. 66 JSON; 2205 IDs no escopo -11a/-11b, 16 supersedidos, 892 excluídos não supersedidos, 1297 candidatos canônicos (não validados). CLI de índice verificada, filtro /-11[ab]\\.json$/ não inclui futuros -12a. Interface consulta audit.json; cache inclui audit, taxonomy e phytochemistry, não todo research. IndexedDB com fallback legado e revisão otimista. Não alterar índice sem testar compatibilidade.
+
+## Próximas frentes
+12A.01 complementar: localizar handoff histórico; reabrir fontes primárias e auditar abrangência do índice. 12A.02 doses e perfis por forma, 12A.03 harmonização, 12A.04 madeiras, 12A.05 formulação/maturação, 12A.06 segurança e legislação transversal desde agora, 12A.07 integração. Cada incremento com SHA, testes e limitações. Sem publicação ou merge.
