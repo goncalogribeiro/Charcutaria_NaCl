@@ -1233,11 +1233,14 @@ const ingredientCatalog = {
       },
       "preliminaryChemistry": null,
       "preliminaryCulinary": null,
-      "documentaryClaimIds": [],
+      "documentaryClaimIds": [
+        "ERIC23-BROWN"
+      ],
       "phytochemistryIds": [],
       "historicalCoverageId": null,
       "safetyValidation": false,
-      "operationalUse": false
+      "operationalUse": false,
+      "technicalNote": "Condimentação; composição variável; não assumir equivalência com dextrose."
     },
     {
       "name": "Mel",
@@ -1255,11 +1258,14 @@ const ingredientCatalog = {
       },
       "preliminaryChemistry": null,
       "preliminaryCulinary": null,
-      "documentaryClaimIds": [],
+      "documentaryClaimIds": [
+        "ERIC24-HONEY"
+      ],
       "phytochemistryIds": [],
       "historicalCoverageId": null,
       "safetyValidation": false,
-      "operationalUse": false
+      "operationalUse": false,
+      "technicalNote": "Condimentação; contém água e açúcares; não assumir composição fixa."
     },
     {
       "name": "Sálvia",
@@ -1320,7 +1326,9 @@ const ingredientCatalog = {
         "Pungente"
       ],
       "preliminaryCulinary": null,
-      "documentaryClaimIds": [],
+      "documentaryClaimIds": [
+        "CLUBE-CAL-PEPPER"
+      ],
       "phytochemistryIds": [],
       "historicalCoverageId": "COVER11A-36",
       "safetyValidation": false,
@@ -1376,11 +1384,14 @@ const ingredientCatalog = {
       },
       "preliminaryChemistry": null,
       "preliminaryCulinary": null,
-      "documentaryClaimIds": [],
+      "documentaryClaimIds": [
+        "FAO85-FRESH-SALT"
+      ],
       "phytochemistryIds": [],
       "historicalCoverageId": null,
       "safetyValidation": false,
-      "operationalUse": false
+      "operationalUse": false,
+      "technicalNote": "Sal alimentar; dose inicial não estabelece estabilidade, atividade de água ou segurança."
     },
     {
       "name": "Água",
@@ -1398,11 +1409,14 @@ const ingredientCatalog = {
       },
       "preliminaryChemistry": null,
       "preliminaryCulinary": null,
-      "documentaryClaimIds": [],
+      "documentaryClaimIds": [
+        "ERIC23-WATER"
+      ],
       "phytochemistryIds": [],
       "historicalCoverageId": null,
       "safetyValidation": false,
-      "operationalUse": false
+      "operationalUse": false,
+      "technicalNote": "Balanço de massa; distinguir volume e massa; não duplicar salmoura."
     },
     {
       "name": "Vinho",
@@ -1420,11 +1434,14 @@ const ingredientCatalog = {
       },
       "preliminaryChemistry": null,
       "preliminaryCulinary": null,
-      "documentaryClaimIds": [],
+      "documentaryClaimIds": [
+        "ERIC24-WINE"
+      ],
       "phytochemistryIds": [],
       "historicalCoverageId": null,
       "safetyValidation": false,
-      "operationalUse": false
+      "operationalUse": false,
+      "technicalNote": "Marinada e condimentação; álcool e acidez variáveis; não inferir pH final."
     },
     {
       "name": "Vinagre",
@@ -1442,11 +1459,14 @@ const ingredientCatalog = {
       },
       "preliminaryChemistry": null,
       "preliminaryCulinary": null,
-      "documentaryClaimIds": [],
+      "documentaryClaimIds": [
+        "ERIC-BILT-VINEGAR"
+      ],
       "phytochemistryIds": [],
       "historicalCoverageId": null,
       "safetyValidation": false,
-      "operationalUse": false
+      "operationalUse": false,
+      "technicalNote": "Acidez declarada pelo fornecedor; não inferir pH da carne nem letalidade."
     }
   ]
 };

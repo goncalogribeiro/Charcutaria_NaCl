@@ -118,6 +118,30 @@
       "title": "Mexican Carnitas Sausage",
       "url": "https://twoguysandacooler.com/mexican-carnitas-sausage/",
       "status": "recipe_verified"
+    },
+    {
+      "id": "CLUBE-CALABRESA",
+      "author": "Clube da Charcutaria",
+      "year": null,
+      "title": "Receita de Linguiça Calabresa",
+      "url": "https://clubedacharcutaria.com.br/charcutaria/receitas/linguica/linguica-calabresa/",
+      "status": "recipe_verified"
+    },
+    {
+      "id": "ERIC-2024-BUT",
+      "author": "Eric",
+      "year": 2024,
+      "title": "Butifarra Dulce",
+      "url": "https://twoguysandacooler.com/butifarra-dulce/",
+      "status": "recipe_verified"
+    },
+    {
+      "id": "ERIC-BILTONG",
+      "author": "Eric",
+      "year": null,
+      "title": "Next Level Biltong",
+      "url": "https://twoguysandacooler.com/next-level-biltong/",
+      "status": "recipe_verified"
     }
   ],
   "claims": [
@@ -2190,6 +2214,189 @@
       "applicability": "documentary_display_only",
       "verificationStatus": "recipe_verified",
       "safetyValidation": "não demonstrada para NaCl isolado"
+    },
+    {
+      "id": "CLUBE-CAL-PEPPER",
+      "sourceId": "CLUBE-CALABRESA",
+      "ingredient": "Pimenta-calabresa",
+      "originalValue": [
+        5,
+        5
+      ],
+      "originalUnit": "g/kg",
+      "normalizedValue": [
+        5,
+        5
+      ],
+      "normalizedUnit": "g/kg",
+      "denominator": "carne e gordura",
+      "product": "Linguiça calabresa defumada",
+      "commercialForm": "forma comercial não detalhada",
+      "curingAgents": "sal de cura 1 presente",
+      "kind": "prática culinária",
+      "locator": "Tabela de ingredientes: 700 g pernil + 300 g gordura",
+      "species": null,
+      "conditions": "Observação documental contextual; não é recomendação. Não converter volume em massa, nem extrapolar para outro produto.",
+      "applicability": "documentary_display_only",
+      "verificationStatus": "recipe_verified",
+      "safetyValidation": "não demonstrada para NaCl isolado",
+      "comparisonPolicy": "display_only"
+    },
+    {
+      "id": "ERIC23-BROWN",
+      "sourceId": "ERIC-2023",
+      "ingredient": "Açúcar mascavo",
+      "originalValue": [
+        4,
+        4
+      ],
+      "originalUnit": "g/kg",
+      "normalizedValue": [
+        4,
+        4
+      ],
+      "normalizedUnit": "g/kg",
+      "denominator": "carne",
+      "product": "Linguiça fresca estilo carnitas",
+      "commercialForm": "brown sugar; equivalência composicional não demonstrada",
+      "curingAgents": "nitrito/nitrato não listados",
+      "kind": "prática culinária",
+      "locator": "Ingredients: 1000 g pork shoulder",
+      "species": null,
+      "conditions": "Observação documental contextual; não é recomendação. Não converter volume em massa, nem extrapolar para outro produto.",
+      "applicability": "documentary_display_only",
+      "verificationStatus": "recipe_verified",
+      "safetyValidation": "não demonstrada para NaCl isolado",
+      "comparisonPolicy": "display_only"
+    },
+    {
+      "id": "ERIC24-HONEY",
+      "sourceId": "ERIC-2024-BUT",
+      "ingredient": "Mel",
+      "originalValue": [
+        20,
+        20
+      ],
+      "originalUnit": "g/kg",
+      "normalizedValue": [
+        20,
+        20
+      ],
+      "normalizedUnit": "g/kg",
+      "denominator": "carne e gordura",
+      "product": "Butifarra dulce",
+      "commercialForm": "mel; origem floral não informada",
+      "curingAgents": "nitrito/nitrato não listados",
+      "kind": "prática culinária",
+      "locator": "Ingredients: 700 g pork shoulder + 300 g pork back fat",
+      "species": null,
+      "conditions": "Observação documental contextual; não é recomendação. Não converter volume em massa, nem extrapolar para outro produto.",
+      "applicability": "documentary_display_only",
+      "verificationStatus": "recipe_verified",
+      "safetyValidation": "não demonstrada para NaCl isolado",
+      "comparisonPolicy": "display_only"
+    },
+    {
+      "id": "FAO85-FRESH-SALT",
+      "sourceId": "FAO-SSSP",
+      "ingredient": "NaCl",
+      "originalValue": [
+        18,
+        18
+      ],
+      "originalUnit": "g/kg",
+      "normalizedValue": [
+        18,
+        18
+      ],
+      "normalizedUnit": "g/kg",
+      "denominator": "carne e gordura",
+      "product": "Linguiça suína fresca",
+      "commercialForm": "sal alimentar; pureza não informada",
+      "curingAgents": "nitrito/nitrato não listados na formulação",
+      "kind": "manual",
+      "locator": "Fresh sausages, Fresh pork sausages, Formulation No. 1",
+      "species": null,
+      "conditions": "Observação documental contextual; não é recomendação. Não converter volume em massa, nem extrapolar para outro produto.",
+      "applicability": "documentary_display_only",
+      "verificationStatus": "formula_verified",
+      "safetyValidation": "não demonstrada para NaCl isolado",
+      "comparisonPolicy": "display_only"
+    },
+    {
+      "id": "ERIC23-WATER",
+      "sourceId": "ERIC-2023",
+      "ingredient": "Água",
+      "originalValue": [
+        75,
+        75
+      ],
+      "originalUnit": "mL/kg",
+      "normalizedValue": null,
+      "normalizedUnit": null,
+      "denominator": "carne",
+      "product": "Linguiça fresca estilo carnitas",
+      "commercialForm": "água fria",
+      "curingAgents": "nitrito/nitrato não listados",
+      "kind": "prática culinária",
+      "locator": "Ingredients: 1000 g pork shoulder",
+      "species": null,
+      "conditions": "Observação documental contextual; não é recomendação. Não converter volume em massa, nem extrapolar para outro produto.",
+      "applicability": "documentary_display_only",
+      "verificationStatus": "recipe_verified",
+      "safetyValidation": "não demonstrada para NaCl isolado",
+      "comparisonPolicy": "display_only"
+    },
+    {
+      "id": "ERIC24-WINE",
+      "sourceId": "ERIC-2024-BUT",
+      "ingredient": "Vinho",
+      "originalValue": [
+        30,
+        30
+      ],
+      "originalUnit": "g/kg",
+      "normalizedValue": [
+        30,
+        30
+      ],
+      "normalizedUnit": "g/kg",
+      "denominator": "carne e gordura",
+      "product": "Butifarra dulce",
+      "commercialForm": "jerez (sherry)",
+      "curingAgents": "nitrito/nitrato não listados",
+      "kind": "prática culinária",
+      "locator": "Ingredients: 700 g pork shoulder + 300 g pork back fat",
+      "species": null,
+      "conditions": "Observação documental contextual; não é recomendação. Não converter volume em massa, nem extrapolar para outro produto.",
+      "applicability": "documentary_display_only",
+      "verificationStatus": "recipe_verified",
+      "safetyValidation": "não demonstrada para NaCl isolado",
+      "comparisonPolicy": "display_only"
+    },
+    {
+      "id": "ERIC-BILT-VINEGAR",
+      "sourceId": "ERIC-BILTONG",
+      "ingredient": "Vinagre",
+      "originalValue": [
+        27,
+        27
+      ],
+      "originalUnit": "mL/kg",
+      "normalizedValue": null,
+      "normalizedUnit": null,
+      "denominator": "carne",
+      "product": "Biltong",
+      "commercialForm": "vinagre de malte; acidez não informada",
+      "curingAgents": "nitrito/nitrato não listados",
+      "kind": "prática culinária",
+      "locator": "Ingredients: 1000 g beef",
+      "species": null,
+      "conditions": "Observação documental contextual; não é recomendação. Não converter volume em massa, nem extrapolar para outro produto.",
+      "applicability": "documentary_display_only",
+      "verificationStatus": "recipe_verified",
+      "safetyValidation": "não demonstrada para NaCl isolado",
+      "comparisonPolicy": "display_only"
     }
   ]
 }

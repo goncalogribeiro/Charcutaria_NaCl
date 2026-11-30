@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "status": "research_only",
+  "safetyValidation": false,
+  "operationalUse": false,
+  "sources": [
+    {
+      "id": "UNIVAR-SILVA-POSSAMAI",
+      "author": "Isadora da Cruz Silva; Ana Paula Silva Possamai",
+      "year": null,
+      "title": "Produção de linguiça ovina defumada com inclusão de gordura suína",
+      "url": "https://repositorio.univar.edu.br/wp-content/uploads/tainacan-items/3353/6560/1795946005795699_ISADORA-ZOO-2023.pdf"
+    }
+  ],
+  "records": [
+    {
+      "id": "UNIVAR-PEPPER-12A",
+      "sourceId": "UNIVAR-SILVA-POSSAMAI",
+      "ingredient": "Pimenta-calabresa",
+      "locator": "Tabela 1, p. 4",
+      "originalValue": 4,
+      "originalUnit": "g por lote",
+      "denominator": "2 kg carne ovina + gordura suína (soma)",
+      "normalizedValue": 2,
+      "normalizedUnit": "g/kg",
+      "verificationStatus": "text_extracted_visual_pending",
+      "limitations": "PDF screenshot HTTP 502; composição e pungência não informadas; sal de cura presente; não promover até verificação visual",
+      "operationalUse": false,
+      "safetyValidation": false
+    }
+  ]
+}
