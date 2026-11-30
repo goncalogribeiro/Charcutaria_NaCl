@@ -885,9 +885,14 @@ const ingredientCatalog = {
         "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes",
         "review": {
           "status": "documentary_crosswalk_review",
-          "acceptedScientificName": null,
+          "acceptedScientificName": "Origanum majorana L.",
           "synonyms": [],
-          "taxonomicReference": null,
+          "taxonomicReference": {
+            "url": "https://powo.science.kew.org/taxon/453303-1",
+            "locator": "Accepted name",
+            "checkedDate": "2026-11-30",
+            "verificationScope": "indexed POWO accepted-name record"
+          },
           "botanicalPart": "partes aéreas",
           "commercialForm": "não especificada; conferir insumo",
           "normative": {
@@ -994,9 +999,14 @@ const ingredientCatalog = {
         "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes",
         "review": {
           "status": "documentary_crosswalk_review",
-          "acceptedScientificName": null,
+          "acceptedScientificName": "Artemisia dracunculus L.",
           "synonyms": [],
-          "taxonomicReference": null,
+          "taxonomicReference": {
+            "url": "https://powo.science.kew.org/taxon/307848-2",
+            "locator": "Accepted name",
+            "checkedDate": "2026-11-30",
+            "verificationScope": "indexed POWO accepted-name record"
+          },
           "botanicalPart": "partes aéreas",
           "commercialForm": "não especificada; conferir insumo",
           "normative": {
@@ -1123,7 +1133,30 @@ const ingredientCatalog = {
           },
           "lotIdentityConfirmed": false,
           "safetyValidation": false,
-          "operationalUse": false
+          "operationalUse": false,
+          "identityResolution": {
+            "status": "supplier_confirmation_required",
+            "candidates": [
+              {
+                "name": "Sinapis alba L.",
+                "url": "https://powo.science.kew.org/taxon/288952-1",
+                "note": "Nome aceito POWO"
+              },
+              {
+                "name": "Brassica nigra (L.) W.D.J.Koch",
+                "url": "https://powo.science.kew.org/taxon/279422-1",
+                "note": "Sinônimo de Mutarda nigra na classificação POWO; taxonomias alternativas mantêm Brassica"
+              },
+              {
+                "name": "Brassica × juncea (L.) Czern.",
+                "url": "https://powo.science.kew.org/taxon/60442520-2",
+                "note": "Sinônimo de × Brassarda juncea na classificação POWO"
+              }
+            ],
+            "candidateListExhaustive": false,
+            "checkedDate": "2026-11-30",
+            "note": "Candidatos documentais não confirmam identidade do insumo, não autorizam uso nem transferência de dosagens. Confirmar espécie, parte vegetal e processamento."
+          }
         },
         "source": "data/references/taxonomy.json"
       },
@@ -1206,7 +1239,20 @@ const ingredientCatalog = {
           },
           "lotIdentityConfirmed": false,
           "safetyValidation": false,
-          "operationalUse": false
+          "operationalUse": false,
+          "identityResolution": {
+            "status": "supplier_confirmation_required",
+            "candidates": [
+              {
+                "name": "Capsicum annuum L.",
+                "url": "https://powo.science.kew.org/taxon/316944-2",
+                "note": "Espécie candidata; não confirma variedade comercial"
+              }
+            ],
+            "candidateListExhaustive": false,
+            "checkedDate": "2026-11-30",
+            "note": "Candidatos documentais não confirmam identidade do insumo, não autorizam uso nem transferência de dosagens. Confirmar espécie, parte vegetal e processamento."
+          }
         },
         "source": "data/references/taxonomy.json"
       },
@@ -1291,7 +1337,14 @@ const ingredientCatalog = {
           },
           "lotIdentityConfirmed": false,
           "safetyValidation": false,
-          "operationalUse": false
+          "operationalUse": false,
+          "identityResolution": {
+            "status": "supplier_confirmation_required",
+            "candidates": [],
+            "candidateListExhaustive": false,
+            "checkedDate": "2026-11-30",
+            "note": "Candidatos documentais não confirmam identidade do insumo, não autorizam uso nem transferência de dosagens. Confirmar espécie, parte vegetal e processamento."
+          }
         },
         "source": "data/references/taxonomy.json"
       },
@@ -1814,7 +1867,20 @@ const ingredientCatalog = {
           },
           "lotIdentityConfirmed": false,
           "safetyValidation": false,
-          "operationalUse": false
+          "operationalUse": false,
+          "identityResolution": {
+            "status": "supplier_confirmation_required",
+            "candidates": [
+              {
+                "name": "Capsicum annuum L.",
+                "url": "https://powo.science.kew.org/taxon/316944-2",
+                "note": "Espécie candidata; não confirma variedade comercial"
+              }
+            ],
+            "candidateListExhaustive": false,
+            "checkedDate": "2026-11-30",
+            "note": "Candidatos documentais não confirmam identidade do insumo, não autorizam uso nem transferência de dosagens. Confirmar espécie, parte vegetal e processamento."
+          }
         },
         "source": "data/references/taxonomy.json"
       },
@@ -1896,7 +1962,20 @@ const ingredientCatalog = {
           },
           "lotIdentityConfirmed": false,
           "safetyValidation": false,
-          "operationalUse": false
+          "operationalUse": false,
+          "identityResolution": {
+            "status": "supplier_confirmation_required",
+            "candidates": [
+              {
+                "name": "Capsicum annuum L.",
+                "url": "https://powo.science.kew.org/taxon/316944-2",
+                "note": "Espécie candidata; não confirma variedade comercial"
+              }
+            ],
+            "candidateListExhaustive": false,
+            "checkedDate": "2026-11-30",
+            "note": "Candidatos documentais não confirmam identidade do insumo, não autorizam uso nem transferência de dosagens. Confirmar espécie, parte vegetal e processamento."
+          }
         },
         "source": "data/references/taxonomy.json"
       },
@@ -2110,9 +2189,14 @@ const ingredientCatalog = {
         "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes",
         "review": {
           "status": "documentary_crosswalk_review",
-          "acceptedScientificName": null,
+          "acceptedScientificName": "Thymus vulgaris L.",
           "synonyms": [],
-          "taxonomicReference": null,
+          "taxonomicReference": {
+            "url": "https://powo.science.kew.org/taxon/461765-1",
+            "locator": "Accepted name",
+            "checkedDate": "2026-11-30",
+            "verificationScope": "indexed POWO accepted-name record"
+          },
           "botanicalPart": "partes aéreas",
           "commercialForm": "não especificada; conferir insumo",
           "normative": {
@@ -2229,9 +2313,14 @@ const ingredientCatalog = {
         "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes",
         "review": {
           "status": "documentary_crosswalk_review",
-          "acceptedScientificName": null,
+          "acceptedScientificName": "Laurus nobilis L.",
           "synonyms": [],
-          "taxonomicReference": null,
+          "taxonomicReference": {
+            "url": "https://powo.science.kew.org/taxon/465049-1",
+            "locator": "Accepted name",
+            "checkedDate": "2026-11-30",
+            "verificationScope": "indexed POWO accepted-name record"
+          },
           "botanicalPart": "folhas",
           "commercialForm": "não especificada; conferir insumo",
           "normative": {
@@ -2334,9 +2423,14 @@ const ingredientCatalog = {
         "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes",
         "review": {
           "status": "documentary_crosswalk_review",
-          "acceptedScientificName": null,
+          "acceptedScientificName": "Juniperus communis L.",
           "synonyms": [],
-          "taxonomicReference": null,
+          "taxonomicReference": {
+            "url": "https://powo.science.kew.org/taxon/30088655-2",
+            "locator": "Accepted name",
+            "checkedDate": "2026-11-30",
+            "verificationScope": "indexed POWO accepted-name record"
+          },
           "botanicalPart": "gálbulo",
           "commercialForm": "não especificada; conferir insumo",
           "normative": {
@@ -2475,9 +2569,14 @@ const ingredientCatalog = {
         "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes",
         "review": {
           "status": "documentary_crosswalk_review",
-          "acceptedScientificName": null,
+          "acceptedScientificName": "Coriandrum sativum L.",
           "synonyms": [],
-          "taxonomicReference": null,
+          "taxonomicReference": {
+            "url": "https://powo.science.kew.org/taxon/840760-1",
+            "locator": "Accepted name",
+            "checkedDate": "2026-11-30",
+            "verificationScope": "indexed POWO accepted-name record"
+          },
           "botanicalPart": "fruto ou folha não especificado",
           "commercialForm": "fruto ou folha; confirmar",
           "normative": {
@@ -3088,7 +3187,25 @@ const ingredientCatalog = {
           },
           "lotIdentityConfirmed": false,
           "safetyValidation": false,
-          "operationalUse": false
+          "operationalUse": false,
+          "identityResolution": {
+            "status": "supplier_confirmation_required",
+            "candidates": [
+              {
+                "name": "Cinnamomum verum J.Presl",
+                "url": "https://powo.science.kew.org/taxon/463752-1",
+                "note": "Candidata"
+              },
+              {
+                "name": "Cinnamomum burmanni (Nees & T.Nees) Blume",
+                "url": "https://powo.science.kew.org/taxon/463328-1",
+                "note": "POWO inclui C. cassia Nees ex Blume como sinônimo; não confundir diferentes autorias de cassia"
+              }
+            ],
+            "candidateListExhaustive": false,
+            "checkedDate": "2026-11-30",
+            "note": "Candidatos documentais não confirmam identidade do insumo, não autorizam uso nem transferência de dosagens. Confirmar espécie, parte vegetal e processamento."
+          }
         },
         "source": "data/references/taxonomy.json"
       },
@@ -3187,9 +3304,14 @@ const ingredientCatalog = {
         "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes",
         "review": {
           "status": "documentary_crosswalk_review",
-          "acceptedScientificName": null,
+          "acceptedScientificName": "Zingiber officinale Roscoe",
           "synonyms": [],
-          "taxonomicReference": null,
+          "taxonomicReference": {
+            "url": "https://powo.science.kew.org/taxon/798372-1",
+            "locator": "Accepted name",
+            "checkedDate": "2026-11-30",
+            "verificationScope": "indexed POWO accepted-name record"
+          },
           "botanicalPart": "rizoma",
           "commercialForm": "não especificada; conferir insumo",
           "normative": {
@@ -3317,7 +3439,25 @@ const ingredientCatalog = {
           },
           "lotIdentityConfirmed": false,
           "safetyValidation": false,
-          "operationalUse": false
+          "operationalUse": false,
+          "identityResolution": {
+            "status": "supplier_confirmation_required",
+            "candidates": [
+              {
+                "name": "Origanum vulgare L.",
+                "url": "https://powo.science.kew.org/taxon/453395-1",
+                "note": "Candidata"
+              },
+              {
+                "name": "Lippia graveolens Kunth",
+                "url": "https://powo.science.kew.org/taxon/863641-1",
+                "note": "Sinônimo de Lippia origanoides segundo POWO; não equiparar ao Origanum"
+              }
+            ],
+            "candidateListExhaustive": false,
+            "checkedDate": "2026-11-30",
+            "note": "Candidatos documentais não confirmam identidade do insumo, não autorizam uso nem transferência de dosagens. Confirmar espécie, parte vegetal e processamento."
+          }
         },
         "source": "data/references/taxonomy.json"
       },
@@ -3431,7 +3571,30 @@ const ingredientCatalog = {
           },
           "lotIdentityConfirmed": false,
           "safetyValidation": false,
-          "operationalUse": false
+          "operationalUse": false,
+          "identityResolution": {
+            "status": "supplier_confirmation_required",
+            "candidates": [
+              {
+                "name": "Sinapis alba L.",
+                "url": "https://powo.science.kew.org/taxon/288952-1",
+                "note": "Nome aceito POWO"
+              },
+              {
+                "name": "Brassica nigra (L.) W.D.J.Koch",
+                "url": "https://powo.science.kew.org/taxon/279422-1",
+                "note": "Sinônimo de Mutarda nigra na classificação POWO; taxonomias alternativas mantêm Brassica"
+              },
+              {
+                "name": "Brassica × juncea (L.) Czern.",
+                "url": "https://powo.science.kew.org/taxon/60442520-2",
+                "note": "Sinônimo de × Brassarda juncea na classificação POWO"
+              }
+            ],
+            "candidateListExhaustive": false,
+            "checkedDate": "2026-11-30",
+            "note": "Candidatos documentais não confirmam identidade do insumo, não autorizam uso nem transferência de dosagens. Confirmar espécie, parte vegetal e processamento."
+          }
         },
         "source": "data/references/taxonomy.json"
       },
@@ -3611,9 +3774,14 @@ const ingredientCatalog = {
         "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes",
         "review": {
           "status": "documentary_crosswalk_review",
-          "acceptedScientificName": null,
+          "acceptedScientificName": "Trigonella foenum-graecum L.",
           "synonyms": [],
-          "taxonomicReference": null,
+          "taxonomicReference": {
+            "url": "https://powo.science.kew.org/taxon/523957-1",
+            "locator": "Accepted name",
+            "checkedDate": "2026-11-30",
+            "verificationScope": "indexed POWO accepted-name record"
+          },
           "botanicalPart": "semente",
           "commercialForm": "não especificada; conferir insumo",
           "normative": {
@@ -3794,9 +3962,14 @@ const ingredientCatalog = {
         "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes",
         "review": {
           "status": "documentary_crosswalk_review",
-          "acceptedScientificName": null,
+          "acceptedScientificName": "Salvia officinalis L.",
           "synonyms": [],
-          "taxonomicReference": null,
+          "taxonomicReference": {
+            "url": "https://powo.science.kew.org/taxon/456833-1",
+            "locator": "Accepted name",
+            "checkedDate": "2026-11-30",
+            "verificationScope": "indexed POWO accepted-name record"
+          },
           "botanicalPart": "folhas",
           "commercialForm": "não especificada; conferir insumo",
           "normative": {
@@ -3916,7 +4089,25 @@ const ingredientCatalog = {
           },
           "lotIdentityConfirmed": false,
           "safetyValidation": false,
-          "operationalUse": false
+          "operationalUse": false,
+          "identityResolution": {
+            "status": "supplier_confirmation_required",
+            "candidates": [
+              {
+                "name": "Capsicum annuum L.",
+                "url": "https://powo.science.kew.org/taxon/316944-2",
+                "note": "Espécie candidata; não confirma variedade comercial"
+              },
+              {
+                "name": "Capsicum baccatum var. umbilicatum (Vell.) Hunz. & Barboza",
+                "url": "https://powo.science.kew.org/taxon/1003841-1",
+                "note": "Candidata registrada; verificar fornecedor"
+              }
+            ],
+            "candidateListExhaustive": false,
+            "checkedDate": "2026-11-30",
+            "note": "Candidatos documentais não confirmam identidade do insumo, não autorizam uso nem transferência de dosagens. Confirmar espécie, parte vegetal e processamento."
+          }
         },
         "source": "data/references/taxonomy.json"
       },
@@ -4007,7 +4198,20 @@ const ingredientCatalog = {
           },
           "lotIdentityConfirmed": false,
           "safetyValidation": false,
-          "operationalUse": false
+          "operationalUse": false,
+          "identityResolution": {
+            "status": "supplier_confirmation_required",
+            "candidates": [
+              {
+                "name": "Citrus × sinensis (L.) Osbeck",
+                "url": "https://powo.science.kew.org/taxon/772052-1",
+                "note": "Nome usado para laranja-doce; tratamento taxonômico alternativo POWO em Citrus × aurantium; não confirma insumo"
+              }
+            ],
+            "candidateListExhaustive": false,
+            "checkedDate": "2026-11-30",
+            "note": "Candidatos documentais não confirmam identidade do insumo, não autorizam uso nem transferência de dosagens. Confirmar espécie, parte vegetal e processamento."
+          }
         },
         "source": "data/references/taxonomy.json"
       },
