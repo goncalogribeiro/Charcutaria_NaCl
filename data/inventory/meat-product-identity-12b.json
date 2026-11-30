@@ -1,0 +1,580 @@
+{
+  "schemaVersion": 1,
+  "status": "partial_documentary_screening",
+  "sourceCommit": "dab8296a528d9f4d9d2623a4d9c04a03f47ccb8d",
+  "sources": [
+    {
+      "id": "BR748",
+      "url": "https://www.legisweb.com.br/legislacao/?id=480299",
+      "scope": "consolidated secondary reproduction, arts 2–6, 8; official index corroborates amendment"
+    },
+    {
+      "id": "BR1492",
+      "url": "https://www.normasbrasil.com.br/norma/?id=487946",
+      "scope": "secondary reproduction art 1"
+    },
+    {
+      "id": "BR22",
+      "url": "https://www.gov.br/agricultura/pt-br/assuntos/inspecao/produtos-animal/legislacao/IN222000RTsalamesalaminhocopaprescrupresparmalingcolpepperoni.pdf",
+      "scope": "indexed official excerpts only; PDF pages not inspected"
+    },
+    {
+      "id": "COPA-UTFPR",
+      "url": "https://repositorio.utfpr.edu.br/jspui/bitstream/1/27539/1/manualtecnicocopasuina.pdf",
+      "scope": "indexed secondary excerpt only"
+    },
+    {
+      "id": "BR92",
+      "url": "https://legislacao.regoola.io/instrucao-normativa-no-92-de-18-de-setembro-de-2020-sda-mapa",
+      "scope": "indexed reproduction art 4"
+    },
+    {
+      "id": "RIISPOA",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/decreto/d9013.htm",
+      "scope": "indexed charque definition"
+    },
+    {
+      "id": "PARMA2025",
+      "url": "https://eur-lex.europa.eu/eli/C/2025/4525/oj/eng",
+      "scope": "indexed excerpt; full page blocked"
+    },
+    {
+      "id": "BRESAOLA2010",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A52010XC1126%2805%29",
+      "scope": "indexed muscle groups; current specification not verified"
+    },
+    {
+      "id": "COPPA2026",
+      "url": "https://eur-lex.europa.eu/eli/C/2026/2560/oj/eng",
+      "scope": "indexed protected name; full page blocked"
+    },
+    {
+      "id": "PANCETTA2010",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=uriserv%3AOJ.C_.2010.064.01.0032.01.ENG",
+      "scope": "indexed reference to protected variant"
+    },
+    {
+      "id": "SPECK2026",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A52026XC02789",
+      "scope": "indexed PGI amendment"
+    },
+    {
+      "id": "CECINA2024",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32024R0569",
+      "scope": "indexed PGI amendment approval"
+    },
+    {
+      "id": "FENALAR2017",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A52017XC0603%2803%29",
+      "scope": "indexed raw material and geographic scope; full page blocked"
+    },
+    {
+      "id": "LARDO2004",
+      "url": "https://eur-lex.europa.eu/eli/reg/2004/1856/oj/eng",
+      "scope": "indexed protected variant only"
+    },
+    {
+      "id": "FSIS2023",
+      "url": "https://fsistraining.fsis.usda.gov/pluginfile.php/34201/mod_resource/content/1/FSIS%20Ready-to-Eat%20Fermented%2C%20Salt-Cured%2C%20and%20Dried%20Products%20Guideline%20.pdf",
+      "scope": "indexed excerpt biltong only; PDF not inspected"
+    }
+  ],
+  "records": [
+    {
+      "id": "suina-bacon",
+      "legacyName": "Bacon",
+      "groupId": "suina",
+      "legacyCutId": "suina-barriga",
+      "reviewStatus": "full_reproduction_reviewed",
+      "sourceIds": [
+        "BR748",
+        "BR1492"
+      ],
+      "locator": "arts. 2, 4–6, 8",
+      "documentaryNote": "Parede torácico-abdominal; nitritos/nitratos obrigatórios; alteração art. 8 não elimina art. 5.",
+      "naclIdentityAssessment": "incompatible_with_br_identity",
+      "existingResearchLinks": [
+        {
+          "path": "data/research/merlo-design-11b.json",
+          "id": "MERLODES11B-1",
+          "note": "experimental matrix, not product definition"
+        }
+      ],
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "suina-prosciutto-di-parma",
+      "legacyName": "Prosciutto di Parma",
+      "groupId": "suina",
+      "legacyCutId": "suina-pernil",
+      "reviewStatus": "indexed_partial",
+      "sourceIds": [
+        "PARMA2025"
+      ],
+      "locator": "single document excerpt",
+      "documentaryNote": "Nome geográfico específico; especificação integral pendente.",
+      "naclIdentityAssessment": "undetermined",
+      "existingResearchLinks": [],
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "suina-pancetta",
+      "legacyName": "Pancetta",
+      "groupId": "suina",
+      "legacyCutId": "suina-barriga",
+      "reviewStatus": "indexed_partial",
+      "sourceIds": [
+        "PANCETTA2010"
+      ],
+      "locator": "indexed specification summary",
+      "documentaryNote": "Variante Pancetta Piacentina protegida; não definir pancetta genérica por extrapolação.",
+      "naclIdentityAssessment": "undetermined",
+      "existingResearchLinks": [],
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "suina-guanciale",
+      "legacyName": "Guanciale",
+      "groupId": "suina",
+      "legacyCutId": "suina-papada",
+      "reviewStatus": "pending_source_review",
+      "sourceIds": [],
+      "locator": null,
+      "documentaryNote": null,
+      "naclIdentityAssessment": "undetermined",
+      "existingResearchLinks": [],
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "suina-coppa",
+      "legacyName": "Coppa",
+      "groupId": "suina",
+      "legacyCutId": "suina-sobrepaleta",
+      "reviewStatus": "indexed_partial",
+      "sourceIds": [
+        "BR22",
+        "COPA-UTFPR",
+        "COPPA2026"
+      ],
+      "locator": "IN22 Anexo I; manual UTFPR seção 4; EU single document excerpt",
+      "documentaryNote": "Copa brasileira: nuca ou sobrepaleta; agentes de cura obrigatórios segundo manual. Coppa Piacentina é variante protegida.",
+      "naclIdentityAssessment": "probable_incompatibility_pending_primary_review",
+      "existingResearchLinks": [
+        {
+          "path": "data/research/ingredient-dose-context-12a.json",
+          "id": "DOSE12A-RED-FLAKES",
+          "note": "related copa formulation only"
+        },
+        {
+          "path": "data/references/audit.json",
+          "id": "AFDO23-garlic",
+          "note": "related documentary formulation; not definition or safety validation"
+        },
+        {
+          "path": "data/references/audit.json",
+          "id": "AFDO23-fennel",
+          "note": "related documentary formulation; not definition or safety validation"
+        },
+        {
+          "path": "data/references/audit.json",
+          "id": "AFDO23-paprika",
+          "note": "related documentary formulation; not definition or safety validation"
+        }
+      ],
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "suina-lonza",
+      "legacyName": "Lonza",
+      "groupId": "suina",
+      "legacyCutId": "suina-lombo",
+      "reviewStatus": "pending_source_review",
+      "sourceIds": [],
+      "locator": null,
+      "documentaryNote": null,
+      "naclIdentityAssessment": "undetermined",
+      "existingResearchLinks": [
+        {
+          "path": "data/research/loin-challenge-10d.json",
+          "id": "M0-0",
+          "note": "related pork loin matrix; not equivalence"
+        }
+      ],
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "suina-lardo",
+      "legacyName": "Lardo",
+      "groupId": "suina",
+      "legacyCutId": "suina-toucinho",
+      "reviewStatus": "indexed_partial",
+      "sourceIds": [
+        "LARDO2004"
+      ],
+      "locator": "indexed specification",
+      "documentaryNote": "Variante Lardo di Colonnata protegida; não definir lardo genérico por extrapolação.",
+      "naclIdentityAssessment": "undetermined",
+      "existingResearchLinks": [],
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "suina-chourico",
+      "legacyName": "Chouriço",
+      "groupId": "suina",
+      "legacyCutId": "suina-paleta",
+      "reviewStatus": "pending_source_review",
+      "sourceIds": [],
+      "locator": null,
+      "documentaryNote": null,
+      "naclIdentityAssessment": "undetermined",
+      "existingResearchLinks": [
+        {
+          "path": "data/research/chourico-patarata-10e.json",
+          "id": "M0-0",
+          "note": "experimental context only"
+        },
+        {
+          "path": "data/references/audit.json",
+          "id": "RGM2025-C-garlic",
+          "note": "related documentary formulation; not definition or safety validation"
+        },
+        {
+          "path": "data/references/audit.json",
+          "id": "RGM2025-A-paprika",
+          "note": "related documentary formulation; not definition or safety validation"
+        }
+      ],
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "suina-salame",
+      "legacyName": "Salame",
+      "groupId": "suina",
+      "legacyCutId": "suina-paleta-e-gordura",
+      "reviewStatus": "indexed_partial",
+      "sourceIds": [
+        "BR22"
+      ],
+      "locator": "Art. 1; Anexo V a conferir",
+      "documentaryNote": "RTIQ identificado; ingredientes obrigatórios e alterações pendentes.",
+      "naclIdentityAssessment": "undetermined",
+      "existingResearchLinks": [],
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "suina-speck",
+      "legacyName": "Speck",
+      "groupId": "suina",
+      "legacyCutId": "suina-pernil",
+      "reviewStatus": "indexed_partial",
+      "sourceIds": [
+        "SPECK2026"
+      ],
+      "locator": "indexed amendment",
+      "documentaryNote": "Variante Speck Alto Adige IGP; definição genérica pendente.",
+      "naclIdentityAssessment": "undetermined",
+      "existingResearchLinks": [],
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "bovina-pastrami",
+      "legacyName": "Pastrami",
+      "groupId": "bovina",
+      "legacyCutId": "bovina-peito",
+      "reviewStatus": "pending_source_review",
+      "sourceIds": [],
+      "locator": null,
+      "documentaryNote": null,
+      "naclIdentityAssessment": "undetermined",
+      "existingResearchLinks": [],
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "bovina-bresaola",
+      "legacyName": "Bresaola",
+      "groupId": "bovina",
+      "legacyCutId": "bovina-coxao-mole",
+      "reviewStatus": "indexed_partial",
+      "sourceIds": [
+        "BRESAOLA2010"
+      ],
+      "locator": "indexed muscle groups",
+      "documentaryNote": "Variante Valtellina: fesa, punta d’anca, sottofesa, magatello, sottosso; não equiparar cortes brasileiros automaticamente.",
+      "naclIdentityAssessment": "undetermined",
+      "existingResearchLinks": [],
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "bovina-biltong",
+      "legacyName": "Biltong",
+      "groupId": "bovina",
+      "legacyCutId": "bovina-coxao-duro",
+      "reviewStatus": "indexed_partial",
+      "sourceIds": [
+        "FSIS2023"
+      ],
+      "locator": "indexed glossary excerpt",
+      "documentaryNote": "Produto bovino dessecado de origem sul-africana; não inferir processo validado.",
+      "naclIdentityAssessment": "undetermined",
+      "existingResearchLinks": [
+        {
+          "path": "data/references/audit.json",
+          "id": "ERIC-BILT-VINEGAR",
+          "note": "related documentary formulation; not definition or safety validation"
+        }
+      ],
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "bovina-jerky",
+      "legacyName": "Jerky",
+      "groupId": "bovina",
+      "legacyCutId": "bovina-patinho",
+      "reviewStatus": "pending_source_review",
+      "sourceIds": [],
+      "locator": null,
+      "documentaryNote": null,
+      "naclIdentityAssessment": "undetermined",
+      "existingResearchLinks": [],
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "bovina-charque",
+      "legacyName": "Charque",
+      "groupId": "bovina",
+      "legacyCutId": "bovina-manta",
+      "reviewStatus": "indexed_partial",
+      "sourceIds": [
+        "BR92",
+        "RIISPOA"
+      ],
+      "locator": "IN92 art. 4; definição RIISPOA",
+      "documentaryNote": "Carne bovina e NaCl obrigatórios; demais requisitos pendentes.",
+      "naclIdentityAssessment": "ingredient_basis_compatible_not_safety",
+      "existingResearchLinks": [],
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "bovina-carne-de-sol",
+      "legacyName": "Carne-de-sol",
+      "groupId": "bovina",
+      "legacyCutId": "bovina-coxao-mole",
+      "reviewStatus": "pending_source_review",
+      "sourceIds": [],
+      "locator": null,
+      "documentaryNote": null,
+      "naclIdentityAssessment": "undetermined",
+      "existingResearchLinks": [],
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "bovina-basturma",
+      "legacyName": "Basturma",
+      "groupId": "bovina",
+      "legacyCutId": "bovina-coxao-mole",
+      "reviewStatus": "pending_source_review",
+      "sourceIds": [],
+      "locator": null,
+      "documentaryNote": null,
+      "naclIdentityAssessment": "undetermined",
+      "existingResearchLinks": [],
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "bovina-cecina",
+      "legacyName": "Cecina",
+      "groupId": "bovina",
+      "legacyCutId": "bovina-coxao-duro",
+      "reviewStatus": "indexed_partial",
+      "sourceIds": [
+        "CECINA2024"
+      ],
+      "locator": "approval of amendment",
+      "documentaryNote": "Variante Cecina de León IGP; matéria-prima detalhada pendente.",
+      "naclIdentityAssessment": "undetermined",
+      "existingResearchLinks": [],
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "bovina-corned-beef",
+      "legacyName": "Corned beef",
+      "groupId": "bovina",
+      "legacyCutId": "bovina-peito",
+      "reviewStatus": "pending_source_review",
+      "sourceIds": [],
+      "locator": null,
+      "documentaryNote": null,
+      "naclIdentityAssessment": "undetermined",
+      "existingResearchLinks": [],
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "ovina-fenalar",
+      "legacyName": "Fenalår",
+      "groupId": "ovina",
+      "legacyCutId": "ovina-pernil",
+      "reviewStatus": "indexed_partial",
+      "sourceIds": [
+        "FENALAR2017"
+      ],
+      "locator": "article 4 indexed",
+      "documentaryNote": "Fenalår fra Norge: pernil ovino de origem norueguesa; variante específica.",
+      "naclIdentityAssessment": "undetermined",
+      "existingResearchLinks": [],
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "ovina-presunto-ovino",
+      "legacyName": "Presunto ovino",
+      "groupId": "ovina",
+      "legacyCutId": "ovina-pernil",
+      "reviewStatus": "pending_source_review",
+      "sourceIds": [],
+      "locator": null,
+      "documentaryNote": null,
+      "naclIdentityAssessment": "undetermined",
+      "existingResearchLinks": [],
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "ovina-paleta-defumada",
+      "legacyName": "Paleta defumada",
+      "groupId": "ovina",
+      "legacyCutId": "ovina-paleta",
+      "reviewStatus": "pending_source_review",
+      "sourceIds": [],
+      "locator": null,
+      "documentaryNote": null,
+      "naclIdentityAssessment": "undetermined",
+      "existingResearchLinks": [],
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "ovina-charque-ovino",
+      "legacyName": "Charque ovino",
+      "groupId": "ovina",
+      "legacyCutId": "ovina-pernil",
+      "reviewStatus": "indexed_partial",
+      "sourceIds": [
+        "RIISPOA"
+      ],
+      "locator": "definição de charque",
+      "documentaryNote": "Definição brasileira de charque é bovina; avaliar denominação alternativa, sem inferir proibição geral.",
+      "naclIdentityAssessment": "denomination_conflict",
+      "existingResearchLinks": [],
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "ovina-biltong-ovino",
+      "legacyName": "Biltong ovino",
+      "groupId": "ovina",
+      "legacyCutId": "ovina-pernil",
+      "reviewStatus": "pending_source_review",
+      "sourceIds": [],
+      "locator": null,
+      "documentaryNote": null,
+      "naclIdentityAssessment": "undetermined",
+      "existingResearchLinks": [],
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "aves-magret-de-pato",
+      "legacyName": "Magret de pato",
+      "groupId": "aves",
+      "legacyCutId": "aves-peito",
+      "reviewStatus": "pending_source_review",
+      "sourceIds": [],
+      "locator": null,
+      "documentaryNote": null,
+      "naclIdentityAssessment": "undetermined",
+      "existingResearchLinks": [],
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "aves-peru-defumado",
+      "legacyName": "Peru defumado",
+      "groupId": "aves",
+      "legacyCutId": "aves-peito",
+      "reviewStatus": "pending_source_review",
+      "sourceIds": [],
+      "locator": null,
+      "documentaryNote": null,
+      "naclIdentityAssessment": "undetermined",
+      "existingResearchLinks": [],
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "aves-pastrami-de-peru",
+      "legacyName": "Pastrami de peru",
+      "groupId": "aves",
+      "legacyCutId": "aves-peito",
+      "reviewStatus": "pending_source_review",
+      "sourceIds": [],
+      "locator": null,
+      "documentaryNote": null,
+      "naclIdentityAssessment": "undetermined",
+      "existingResearchLinks": [],
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "aves-frango-defumado",
+      "legacyName": "Frango defumado",
+      "groupId": "aves",
+      "legacyCutId": "aves-peito",
+      "reviewStatus": "pending_source_review",
+      "sourceIds": [],
+      "locator": null,
+      "documentaryNote": null,
+      "naclIdentityAssessment": "undetermined",
+      "existingResearchLinks": [],
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "aves-jerky-de-aves",
+      "legacyName": "Jerky de aves",
+      "groupId": "aves",
+      "legacyCutId": "aves-peito",
+      "reviewStatus": "pending_source_review",
+      "sourceIds": [],
+      "locator": null,
+      "documentaryNote": null,
+      "naclIdentityAssessment": "undetermined",
+      "existingResearchLinks": [],
+      "safetyValidation": false,
+      "operationalUse": false
+    }
+  ],
+  "limitations": [
+    "Indexed excerpts are not full text verification. PDF sources not visually examined in this increment; no promotion.",
+    "EUR-Lex full pages for Parma, Coppa and Fenalår blocked by anti-bot check.",
+    "Normative validity and commercial denomination alternatives pending; not safety validation."
+  ]
+}
