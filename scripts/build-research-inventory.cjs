@@ -27,8 +27,49 @@ function buildInventory(dir){
    }
   }
  }
+
+ // Historical links are explicit documentary relations, not new scientific approvals.
+ const relations=[];
+ const manifest=path.join(dir,'deduplication-10i.json');
+ if(fs.existsSync(manifest)){
+  const d=JSON.parse(fs.readFileSync(manifest,'utf8'));
+  const locate=(file,id)=>{
+   const matches=entries.filter(e=>e.file===file&&e.field==='records'&&e.originalId===id);
+   assert.equal(matches.length,1,'ambiguous or missing historical target '+file+'::'+id);
+   return matches[0];
+  };
+  assert.equal(d.paths.length,2);
+  const [left,right]=d.paths.map(p=>path.basename(p));
+  const load=file=>JSON.parse(fs.readFileSync(path.join(dir,file),'utf8'));
+  const A=load(left),B=load(right);
+  assert.equal(A.sources[0].doi,B.sources[0].doi);
+  const used=new Set(),targets=new Set();
+  for(const l of d.links){
+   const a=locate(left,l.canonical),b=locate(right,l.duplicate);
+   assert.ok(!used.has(b.key)&&!targets.has(a.key),'duplicate historical link');
+   used.add(b.key);targets.add(a.key);
+   const x=A.records[a.offset],y=B.records[b.offset];
+   const numericMatch=JSON.stringify(x.originalValue)===JSON.stringify(y.originalValue)&&x.originalUnit===y.originalUnit&&x.sd===y.conditions?.sd;
+   const claimMatch=(x.claim==='Clostridium sporogenes'?'C. sporogenes':x.claim)===y.claim;
+   const groupMatch=(x.conditions?.group==='control'?'NaCl':x.conditions?.group)===y.conditions?.treatment;
+   const censorMatch=(x.qualifier??null)===(y.conditions?.censor??null);
+   const status=l.match&&l.valuesAgree&&numericMatch&&claimMatch&&groupMatch&&censorMatch?'documentary_duplicate':'unresolved';
+   relations.push({kind:'duplicate',from:b.key,to:a.key,status,numericMatch,claimMatch,groupMatch,censorMatch,source:'deduplication-10i.json'});
+   b.historicalRelation=status;
+  }
+  for(const s of d.superseded||[]){
+   const replacement=path.basename(s.replacement),raw=load(replacement);
+   assert.equal(path.basename(raw.supersedes.path),path.basename(s.path));
+   for(const id of s.ids){
+    assert.ok(raw.supersedes.ids.includes(id));
+    const e=locate(path.basename(s.path),id);
+    e.historicalRelation='disputed_superseded';e.quarantined=true;
+    relations.push({kind:'file_supersession',from:e.key,replacementFile:replacement,status:'disputed_superseded',source:'deduplication-10i.json'});
+   }
+  }
+ }
  const collisions=[...byId].filter(([,v])=>v.length>1).map(([id,locations])=>({id,locations}));
- return {schemaVersion:1,status:'research_only',safetyValidation:false,operationalUse:false,scope:'All top-level arrays of JSON files in data/research; original files authoritative; no new canonical promotion. Legacy deduplication and file-level supersession remain in original documents.',files,entries,collisions,counts:{files:files.length,locations:entries.length,recordLocations:entries.filter(e=>e.field==='records').length,identifiedRecordLocations:entries.filter(e=>e.field==='records'&&e.originalId!==null).length,collisionIds:collisions.length,legacyCanonicalCandidates:legacy.counts.canonicalCandidates}};
+ return {schemaVersion:1,status:'research_only',safetyValidation:false,operationalUse:false,scope:'All top-level arrays of JSON files in data/research; original files authoritative; no new canonical promotion. Explicit historical relations indexed without canonical promotion.',files,entries,collisions,relations,counts:{files:files.length,locations:entries.length,recordLocations:entries.filter(e=>e.field==='records').length,identifiedRecordLocations:entries.filter(e=>e.field==='records'&&e.originalId!==null).length,collisionIds:collisions.length,historicalDuplicates:relations.filter(r=>r.status==='documentary_duplicate').length,historicalUnresolved:relations.filter(r=>r.status==='unresolved').length,historicalDisputed:relations.filter(r=>r.status==='disputed_superseded').length,legacyCanonicalCandidates:legacy.counts.canonicalCandidates}};
 }
 module.exports={buildInventory};
 if(require.main===module){
