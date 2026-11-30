@@ -19,4 +19,4 @@ function buildIndex(dir){
  return {schemaVersion:1,status:'research_only',safetyValidation:false,operationalUse:false,scope:'top-level identified records in -11a.json and -11b.json; not scientific validation',files,counts:{identified:entries.length,superseded:replaced.size,quarantined:entries.filter(x=>x.quarantined).length,excludedNonSuperseded:entries.filter(x=>x.quarantined&&!x.supersededBy).length,canonicalCandidates:entries.filter(x=>x.canonicalCandidate).length},entries};
 }
 module.exports={buildIndex};
-if(require.main===module){const result=buildIndex(process.argv[2]||'data/research');process.stdout.write(JSON.stringify(result,null,2)+'\n');}
+if(require.main===module){const result=buildIndex(process.argv[2]||'data/research');const serialized=JSON.stringify(result,null,2)+'\n';if(process.argv[3])fs.writeFileSync(process.argv[3],serialized);else process.stdout.write(serialized);}
