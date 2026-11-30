@@ -163,11 +163,13 @@
     },
     {
       "name": "Pimenta-calabresa",
-      "taxon": "Capsicum spp.",
+      "taxon": "Capsicum annuum L. var. annuum / Capsicum baccatum L. var. umbilicatum",
       "family": "Solanaceae",
       "part": "fruto",
       "processing": null,
-      "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes"
+      "status": "identidade normativa conferida; identificação do lote pendente",
+      "normativeReference": "IN Anvisa 419/2025, retificação DOU 10/11/2026",
+      "normativeUrl": "https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=detalharAto&cod_menu=9434&cod_modulo=310&numeroAto=00000419&orgao=DC%2FANVISA%2FMS&seqAto=RET&tipo=INM&valorAno=2025"
     },
     {
       "name": "Alecrim",

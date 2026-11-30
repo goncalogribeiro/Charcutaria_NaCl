@@ -528,7 +528,10 @@ const ingredientCatalog = {
         "status": "legacy_preliminary_not_validated",
         "order": 22
       },
-      "documentaryClaimIds": [],
+      "documentaryClaimIds": [
+        "AFDO23-garlic",
+        "ERIC23-garlic"
+      ],
       "phytochemistryIds": [],
       "historicalCoverageId": "COVER11A-16",
       "safetyValidation": false,
@@ -618,7 +621,9 @@ const ingredientCatalog = {
         "status": "legacy_preliminary_not_validated",
         "order": 20
       },
-      "documentaryClaimIds": [],
+      "documentaryClaimIds": [
+        "AFDO23-paprika"
+      ],
       "phytochemistryIds": [],
       "historicalCoverageId": "COVER11A-19",
       "safetyValidation": false,
@@ -866,7 +871,9 @@ const ingredientCatalog = {
         "status": "legacy_preliminary_not_validated",
         "order": 13
       },
-      "documentaryClaimIds": [],
+      "documentaryClaimIds": [
+        "AFDO23-fennel"
+      ],
       "phytochemistryIds": [
         "FFT-2021-77-31",
         "FFT-2021-77-32"
@@ -1298,11 +1305,13 @@ const ingredientCatalog = {
       "defaultStatus": "legacy_software_value_not_recommendation",
       "taxonomy": {
         "name": "Pimenta-calabresa",
-        "taxon": "Capsicum spp.",
+        "taxon": "Capsicum annuum L. var. annuum / Capsicum baccatum L. var. umbilicatum",
         "family": "Solanaceae",
         "part": "fruto",
         "processing": null,
-        "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes",
+        "status": "identidade normativa conferida; identificação do lote pendente",
+        "normativeReference": "IN Anvisa 419/2025, retificação DOU 10/11/2026",
+        "normativeUrl": "https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=detalharAto&cod_menu=9434&cod_modulo=310&numeroAto=00000419&orgao=DC%2FANVISA%2FMS&seqAto=RET&tipo=INM&valorAno=2025",
         "source": "data/references/taxonomy.json"
       },
       "preliminaryChemistry": [
@@ -1315,7 +1324,10 @@ const ingredientCatalog = {
       "phytochemistryIds": [],
       "historicalCoverageId": "COVER11A-36",
       "safetyValidation": false,
-      "operationalUse": false
+      "operationalUse": false,
+      "relatedResearchIds": [
+        "DOSE12A-RED-FLAKES"
+      ]
     },
     {
       "name": "Casca de laranja",
@@ -1340,7 +1352,9 @@ const ingredientCatalog = {
         "status": "legacy_preliminary_not_validated",
         "order": 19
       },
-      "documentaryClaimIds": [],
+      "documentaryClaimIds": [
+        "ERIC23-orange"
+      ],
       "phytochemistryIds": [],
       "historicalCoverageId": "COVER11A-37",
       "safetyValidation": false,

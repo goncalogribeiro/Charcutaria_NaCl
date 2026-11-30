@@ -102,6 +102,22 @@
       "url": "https://www.imrpress.com/journal/JFSFQ/76/4/10.31083/JFSFQ44461",
       "status": "methods_verified",
       "fullTextStatus": "obtained"
+    },
+    {
+      "id": "AFDO-2023",
+      "author": "AFDO",
+      "year": 2023,
+      "title": "The HACCP Guide",
+      "url": "https://www.afdo.org/wp-content/uploads/2024/01/The-HACCP-Guide-11.28.23.pdf",
+      "status": "formula_verified"
+    },
+    {
+      "id": "ERIC-2023",
+      "author": "Eric (2 Guys & A Cooler)",
+      "year": 2023,
+      "title": "Mexican Carnitas Sausage",
+      "url": "https://twoguysandacooler.com/mexican-carnitas-sausage/",
+      "status": "recipe_verified"
     }
   ],
   "claims": [
@@ -2044,6 +2060,136 @@
       "verificationStatus": "methods_verified",
       "safetyValidation": "não demonstrada para NaCl isolado",
       "sourceUrl": "https://www.imrpress.com/journal/JFSFQ/76/4/10.31083/JFSFQ44461"
+    },
+    {
+      "id": "AFDO23-garlic",
+      "sourceId": "AFDO-2023",
+      "ingredient": "Alho seco",
+      "originalValue": [
+        0.1,
+        0.1
+      ],
+      "originalUnit": "% m/m",
+      "normalizedValue": [
+        1,
+        1
+      ],
+      "normalizedUnit": "g/kg",
+      "denominator": "carne",
+      "product": "Copa — duas variantes",
+      "locator": "p. 77–78, Dry Cure Formula for Shoulder (Capicola)",
+      "commercialForm": "granulado",
+      "kind": "manual",
+      "curingAgents": "nitrito presente",
+      "species": "Sus scrofa",
+      "conditions": "Forma específica; referência de condimentação, não recomendação; não extrapolar a outro produto ou forma.",
+      "applicability": "documentary_display_only",
+      "verificationStatus": "formula_verified",
+      "safetyValidation": "não demonstrada para NaCl isolado"
+    },
+    {
+      "id": "AFDO23-fennel",
+      "sourceId": "AFDO-2023",
+      "ingredient": "Erva-doce",
+      "originalValue": [
+        0.2,
+        0.2
+      ],
+      "originalUnit": "% m/m",
+      "normalizedValue": [
+        2,
+        2
+      ],
+      "normalizedUnit": "g/kg",
+      "denominator": "carne",
+      "product": "Copa — variante suave",
+      "locator": "p. 77–78, Dry Cure Formula for Shoulder (Capicola)",
+      "commercialForm": "frutos comercializados como sementes; espécie não informada",
+      "kind": "manual",
+      "curingAgents": "nitrito presente",
+      "species": "Sus scrofa",
+      "conditions": "Forma específica; referência de condimentação, não recomendação; não extrapolar a outro produto ou forma.",
+      "applicability": "documentary_display_only",
+      "verificationStatus": "formula_verified",
+      "safetyValidation": "não demonstrada para NaCl isolado"
+    },
+    {
+      "id": "AFDO23-paprika",
+      "sourceId": "AFDO-2023",
+      "ingredient": "Páprica defumada",
+      "originalValue": [
+        0.3,
+        0.3
+      ],
+      "originalUnit": "% m/m",
+      "normalizedValue": [
+        3,
+        3
+      ],
+      "normalizedUnit": "g/kg",
+      "denominator": "carne",
+      "product": "Copa — variante picante",
+      "locator": "p. 77–78, Dry Cure Formula for Shoulder (Capicola)",
+      "commercialForm": "páprica doce espanhola defumada",
+      "kind": "manual",
+      "curingAgents": "nitrito presente",
+      "species": "Sus scrofa",
+      "conditions": "Forma específica; referência de condimentação, não recomendação; não extrapolar a outro produto ou forma.",
+      "applicability": "documentary_display_only",
+      "verificationStatus": "formula_verified",
+      "safetyValidation": "não demonstrada para NaCl isolado"
+    },
+    {
+      "id": "ERIC23-garlic",
+      "sourceId": "ERIC-2023",
+      "ingredient": "Alho seco",
+      "originalValue": [
+        1.25,
+        1.25
+      ],
+      "originalUnit": "g/kg",
+      "normalizedValue": [
+        1.25,
+        1.25
+      ],
+      "normalizedUnit": "g/kg",
+      "denominator": "carne",
+      "product": "Linguiça fresca estilo carnitas",
+      "locator": "Ingredients, 1000 g pork shoulder",
+      "commercialForm": "pó",
+      "kind": "prática culinária",
+      "curingAgents": "nitrito/nitrato não listados",
+      "species": "Sus scrofa",
+      "conditions": "Forma específica; referência de condimentação, não recomendação; não extrapolar a outro produto ou forma.",
+      "applicability": "documentary_display_only",
+      "verificationStatus": "recipe_verified",
+      "safetyValidation": "não demonstrada para NaCl isolado"
+    },
+    {
+      "id": "ERIC23-orange",
+      "sourceId": "ERIC-2023",
+      "ingredient": "Casca de laranja",
+      "originalValue": [
+        10.5,
+        10.5
+      ],
+      "originalUnit": "g/kg",
+      "normalizedValue": [
+        10.5,
+        10.5
+      ],
+      "normalizedUnit": "g/kg",
+      "denominator": "carne",
+      "product": "Linguiça fresca estilo carnitas",
+      "locator": "Ingredients, 1000 g pork shoulder",
+      "commercialForm": "raspas frescas",
+      "kind": "prática culinária",
+      "curingAgents": "nitrito/nitrato não listados",
+      "species": "Sus scrofa",
+      "conditions": "Forma específica; referência de condimentação, não recomendação; não extrapolar a outro produto ou forma.",
+      "applicability": "documentary_display_only",
+      "verificationStatus": "recipe_verified",
+      "safetyValidation": "não demonstrada para NaCl isolado"
     }
   ]
 }
