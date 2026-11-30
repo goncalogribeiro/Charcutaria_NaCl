@@ -143,3 +143,22 @@ for(const relation of inventory.relations){
  }
 }
 console.log('Historical documentary relations verified: '+inventory.relations.length);
+
+/* Materialized inventory with reproducible checksums, outside source directory. */
+const {materialize}=require('../scripts/materialize-research.cjs');
+const crypto=require('node:crypto');
+const materialized=fs.mkdtempSync(path.join(os.tmpdir(),'materialized-research-'));
+try{
+ const m=materialize(researchDir,materialized);
+ const read=n=>fs.readFileSync(path.join(materialized,n),'utf8');
+ const digest=v=>crypto.createHash('sha256').update(v).digest('hex');
+ assert.deepEqual(JSON.parse(read('research-inventory.json')),inventory);
+ assert.deepEqual(JSON.parse(read('manifest.json')),m);
+ assert.equal(m.inventorySha256,digest(read('research-inventory.json')));
+ assert.equal(m.sources.length,researchFiles);
+ for(const s of m.sources)assert.equal(s.sha256,digest(fs.readFileSync(path.join(researchDir,s.file))));
+ assert.deepEqual(materialize(researchDir,materialized),m);
+ assert.throws(()=>materialize(researchDir,researchDir),/outside|output must/);
+ assert.throws(()=>materialize(researchDir,path.join(researchDir,'generated')),/outside/);
+ console.log('Materialized research manifest verified: '+m.inventorySha256);
+}finally{fs.rmSync(materialized,{recursive:true,force:true});}
