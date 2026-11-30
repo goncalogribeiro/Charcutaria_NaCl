@@ -78,7 +78,8 @@ const ingredientCatalog = {
         "families": [
           "Sulfuroso"
         ],
-        "status": "legacy_preliminary_not_validated"
+        "status": "legacy_preliminary_not_validated",
+        "order": 24
       },
       "documentaryClaimIds": [
         "HH2007-T3-onion"
@@ -108,7 +109,8 @@ const ingredientCatalog = {
         "families": [
           "Sulfuroso"
         ],
-        "status": "legacy_preliminary_not_validated"
+        "status": "legacy_preliminary_not_validated",
+        "order": 23
       },
       "documentaryClaimIds": [
         "HH2007-T3-garlic"
@@ -140,7 +142,8 @@ const ingredientCatalog = {
           "Cítrico",
           "Especiado"
         ],
-        "status": "legacy_preliminary_not_validated"
+        "status": "legacy_preliminary_not_validated",
+        "order": 2
       },
       "documentaryClaimIds": [
         "FAO1991-T7-cardamom-0",
@@ -179,7 +182,8 @@ const ingredientCatalog = {
         "families": [
           "Anisado"
         ],
-        "status": "legacy_preliminary_not_validated"
+        "status": "legacy_preliminary_not_validated",
+        "order": 12
       },
       "documentaryClaimIds": [
         "FAO1991-T7-anise-1"
@@ -213,7 +217,8 @@ const ingredientCatalog = {
           "Especiado",
           "Cítrico"
         ],
-        "status": "legacy_preliminary_not_validated"
+        "status": "legacy_preliminary_not_validated",
+        "order": 15
       },
       "documentaryClaimIds": [
         "FAO1991-T7-caraway-0",
@@ -247,7 +252,8 @@ const ingredientCatalog = {
         "families": [
           "Especiado"
         ],
-        "status": "legacy_preliminary_not_validated"
+        "status": "legacy_preliminary_not_validated",
+        "order": 17
       },
       "documentaryClaimIds": [
         "FAO1991-T7-mace-0",
@@ -287,7 +293,8 @@ const ingredientCatalog = {
           "Herbal",
           "Floral"
         ],
-        "status": "legacy_preliminary_not_validated"
+        "status": "legacy_preliminary_not_validated",
+        "order": 9
       },
       "documentaryClaimIds": [
         "FAO1991-T7-marjoram-0",
@@ -320,7 +327,8 @@ const ingredientCatalog = {
           "Herbal",
           "Anisado"
         ],
-        "status": "legacy_preliminary_not_validated"
+        "status": "legacy_preliminary_not_validated",
+        "order": 14
       },
       "documentaryClaimIds": [
         "FAO1991-T7-tarragon-1",
@@ -439,7 +447,8 @@ const ingredientCatalog = {
           "Amadeirado",
           "Especiado"
         ],
-        "status": "legacy_preliminary_not_validated"
+        "status": "legacy_preliminary_not_validated",
+        "order": 25
       },
       "documentaryClaimIds": [],
       "phytochemistryIds": [
@@ -476,7 +485,8 @@ const ingredientCatalog = {
         "families": [
           "Especiado"
         ],
-        "status": "legacy_preliminary_not_validated"
+        "status": "legacy_preliminary_not_validated",
+        "order": 26
       },
       "documentaryClaimIds": [],
       "phytochemistryIds": [],
@@ -508,7 +518,8 @@ const ingredientCatalog = {
         "families": [
           "Sulfuroso"
         ],
-        "status": "legacy_preliminary_not_validated"
+        "status": "legacy_preliminary_not_validated",
+        "order": 22
       },
       "documentaryClaimIds": [],
       "phytochemistryIds": [],
@@ -540,7 +551,8 @@ const ingredientCatalog = {
         "families": [
           "Sulfuroso"
         ],
-        "status": "legacy_preliminary_not_validated"
+        "status": "legacy_preliminary_not_validated",
+        "order": 21
       },
       "documentaryClaimIds": [],
       "phytochemistryIds": [],
@@ -590,7 +602,8 @@ const ingredientCatalog = {
         "families": [
           "Defumado"
         ],
-        "status": "legacy_preliminary_not_validated"
+        "status": "legacy_preliminary_not_validated",
+        "order": 20
       },
       "documentaryClaimIds": [],
       "phytochemistryIds": [],
@@ -623,7 +636,8 @@ const ingredientCatalog = {
           "Herbal",
           "Resinoso"
         ],
-        "status": "legacy_preliminary_not_validated"
+        "status": "legacy_preliminary_not_validated",
+        "order": 6
       },
       "documentaryClaimIds": [],
       "phytochemistryIds": [
@@ -660,7 +674,8 @@ const ingredientCatalog = {
           "Herbal",
           "Especiado"
         ],
-        "status": "legacy_preliminary_not_validated"
+        "status": "legacy_preliminary_not_validated",
+        "order": 7
       },
       "documentaryClaimIds": [
         "FAO1991-T7-thyme-1",
@@ -702,7 +717,8 @@ const ingredientCatalog = {
         "families": [
           "Herbal"
         ],
-        "status": "legacy_preliminary_not_validated"
+        "status": "legacy_preliminary_not_validated",
+        "order": 11
       },
       "documentaryClaimIds": [
         "FAO1991-T7-bay-0",
@@ -741,7 +757,8 @@ const ingredientCatalog = {
           "Amadeirado",
           "Cítrico"
         ],
-        "status": "legacy_preliminary_not_validated"
+        "status": "legacy_preliminary_not_validated",
+        "order": 0
       },
       "documentaryClaimIds": [
         "FAO-SSSP-T4-juniper",
@@ -786,7 +803,8 @@ const ingredientCatalog = {
           "Floral",
           "Cítrico"
         ],
-        "status": "legacy_preliminary_not_validated"
+        "status": "legacy_preliminary_not_validated",
+        "order": 1
       },
       "documentaryClaimIds": [
         "FAO1991-T7-coriander-0",
@@ -828,7 +846,8 @@ const ingredientCatalog = {
         "families": [
           "Anisado"
         ],
-        "status": "legacy_preliminary_not_validated"
+        "status": "legacy_preliminary_not_validated",
+        "order": 13
       },
       "documentaryClaimIds": [],
       "phytochemistryIds": [
@@ -864,7 +883,8 @@ const ingredientCatalog = {
           "Terroso",
           "Especiado"
         ],
-        "status": "legacy_preliminary_not_validated"
+        "status": "legacy_preliminary_not_validated",
+        "order": 5
       },
       "documentaryClaimIds": [
         "FAO1991-T7-cumin-0",
@@ -905,7 +925,8 @@ const ingredientCatalog = {
           "Amadeirado",
           "Especiado"
         ],
-        "status": "legacy_preliminary_not_validated"
+        "status": "legacy_preliminary_not_validated",
+        "order": 16
       },
       "documentaryClaimIds": [
         "FAO1991-T7-nutmeg-0",
@@ -947,7 +968,8 @@ const ingredientCatalog = {
         "families": [
           "Especiado"
         ],
-        "status": "legacy_preliminary_not_validated"
+        "status": "legacy_preliminary_not_validated",
+        "order": 3
       },
       "documentaryClaimIds": [
         "FAO1991-T7-clove-0",
@@ -987,7 +1009,8 @@ const ingredientCatalog = {
           "Especiado",
           "Amadeirado"
         ],
-        "status": "legacy_preliminary_not_validated"
+        "status": "legacy_preliminary_not_validated",
+        "order": 4
       },
       "documentaryClaimIds": [
         "FAO1991-T7-cinnamon-1",
@@ -1026,7 +1049,8 @@ const ingredientCatalog = {
           "Cítrico",
           "Especiado"
         ],
-        "status": "legacy_preliminary_not_validated"
+        "status": "legacy_preliminary_not_validated",
+        "order": 27
       },
       "documentaryClaimIds": [
         "FAO1991-T7-ginger-0",
@@ -1063,7 +1087,8 @@ const ingredientCatalog = {
         "families": [
           "Herbal"
         ],
-        "status": "legacy_preliminary_not_validated"
+        "status": "legacy_preliminary_not_validated",
+        "order": 8
       },
       "documentaryClaimIds": [],
       "phytochemistryIds": [
@@ -1125,7 +1150,8 @@ const ingredientCatalog = {
         "families": [
           "Especiado"
         ],
-        "status": "legacy_preliminary_not_validated"
+        "status": "legacy_preliminary_not_validated",
+        "order": 18
       },
       "documentaryClaimIds": [
         "FAO1991-T7-allspice-0",
@@ -1228,7 +1254,8 @@ const ingredientCatalog = {
         "families": [
           "Herbal"
         ],
-        "status": "legacy_preliminary_not_validated"
+        "status": "legacy_preliminary_not_validated",
+        "order": 10
       },
       "documentaryClaimIds": [
         "FAO1991-T7-sage-0",
@@ -1286,7 +1313,8 @@ const ingredientCatalog = {
         "families": [
           "Cítrico"
         ],
-        "status": "legacy_preliminary_not_validated"
+        "status": "legacy_preliminary_not_validated",
+        "order": 19
       },
       "documentaryClaimIds": [],
       "phytochemistryIds": [],
