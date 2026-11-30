@@ -123,3 +123,6 @@ Antes de cada incremento, consultar GitHub; se falhar, tentar reconexão novamen
 
 ### 12A.02A.7 — auditoria das três fontes FAO
 Workflow 435 aprovado. Conferência de 78 registros: 48 FAO 1991 tabela 7 HTML; 16 FAO 1985 tabelas 3–6 e capítulo fresh sausages HTML; 14 Heinz e Hautzinger 2007 tabela 3 p. 85 (PDF, página indexada 98, conferência visual). Todos os valores e unidades correspondem. Contextos específicos HH2007 refinados; formas botânicas de coentro/aipo, bulbo alho/cebola e erro histórico macis/flor registrados. Alho fresco formulação 2: base carne/gordura; merguez: base inclui gelo. Três registros de pimenta genérica passam a display_only, sem comparação automática por identidade indeterminada. 14 registros de outras fontes pendentes. Sem nova dose, sem validação de segurança. Cache R36.
+
+### Correção workflow 437
+Browser aprovado, static falhou na linha 222: expectativa de contagem 48 mixture_context_only e 43 display_only desatualizada após restrição de três registros de pimenta genérica. Corrigida para 45 e 46, preservando as restrições, os 92 registros e a asserção individual. Sem mudança de cache ou dados. CI pendente.

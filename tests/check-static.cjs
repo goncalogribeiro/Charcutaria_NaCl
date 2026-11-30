@@ -219,7 +219,7 @@ assert.equal(registryAudit.claims.length,92);assert.equal(ingredientEntries.filt
 assert.equal(ingredientEntries.filter(e=>e.category==='complementary'&&e.documentaryClaimIds.length).length,6);for(const c of registryAudit.claims.filter(c=>c.originalUnit==='mL/kg')){assert.equal(c.normalizedValue,null);assert.equal(c.comparisonPolicy,'display_only');}
 
 const {auditCatalogDoses}=require('../scripts/audit-catalog-doses.cjs');
-assert.deepEqual(auditCatalogDoses(registryAudit),{claims:92,counts:{mixture_context_only:48,display_only:43,mass_basis_display_only:1}});
+assert.deepEqual(auditCatalogDoses(registryAudit),{claims:92,counts:{mixture_context_only:45,display_only:46,mass_basis_display_only:1}});
 for(const patch of [{originalValue:[-1,2]},{normalizedValue:[99,99]},{comparisonPolicy:'unknown'},{denominator:'carne'}]){const copy=JSON.parse(JSON.stringify(registryAudit));Object.assign(copy.claims[0],patch);assert.throws(()=>auditCatalogDoses(copy));}
 console.log('Historical catalog dosage structural audit verified: 92 records');
 
