@@ -205,3 +205,11 @@ assert.ok(sw.includes('./'+registryPath));
 assert.ok(!/const spices=\{/.test(fs.readFileSync('src/catalog.js','utf8')));
 assert.ok(!/const culinaryProfiles = \[/.test(fs.readFileSync('src/app.js','utf8')));
 console.log('Ingredient registry verified: 43 entries, 37 spices, 64 documentary links, 58 phytochemistry links');
+
+/* Shared evidence access is the sole runtime link resolver. */
+const adapterPath='src/ingredient-evidence.js';
+execFileSync(process.execPath,['--check',adapterPath],{stdio:'inherit'});
+assert.ok(html.includes('./'+adapterPath)&&html.indexOf('./'+registryPath)<html.indexOf('./'+adapterPath)&&html.indexOf('./'+adapterPath)<html.indexOf('./src/app.js'));
+assert.ok(sw.includes('./'+adapterPath));
+for(const file of ['src/app.js','src/evidence.js'])assert.ok(!/fetch\(['"]\.\/data\/references\/(audit|phytochemistry|taxonomy)/.test(fs.readFileSync(file,'utf8')));
+console.log('Shared ingredient evidence adapter wiring verified');
