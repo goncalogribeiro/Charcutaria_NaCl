@@ -132,3 +132,6 @@ Workflow 439 aprovado. Restantes 14 registros conferidos nas sete fontes origina
 
 ### 12A.02A.8 — eliminação de redundância operacional
 Workflow 441 aprovado, P33 aplicado. Inventário recursivo dos 19 arquivos JS/CJS/HTML e busca de ocorrências de ranges: somente declaração em src/catalog.js, mutação residual em src/app.js e três ocorrências no arquivo histórico archive/v1.0/index.html. Removidas as duas linhas ativas, preservada a versão histórica. Fonte de comparação permanece audit.json por meio do adaptador e da política mixture_context_only. Teste estático de não reintrodução. Cache R38. Sem alteração de registros, doses ou classificação sensorial. CI e revisão taxonômica residual pendentes.
+
+### 12A.02A.8 — revisão taxonômica dirigida
+Workflow 443 aprovado. POWO consultado em 30/11/2026: Anis 846658-1, Funcho 842680-1, Alecrim 457138-1, Cardamomo 796556-1, Cravo 601421-1 (sinônimos Caryophyllus aromaticus L. e Eugenia caryophyllata Thunb.), Cominho 840882-1, Macis/Noz-moscada 586076-1, Pimenta-da-jamaica 196799-2. Nove fichas, oito espécies, sem confirmar identidade do lote. Nomes normativos históricos preservados. Cardamomo cápsula versus sementes permanece condicionado; Macis arilo distinto da semente. Não realizada nova verificação integral da vigência normativa; demais táxons e formas ambíguas não presumidos. Cache R39, CI pendente.

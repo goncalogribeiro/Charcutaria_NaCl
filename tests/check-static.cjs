@@ -262,3 +262,5 @@ assert.equal(registryAudit.sources.find(s=>s.id==='ERIC-BILTONG').year,2026);ass
 // The active application has no legacy hard-coded dose ranges. The archived v1.0 is intentionally unchanged.
 for(const file of ['src/catalog.js','src/app.js'])assert.ok(!/\branges\b/.test(fs.readFileSync(file,'utf8')),'legacy dose range dependency: '+file);
 assert.ok(fs.readFileSync('src/evidence.js','utf8').includes("c.comparisonPolicy==='mixture_context_only'"));
+
+assert.equal(ingredientEntries.filter(e=>e.taxonomy.review.taxonomicReference?.checkedDate==='2026-11-30').length,9);assert.equal(ingredientEntries.find(e=>e.name==='Cravo').taxonomy.review.acceptedScientificName,'Syzygium aromaticum (L.) Merr. & L.M.Perry');assert.equal(ingredientEntries.find(e=>e.name==='Cardamomo').taxonomy.review.acceptedScientificName,'Elettaria cardamomum (L.) Maton');assert.notEqual(ingredientEntries.find(e=>e.name==='Macis').taxonomy.part,ingredientEntries.find(e=>e.name==='Noz-moscada').taxonomy.part);

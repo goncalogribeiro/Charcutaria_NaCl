@@ -404,9 +404,13 @@ const ingredientCatalog = {
         "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes",
         "review": {
           "status": "documentary_crosswalk_review",
-          "acceptedScientificName": null,
+          "acceptedScientificName": "Elettaria cardamomum (L.) Maton",
           "synonyms": [],
-          "taxonomicReference": null,
+          "taxonomicReference": {
+            "url": "https://powo.science.kew.org/taxon/796556-1",
+            "locator": "Accepted name; synonyms where applicable",
+            "checkedDate": "2026-11-30"
+          },
           "botanicalPart": "fruto/semente",
           "commercialForm": "fruto inteiro ou sementes; confirmar",
           "normative": {
@@ -525,7 +529,8 @@ const ingredientCatalog = {
           "synonyms": [],
           "taxonomicReference": {
             "url": "https://powo.science.kew.org/taxon/846658-1",
-            "locator": "Accepted name; synonyms where applicable"
+            "locator": "Accepted name; synonyms where applicable",
+            "checkedDate": "2026-11-30"
           },
           "botanicalPart": "fruto",
           "commercialForm": "não especificada; conferir insumo",
@@ -744,9 +749,13 @@ const ingredientCatalog = {
         "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes",
         "review": {
           "status": "documentary_crosswalk_review",
-          "acceptedScientificName": null,
+          "acceptedScientificName": "Myristica fragrans Houtt.",
           "synonyms": [],
-          "taxonomicReference": null,
+          "taxonomicReference": {
+            "url": "https://powo.science.kew.org/taxon/586076-1",
+            "locator": "Accepted name; synonyms where applicable",
+            "checkedDate": "2026-11-30"
+          },
           "botanicalPart": "arilo",
           "commercialForm": "não especificada; conferir insumo",
           "normative": {
@@ -1931,7 +1940,8 @@ const ingredientCatalog = {
           ],
           "taxonomicReference": {
             "url": "https://powo.science.kew.org/taxon/457138-1",
-            "locator": "Accepted name; synonyms where applicable"
+            "locator": "Accepted name; synonyms where applicable",
+            "checkedDate": "2026-11-30"
           },
           "botanicalPart": "folhas",
           "commercialForm": "não especificada; conferir insumo",
@@ -2543,7 +2553,8 @@ const ingredientCatalog = {
           "synonyms": [],
           "taxonomicReference": {
             "url": "https://powo.science.kew.org/taxon/842680-1",
-            "locator": "Accepted name; synonyms where applicable"
+            "locator": "Accepted name; synonyms where applicable",
+            "checkedDate": "2026-11-30"
           },
           "botanicalPart": "fruto",
           "commercialForm": "fruto; processamento não especificado",
@@ -2658,9 +2669,13 @@ const ingredientCatalog = {
         "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes",
         "review": {
           "status": "documentary_crosswalk_review",
-          "acceptedScientificName": null,
+          "acceptedScientificName": "Cuminum cyminum L.",
           "synonyms": [],
-          "taxonomicReference": null,
+          "taxonomicReference": {
+            "url": "https://powo.science.kew.org/taxon/840882-1",
+            "locator": "Accepted name; synonyms where applicable",
+            "checkedDate": "2026-11-30"
+          },
           "botanicalPart": "fruto",
           "commercialForm": "não especificada; conferir insumo",
           "normative": {
@@ -2775,9 +2790,13 @@ const ingredientCatalog = {
         "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes",
         "review": {
           "status": "documentary_crosswalk_review",
-          "acceptedScientificName": null,
+          "acceptedScientificName": "Myristica fragrans Houtt.",
           "synonyms": [],
-          "taxonomicReference": null,
+          "taxonomicReference": {
+            "url": "https://powo.science.kew.org/taxon/586076-1",
+            "locator": "Accepted name; synonyms where applicable",
+            "checkedDate": "2026-11-30"
+          },
           "botanicalPart": "semente",
           "commercialForm": "não especificada; conferir insumo",
           "normative": {
@@ -2894,15 +2913,22 @@ const ingredientCatalog = {
         "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes",
         "review": {
           "status": "documentary_crosswalk_review",
-          "acceptedScientificName": null,
-          "synonyms": [],
-          "taxonomicReference": null,
+          "acceptedScientificName": "Syzygium aromaticum (L.) Merr. & L.M.Perry",
+          "synonyms": [
+            "Caryophyllus aromaticus L.",
+            "Eugenia caryophyllata Thunb."
+          ],
+          "taxonomicReference": {
+            "url": "https://powo.science.kew.org/taxon/601421-1",
+            "locator": "Accepted name; synonyms where applicable",
+            "checkedDate": "2026-11-30"
+          },
           "botanicalPart": "botão floral",
           "commercialForm": "não especificada; conferir insumo",
           "normative": {
             "taxon": "Caryophyllus aromaticus L. ou Eugenia caryphyllata Thumb",
             "parts": "botões florais",
-            "status": "synonym_review_required",
+            "status": "synonym_correspondence",
             "source": "https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&cod_menu=1686&cod_modulo=135&link=S&numeroAto=00000159&orgao=ANVISA%2FMS&seqAto=000&tipo=INM&valorAno=2022",
             "locator": "Anexo II, linha correspondente ao ingrediente",
             "checkedDate": "2026-11-30",
@@ -3431,9 +3457,13 @@ const ingredientCatalog = {
         "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes",
         "review": {
           "status": "documentary_crosswalk_review",
-          "acceptedScientificName": null,
+          "acceptedScientificName": "Pimenta dioica (L.) Merr.",
           "synonyms": [],
-          "taxonomicReference": null,
+          "taxonomicReference": {
+            "url": "https://powo.science.kew.org/taxon/196799-2",
+            "locator": "Accepted name; synonyms where applicable",
+            "checkedDate": "2026-11-30"
+          },
           "botanicalPart": "fruto",
           "commercialForm": "não especificada; conferir insumo",
           "normative": {
