@@ -1,0 +1,640 @@
+{
+  "schemaVersion": 1,
+  "status": "research_only",
+  "safetyValidation": false,
+  "operationalUse": false,
+  "scope": "Exact catalog label matches only",
+  "records": [
+    {
+      "ingredient": "Pimenta-do-reino preta ou branca",
+      "taxonomy": {
+        "name": "Pimenta-do-reino preta ou branca",
+        "taxon": "Piper nigrum",
+        "family": "Piperaceae",
+        "part": "fruto",
+        "processing": null,
+        "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes"
+      },
+      "referenceIds": [],
+      "apiaceaeIds": [],
+      "safetyValidation": false
+    },
+    {
+      "ingredient": "Semente de aipo",
+      "taxonomy": {
+        "name": "Semente de aipo",
+        "taxon": "Apium graveolens",
+        "family": "Apiaceae",
+        "part": "fruto seco comercializado como semente",
+        "processing": null,
+        "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes"
+      },
+      "referenceIds": [],
+      "apiaceaeIds": [
+        "API11A-5",
+        "API11A-6",
+        "API11A-7",
+        "API11A-8",
+        "API11A-9"
+      ],
+      "safetyValidation": false
+    },
+    {
+      "ingredient": "Cebola",
+      "taxonomy": {
+        "name": "Cebola",
+        "taxon": "Allium cepa",
+        "family": "Amaryllidaceae",
+        "part": "bulbo",
+        "processing": null,
+        "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes"
+      },
+      "referenceIds": [],
+      "apiaceaeIds": [],
+      "safetyValidation": false
+    },
+    {
+      "ingredient": "Alho",
+      "taxonomy": {
+        "name": "Alho",
+        "taxon": "Allium sativum",
+        "family": "Amaryllidaceae",
+        "part": "bulbo",
+        "processing": null,
+        "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes"
+      },
+      "referenceIds": [],
+      "apiaceaeIds": [],
+      "safetyValidation": false
+    },
+    {
+      "ingredient": "Cardamomo",
+      "taxonomy": {
+        "name": "Cardamomo",
+        "taxon": "Elettaria cardamomum",
+        "family": "Zingiberaceae",
+        "part": "fruto/semente",
+        "processing": null,
+        "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes"
+      },
+      "referenceIds": [
+        "BLAZ-2025-19",
+        "BLAZ-2025-20",
+        "BLAZ-2025-21",
+        "BLAZ-2025-22",
+        "BLAZ-2025-23"
+      ],
+      "apiaceaeIds": [],
+      "safetyValidation": false
+    },
+    {
+      "ingredient": "Anis",
+      "taxonomy": {
+        "name": "Anis",
+        "taxon": "Pimpinella anisum",
+        "family": "Apiaceae",
+        "part": "fruto",
+        "processing": null,
+        "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes"
+      },
+      "referenceIds": [
+        "PLANTS-2022-2617-38",
+        "PLANTS-2022-2617-39"
+      ],
+      "apiaceaeIds": [
+        "API11A-1",
+        "API11A-2",
+        "API11A-3",
+        "API11A-4"
+      ],
+      "safetyValidation": false
+    },
+    {
+      "ingredient": "Alcaravia",
+      "taxonomy": {
+        "name": "Alcaravia",
+        "taxon": "Carum carvi",
+        "family": "Apiaceae",
+        "part": "fruto",
+        "processing": null,
+        "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes"
+      },
+      "referenceIds": [
+        "PLANTS-2022-2617-40",
+        "PLANTS-2022-2617-41"
+      ],
+      "apiaceaeIds": [],
+      "safetyValidation": false
+    },
+    {
+      "ingredient": "Macis",
+      "taxonomy": {
+        "name": "Macis",
+        "taxon": "Myristica fragrans",
+        "family": "Myristicaceae",
+        "part": "arilo",
+        "processing": null,
+        "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes"
+      },
+      "referenceIds": [
+        "MACE-32515616-46",
+        "MACE-32515616-47",
+        "MACE-32515616-48",
+        "MACE-32515616-49",
+        "MACE-32515616-50"
+      ],
+      "apiaceaeIds": [],
+      "safetyValidation": false
+    },
+    {
+      "ingredient": "Manjerona",
+      "taxonomy": {
+        "name": "Manjerona",
+        "taxon": "Origanum majorana",
+        "family": "Lamiaceae",
+        "part": "partes aéreas",
+        "processing": null,
+        "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes"
+      },
+      "referenceIds": [],
+      "apiaceaeIds": [],
+      "safetyValidation": false
+    },
+    {
+      "ingredient": "Estragão",
+      "taxonomy": {
+        "name": "Estragão",
+        "taxon": "Artemisia dracunculus",
+        "family": "Asteraceae",
+        "part": "partes aéreas",
+        "processing": null,
+        "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes"
+      },
+      "referenceIds": [
+        "TARR-2020-42",
+        "TARR-2020-43",
+        "TARR-2020-44",
+        "TARR-2020-45"
+      ],
+      "apiaceaeIds": [],
+      "safetyValidation": false
+    },
+    {
+      "ingredient": "Mostarda em semente",
+      "taxonomy": {
+        "name": "Mostarda em semente",
+        "taxon": "Sinapis / Brassica",
+        "family": "Brassicaceae",
+        "part": "semente",
+        "processing": null,
+        "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes"
+      },
+      "referenceIds": [],
+      "apiaceaeIds": [],
+      "safetyValidation": false
+    },
+    {
+      "ingredient": "Páprica não especificada",
+      "taxonomy": {
+        "name": "Páprica não especificada",
+        "taxon": "Capsicum spp.",
+        "family": "Solanaceae",
+        "part": "fruto",
+        "processing": null,
+        "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes"
+      },
+      "referenceIds": [],
+      "apiaceaeIds": [],
+      "safetyValidation": false
+    },
+    {
+      "ingredient": "Pimenta não especificada",
+      "taxonomy": {
+        "name": "Pimenta não especificada",
+        "taxon": null,
+        "family": null,
+        "part": null,
+        "processing": null,
+        "status": "identidade botânica indeterminada ou não aplicável"
+      },
+      "referenceIds": [],
+      "apiaceaeIds": [],
+      "safetyValidation": false
+    },
+    {
+      "ingredient": "Pimenta-do-reino",
+      "taxonomy": {
+        "name": "Pimenta-do-reino",
+        "taxon": "Piper nigrum",
+        "family": "Piperaceae",
+        "part": "fruto",
+        "processing": null,
+        "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes"
+      },
+      "referenceIds": [
+        "SP21-14",
+        "PIP-KOREA-71-1",
+        "PIP-VIETNAM-160-1",
+        "PIP-THAI-28-1"
+      ],
+      "apiaceaeIds": [],
+      "safetyValidation": false
+    },
+    {
+      "ingredient": "Pimenta-branca",
+      "taxonomy": {
+        "name": "Pimenta-branca",
+        "taxon": "Piper nigrum",
+        "family": "Piperaceae",
+        "part": "fruto",
+        "processing": null,
+        "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes"
+      },
+      "referenceIds": [],
+      "apiaceaeIds": [],
+      "safetyValidation": false
+    },
+    {
+      "ingredient": "Alho seco",
+      "taxonomy": {
+        "name": "Alho seco",
+        "taxon": "Allium sativum",
+        "family": "Amaryllidaceae",
+        "part": "bulbo",
+        "processing": "seco",
+        "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes"
+      },
+      "referenceIds": [],
+      "apiaceaeIds": [],
+      "safetyValidation": false
+    },
+    {
+      "ingredient": "Alho fresco",
+      "taxonomy": {
+        "name": "Alho fresco",
+        "taxon": "Allium sativum",
+        "family": "Amaryllidaceae",
+        "part": "bulbo",
+        "processing": "fresco",
+        "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes"
+      },
+      "referenceIds": [],
+      "apiaceaeIds": [],
+      "safetyValidation": false
+    },
+    {
+      "ingredient": "Páprica doce",
+      "taxonomy": {
+        "name": "Páprica doce",
+        "taxon": "Capsicum spp.",
+        "family": "Solanaceae",
+        "part": "fruto",
+        "processing": null,
+        "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes"
+      },
+      "referenceIds": [],
+      "apiaceaeIds": [],
+      "safetyValidation": false
+    },
+    {
+      "ingredient": "Páprica defumada",
+      "taxonomy": {
+        "name": "Páprica defumada",
+        "taxon": "Capsicum spp.",
+        "family": "Solanaceae",
+        "part": "fruto",
+        "processing": "defumada",
+        "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes"
+      },
+      "referenceIds": [],
+      "apiaceaeIds": [],
+      "safetyValidation": false
+    },
+    {
+      "ingredient": "Alecrim",
+      "taxonomy": {
+        "name": "Alecrim",
+        "taxon": "Salvia rosmarinus",
+        "family": "Lamiaceae",
+        "part": "folhas",
+        "processing": null,
+        "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes"
+      },
+      "referenceIds": [
+        "PLANTS-2023-RO-33",
+        "PLANTS-2023-RO-34",
+        "PLANTS-2023-RO-35"
+      ],
+      "apiaceaeIds": [],
+      "safetyValidation": false
+    },
+    {
+      "ingredient": "Tomilho",
+      "taxonomy": {
+        "name": "Tomilho",
+        "taxon": "Thymus vulgaris",
+        "family": "Lamiaceae",
+        "part": "partes aéreas",
+        "processing": null,
+        "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes"
+      },
+      "referenceIds": [
+        "FFT-2021-77-24",
+        "FFT-2021-77-25",
+        "FFT-2021-77-26",
+        "FFT-2021-77-27",
+        "LIFE-2022-1783-36",
+        "LIFE-2022-1783-37"
+      ],
+      "apiaceaeIds": [],
+      "safetyValidation": false
+    },
+    {
+      "ingredient": "Louro",
+      "taxonomy": {
+        "name": "Louro",
+        "taxon": "Laurus nobilis",
+        "family": "Lauraceae",
+        "part": "folhas",
+        "processing": null,
+        "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes"
+      },
+      "referenceIds": [
+        "SP21-13"
+      ],
+      "apiaceaeIds": [],
+      "safetyValidation": false
+    },
+    {
+      "ingredient": "Zimbro",
+      "taxonomy": {
+        "name": "Zimbro",
+        "taxon": "Juniperus communis",
+        "family": "Cupressaceae",
+        "part": "gálbulo",
+        "processing": null,
+        "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes"
+      },
+      "referenceIds": [
+        "JEO-2020-1",
+        "JEO-2020-2",
+        "JEO-2020-3",
+        "JEO-2020-4",
+        "JEO-2020-5",
+        "JEO-2020-6",
+        "JEO-2020-7",
+        "JEO-2020-8"
+      ],
+      "apiaceaeIds": [],
+      "safetyValidation": false
+    },
+    {
+      "ingredient": "Coentro",
+      "taxonomy": {
+        "name": "Coentro",
+        "taxon": "Coriandrum sativum",
+        "family": "Apiaceae",
+        "part": "fruto ou folha não especificado",
+        "processing": null,
+        "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes"
+      },
+      "referenceIds": [
+        "SATYAL-2020-15",
+        "SATYAL-2020-16",
+        "SATYAL-2020-17",
+        "SATYAL-2020-18"
+      ],
+      "apiaceaeIds": [
+        "API11A-10",
+        "API11A-11",
+        "API11A-12",
+        "API11A-13",
+        "API11A-14"
+      ],
+      "safetyValidation": false
+    },
+    {
+      "ingredient": "Erva-doce",
+      "taxonomy": {
+        "name": "Erva-doce",
+        "taxon": "Foeniculum vulgare",
+        "family": "Apiaceae",
+        "part": "fruto",
+        "processing": null,
+        "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes"
+      },
+      "referenceIds": [
+        "FFT-2021-77-31",
+        "FFT-2021-77-32"
+      ],
+      "apiaceaeIds": [
+        "API11A-15",
+        "API11A-16",
+        "API11A-17",
+        "API11A-18",
+        "API11A-19",
+        "API11A-20"
+      ],
+      "safetyValidation": false
+    },
+    {
+      "ingredient": "Cominho",
+      "taxonomy": {
+        "name": "Cominho",
+        "taxon": "Cuminum cyminum",
+        "family": "Apiaceae",
+        "part": "fruto",
+        "processing": null,
+        "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes"
+      },
+      "referenceIds": [
+        "SP21-11",
+        "SP21-12"
+      ],
+      "apiaceaeIds": [
+        "API11A-21",
+        "API11A-22",
+        "API11A-23",
+        "API11A-24",
+        "API11A-25",
+        "API11A-26",
+        "API11A-27",
+        "API11A-28"
+      ],
+      "safetyValidation": false
+    },
+    {
+      "ingredient": "Noz-moscada",
+      "taxonomy": {
+        "name": "Noz-moscada",
+        "taxon": "Myristica fragrans",
+        "family": "Myristicaceae",
+        "part": "semente",
+        "processing": null,
+        "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes"
+      },
+      "referenceIds": [
+        "NUTMEG-2010-51",
+        "NUTMEG-2010-52",
+        "NUTMEG-2010-53",
+        "NUTMEG-2010-54"
+      ],
+      "apiaceaeIds": [],
+      "safetyValidation": false
+    },
+    {
+      "ingredient": "Cravo",
+      "taxonomy": {
+        "name": "Cravo",
+        "taxon": "Syzygium aromaticum",
+        "family": "Myrtaceae",
+        "part": "botão floral",
+        "processing": null,
+        "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes"
+      },
+      "referenceIds": [
+        "SP21-8"
+      ],
+      "apiaceaeIds": [],
+      "safetyValidation": false
+    },
+    {
+      "ingredient": "Canela",
+      "taxonomy": {
+        "name": "Canela",
+        "taxon": "Cinnamomum spp.",
+        "family": "Lauraceae",
+        "part": "casca",
+        "processing": null,
+        "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes"
+      },
+      "referenceIds": [
+        "SP21-9",
+        "SP21-10"
+      ],
+      "apiaceaeIds": [],
+      "safetyValidation": false
+    },
+    {
+      "ingredient": "Gengibre",
+      "taxonomy": {
+        "name": "Gengibre",
+        "taxon": "Zingiber officinale",
+        "family": "Zingiberaceae",
+        "part": "rizoma",
+        "processing": null,
+        "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes"
+      },
+      "referenceIds": [],
+      "apiaceaeIds": [],
+      "safetyValidation": false
+    },
+    {
+      "ingredient": "Orégano",
+      "taxonomy": {
+        "name": "Orégano",
+        "taxon": "Origanum spp.",
+        "family": "Lamiaceae",
+        "part": "partes aéreas",
+        "processing": null,
+        "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes"
+      },
+      "referenceIds": [
+        "FFT-2021-77-28",
+        "FFT-2021-77-29",
+        "FFT-2021-77-30"
+      ],
+      "apiaceaeIds": [],
+      "safetyValidation": false
+    },
+    {
+      "ingredient": "Mostarda",
+      "taxonomy": {
+        "name": "Mostarda",
+        "taxon": "Sinapis / Brassica",
+        "family": "Brassicaceae",
+        "part": "semente",
+        "processing": null,
+        "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes"
+      },
+      "referenceIds": [],
+      "apiaceaeIds": [],
+      "safetyValidation": false
+    },
+    {
+      "ingredient": "Pimenta-da-jamaica",
+      "taxonomy": {
+        "name": "Pimenta-da-jamaica",
+        "taxon": "Pimenta dioica",
+        "family": "Myrtaceae",
+        "part": "fruto",
+        "processing": null,
+        "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes"
+      },
+      "referenceIds": [],
+      "apiaceaeIds": [],
+      "safetyValidation": false
+    },
+    {
+      "ingredient": "Feno-grego",
+      "taxonomy": {
+        "name": "Feno-grego",
+        "taxon": "Trigonella foenum-graecum",
+        "family": "Fabaceae",
+        "part": "semente",
+        "processing": null,
+        "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes"
+      },
+      "referenceIds": [],
+      "apiaceaeIds": [],
+      "safetyValidation": false
+    },
+    {
+      "ingredient": "Sálvia",
+      "taxonomy": {
+        "name": "Sálvia",
+        "taxon": "Salvia officinalis",
+        "family": "Lamiaceae",
+        "part": "folhas",
+        "processing": null,
+        "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes"
+      },
+      "referenceIds": [],
+      "apiaceaeIds": [],
+      "safetyValidation": false
+    },
+    {
+      "ingredient": "Pimenta-calabresa",
+      "taxonomy": {
+        "name": "Pimenta-calabresa",
+        "taxon": "Capsicum spp.",
+        "family": "Solanaceae",
+        "part": "fruto",
+        "processing": null,
+        "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes"
+      },
+      "referenceIds": [],
+      "apiaceaeIds": [],
+      "safetyValidation": false
+    },
+    {
+      "ingredient": "Casca de laranja",
+      "taxonomy": {
+        "name": "Casca de laranja",
+        "taxon": "Citrus spp.",
+        "family": "Rutaceae",
+        "part": "casca",
+        "processing": null,
+        "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes"
+      },
+      "referenceIds": [],
+      "apiaceaeIds": [],
+      "safetyValidation": false
+    }
+  ],
+  "limitations": [
+    "Taxonomy proposals not verified",
+    "No transfer between commercial forms",
+    "Only phytochemistry.json and apiaceae-onder-11a.json counted"
+  ]
+}
