@@ -103,6 +103,20 @@
       "url": "https://ph03.tci-thaijo.org/index.php/BAS/article/download/3026/2910",
       "n": 28,
       "locator": "Resumo"
+    },
+    {
+      "id": "FENNEL-THYME-2005",
+      "year": 2005,
+      "doi": "10.1021/jf050340+",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15969523/",
+      "locator": "Resumo, resultados GC-O"
+    },
+    {
+      "id": "CINEOLE-2013",
+      "year": 2013,
+      "doi": "10.1002/cbdv.201300097",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24078601/",
+      "locator": "Resumo"
     }
   ],
   "records": [
@@ -1195,10 +1209,11 @@
     },
     {
       "compound": "Estragol",
-      "plain": "Anisado, lembra estragão",
-      "sourceId": null,
+      "plain": "Anisado, lembra alcaçuz; impressão aromática adocicada",
+      "sourceId": "FENNEL-THYME-2005",
       "modality": "olfação",
-      "status": "hipótese culinária; referência sensorial específica pendente"
+      "status": "descritor olfativo contextual; intensidade na especiaria ou carne não validada",
+      "locator": "Resumo, resultados GC-O"
     },
     {
       "compound": "α-pineno",
@@ -1210,24 +1225,27 @@
     },
     {
       "compound": "Timol",
-      "plain": "Herbal, fenólico, lembra tomilho",
-      "sourceId": null,
+      "plain": "Notas de tomilho, orégano e especiarias",
+      "sourceId": "FENNEL-THYME-2005",
       "modality": "olfação",
-      "status": "hipótese culinária; referência sensorial específica pendente"
+      "status": "descritor olfativo contextual; intensidade na especiaria ou carne não validada",
+      "locator": "Resumo, resultados GC-O"
     },
     {
       "compound": "Carvacrol",
-      "plain": "Herbal, lembra orégano",
-      "sourceId": null,
+      "plain": "Notas de orégano, tomilho e especiarias",
+      "sourceId": "FENNEL-THYME-2005",
       "modality": "olfação",
-      "status": "hipótese culinária; referência sensorial específica pendente"
+      "status": "descritor olfativo contextual; intensidade na especiaria ou carne não validada",
+      "locator": "Resumo, resultados GC-O"
     },
     {
       "compound": "1,8-cineol",
-      "plain": "Eucalipto, canforado",
-      "sourceId": null,
+      "plain": "Lembra eucalipto",
+      "sourceId": "CINEOLE-2013",
       "modality": "olfação",
-      "status": "hipótese culinária; referência sensorial específica pendente"
+      "status": "descritor olfativo contextual; intensidade na especiaria ou carne não validada",
+      "locator": "Resumo"
     },
     {
       "compound": "Miristicina",

@@ -663,7 +663,23 @@ const ingredientCatalog = {
       "phytochemistryIds": [],
       "historicalCoverageId": "COVER11A-16",
       "safetyValidation": false,
-      "operationalUse": false
+      "operationalUse": false,
+      "sensoryDocumentary": {
+        "source": {
+          "id": "GARLIC-SENSORY-2022",
+          "year": 2022,
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9843716/",
+          "locator": "Tabela 2 e conclusão"
+        },
+        "form": "alho comercial em pó",
+        "aroma": "Amostras com notas que lembram alho fresco ou tostado",
+        "taste": null,
+        "chemesthesis": null,
+        "status": "experimental_olfactory_observation",
+        "limitations": "Oito amostras comerciais de alho em pó; não transferir a alho granulado ou fresco.",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "name": "Alho fresco",
@@ -1088,7 +1104,24 @@ const ingredientCatalog = {
       ],
       "historicalCoverageId": "COVER11A-25",
       "safetyValidation": false,
-      "operationalUse": false
+      "operationalUse": false,
+      "sensoryDocumentary": {
+        "source": {
+          "id": "FENNEL-THYME-2005",
+          "year": 2005,
+          "doi": "10.1021/jf050340+",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15969523/",
+          "locator": "Resumo, resultados GC-O"
+        },
+        "form": "extratos voláteis de frutos de Foeniculum vulgare",
+        "aroma": "Anisado; notas canforadas e de cogumelo identificadas por GC-O",
+        "taste": null,
+        "chemesthesis": null,
+        "status": "experimental_olfactory_observation",
+        "limitations": "Descrição de compostos odoríferos em extratos; não é perfil sensorial integral ou intensidade no produto.",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "name": "Cominho",
