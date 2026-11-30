@@ -18,16 +18,17 @@ for(const name of fs.readdirSync(researchDir).filter(n=>n.endsWith('.json'))){
     }
   }
   guard(d);
-  if(!name.endsWith('-11a.json'))continue;
+  if(!/-11[ab]\.json$/.test(name))continue;
   assert.equal(d.schemaVersion,1,name);
   assert.ok(['research_only','quarantined'].includes(d.status),name);
   const localIds=new Set();
   for(const rec of d.records||[]){
     assert.equal(rec.safetyValidation,false,name);
-    if(rec.id){assert.ok(!localIds.has(rec.id),name+': duplicate '+rec.id);localIds.add(rec.id);assert.ok(!researchIds.has(rec.id),'duplicate 11A id '+rec.id);researchIds.add(rec.id);}
+    if(name.endsWith('-11b.json')){assert.equal(rec.operationalUse,false,name);assert.ok(typeof rec.id==='string'&&rec.id.trim(),name+': missing id');}
+    if(rec.id){assert.ok(!localIds.has(rec.id),name+': duplicate '+rec.id);localIds.add(rec.id);assert.ok(!researchIds.has(rec.id),'duplicate 11A/11B id '+rec.id);researchIds.add(rec.id);}
     if(d.status==='quarantined')assert.equal(rec.operationalUse,false,name);
   }
   if(!d.records)assert.equal(d.safetyValidation,false,name);
 }
 assert.ok(researchFiles>0);
-console.log('Research JSON guard passed: '+researchFiles+' files; '+researchIds.size+' identified 11A records');
+console.log('Research JSON guard passed: '+researchFiles+' files; '+researchIds.size+' identified 11A/11B records');
