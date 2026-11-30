@@ -3,7 +3,7 @@
   "status": "research_only",
   "safetyValidation": false,
   "operationalUse": false,
-  "scope": "Exact catalog label matches only",
+  "scope": "Exact commercial label matches across phytochemistry, Apiaceae and FAO dosage files",
   "records": [
     {
       "ingredient": "Pimenta-do-reino preta ou branca",
@@ -17,7 +17,9 @@
       },
       "referenceIds": [],
       "apiaceaeIds": [],
-      "safetyValidation": false
+      "safetyValidation": false,
+      "dosageNumericIds": [],
+      "dosageMissingIds": []
     },
     {
       "ingredient": "Semente de aipo",
@@ -37,7 +39,9 @@
         "API11A-8",
         "API11A-9"
       ],
-      "safetyValidation": false
+      "safetyValidation": false,
+      "dosageNumericIds": [],
+      "dosageMissingIds": []
     },
     {
       "ingredient": "Cebola",
@@ -51,7 +55,9 @@
       },
       "referenceIds": [],
       "apiaceaeIds": [],
-      "safetyValidation": false
+      "safetyValidation": false,
+      "dosageNumericIds": [],
+      "dosageMissingIds": []
     },
     {
       "ingredient": "Alho",
@@ -65,7 +71,9 @@
       },
       "referenceIds": [],
       "apiaceaeIds": [],
-      "safetyValidation": false
+      "safetyValidation": false,
+      "dosageNumericIds": [],
+      "dosageMissingIds": []
     },
     {
       "ingredient": "Cardamomo",
@@ -85,7 +93,13 @@
         "BLAZ-2025-23"
       ],
       "apiaceaeIds": [],
-      "safetyValidation": false
+      "safetyValidation": false,
+      "dosageNumericIds": [
+        "D4-0",
+        "D4-1",
+        "D4-2"
+      ],
+      "dosageMissingIds": []
     },
     {
       "ingredient": "Anis",
@@ -107,7 +121,14 @@
         "API11A-3",
         "API11A-4"
       ],
-      "safetyValidation": false
+      "safetyValidation": false,
+      "dosageNumericIds": [
+        "D1-1"
+      ],
+      "dosageMissingIds": [
+        "D1-0",
+        "D1-2"
+      ]
     },
     {
       "ingredient": "Alcaravia",
@@ -124,7 +145,14 @@
         "PLANTS-2022-2617-41"
       ],
       "apiaceaeIds": [],
-      "safetyValidation": false
+      "safetyValidation": false,
+      "dosageNumericIds": [
+        "D3-0",
+        "D3-1"
+      ],
+      "dosageMissingIds": [
+        "D3-2"
+      ]
     },
     {
       "ingredient": "Macis",
@@ -144,7 +172,13 @@
         "MACE-32515616-50"
       ],
       "apiaceaeIds": [],
-      "safetyValidation": false
+      "safetyValidation": false,
+      "dosageNumericIds": [
+        "D10-0",
+        "D10-1",
+        "D10-2"
+      ],
+      "dosageMissingIds": []
     },
     {
       "ingredient": "Manjerona",
@@ -158,7 +192,13 @@
       },
       "referenceIds": [],
       "apiaceaeIds": [],
-      "safetyValidation": false
+      "safetyValidation": false,
+      "dosageNumericIds": [
+        "D11-0",
+        "D11-1",
+        "D11-2"
+      ],
+      "dosageMissingIds": []
     },
     {
       "ingredient": "Estragão",
@@ -177,7 +217,14 @@
         "TARR-2020-45"
       ],
       "apiaceaeIds": [],
-      "safetyValidation": false
+      "safetyValidation": false,
+      "dosageNumericIds": [
+        "D16-1",
+        "D16-2"
+      ],
+      "dosageMissingIds": [
+        "D16-0"
+      ]
     },
     {
       "ingredient": "Mostarda em semente",
@@ -191,7 +238,14 @@
       },
       "referenceIds": [],
       "apiaceaeIds": [],
-      "safetyValidation": false
+      "safetyValidation": false,
+      "dosageNumericIds": [
+        "D18-0",
+        "D18-1"
+      ],
+      "dosageMissingIds": [
+        "D18-2"
+      ]
     },
     {
       "ingredient": "Páprica não especificada",
@@ -205,7 +259,9 @@
       },
       "referenceIds": [],
       "apiaceaeIds": [],
-      "safetyValidation": false
+      "safetyValidation": false,
+      "dosageNumericIds": [],
+      "dosageMissingIds": []
     },
     {
       "ingredient": "Pimenta não especificada",
@@ -219,7 +275,9 @@
       },
       "referenceIds": [],
       "apiaceaeIds": [],
-      "safetyValidation": false
+      "safetyValidation": false,
+      "dosageNumericIds": [],
+      "dosageMissingIds": []
     },
     {
       "ingredient": "Pimenta-do-reino",
@@ -238,7 +296,9 @@
         "PIP-THAI-28-1"
       ],
       "apiaceaeIds": [],
-      "safetyValidation": false
+      "safetyValidation": false,
+      "dosageNumericIds": [],
+      "dosageMissingIds": []
     },
     {
       "ingredient": "Pimenta-branca",
@@ -252,7 +312,9 @@
       },
       "referenceIds": [],
       "apiaceaeIds": [],
-      "safetyValidation": false
+      "safetyValidation": false,
+      "dosageNumericIds": [],
+      "dosageMissingIds": []
     },
     {
       "ingredient": "Alho seco",
@@ -266,7 +328,9 @@
       },
       "referenceIds": [],
       "apiaceaeIds": [],
-      "safetyValidation": false
+      "safetyValidation": false,
+      "dosageNumericIds": [],
+      "dosageMissingIds": []
     },
     {
       "ingredient": "Alho fresco",
@@ -280,7 +344,9 @@
       },
       "referenceIds": [],
       "apiaceaeIds": [],
-      "safetyValidation": false
+      "safetyValidation": false,
+      "dosageNumericIds": [],
+      "dosageMissingIds": []
     },
     {
       "ingredient": "Páprica doce",
@@ -294,7 +360,9 @@
       },
       "referenceIds": [],
       "apiaceaeIds": [],
-      "safetyValidation": false
+      "safetyValidation": false,
+      "dosageNumericIds": [],
+      "dosageMissingIds": []
     },
     {
       "ingredient": "Páprica defumada",
@@ -308,7 +376,9 @@
       },
       "referenceIds": [],
       "apiaceaeIds": [],
-      "safetyValidation": false
+      "safetyValidation": false,
+      "dosageNumericIds": [],
+      "dosageMissingIds": []
     },
     {
       "ingredient": "Alecrim",
@@ -326,7 +396,9 @@
         "PLANTS-2023-RO-35"
       ],
       "apiaceaeIds": [],
-      "safetyValidation": false
+      "safetyValidation": false,
+      "dosageNumericIds": [],
+      "dosageMissingIds": []
     },
     {
       "ingredient": "Tomilho",
@@ -347,7 +419,14 @@
         "LIFE-2022-1783-37"
       ],
       "apiaceaeIds": [],
-      "safetyValidation": false
+      "safetyValidation": false,
+      "dosageNumericIds": [
+        "D17-1",
+        "D17-2"
+      ],
+      "dosageMissingIds": [
+        "D17-0"
+      ]
     },
     {
       "ingredient": "Louro",
@@ -363,7 +442,14 @@
         "SP21-13"
       ],
       "apiaceaeIds": [],
-      "safetyValidation": false
+      "safetyValidation": false,
+      "dosageNumericIds": [
+        "D2-0",
+        "D2-1"
+      ],
+      "dosageMissingIds": [
+        "D2-2"
+      ]
     },
     {
       "ingredient": "Zimbro",
@@ -386,7 +472,9 @@
         "JEO-2020-8"
       ],
       "apiaceaeIds": [],
-      "safetyValidation": false
+      "safetyValidation": false,
+      "dosageNumericIds": [],
+      "dosageMissingIds": []
     },
     {
       "ingredient": "Coentro",
@@ -411,7 +499,13 @@
         "API11A-13",
         "API11A-14"
       ],
-      "safetyValidation": false
+      "safetyValidation": false,
+      "dosageNumericIds": [
+        "D7-0",
+        "D7-1",
+        "D7-2"
+      ],
+      "dosageMissingIds": []
     },
     {
       "ingredient": "Erva-doce",
@@ -435,7 +529,9 @@
         "API11A-19",
         "API11A-20"
       ],
-      "safetyValidation": false
+      "safetyValidation": false,
+      "dosageNumericIds": [],
+      "dosageMissingIds": []
     },
     {
       "ingredient": "Cominho",
@@ -461,7 +557,13 @@
         "API11A-27",
         "API11A-28"
       ],
-      "safetyValidation": false
+      "safetyValidation": false,
+      "dosageNumericIds": [
+        "D8-0",
+        "D8-1",
+        "D8-2"
+      ],
+      "dosageMissingIds": []
     },
     {
       "ingredient": "Noz-moscada",
@@ -480,7 +582,13 @@
         "NUTMEG-2010-54"
       ],
       "apiaceaeIds": [],
-      "safetyValidation": false
+      "safetyValidation": false,
+      "dosageNumericIds": [
+        "D12-0",
+        "D12-1",
+        "D12-2"
+      ],
+      "dosageMissingIds": []
     },
     {
       "ingredient": "Cravo",
@@ -496,7 +604,13 @@
         "SP21-8"
       ],
       "apiaceaeIds": [],
-      "safetyValidation": false
+      "safetyValidation": false,
+      "dosageNumericIds": [
+        "D6-0",
+        "D6-1",
+        "D6-2"
+      ],
+      "dosageMissingIds": []
     },
     {
       "ingredient": "Canela",
@@ -513,7 +627,14 @@
         "SP21-10"
       ],
       "apiaceaeIds": [],
-      "safetyValidation": false
+      "safetyValidation": false,
+      "dosageNumericIds": [
+        "D5-1"
+      ],
+      "dosageMissingIds": [
+        "D5-0",
+        "D5-2"
+      ]
     },
     {
       "ingredient": "Gengibre",
@@ -527,7 +648,13 @@
       },
       "referenceIds": [],
       "apiaceaeIds": [],
-      "safetyValidation": false
+      "safetyValidation": false,
+      "dosageNumericIds": [
+        "D9-0",
+        "D9-1",
+        "D9-2"
+      ],
+      "dosageMissingIds": []
     },
     {
       "ingredient": "Orégano",
@@ -545,7 +672,9 @@
         "FFT-2021-77-30"
       ],
       "apiaceaeIds": [],
-      "safetyValidation": false
+      "safetyValidation": false,
+      "dosageNumericIds": [],
+      "dosageMissingIds": []
     },
     {
       "ingredient": "Mostarda",
@@ -559,7 +688,9 @@
       },
       "referenceIds": [],
       "apiaceaeIds": [],
-      "safetyValidation": false
+      "safetyValidation": false,
+      "dosageNumericIds": [],
+      "dosageMissingIds": []
     },
     {
       "ingredient": "Pimenta-da-jamaica",
@@ -573,7 +704,13 @@
       },
       "referenceIds": [],
       "apiaceaeIds": [],
-      "safetyValidation": false
+      "safetyValidation": false,
+      "dosageNumericIds": [
+        "D0-0",
+        "D0-1",
+        "D0-2"
+      ],
+      "dosageMissingIds": []
     },
     {
       "ingredient": "Feno-grego",
@@ -587,7 +724,9 @@
       },
       "referenceIds": [],
       "apiaceaeIds": [],
-      "safetyValidation": false
+      "safetyValidation": false,
+      "dosageNumericIds": [],
+      "dosageMissingIds": []
     },
     {
       "ingredient": "Sálvia",
@@ -601,7 +740,13 @@
       },
       "referenceIds": [],
       "apiaceaeIds": [],
-      "safetyValidation": false
+      "safetyValidation": false,
+      "dosageNumericIds": [
+        "D15-0",
+        "D15-1",
+        "D15-2"
+      ],
+      "dosageMissingIds": []
     },
     {
       "ingredient": "Pimenta-calabresa",
@@ -615,7 +760,9 @@
       },
       "referenceIds": [],
       "apiaceaeIds": [],
-      "safetyValidation": false
+      "safetyValidation": false,
+      "dosageNumericIds": [],
+      "dosageMissingIds": []
     },
     {
       "ingredient": "Casca de laranja",
@@ -629,12 +776,42 @@
       },
       "referenceIds": [],
       "apiaceaeIds": [],
-      "safetyValidation": false
+      "safetyValidation": false,
+      "dosageNumericIds": [],
+      "dosageMissingIds": []
     }
   ],
   "limitations": [
     "Taxonomy proposals not verified",
     "No transfer between commercial forms",
-    "Only phytochemistry.json and apiaceae-onder-11a.json counted"
+    "Counts are observations not independent studies",
+    "Null dosage is not zero",
+    "Other research files not yet indexed"
+  ],
+  "unmatchedDosage": [
+    {
+      "id": "D13-0",
+      "ingredient": "Páprica"
+    },
+    {
+      "id": "D13-1",
+      "ingredient": "Páprica"
+    },
+    {
+      "id": "D13-2",
+      "ingredient": "Páprica"
+    },
+    {
+      "id": "D14-0",
+      "ingredient": "Pimenta"
+    },
+    {
+      "id": "D14-1",
+      "ingredient": "Pimenta"
+    },
+    {
+      "id": "D14-2",
+      "ingredient": "Pimenta"
+    }
   ]
 }
