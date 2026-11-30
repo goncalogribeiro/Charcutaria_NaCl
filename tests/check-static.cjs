@@ -270,3 +270,15 @@ for(const name of ['Pimenta-do-reino preta ou branca','Pimenta-do-reino','Piment
 assert.equal(ingredientEntries.filter(e=>e.taxonomy.review.identityResolution?.status==='supplier_confirmation_required').length,10);for(const e of ingredientEntries.filter(e=>e.taxonomy.review.identityResolution)){assert.equal(e.taxonomy.review.acceptedScientificName,null);assert.equal(e.taxonomy.review.identityResolution.candidateListExhaustive,false);assert.equal(e.taxonomy.review.lotIdentityConfirmed,false);}assert.deepEqual(ingredientEntries.find(e=>e.name==='Pimenta não especificada').taxonomy.review.identityResolution.candidates,[]);
 
 assert.ok(fs.readFileSync('src/app.js','utf8').includes('identity.dataset.ingredientIdentity=name'));assert.ok(fs.readFileSync('src/evidence.js','utf8').includes('x.review?.identityResolution?.candidates'));
+
+// Meat registry migration: exact legacy behavior and stable references.
+const meatPath='data/catalog/meats.js';
+const meat=JSON.parse(vm.runInNewContext(fs.readFileSync(meatPath,'utf8')+'\nJSON.stringify(meatCatalog)'));
+const legacyMeat=JSON.parse(fs.readFileSync('data/inventory/meat-legacy-12b.json','utf8'));
+assert.equal(meat.groups.length,4);assert.equal(meat.materials.length,16);assert.equal(meat.products.length,29);
+assert.equal(new Set(meat.products.map(p=>p.id)).size,29);
+const legacyR={};for(const g of legacyMeat.groups){legacyR[g.legacyName]={};for(const p of legacyMeat.products.filter(p=>p.groupId===g.id)){const c=legacyMeat.cuts.find(c=>c.id===p.legacyCutId);legacyR[g.legacyName][p.legacyName]=[c.legacyName,p.legacyIngredientNames.join('|'),p.legacyTechniqueIndices,...(p.legacyReferenceKey===null?[]:[p.legacyReferenceKey])];}}
+const actualR=JSON.parse(vm.runInNewContext(fs.readFileSync(registryPath,'utf8')+'\n'+fs.readFileSync(meatPath,'utf8')+'\n'+fs.readFileSync('src/catalog.js','utf8')+'\nJSON.stringify(R)'));
+assert.deepEqual(actualR,legacyR);assert.ok(!/const R=\{/.test(fs.readFileSync('src/catalog.js','utf8')));assert.ok(html.indexOf('./'+meatPath)<html.indexOf('./src/catalog.js')&&html.includes('./'+meatPath));assert.ok(sw.includes('./'+meatPath));
+for(const p of meat.products){assert.equal(p.documentary.safetyValidation,false);assert.equal(p.documentary.legalApproval,false);assert.equal(p.documentary.operationalUse,false);assert.ok(meat.materials.some(c=>c.id===p.legacyCutId&&c.groupId===p.groupId));for(const id of p.alternativeMaterialCandidates)assert.ok(meat.additionalMaterialCandidates.some(c=>c.id===id));}
+console.log('Meat registry: exact legacy projection verified');
