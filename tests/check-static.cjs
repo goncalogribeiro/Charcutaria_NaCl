@@ -1,3 +1,33 @@
 const fs=require('node:fs');const assert=require('node:assert/strict');const {execFileSync}=require('node:child_process');const html=fs.readFileSync('index.html','utf8');const sw=fs.readFileSync('sw.js','utf8');for(const p of ['src/catalog.js','src/app.js','src/db.js','src/persistence.js','src/navigation.js','src/pwa.js','src/evidence.js','src/styles.css']){assert.ok(fs.existsSync(p));assert.ok(html.includes('./'+p));assert.ok(sw.includes('./'+p));}for(const p of ['src/catalog.js','src/app.js','src/db.js','src/persistence.js','src/navigation.js','src/pwa.js','src/evidence.js','sw.js'])execFileSync(process.execPath,['--check',p],{stdio:'inherit'});const m=JSON.parse(fs.readFileSync('manifest.webmanifest'));assert.ok(fs.existsSync(m.start_url));for(const i of m.icons)assert.ok(fs.existsSync(i.src));assert.ok(Array.isArray(JSON.parse(fs.readFileSync('data/references/fontes.json'))));console.log('Verificações estáticas aprovadas');
 
 const audit=JSON.parse(fs.readFileSync('data/references/audit.json'));const ids=new Set(audit.sources.map(s=>s.id));assert.equal(ids.size,audit.sources.length);assert.equal(new Set(audit.claims.map(c=>c.id)).size,audit.claims.length);for(const c of audit.claims){assert.ok(ids.has(c.sourceId));assert.ok(c.locator&&c.denominator);assert.ok(c.originalValue.length===2&&c.originalValue.every(v=>Number.isFinite(v)&&v>=0)&&c.originalValue[0]<=c.originalValue[1]);}assert.ok(sw.includes('./data/references/audit.json'));
+
+
+/* Research data guard: structural checks, not scientific validation. */
+const researchDir='data/research';
+const researchIds=new Set();
+let researchFiles=0;
+for(const name of fs.readdirSync(researchDir).filter(n=>n.endsWith('.json'))){
+  const d=JSON.parse(fs.readFileSync(researchDir+'/'+name,'utf8'));
+  researchFiles++;
+  function guard(v){
+    if(!v||typeof v!=='object')return;
+    for(const [k,x] of Object.entries(v)){
+      if(k==='safetyValidation'||k==='operationalUse')assert.notEqual(x,true,name+': '+k);
+      guard(x);
+    }
+  }
+  guard(d);
+  if(!name.endsWith('-11a.json'))continue;
+  assert.equal(d.schemaVersion,1,name);
+  assert.ok(['research_only','quarantined'].includes(d.status),name);
+  const localIds=new Set();
+  for(const rec of d.records||[]){
+    assert.equal(rec.safetyValidation,false,name);
+    if(rec.id){assert.ok(!localIds.has(rec.id),name+': duplicate '+rec.id);localIds.add(rec.id);assert.ok(!researchIds.has(rec.id),'duplicate 11A id '+rec.id);researchIds.add(rec.id);}
+    if(d.status==='quarantined')assert.equal(rec.operationalUse,false,name);
+  }
+  if(!d.records)assert.equal(d.safetyValidation,false,name);
+}
+assert.ok(researchFiles>0);
+console.log('Research JSON guard passed: '+researchFiles+' files; '+researchIds.size+' identified 11A records');
