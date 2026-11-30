@@ -103,6 +103,86 @@
       "pageCount": 54,
       "scope": "pp. 4–11, guidance not regulatory standard",
       "access": "user_supplied_pdf_relevant_passages_read"
+    },
+    {
+      "id": "GUANC-PARK",
+      "url": "https://gransassolagapark.it/dettaglio_prodotto.php?id_prodotti=2485",
+      "scope": "indexed regional description"
+    },
+    {
+      "id": "GUANC-WOLF",
+      "url": "https://shop-en.wolfsauris.com/prodotto/chef-selection/guanciale-2/",
+      "scope": "indexed commercial ingredient declaration"
+    },
+    {
+      "id": "GUANC-GECA",
+      "url": "https://www.salumigeca.it/en/prodotti/tradizionale/guanciale-artigianale-calabrese/",
+      "scope": "indexed commercial ingredient declaration includes curing salts"
+    },
+    {
+      "id": "LONZA-FVG",
+      "url": "https://ppl.regione.fvg.it/public/Prodotti/files/SCHEDA%20LONZA-LOMBO.pdf",
+      "scope": "p.1 text and screenshot examined"
+    },
+    {
+      "id": "LONZA-MARCHE",
+      "url": "https://static.regione.marche.it/Portals/0/Agricoltura/qualita/Disciplinare%20Produzione%20Lonza%20delle%20Marche.pdf",
+      "scope": "art.3 text extracted; screenshot timed out; registration status not verified"
+    },
+    {
+      "id": "FAO85-CHARQUE",
+      "url": "https://www.fao.org/4/x6555e/X6555E02.htm",
+      "scope": "sections 2.1–2.2 HTML read"
+    },
+    {
+      "id": "FAO85-MATERIAL",
+      "url": "https://www.fao.org/4/x6555e/X6555E04.htm",
+      "scope": "section 4.1 HTML read"
+    },
+    {
+      "id": "OVINE-REVIEW2020",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7404805/",
+      "scope": "indexed review excerpt"
+    },
+    {
+      "id": "OVINE-HAM2017",
+      "url": "https://www.scielo.br/j/bjft/a/Mh5gtkWGZSbTB6VzVvvk7MB/?lang=en",
+      "scope": "indexed abstract"
+    },
+    {
+      "id": "BILTONG-FAO",
+      "url": "https://www.fao.org/4/x6932e/x6932e02.htm",
+      "scope": "indexed excerpt beef/antelope; no ovine confirmation"
+    },
+    {
+      "id": "MAGRET-EU2026",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32026R0343",
+      "scope": "indexed definition (n); entry into application not reviewed"
+    },
+    {
+      "id": "FSIS-POLICYBOOK",
+      "url": "https://downloads.regulations.gov/FSIS-2015-0039-0001/content.pdf",
+      "scope": "indexed pastrami excerpt; PDF not visually inspected"
+    },
+    {
+      "id": "FSIS-CORNED",
+      "url": "https://ask.fsis.usda.gov/article/How-long-can-you-store-corned-beef",
+      "scope": "indexed brisket example"
+    },
+    {
+      "id": "FSIS-TURKEY",
+      "url": "https://ask.fsis.usda.gov/article/How-do-you-smoke-a-turkey",
+      "scope": "indexed cooked turkey guidance"
+    },
+    {
+      "id": "FSIS-SMOKE",
+      "url": "https://ask.fsis.usda.gov/article/Do-you-need-a-thermometer-when-smoking-meat",
+      "scope": "indexed generic meat/poultry temperature monitoring guidance"
+    },
+    {
+      "id": "TURKEY-PASTRAMI2026",
+      "url": "https://www.frontiersin.org/journals/nutrition/articles/10.3389/fnut.2026.1943445/full",
+      "scope": "indexed abstract only"
     }
   ],
   "records": [
@@ -186,10 +266,14 @@
       "legacyName": "Guanciale",
       "groupId": "suina",
       "legacyCutId": "suina-papada",
-      "reviewStatus": "pending_source_review",
-      "sourceIds": [],
-      "locator": null,
-      "documentaryNote": null,
+      "reviewStatus": "indexed_partial",
+      "sourceIds": [
+        "GUANC-PARK",
+        "GUANC-WOLF",
+        "GUANC-GECA"
+      ],
+      "locator": "regional description; ingredient declarations",
+      "documentaryNote": "Bochecha suína; produtos comerciais com e sem agentes de cura declarados. Não equiparar toda papada nem validar ausência de nitrito.",
       "naclIdentityAssessment": "undetermined",
       "existingResearchLinks": [],
       "safetyValidation": false,
@@ -249,10 +333,13 @@
       "legacyName": "Lonza",
       "groupId": "suina",
       "legacyCutId": "suina-lombo",
-      "reviewStatus": "pending_source_review",
-      "sourceIds": [],
-      "locator": null,
-      "documentaryNote": null,
+      "reviewStatus": "pdf_relevant_passages_reviewed",
+      "sourceIds": [
+        "LONZA-FVG",
+        "LONZA-MARCHE"
+      ],
+      "locator": "FVG p.1; Marche art.3 p.1",
+      "documentaryNote": "FVG usa lombo desossado, sal e especiarias; Marche usa região cervical/torácica anterior. Manter associação lombo para variante FVG; não afirmar registro DOP Marche.",
       "naclIdentityAssessment": "undetermined",
       "existingResearchLinks": [
         {
@@ -366,10 +453,12 @@
       "legacyName": "Pastrami",
       "groupId": "bovina",
       "legacyCutId": "bovina-peito",
-      "reviewStatus": "pending_source_review",
-      "sourceIds": [],
-      "locator": null,
-      "documentaryNote": null,
+      "reviewStatus": "indexed_partial",
+      "sourceIds": [
+        "FSIS-POLICYBOOK"
+      ],
+      "locator": "indexed pastrami definition",
+      "documentaryNote": "Carne bovina curada, condimentada e cozida; plate usual, outros cortes possíveis. Peito legado não exclusivo.",
       "naclIdentityAssessment": "undetermined",
       "existingResearchLinks": [],
       "safetyValidation": false,
@@ -470,17 +559,28 @@
       "naclIdentityAssessment": "ingredient_basis_compatible_not_safety",
       "existingResearchLinks": [],
       "safetyValidation": false,
-      "operationalUse": false
+      "operationalUse": false,
+      "supplementaryResearch": {
+        "sourceIds": [
+          "FAO85-CHARQUE",
+          "FAO85-MATERIAL"
+        ],
+        "locator": "§2.2, §4.1",
+        "note": "Manta é apresentação; várias regiões de carcaça documentadas historicamente, não autorização normativa."
+      }
     },
     {
       "id": "bovina-carne-de-sol",
       "legacyName": "Carne-de-sol",
       "groupId": "bovina",
       "legacyCutId": "bovina-coxao-mole",
-      "reviewStatus": "pending_source_review",
-      "sourceIds": [],
-      "locator": null,
-      "documentaryNote": null,
+      "reviewStatus": "html_relevant_passages_reviewed",
+      "sourceIds": [
+        "FAO85-CHARQUE",
+        "FAO85-MATERIAL"
+      ],
+      "locator": "§2.1 e §4.1",
+      "documentaryNote": "Salga leve e desidratação parcial; múltiplos cortes, manta é apresentação. Produto perecível; dados históricos não são autorização de armazenamento.",
       "naclIdentityAssessment": "undetermined",
       "existingResearchLinks": [],
       "safetyValidation": false,
@@ -530,10 +630,12 @@
       "legacyName": "Corned beef",
       "groupId": "bovina",
       "legacyCutId": "bovina-peito",
-      "reviewStatus": "pending_source_review",
-      "sourceIds": [],
-      "locator": null,
-      "documentaryNote": null,
+      "reviewStatus": "indexed_partial",
+      "sourceIds": [
+        "FSIS-CORNED"
+      ],
+      "locator": "indexed FAQ",
+      "documentaryNote": "Peito (brisket) documentado como exemplo; não inferir exclusividade ou formulação NaCl.",
       "naclIdentityAssessment": "undetermined",
       "existingResearchLinks": [],
       "safetyValidation": false,
@@ -569,10 +671,13 @@
       "legacyName": "Presunto ovino",
       "groupId": "ovina",
       "legacyCutId": "ovina-pernil",
-      "reviewStatus": "pending_source_review",
-      "sourceIds": [],
-      "locator": null,
-      "documentaryNote": null,
+      "reviewStatus": "indexed_partial",
+      "sourceIds": [
+        "OVINE-REVIEW2020",
+        "OVINE-HAM2017"
+      ],
+      "locator": "indexed review and abstract",
+      "documentaryNote": "Pernil ovino maturado documentado; sem extrapolação de processo.",
       "naclIdentityAssessment": "undetermined",
       "existingResearchLinks": [],
       "safetyValidation": false,
@@ -583,10 +688,12 @@
       "legacyName": "Paleta defumada",
       "groupId": "ovina",
       "legacyCutId": "ovina-paleta",
-      "reviewStatus": "pending_source_review",
-      "sourceIds": [],
-      "locator": null,
-      "documentaryNote": null,
+      "reviewStatus": "indexed_partial",
+      "sourceIds": [
+        "OVINE-REVIEW2020"
+      ],
+      "locator": "indexed Hangikjø description",
+      "documentaryNote": "Paleta ou pernil defumado em variante islandesa; não equiparar produto genérico.",
       "naclIdentityAssessment": "undetermined",
       "existingResearchLinks": [],
       "safetyValidation": false,
@@ -613,10 +720,12 @@
       "legacyName": "Biltong ovino",
       "groupId": "ovina",
       "legacyCutId": "ovina-pernil",
-      "reviewStatus": "pending_source_review",
-      "sourceIds": [],
-      "locator": null,
-      "documentaryNote": null,
+      "reviewStatus": "related_source_only",
+      "sourceIds": [
+        "BILTONG-FAO"
+      ],
+      "locator": "indexed biltong paragraph",
+      "documentaryNote": "Fonte descreve bovino e antílope, não ovino. Variante legada sem evidência específica recuperada.",
       "naclIdentityAssessment": "undetermined",
       "existingResearchLinks": [],
       "safetyValidation": false,
@@ -627,10 +736,12 @@
       "legacyName": "Magret de pato",
       "groupId": "aves",
       "legacyCutId": "aves-peito",
-      "reviewStatus": "pending_source_review",
-      "sourceIds": [],
-      "locator": null,
-      "documentaryNote": null,
+      "reviewStatus": "indexed_partial",
+      "sourceIds": [
+        "MAGRET-EU2026"
+      ],
+      "locator": "indexed definition (n)",
+      "documentaryNote": "Magret é filé peitoral com pele e gordura subcutânea, sem peitoral profundo; definição de matéria-prima, não produto curado.",
       "naclIdentityAssessment": "undetermined",
       "existingResearchLinks": [],
       "safetyValidation": false,
@@ -641,10 +752,12 @@
       "legacyName": "Peru defumado",
       "groupId": "aves",
       "legacyCutId": "aves-peito",
-      "reviewStatus": "pending_source_review",
-      "sourceIds": [],
-      "locator": null,
-      "documentaryNote": null,
+      "reviewStatus": "related_source_only",
+      "sourceIds": [
+        "FSIS-TURKEY"
+      ],
+      "locator": "indexed FAQ",
+      "documentaryNote": "Peru defumado com cocção; referência a ave inteira não valida especificamente peito.",
       "naclIdentityAssessment": "undetermined",
       "existingResearchLinks": [],
       "safetyValidation": false,
@@ -655,10 +768,12 @@
       "legacyName": "Pastrami de peru",
       "groupId": "aves",
       "legacyCutId": "aves-peito",
-      "reviewStatus": "pending_source_review",
-      "sourceIds": [],
-      "locator": null,
-      "documentaryNote": null,
+      "reviewStatus": "indexed_partial",
+      "sourceIds": [
+        "TURKEY-PASTRAMI2026"
+      ],
+      "locator": "indexed abstract",
+      "documentaryNote": "Estudo usa peito de peru; distinguir variante experimental de produto cozido comercial.",
       "naclIdentityAssessment": "undetermined",
       "existingResearchLinks": [],
       "safetyValidation": false,
@@ -669,10 +784,12 @@
       "legacyName": "Frango defumado",
       "groupId": "aves",
       "legacyCutId": "aves-peito",
-      "reviewStatus": "pending_source_review",
-      "sourceIds": [],
-      "locator": null,
-      "documentaryNote": null,
+      "reviewStatus": "related_source_only",
+      "sourceIds": [
+        "FSIS-SMOKE"
+      ],
+      "locator": "indexed FAQ",
+      "documentaryNote": "Orientação genérica de defumação de carnes e aves; não comprova identidade específica de peito defumado.",
       "naclIdentityAssessment": "undetermined",
       "existingResearchLinks": [],
       "safetyValidation": false,
@@ -708,7 +825,8 @@
     "Normative validity and commercial denomination alternatives pending; not safety validation.",
     "Seven supplied PDFs: directed reading only; no complete legal currency or process validation audit.",
     "Paid Ingham 2006 full article not received; secondary FSIS summary only.",
-    "Jerky distinct from Brazilian Jerked Beef; protected names not authorized by ingredient compatibility."
+    "Jerky distinct from Brazilian Jerked Beef; protected names not authorized by ingredient compatibility.",
+    "12 remaining products screened; three related-source-only records do not establish product identity. Indexed sources remain partial. Marche screenshot timeout. No full legal or safety review."
   ],
   "receivedDocuments": [
     {
