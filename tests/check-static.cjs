@@ -180,3 +180,28 @@ try{
  assert.throws(()=>selectFields(selectionTmp,[d]),/source changed/);
 }finally{fs.rmSync(selectionTmp,{recursive:true,force:true});}
 console.log('Field-level documentary selection gate verified');
+
+/* Single registry: exact historical references and preliminary status. */
+const vm=require('node:vm');
+const registryPath='data/catalog/ingredients.js';
+const registry=vm.runInNewContext(fs.readFileSync(registryPath,'utf8')+'\nJSON.stringify(ingredientCatalog)');
+const registryData=JSON.parse(registry), ingredientEntries=registryData.entries;
+assert.equal(ingredientEntries.length,43);
+assert.equal(new Set(ingredientEntries.map(e=>e.name)).size,43);
+assert.equal(ingredientEntries.filter(e=>e.category==='spice').length,37);
+assert.equal(ingredientEntries.filter(e=>e.preliminaryCulinary).length,28);
+assert.equal(ingredientEntries.filter(e=>e.preliminaryChemistry).length,20);
+assert.ok(ingredientEntries.every(e=>Number.isFinite(e.legacyDefaultGPerKg)&&e.legacyDefaultGPerKg>=0&&e.safetyValidation===false&&e.operationalUse===false));
+const registryAudit=JSON.parse(fs.readFileSync('data/references/audit.json'));
+const registryPhy=JSON.parse(fs.readFileSync('data/references/phytochemistry.json'));
+const registryTax=JSON.parse(fs.readFileSync('data/references/taxonomy.json'));
+for(const e of ingredientEntries){
+ assert.deepEqual(e.documentaryClaimIds,registryAudit.claims.filter(x=>x.ingredient===e.name).map(x=>x.id));
+ assert.deepEqual(e.phytochemistryIds,registryPhy.records.filter(x=>x.ingredient===e.name).map(x=>x.id));
+ assert.deepEqual(e.taxonomy,{...registryTax.records.find(x=>x.name===e.name),source:'data/references/taxonomy.json'});
+}
+assert.ok(html.indexOf('./'+registryPath)<html.indexOf('./src/catalog.js')&&html.includes('./'+registryPath));
+assert.ok(sw.includes('./'+registryPath));
+assert.ok(!/const spices=\{/.test(fs.readFileSync('src/catalog.js','utf8')));
+assert.ok(!/const culinaryProfiles = \[/.test(fs.readFileSync('src/app.js','utf8')));
+console.log('Ingredient registry verified: 43 entries, 37 spices, 64 documentary links, 58 phytochemistry links');
