@@ -144,3 +144,6 @@ P33 aplicado, workflow 447 aprovado. Nove nomes aceitos verificados nos registro
 
 ### 12A.02A.8 — integração final de identidades
 P33 aplicado; workflow 449 aprovado. Explorador apresenta nome científico de referência, link taxonômico e não confirmação de lote; dez fichas ambíguas exibem ressalva de fornecedor e candidatos vinculados, sem seleção automática. Pimenta genérica sem candidato. Inventário pesquisável por nome visual, nome aceito e candidatos. Teste funcional específico e guardas estáticas. Dados anteriores preservados; nesta rodada não houve nova verificação externa dos links ou da legislação. Cache R42, aceite final condicionado ao CI.
+
+### 12A.02A.9 — aceite funcional
+Workflow 451 aprovado: static e 34/34 Playwright. Aceitação funcional com ressalvas registrada em docs/ACEITE-12A-02A.md. Transição para docs/MARCO-12A-02B.md, inventário inicial de 29 associações legadas. Sem alterações de código, cache R42 preservado. Sem merge ou publicação.
