@@ -344,7 +344,9 @@ const ingredientCatalog = {
           "id": "ABE2020",
           "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6966211/",
           "year": 2020,
-          "locator": "Resumo e discussão do processamento"
+          "locator": "Resumo e discussão do processamento",
+          "doi": "10.3892/etm.2019.8394",
+          "author": "Abe; Hori; Myoda"
         },
         "form": "bulbo; processamento indeterminado",
         "aroma": null,
@@ -353,7 +355,14 @@ const ingredientCatalog = {
         "status": "identity_or_processing_context_only",
         "limitations": "Perfil volátil varia com processamento; confirmar apresentação antes de atribuir descritor.",
         "safetyValidation": false,
-        "operationalUse": false
+        "operationalUse": false,
+        "sourceReview": {
+          "date": "2026-11-30",
+          "scope": "indexed_article_and_abstract",
+          "status": "relevant_passages_checked",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32010343/",
+          "limitations": "Revisão bibliográfica; perfil depende do processamento; acesso direto ao PMC bloqueado."
+        }
       },
       "sensoryReview": {
         "status": "context_only",
@@ -1561,16 +1570,32 @@ const ingredientCatalog = {
           "id": "GARLIC-SENSORY-2022",
           "year": 2022,
           "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9843716/",
-          "locator": "Tabela 2 e conclusão"
+          "locator": "Tabela 2 e conclusão",
+          "author": "Hwang; Kim",
+          "doi": "10.3746/pnf.2022.27.4.464"
         },
         "form": "alho comercial em pó",
         "aroma": "Amostras com notas que lembram alho fresco ou tostado",
         "taste": null,
         "chemesthesis": null,
         "status": "experimental_olfactory_observation",
-        "limitations": "Oito amostras comerciais de alho em pó; não transferir a alho granulado ou fresco.",
+        "limitations": "Oito produtos comerciais: seis declarados 100% alho, GP6 com 70% alho e 30% farinha de milho, GP7 com 33,4% alho, 33,3% pão em pó e 33,3% farinha de milho. Métodos de secagem desconhecidos. Avaliação ortonasal de amostras diluídas; não extrapolar intensidade ou dose a granulado, alho fresco ou carne. Verificar composição no rótulo.",
         "safetyValidation": false,
-        "operationalUse": false
+        "operationalUse": false,
+        "sourceReview": {
+          "date": "2026-11-30",
+          "scope": "original_article_text_tables_1_2",
+          "status": "relevant_passages_checked",
+          "url": "https://www.pnfs.or.kr/journal/download_pdf.php?doi=10.3746%2Fpnf.2022.27.4.464",
+          "limitations": "Texto e tabelas extraídos; captura visual indisponível. Avaliação ortonasal de amostras diluídas.",
+          "sampleComposition": {
+            "pureGarlicSamples": 6,
+            "totalSamples": 8,
+            "GP6GarlicMassPercent": 70,
+            "GP7GarlicMassPercent": 33.4,
+            "trainedPanelists": 6
+          }
+        }
       },
       "sensoryReview": {
         "status": "documentary_attribute_available",
@@ -1659,7 +1684,9 @@ const ingredientCatalog = {
           "id": "ABE2020",
           "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6966211/",
           "year": 2020,
-          "locator": "Seção Volatile compounds of fresh garlic"
+          "locator": "Seção Volatile compounds of fresh garlic",
+          "doi": "10.3892/etm.2019.8394",
+          "author": "Abe; Hori; Myoda"
         },
         "form": "bulbo fresco triturado",
         "aroma": "Sulfuroso, característico de alho fresco",
@@ -1668,7 +1695,14 @@ const ingredientCatalog = {
         "status": "documentary_qualitative_description",
         "limitations": "A formação de alicina após ruptura dos tecidos e sua degradação alteram o aroma; não transferir a alho seco.",
         "safetyValidation": false,
-        "operationalUse": false
+        "operationalUse": false,
+        "sourceReview": {
+          "date": "2026-11-30",
+          "scope": "indexed_article_and_abstract",
+          "status": "relevant_passages_checked",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32010343/",
+          "limitations": "Revisão bibliográfica, não painel próprio de carne; acesso direto ao PMC bloqueado."
+        }
       },
       "sensoryReview": {
         "status": "documentary_attribute_available",
@@ -1845,9 +1879,10 @@ const ingredientCatalog = {
         "operationalUse": false,
         "sourceReview": {
           "date": "2026-11-30",
-          "scope": "access_attempt",
-          "status": "full_description_not_reopened",
-          "limitations": "Acesso direto bloqueado; não constitui nova validação."
+          "scope": "official_indexed_product_description",
+          "status": "relevant_passages_checked",
+          "url": "https://eur-lex.europa.eu/eli/C/2025/3697/oj/eng",
+          "limitations": "Excerto oficial indexado; descrição específica do Pimentón de la Vera."
         }
       },
       "sensoryReview": {
@@ -2301,7 +2336,9 @@ const ingredientCatalog = {
           "id": "FALASCA2016",
           "year": 2016,
           "url": "https://www.sciencedirect.com/science/article/pii/S0305197816301880",
-          "locator": "Introdução"
+          "locator": "Introdução",
+          "doi": "10.1016/j.bse.2016.07.026",
+          "author": "Falasca et al."
         },
         "form": "gálbulos de Juniperus communis",
         "aroma": "Aroma de conífera, balsâmico, com nota frutada discreta",
@@ -2313,9 +2350,10 @@ const ingredientCatalog = {
         "operationalUse": false,
         "sourceReview": {
           "date": "2026-11-30",
-          "scope": "access_attempt",
-          "status": "full_description_not_reopened",
-          "limitations": "Acesso direto bloqueado; não constitui nova validação."
+          "scope": "original_article_introduction",
+          "status": "relevant_passages_checked",
+          "url": "https://www.iris.unina.it/retrieve/e268a72d-b9b8-4c8f-e053-1705fe0a812c/J.communis%20biochemical%20syst..pdf",
+          "limitations": "Descrição bibliográfica confirmada no texto indexado da introdução; não ensaio sensorial. Captura visual indisponível."
         }
       },
       "sensoryReview": {
@@ -3837,7 +3875,14 @@ const ingredientCatalog = {
         "status": "documentary_qualitative_description",
         "limitations": "Fonte relativa a dedo-de-moça; não transferir faixa Scoville nem aroma a todos os produtos comerciais.",
         "safetyValidation": false,
-        "operationalUse": false
+        "operationalUse": false,
+        "sourceReview": {
+          "date": "2026-11-30",
+          "scope": "institutional_indexed_description",
+          "status": "relevant_passages_checked",
+          "url": "https://www.embrapa.br/web/hortalicas/hortalica-nao-e-so-salada/pimenta-dedo-de-moca",
+          "limitations": "Descrição de apresentação de dedo-de-moça; não valida intensidade ou todos os produtos."
+        }
       },
       "sensoryReview": {
         "status": "documentary_attribute_available",
@@ -3912,16 +3957,25 @@ const ingredientCatalog = {
           "id": "CITRUS-DRY-2020",
           "year": 2020,
           "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6977496/",
-          "locator": "Introdução e métodos; composição do óleo essencial"
+          "locator": "Introdução e métodos; composição do óleo essencial",
+          "doi": "10.1002/fsn3.1279",
+          "author": "Farahmandfar et al."
         },
-        "form": "flavedo de Citrus sinensis cv. Thomson navel, fresco e submetido à secagem",
+        "form": "casca de Citrus sinensis cv. Thomson navel submetida a diferentes tratamentos de secagem",
         "aroma": null,
         "taste": null,
         "chemesthesis": null,
         "status": "identity_or_processing_context_only",
         "limitations": "Óleo essencial localizado no flavedo; método de secagem altera composição. Não equiparar raspas frescas, casca seca e óleo essencial; estudo não estabelece descritor sensorial integral.",
         "safetyValidation": false,
-        "operationalUse": false
+        "operationalUse": false,
+        "sourceReview": {
+          "date": "2026-11-30",
+          "scope": "publisher_indexed_text_and_abstract",
+          "status": "relevant_passages_checked",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31993139/",
+          "limitations": "Estudo de composição de óleo essencial; não valida perfil sensorial integral. Acesso direto ao PMC bloqueado."
+        }
       },
       "sensoryReview": {
         "status": "context_only",
