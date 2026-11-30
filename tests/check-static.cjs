@@ -258,3 +258,7 @@ const reviewedSensory=ingredientEntries.filter(e=>e.sensoryDocumentary);assert.e
 assert.equal(registryAudit.claims.filter(c=>c.sourceReview?.status==='numeric_value_and_context_checked').length,92);assert.ok(registryAudit.claims.filter(c=>c.ingredient==='Pimenta não especificada').every(c=>c.comparisonPolicy==='display_only'));assert.equal(registryAudit.claims.find(c=>c.id==='HH2007-T3-coriander').commercialForm,'fruto comercializado como semente');assert.equal(registryAudit.claims.find(c=>c.id==='FAO-SSSP-FRESH2-garlic').denominator,'carne e gordura');
 
 assert.equal(registryAudit.sources.find(s=>s.id==='ERIC-BILTONG').year,2026);assert.ok(registryAudit.claims.every(c=>c.sourceReview?.status==='numeric_value_and_context_checked'&&c.sourceReview.safetyValidation===false&&c.sourceReview.operationalUse===false));assert.ok(registryAudit.claims.find(c=>c.id==='EU-2016-JUN-36').conditions.includes('10 kg de gordura'));assert.ok(registryAudit.claims.filter(c=>c.sourceId==='AFDO-2023').every(c=>c.conditions.includes('massa crua')));
+
+// The active application has no legacy hard-coded dose ranges. The archived v1.0 is intentionally unchanged.
+for(const file of ['src/catalog.js','src/app.js'])assert.ok(!/\branges\b/.test(fs.readFileSync(file,'utf8')),'legacy dose range dependency: '+file);
+assert.ok(fs.readFileSync('src/evidence.js','utf8').includes("c.comparisonPolicy==='mixture_context_only'"));

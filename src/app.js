@@ -65,7 +65,6 @@ $('uid10').value=uid10();
 const snap10=snapshot8;snapshot8=function(kind){let x=snap10(kind);x.schemaVersion=10;if(kind==='receita')x.fields.uid10='';return x;};
 const load10=loadSnapshot8;loadSnapshot8=function(x){load10(x);if(!$('uid10').value)$('uid10').value=uid10();tasting9.forEach(r=>{if(!r.uid&&r.lot===$('lot').value.trim())r.uid=$('uid10').value;});report();};
 $('new10').onclick=()=>{if(!confirm('Limpar histórico, massa final e degustações da edição atual? Salve o lote antes.'))return;history=[];tasting9=[];$('uid10').value=uid10();$('current').value='';$('final8').value='';drawHistory();render();};
-for(const k of ['dry','raw']){delete ranges[k]['Pimenta-branca'];} // fonte não distingue pimentas
 function showSources10(){let q=$('query10').value.toLocaleLowerCase('pt-BR');let kind=$('type10').value;let a=sources10.filter(r=>(kind==='Todos'||r[2]===kind)&&r.join(' ').toLocaleLowerCase('pt-BR').includes(q));$('sources10').innerHTML='<p>'+a.length+' registros</p>'+a.map(r=>`<details><summary><b>${esc(r[0])} · ${esc(r[1])}</b> — ${esc(r[3])}</summary><p>${esc(r[5])}</p><p>${esc(r[6])}</p><a target="_blank" rel="noopener" href="${esc(r[4])}">Abrir fonte original</a></details>`).join('');}
 for(let k of [...new Set(sources10.map(r=>r[2]))])$('type10').add(new Option(k));
 $('query10').oninput=showSources10;$('type10').onchange=showSources10;$('context10').onclick=()=>{$('query10').value=$('product').value;showSources10();};$('clear10').onclick=()=>{$('query10').value='';$('type10').value='Todos';showSources10();};
