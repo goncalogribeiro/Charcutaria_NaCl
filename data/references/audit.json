@@ -171,7 +171,14 @@
       "comparisonPolicy": "mixture_context_only",
       "normalizedUnit": "g/kg",
       "commercialForm": null,
-      "doseEvidenceClass": "documented_practice"
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_html_table_7",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "id": "FAO1991-T7-allspice-1",
@@ -199,7 +206,14 @@
       "comparisonPolicy": "mixture_context_only",
       "normalizedUnit": "g/kg",
       "commercialForm": null,
-      "doseEvidenceClass": "documented_practice"
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_html_table_7",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "id": "FAO1991-T7-allspice-2",
@@ -227,7 +241,14 @@
       "comparisonPolicy": "mixture_context_only",
       "normalizedUnit": "g/kg",
       "commercialForm": null,
-      "doseEvidenceClass": "documented_practice"
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_html_table_7",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "id": "FAO1991-T7-cardamom-0",
@@ -255,7 +276,14 @@
       "comparisonPolicy": "mixture_context_only",
       "normalizedUnit": "g/kg",
       "commercialForm": null,
-      "doseEvidenceClass": "documented_practice"
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_html_table_7",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "id": "FAO1991-T7-cardamom-1",
@@ -283,7 +311,14 @@
       "comparisonPolicy": "mixture_context_only",
       "normalizedUnit": "g/kg",
       "commercialForm": null,
-      "doseEvidenceClass": "documented_practice"
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_html_table_7",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "id": "FAO1991-T7-cardamom-2",
@@ -311,7 +346,14 @@
       "comparisonPolicy": "mixture_context_only",
       "normalizedUnit": "g/kg",
       "commercialForm": null,
-      "doseEvidenceClass": "documented_practice"
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_html_table_7",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "id": "FAO1991-T7-clove-0",
@@ -339,7 +381,14 @@
       "comparisonPolicy": "mixture_context_only",
       "normalizedUnit": "g/kg",
       "commercialForm": null,
-      "doseEvidenceClass": "documented_practice"
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_html_table_7",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "id": "FAO1991-T7-clove-1",
@@ -367,7 +416,14 @@
       "comparisonPolicy": "mixture_context_only",
       "normalizedUnit": "g/kg",
       "commercialForm": null,
-      "doseEvidenceClass": "documented_practice"
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_html_table_7",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "id": "FAO1991-T7-clove-2",
@@ -395,7 +451,14 @@
       "comparisonPolicy": "mixture_context_only",
       "normalizedUnit": "g/kg",
       "commercialForm": null,
-      "doseEvidenceClass": "documented_practice"
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_html_table_7",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "id": "FAO1991-T7-coriander-0",
@@ -423,7 +486,14 @@
       "comparisonPolicy": "mixture_context_only",
       "normalizedUnit": "g/kg",
       "commercialForm": null,
-      "doseEvidenceClass": "documented_practice"
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_html_table_7",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "id": "FAO1991-T7-coriander-1",
@@ -451,7 +521,14 @@
       "comparisonPolicy": "mixture_context_only",
       "normalizedUnit": "g/kg",
       "commercialForm": null,
-      "doseEvidenceClass": "documented_practice"
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_html_table_7",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "id": "FAO1991-T7-coriander-2",
@@ -479,7 +556,14 @@
       "comparisonPolicy": "mixture_context_only",
       "normalizedUnit": "g/kg",
       "commercialForm": null,
-      "doseEvidenceClass": "documented_practice"
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_html_table_7",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "id": "FAO1991-T7-cumin-0",
@@ -506,8 +590,15 @@
       "safetyValidation": "não demonstrada",
       "comparisonPolicy": "mixture_context_only",
       "normalizedUnit": "g/kg",
-      "commercialForm": null,
-      "doseEvidenceClass": "documented_practice"
+      "commercialForm": "fruto comercializado como semente",
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_html_table_7",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "id": "FAO1991-T7-cumin-1",
@@ -534,8 +625,15 @@
       "safetyValidation": "não demonstrada",
       "comparisonPolicy": "mixture_context_only",
       "normalizedUnit": "g/kg",
-      "commercialForm": null,
-      "doseEvidenceClass": "documented_practice"
+      "commercialForm": "fruto comercializado como semente",
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_html_table_7",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "id": "FAO1991-T7-cumin-2",
@@ -562,8 +660,15 @@
       "safetyValidation": "não demonstrada",
       "comparisonPolicy": "mixture_context_only",
       "normalizedUnit": "g/kg",
-      "commercialForm": null,
-      "doseEvidenceClass": "documented_practice"
+      "commercialForm": "fruto comercializado como semente",
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_html_table_7",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "id": "FAO1991-T7-ginger-0",
@@ -591,7 +696,14 @@
       "comparisonPolicy": "mixture_context_only",
       "normalizedUnit": "g/kg",
       "commercialForm": null,
-      "doseEvidenceClass": "documented_practice"
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_html_table_7",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "id": "FAO1991-T7-ginger-1",
@@ -619,7 +731,14 @@
       "comparisonPolicy": "mixture_context_only",
       "normalizedUnit": "g/kg",
       "commercialForm": null,
-      "doseEvidenceClass": "documented_practice"
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_html_table_7",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "id": "FAO1991-T7-ginger-2",
@@ -647,7 +766,14 @@
       "comparisonPolicy": "mixture_context_only",
       "normalizedUnit": "g/kg",
       "commercialForm": null,
-      "doseEvidenceClass": "documented_practice"
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_html_table_7",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "id": "FAO1991-T7-nutmeg-0",
@@ -675,7 +801,14 @@
       "comparisonPolicy": "mixture_context_only",
       "normalizedUnit": "g/kg",
       "commercialForm": null,
-      "doseEvidenceClass": "documented_practice"
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_html_table_7",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "id": "FAO1991-T7-nutmeg-1",
@@ -703,7 +836,14 @@
       "comparisonPolicy": "mixture_context_only",
       "normalizedUnit": "g/kg",
       "commercialForm": null,
-      "doseEvidenceClass": "documented_practice"
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_html_table_7",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "id": "FAO1991-T7-nutmeg-2",
@@ -731,7 +871,14 @@
       "comparisonPolicy": "mixture_context_only",
       "normalizedUnit": "g/kg",
       "commercialForm": null,
-      "doseEvidenceClass": "documented_practice"
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_html_table_7",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "id": "FAO1991-T7-paprika-0",
@@ -759,7 +906,14 @@
       "comparisonPolicy": "mixture_context_only",
       "normalizedUnit": "g/kg",
       "commercialForm": null,
-      "doseEvidenceClass": "documented_practice"
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_html_table_7",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "id": "FAO1991-T7-paprika-1",
@@ -787,7 +941,14 @@
       "comparisonPolicy": "mixture_context_only",
       "normalizedUnit": "g/kg",
       "commercialForm": null,
-      "doseEvidenceClass": "documented_practice"
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_html_table_7",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "id": "FAO1991-T7-paprika-2",
@@ -815,7 +976,14 @@
       "comparisonPolicy": "mixture_context_only",
       "normalizedUnit": "g/kg",
       "commercialForm": null,
-      "doseEvidenceClass": "documented_practice"
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_html_table_7",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "id": "FAO1991-T7-pepper-0",
@@ -835,15 +1003,22 @@
       ],
       "species": null,
       "product": "Embutido seco",
-      "conditions": "Transcrição conferida na tabela 7 original em 2026-11-29; referência sensorial, não protocolo de cura.",
+      "conditions": "Transcrição conferida na tabela 7 original em 2026-11-29; referência sensorial, não protocolo de cura. Identidade da pimenta não especificada; comparação automática desabilitada.",
       "curingAgents": "desconhecidos",
       "applicability": "sensorial",
       "verificationStatus": "table_verified",
       "safetyValidation": "não demonstrada",
-      "comparisonPolicy": "mixture_context_only",
+      "comparisonPolicy": "display_only",
       "normalizedUnit": "g/kg",
       "commercialForm": null,
-      "doseEvidenceClass": "documented_practice"
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_html_table_7",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "id": "FAO1991-T7-pepper-1",
@@ -863,15 +1038,22 @@
       ],
       "species": null,
       "product": "Embutido de matéria-prima pré-cozida",
-      "conditions": "Transcrição conferida na tabela 7 original em 2026-11-29; referência sensorial, não protocolo de cura.",
+      "conditions": "Transcrição conferida na tabela 7 original em 2026-11-29; referência sensorial, não protocolo de cura. Identidade da pimenta não especificada; comparação automática desabilitada.",
       "curingAgents": "desconhecidos",
       "applicability": "sensorial",
       "verificationStatus": "table_verified",
       "safetyValidation": "não demonstrada",
-      "comparisonPolicy": "mixture_context_only",
+      "comparisonPolicy": "display_only",
       "normalizedUnit": "g/kg",
       "commercialForm": null,
-      "doseEvidenceClass": "documented_practice"
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_html_table_7",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "id": "FAO1991-T7-pepper-2",
@@ -891,15 +1073,22 @@
       ],
       "species": null,
       "product": "Embutido de matéria-prima não cozida",
-      "conditions": "Transcrição conferida na tabela 7 original em 2026-11-29; referência sensorial, não protocolo de cura.",
+      "conditions": "Transcrição conferida na tabela 7 original em 2026-11-29; referência sensorial, não protocolo de cura. Identidade da pimenta não especificada; comparação automática desabilitada.",
       "curingAgents": "desconhecidos",
       "applicability": "sensorial",
       "verificationStatus": "table_verified",
       "safetyValidation": "não demonstrada",
-      "comparisonPolicy": "mixture_context_only",
+      "comparisonPolicy": "display_only",
       "normalizedUnit": "g/kg",
       "commercialForm": null,
-      "doseEvidenceClass": "documented_practice"
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_html_table_7",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "id": "FAO1991-T7-sage-0",
@@ -927,7 +1116,14 @@
       "comparisonPolicy": "mixture_context_only",
       "normalizedUnit": "g/kg",
       "commercialForm": null,
-      "doseEvidenceClass": "documented_practice"
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_html_table_7",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "id": "FAO1991-T7-sage-1",
@@ -955,7 +1151,14 @@
       "comparisonPolicy": "mixture_context_only",
       "normalizedUnit": "g/kg",
       "commercialForm": null,
-      "doseEvidenceClass": "documented_practice"
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_html_table_7",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "id": "FAO1991-T7-sage-2",
@@ -983,7 +1186,14 @@
       "comparisonPolicy": "mixture_context_only",
       "normalizedUnit": "g/kg",
       "commercialForm": null,
-      "doseEvidenceClass": "documented_practice"
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_html_table_7",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "id": "FAO1991-T7-anise-1",
@@ -1011,7 +1221,14 @@
       "comparisonPolicy": "mixture_context_only",
       "normalizedUnit": "g/kg",
       "commercialForm": null,
-      "doseEvidenceClass": "documented_practice"
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_html_table_7",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "id": "FAO1991-T7-bay-0",
@@ -1038,8 +1255,15 @@
       "safetyValidation": "não demonstrada",
       "comparisonPolicy": "mixture_context_only",
       "normalizedUnit": "g/kg",
-      "commercialForm": null,
-      "doseEvidenceClass": "documented_practice"
+      "commercialForm": "folhas",
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_html_table_7",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "id": "FAO1991-T7-bay-1",
@@ -1066,8 +1290,15 @@
       "safetyValidation": "não demonstrada",
       "comparisonPolicy": "mixture_context_only",
       "normalizedUnit": "g/kg",
-      "commercialForm": null,
-      "doseEvidenceClass": "documented_practice"
+      "commercialForm": "folhas",
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_html_table_7",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "id": "FAO1991-T7-caraway-0",
@@ -1094,8 +1325,15 @@
       "safetyValidation": "não demonstrada",
       "comparisonPolicy": "mixture_context_only",
       "normalizedUnit": "g/kg",
-      "commercialForm": null,
-      "doseEvidenceClass": "documented_practice"
+      "commercialForm": "fruto comercializado como semente",
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_html_table_7",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "id": "FAO1991-T7-caraway-1",
@@ -1122,8 +1360,15 @@
       "safetyValidation": "não demonstrada",
       "comparisonPolicy": "mixture_context_only",
       "normalizedUnit": "g/kg",
-      "commercialForm": null,
-      "doseEvidenceClass": "documented_practice"
+      "commercialForm": "fruto comercializado como semente",
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_html_table_7",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "id": "FAO1991-T7-cinnamon-1",
@@ -1151,7 +1396,14 @@
       "comparisonPolicy": "mixture_context_only",
       "normalizedUnit": "g/kg",
       "commercialForm": null,
-      "doseEvidenceClass": "documented_practice"
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_html_table_7",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "id": "FAO1991-T7-mace-0",
@@ -1179,7 +1431,14 @@
       "comparisonPolicy": "mixture_context_only",
       "normalizedUnit": "g/kg",
       "commercialForm": null,
-      "doseEvidenceClass": "documented_practice"
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_html_table_7",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "id": "FAO1991-T7-mace-1",
@@ -1207,7 +1466,14 @@
       "comparisonPolicy": "mixture_context_only",
       "normalizedUnit": "g/kg",
       "commercialForm": null,
-      "doseEvidenceClass": "documented_practice"
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_html_table_7",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "id": "FAO1991-T7-mace-2",
@@ -1235,7 +1501,14 @@
       "comparisonPolicy": "mixture_context_only",
       "normalizedUnit": "g/kg",
       "commercialForm": null,
-      "doseEvidenceClass": "documented_practice"
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_html_table_7",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "id": "FAO1991-T7-marjoram-0",
@@ -1263,7 +1536,14 @@
       "comparisonPolicy": "mixture_context_only",
       "normalizedUnit": "g/kg",
       "commercialForm": null,
-      "doseEvidenceClass": "documented_practice"
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_html_table_7",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "id": "FAO1991-T7-marjoram-1",
@@ -1291,7 +1571,14 @@
       "comparisonPolicy": "mixture_context_only",
       "normalizedUnit": "g/kg",
       "commercialForm": null,
-      "doseEvidenceClass": "documented_practice"
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_html_table_7",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "id": "FAO1991-T7-marjoram-2",
@@ -1319,7 +1606,14 @@
       "comparisonPolicy": "mixture_context_only",
       "normalizedUnit": "g/kg",
       "commercialForm": null,
-      "doseEvidenceClass": "documented_practice"
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_html_table_7",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "id": "FAO1991-T7-tarragon-1",
@@ -1347,7 +1641,14 @@
       "comparisonPolicy": "mixture_context_only",
       "normalizedUnit": "g/kg",
       "commercialForm": null,
-      "doseEvidenceClass": "documented_practice"
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_html_table_7",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "id": "FAO1991-T7-tarragon-2",
@@ -1375,7 +1676,14 @@
       "comparisonPolicy": "mixture_context_only",
       "normalizedUnit": "g/kg",
       "commercialForm": null,
-      "doseEvidenceClass": "documented_practice"
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_html_table_7",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "id": "FAO1991-T7-thyme-1",
@@ -1403,7 +1711,14 @@
       "comparisonPolicy": "mixture_context_only",
       "normalizedUnit": "g/kg",
       "commercialForm": null,
-      "doseEvidenceClass": "documented_practice"
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_html_table_7",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "id": "FAO1991-T7-thyme-2",
@@ -1431,7 +1746,14 @@
       "comparisonPolicy": "mixture_context_only",
       "normalizedUnit": "g/kg",
       "commercialForm": null,
-      "doseEvidenceClass": "documented_practice"
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_html_table_7",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "id": "FAO1991-T7-mustard-0",
@@ -1458,8 +1780,15 @@
       "safetyValidation": "não demonstrada",
       "comparisonPolicy": "mixture_context_only",
       "normalizedUnit": "g/kg",
-      "commercialForm": null,
-      "doseEvidenceClass": "documented_practice"
+      "commercialForm": "semente",
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_html_table_7",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "id": "FAO1991-T7-mustard-1",
@@ -1486,8 +1815,15 @@
       "safetyValidation": "não demonstrada",
       "comparisonPolicy": "mixture_context_only",
       "normalizedUnit": "g/kg",
-      "commercialForm": null,
-      "doseEvidenceClass": "documented_practice"
+      "commercialForm": "semente",
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_html_table_7",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "sourceId": "FAO-SSSP",
@@ -1515,7 +1851,14 @@
       "comparisonPolicy": "display_only",
       "normalizedUnit": "g/kg",
       "commercialForm": null,
-      "doseEvidenceClass": "documented_practice"
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_html_tables_3_6",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "sourceId": "EU-2016-JUN",
@@ -1571,7 +1914,14 @@
       "comparisonPolicy": "display_only",
       "normalizedUnit": "g/kg",
       "commercialForm": null,
-      "doseEvidenceClass": "documented_practice"
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_pdf_page_85_table_3_visual",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "id": "HH2007-T3-paprika",
@@ -1590,7 +1940,7 @@
         5
       ],
       "species": null,
-      "product": "Embutidos e carnes trituradas",
+      "product": "Frankfurter, especialidades de carne triturada e outros produtos",
       "conditions": "Massa de produto conforme cabeçalho; estágio da pesagem não explicitado.",
       "curingAgents": "desconhecidos",
       "applicability": "sensorial",
@@ -1599,7 +1949,14 @@
       "comparisonPolicy": "display_only",
       "normalizedUnit": "g/kg",
       "commercialForm": null,
-      "doseEvidenceClass": "documented_practice"
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_pdf_page_85_table_3_visual",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "id": "HH2007-T3-allspice",
@@ -1627,7 +1984,14 @@
       "comparisonPolicy": "display_only",
       "normalizedUnit": "g/kg",
       "commercialForm": null,
-      "doseEvidenceClass": "documented_practice"
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_pdf_page_85_table_3_visual",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "id": "HH2007-T3-mace",
@@ -1646,8 +2010,8 @@
         1
       ],
       "species": null,
-      "product": "Embutidos cozidos",
-      "conditions": "Massa de produto conforme cabeçalho; estágio da pesagem não explicitado.",
+      "product": "Embutidos de fígado, frankfurter, bologna e similares",
+      "conditions": "Massa de produto conforme cabeçalho; estágio da pesagem não explicitado. A fonte chama macis de flor; identificação botânica correta é arilo, sem inferir forma comercial.",
       "curingAgents": "desconhecidos",
       "applicability": "sensorial",
       "verificationStatus": "table_verified",
@@ -1655,7 +2019,14 @@
       "comparisonPolicy": "display_only",
       "normalizedUnit": "g/kg",
       "commercialForm": null,
-      "doseEvidenceClass": "documented_practice"
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_pdf_page_85_table_3_visual",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "id": "HH2007-T3-ginger",
@@ -1683,7 +2054,14 @@
       "comparisonPolicy": "display_only",
       "normalizedUnit": "g/kg",
       "commercialForm": null,
-      "doseEvidenceClass": "documented_practice"
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_pdf_page_85_table_3_visual",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "id": "HH2007-T3-nutmeg",
@@ -1702,7 +2080,7 @@
         1
       ],
       "species": null,
-      "product": "Embutidos e misturas gelatinosas",
+      "product": "Bologna, embutidos de presunto triturado, frankfurter, embutidos de fígado e misturas gelatinosas",
       "conditions": "Massa de produto conforme cabeçalho; estágio da pesagem não explicitado.",
       "curingAgents": "desconhecidos",
       "applicability": "sensorial",
@@ -1711,7 +2089,14 @@
       "comparisonPolicy": "display_only",
       "normalizedUnit": "g/kg",
       "commercialForm": null,
-      "doseEvidenceClass": "documented_practice"
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_pdf_page_85_table_3_visual",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "id": "HH2007-T3-clove",
@@ -1730,7 +2115,7 @@
         0.5
       ],
       "species": null,
-      "product": "Embutidos cozidos",
+      "product": "Bologna, misturas cárneas gelatinosas, embutidos de sangue e fígado",
       "conditions": "Massa de produto conforme cabeçalho; estágio da pesagem não explicitado.",
       "curingAgents": "desconhecidos",
       "applicability": "sensorial",
@@ -1739,7 +2124,14 @@
       "comparisonPolicy": "display_only",
       "normalizedUnit": "g/kg",
       "commercialForm": null,
-      "doseEvidenceClass": "documented_practice"
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_pdf_page_85_table_3_visual",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "id": "HH2007-T3-cinnamon",
@@ -1767,7 +2159,14 @@
       "comparisonPolicy": "display_only",
       "normalizedUnit": "g/kg",
       "commercialForm": null,
-      "doseEvidenceClass": "documented_practice"
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_pdf_page_85_table_3_visual",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "id": "HH2007-T3-cardamom",
@@ -1795,7 +2194,14 @@
       "comparisonPolicy": "display_only",
       "normalizedUnit": "g/kg",
       "commercialForm": null,
-      "doseEvidenceClass": "documented_practice"
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_pdf_page_85_table_3_visual",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "id": "HH2007-T3-celery",
@@ -1822,8 +2228,15 @@
       "safetyValidation": "não demonstrada",
       "comparisonPolicy": "display_only",
       "normalizedUnit": "g/kg",
-      "commercialForm": null,
-      "doseEvidenceClass": "documented_practice"
+      "commercialForm": "fruto comercializado como semente",
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_pdf_page_85_table_3_visual",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "id": "HH2007-T3-coriander",
@@ -1842,7 +2255,7 @@
         1
       ],
       "species": null,
-      "product": "Embutidos cozidos",
+      "product": "Frankfurter, presunto triturado e luncheon meat",
       "conditions": "Massa de produto conforme cabeçalho; estágio da pesagem não explicitado.",
       "curingAgents": "desconhecidos",
       "applicability": "sensorial",
@@ -1850,8 +2263,15 @@
       "safetyValidation": "não demonstrada",
       "comparisonPolicy": "display_only",
       "normalizedUnit": "g/kg",
-      "commercialForm": null,
-      "doseEvidenceClass": "documented_practice"
+      "commercialForm": "fruto comercializado como semente",
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_pdf_page_85_table_3_visual",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "id": "HH2007-T3-cumin",
@@ -1879,7 +2299,14 @@
       "comparisonPolicy": "display_only",
       "normalizedUnit": "g/kg",
       "commercialForm": null,
-      "doseEvidenceClass": "documented_practice"
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_pdf_page_85_table_3_visual",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "id": "HH2007-T3-onion",
@@ -1898,7 +2325,7 @@
         10
       ],
       "species": null,
-      "product": "Embutidos e massas cárneas",
+      "product": "Embutidos de fígado, misturas cárneas gelatinosas e pães de carne",
       "conditions": "Massa de produto conforme cabeçalho; estágio da pesagem não explicitado.",
       "curingAgents": "desconhecidos",
       "applicability": "sensorial",
@@ -1906,8 +2333,15 @@
       "safetyValidation": "não demonstrada",
       "comparisonPolicy": "display_only",
       "normalizedUnit": "g/kg",
-      "commercialForm": null,
-      "doseEvidenceClass": "documented_practice"
+      "commercialForm": "bulbo; processamento não especificado",
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_pdf_page_85_table_3_visual",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "id": "HH2007-T3-garlic",
@@ -1934,8 +2368,15 @@
       "safetyValidation": "não demonstrada",
       "comparisonPolicy": "display_only",
       "normalizedUnit": "g/kg",
-      "commercialForm": null,
-      "doseEvidenceClass": "documented_practice"
+      "commercialForm": "bulbo; processamento não especificado",
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_pdf_page_85_table_3_visual",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "id": "FAO-SSSP-T3-rosemary",
@@ -1963,7 +2404,14 @@
       "commercialForm": null,
       "comparisonPolicy": "display_only",
       "normalizedUnit": "g/kg",
-      "doseEvidenceClass": "documented_practice"
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_html_tables_3_6",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "id": "FAO-SSSP-T3-fenugreek",
@@ -1991,7 +2439,14 @@
       "commercialForm": null,
       "comparisonPolicy": "display_only",
       "normalizedUnit": "g/kg",
-      "doseEvidenceClass": "documented_practice"
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_html_tables_3_6",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "id": "FAO-SSSP-T3-mustard",
@@ -2019,7 +2474,14 @@
       "commercialForm": null,
       "comparisonPolicy": "display_only",
       "normalizedUnit": "g/kg",
-      "doseEvidenceClass": "documented_practice"
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_html_tables_3_6",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "id": "FAO-SSSP-T4-white-pepper",
@@ -2047,7 +2509,14 @@
       "commercialForm": null,
       "comparisonPolicy": "display_only",
       "normalizedUnit": "g/kg",
-      "doseEvidenceClass": "documented_practice"
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_html_tables_3_6",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "id": "FAO-SSSP-T4-black-pepper",
@@ -2075,7 +2544,14 @@
       "commercialForm": null,
       "comparisonPolicy": "display_only",
       "normalizedUnit": "g/kg",
-      "doseEvidenceClass": "documented_practice"
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_html_tables_3_6",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "id": "FAO-SSSP-T5-black-pepper",
@@ -2103,7 +2579,14 @@
       "commercialForm": null,
       "comparisonPolicy": "display_only",
       "normalizedUnit": "g/kg",
-      "doseEvidenceClass": "documented_practice"
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_html_tables_3_6",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "id": "FAO-SSSP-T5-rosemary",
@@ -2131,7 +2614,14 @@
       "commercialForm": null,
       "comparisonPolicy": "display_only",
       "normalizedUnit": "g/kg",
-      "doseEvidenceClass": "documented_practice"
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_html_tables_3_6",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "id": "FAO-SSSP-T5-oregano",
@@ -2159,7 +2649,14 @@
       "commercialForm": null,
       "comparisonPolicy": "display_only",
       "normalizedUnit": "g/kg",
-      "doseEvidenceClass": "documented_practice"
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_html_tables_3_6",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "id": "FAO-SSSP-T5-mustard",
@@ -2187,7 +2684,14 @@
       "commercialForm": null,
       "comparisonPolicy": "display_only",
       "normalizedUnit": "g/kg",
-      "doseEvidenceClass": "documented_practice"
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_html_tables_3_6",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "id": "FAO-SSSP-T6-white-pepper",
@@ -2215,7 +2719,14 @@
       "commercialForm": null,
       "comparisonPolicy": "display_only",
       "normalizedUnit": "g/kg",
-      "doseEvidenceClass": "documented_practice"
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_html_tables_3_6",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "id": "FAO-SSSP-T6-black-pepper",
@@ -2243,7 +2754,14 @@
       "commercialForm": null,
       "comparisonPolicy": "display_only",
       "normalizedUnit": "g/kg",
-      "doseEvidenceClass": "documented_practice"
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_html_tables_3_6",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "id": "FAO-SSSP-T6-rosemary",
@@ -2271,7 +2789,14 @@
       "commercialForm": null,
       "comparisonPolicy": "display_only",
       "normalizedUnit": "g/kg",
-      "doseEvidenceClass": "documented_practice"
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_html_tables_3_6",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "id": "FAO-SSSP-FRESH2-garlic",
@@ -2286,21 +2811,28 @@
         0.1,
         0.1
       ],
-      "denominator": "formulação",
+      "denominator": "carne e gordura",
       "product": "Linguiça suína fresca",
       "locator": "Capítulo Fresh sausages, formulação 2",
       "commercialForm": "fresh garlic",
       "kind": "manual",
-      "curingAgents": "não informado explicitamente",
+      "curingAgents": "nitrito/nitrato não listados na formulação",
       "species": null,
-      "conditions": "Formulação específica; não extrapolar a outras formas ou produtos. Comparação automática indisponível.",
+      "conditions": "Formulação específica; não extrapolar a outras formas ou produtos. Comparação automática indisponível. Base descrita: 60 kg barriga e 40 kg carne magra.",
       "applicability": "referência documental de condimentação",
       "verificationStatus": "formula_verified",
       "safetyValidation": "não demonstrada para NaCl isolado",
       "sourceUrl": "https://www.fao.org/4/x6556e/X6556E04.htm",
       "comparisonPolicy": "display_only",
       "normalizedUnit": "g/kg",
-      "doseEvidenceClass": "documented_practice"
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_html_fresh_formulation",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "id": "FAO-SSSP-MERGUEZ1-garlic",
@@ -2320,16 +2852,23 @@
       "locator": "Capítulo Fresh sausages, seção 5, formulação 1",
       "commercialForm": "garlic, fresh",
       "kind": "manual",
-      "curingAgents": "não informado explicitamente",
+      "curingAgents": "nitrito/nitrato não listados na formulação",
       "species": null,
-      "conditions": "Formulação específica; não extrapolar a outras formas ou produtos. Comparação automática indisponível.",
+      "conditions": "Formulação específica; não extrapolar a outras formas ou produtos. Comparação automática indisponível. Base descrita: 98 kg de carne/gordura e 2 kg de gelo por 100 kg de ingredientes básicos.",
       "applicability": "referência documental de condimentação",
       "verificationStatus": "formula_verified",
       "safetyValidation": "não demonstrada para NaCl isolado",
       "sourceUrl": "https://www.fao.org/4/x6556e/X6556E04.htm",
       "comparisonPolicy": "display_only",
       "normalizedUnit": "g/kg",
-      "doseEvidenceClass": "documented_practice"
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_html_fresh_formulation",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "id": "RGM2025-C-garlic",
@@ -2639,7 +3178,14 @@
       "verificationStatus": "formula_verified",
       "safetyValidation": "não demonstrada para NaCl isolado",
       "comparisonPolicy": "display_only",
-      "doseEvidenceClass": "documented_practice"
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_html_fresh_formulation",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "id": "ERIC23-WATER",
