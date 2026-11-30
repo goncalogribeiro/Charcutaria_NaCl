@@ -138,7 +138,7 @@
     {
       "id": "ERIC-BILTONG",
       "author": "Eric",
-      "year": null,
+      "year": 2026,
       "title": "Next Level Biltong",
       "url": "https://twoguysandacooler.com/next-level-biltong/",
       "status": "recipe_verified"
@@ -1879,14 +1879,22 @@
         1.2
       ],
       "ingredient": "Zimbro",
-      "conditions": "Referência sensorial contextual; não aplicar como protocolo de cura",
+      "conditions": "Referência sensorial contextual; não aplicar como protocolo de cura A base de 100 kg de carne definida na seção 3.6 inclui 10 kg de gordura; não equiparar a carne exclusivamente magra.",
       "applicability": "sensorial",
       "verificationStatus": "table_verified",
       "safetyValidation": "não demonstrada para NaCl isolado",
       "comparisonPolicy": "mass_basis_display_only",
       "normalizedUnit": "g/kg",
-      "commercialForm": null,
-      "doseEvidenceClass": "documented_practice"
+      "commercialForm": "gálbulos de zimbro triturados imediatamente antes da mistura",
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_html_section_3_6",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false,
+        "url": "https://eur-lex.europa.eu/legal-content/GA/TXT/?uri=CELEX%3A52016XC0527%2801%29"
+      }
     },
     {
       "id": "HH2007-T3-pepper",
@@ -2890,14 +2898,21 @@
       "kind": "experimento",
       "curingAgents": "nitrito/nitrato não listados nos lotes de chouriço",
       "species": null,
-      "conditions": "Formulação específica; não extrapolar a outras formas ou produtos. Comparação automática indisponível.",
+      "conditions": "Formulação específica; não extrapolar a outras formas ou produtos. Comparação automática indisponível. A mistura básica contém 80% carne suína magra e 20% gordura dorsal; denominador exato dos g/kg não explicitado adicionalmente. Não presumir base de produto acabado.",
       "applicability": "referência documental de condimentação",
       "verificationStatus": "methods_verified",
       "safetyValidation": "não demonstrada para NaCl isolado",
       "sourceUrl": "https://www.imrpress.com/journal/JFSFQ/76/4/10.31083/JFSFQ44461",
       "comparisonPolicy": "display_only",
       "normalizedUnit": "g/kg",
-      "doseEvidenceClass": "experimental_observation"
+      "doseEvidenceClass": "experimental_observation",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_html_methods",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "id": "RGM2025-A-paprika",
@@ -2919,14 +2934,21 @@
       "kind": "experimento",
       "curingAgents": "nitrito/nitrato não listados nos lotes de chouriço",
       "species": null,
-      "conditions": "Formulação específica; não extrapolar a outras formas ou produtos. Comparação automática indisponível.",
+      "conditions": "Formulação específica; não extrapolar a outras formas ou produtos. Comparação automática indisponível. A mistura básica contém 80% carne suína magra e 20% gordura dorsal; denominador exato dos g/kg não explicitado adicionalmente. Não presumir base de produto acabado.",
       "applicability": "referência documental de condimentação",
       "verificationStatus": "methods_verified",
       "safetyValidation": "não demonstrada para NaCl isolado",
       "sourceUrl": "https://www.imrpress.com/journal/JFSFQ/76/4/10.31083/JFSFQ44461",
       "comparisonPolicy": "display_only",
       "normalizedUnit": "g/kg",
-      "doseEvidenceClass": "experimental_observation"
+      "doseEvidenceClass": "experimental_observation",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_html_methods",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "id": "AFDO23-garlic",
@@ -2949,12 +2971,19 @@
       "kind": "manual",
       "curingAgents": "nitrito presente",
       "species": "Sus scrofa",
-      "conditions": "Forma específica; referência de condimentação, não recomendação; não extrapolar a outro produto ou forma.",
+      "conditions": "Forma específica; referência de condimentação, não recomendação; não extrapolar a outro produto ou forma. Percentual sobre massa crua da carne (green weight), não massa maturada.",
       "applicability": "documentary_display_only",
       "verificationStatus": "formula_verified",
       "safetyValidation": "não demonstrada para NaCl isolado",
       "comparisonPolicy": "display_only",
-      "doseEvidenceClass": "documented_practice"
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_pdf_printed_pages_77_78_visual",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "id": "AFDO23-fennel",
@@ -2977,12 +3006,19 @@
       "kind": "manual",
       "curingAgents": "nitrito presente",
       "species": "Sus scrofa",
-      "conditions": "Forma específica; referência de condimentação, não recomendação; não extrapolar a outro produto ou forma.",
+      "conditions": "Forma específica; referência de condimentação, não recomendação; não extrapolar a outro produto ou forma. Percentual sobre massa crua da carne (green weight), não massa maturada.",
       "applicability": "documentary_display_only",
       "verificationStatus": "formula_verified",
       "safetyValidation": "não demonstrada para NaCl isolado",
       "comparisonPolicy": "display_only",
-      "doseEvidenceClass": "documented_practice"
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_pdf_printed_pages_77_78_visual",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "id": "AFDO23-paprika",
@@ -3005,12 +3041,19 @@
       "kind": "manual",
       "curingAgents": "nitrito presente",
       "species": "Sus scrofa",
-      "conditions": "Forma específica; referência de condimentação, não recomendação; não extrapolar a outro produto ou forma.",
+      "conditions": "Forma específica; referência de condimentação, não recomendação; não extrapolar a outro produto ou forma. Percentual sobre massa crua da carne (green weight), não massa maturada.",
       "applicability": "documentary_display_only",
       "verificationStatus": "formula_verified",
       "safetyValidation": "não demonstrada para NaCl isolado",
       "comparisonPolicy": "display_only",
-      "doseEvidenceClass": "documented_practice"
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_pdf_printed_pages_77_78_visual",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "id": "ERIC23-garlic",
@@ -3033,12 +3076,19 @@
       "kind": "prática culinária",
       "curingAgents": "nitrito/nitrato não listados",
       "species": "Sus scrofa",
-      "conditions": "Forma específica; referência de condimentação, não recomendação; não extrapolar a outro produto ou forma.",
+      "conditions": "Forma específica; referência de condimentação, não recomendação; não extrapolar a outro produto ou forma. Base de 1000 g de pernil suíno 70/30; receita contém também alho picado e outros ingredientes, sem inferência de equivalência.",
       "applicability": "documentary_display_only",
       "verificationStatus": "recipe_verified",
       "safetyValidation": "não demonstrada para NaCl isolado",
       "comparisonPolicy": "display_only",
-      "doseEvidenceClass": "published_culinary_practice"
+      "doseEvidenceClass": "published_culinary_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_recipe_ingredients",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "id": "ERIC23-orange",
@@ -3061,12 +3111,19 @@
       "kind": "prática culinária",
       "curingAgents": "nitrito/nitrato não listados",
       "species": "Sus scrofa",
-      "conditions": "Forma específica; referência de condimentação, não recomendação; não extrapolar a outro produto ou forma.",
+      "conditions": "Forma específica; referência de condimentação, não recomendação; não extrapolar a outro produto ou forma. Base de 1000 g de pernil suíno 70/30; receita contém também alho picado e outros ingredientes, sem inferência de equivalência.",
       "applicability": "documentary_display_only",
       "verificationStatus": "recipe_verified",
       "safetyValidation": "não demonstrada para NaCl isolado",
       "comparisonPolicy": "display_only",
-      "doseEvidenceClass": "published_culinary_practice"
+      "doseEvidenceClass": "published_culinary_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_recipe_ingredients",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "id": "CLUBE-CAL-PEPPER",
@@ -3089,12 +3146,19 @@
       "kind": "prática culinária",
       "locator": "Tabela de ingredientes: 700 g pernil + 300 g gordura",
       "species": null,
-      "conditions": "Observação documental contextual; não é recomendação. Não converter volume em massa, nem extrapolar para outro produto.",
+      "conditions": "Observação documental contextual; não é recomendação. Não converter volume em massa, nem extrapolar para outro produto. A fonte lista sal de cura 1; não extrapolar para NaCl isolado.",
       "applicability": "documentary_display_only",
       "verificationStatus": "recipe_verified",
       "safetyValidation": "não demonstrada para NaCl isolado",
       "comparisonPolicy": "display_only",
-      "doseEvidenceClass": "published_culinary_practice"
+      "doseEvidenceClass": "published_culinary_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_recipe_ingredients",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "id": "ERIC23-BROWN",
@@ -3117,12 +3181,19 @@
       "kind": "prática culinária",
       "locator": "Ingredients: 1000 g pork shoulder",
       "species": null,
-      "conditions": "Observação documental contextual; não é recomendação. Não converter volume em massa, nem extrapolar para outro produto.",
+      "conditions": "Observação documental contextual; não é recomendação. Não converter volume em massa, nem extrapolar para outro produto. Base de 1000 g de pernil suíno 70/30; receita contém também alho picado e outros ingredientes, sem inferência de equivalência.",
       "applicability": "documentary_display_only",
       "verificationStatus": "recipe_verified",
       "safetyValidation": "não demonstrada para NaCl isolado",
       "comparisonPolicy": "display_only",
-      "doseEvidenceClass": "published_culinary_practice"
+      "doseEvidenceClass": "published_culinary_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_recipe_ingredients",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "id": "ERIC24-HONEY",
@@ -3150,7 +3221,14 @@
       "verificationStatus": "recipe_verified",
       "safetyValidation": "não demonstrada para NaCl isolado",
       "comparisonPolicy": "display_only",
-      "doseEvidenceClass": "published_culinary_practice"
+      "doseEvidenceClass": "published_culinary_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_recipe_ingredients",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "id": "FAO85-FRESH-SALT",
@@ -3205,12 +3283,19 @@
       "kind": "prática culinária",
       "locator": "Ingredients: 1000 g pork shoulder",
       "species": null,
-      "conditions": "Observação documental contextual; não é recomendação. Não converter volume em massa, nem extrapolar para outro produto.",
+      "conditions": "Observação documental contextual; não é recomendação. Não converter volume em massa, nem extrapolar para outro produto. Base de 1000 g de pernil suíno 70/30; receita contém também alho picado e outros ingredientes, sem inferência de equivalência.",
       "applicability": "documentary_display_only",
       "verificationStatus": "recipe_verified",
       "safetyValidation": "não demonstrada para NaCl isolado",
       "comparisonPolicy": "display_only",
-      "doseEvidenceClass": "published_culinary_practice"
+      "doseEvidenceClass": "published_culinary_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_recipe_ingredients",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "id": "ERIC24-WINE",
@@ -3238,7 +3323,14 @@
       "verificationStatus": "recipe_verified",
       "safetyValidation": "não demonstrada para NaCl isolado",
       "comparisonPolicy": "display_only",
-      "doseEvidenceClass": "published_culinary_practice"
+      "doseEvidenceClass": "published_culinary_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_recipe_ingredients",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "id": "ERIC-BILT-VINEGAR",
@@ -3258,12 +3350,19 @@
       "kind": "prática culinária",
       "locator": "Ingredients: 1000 g beef",
       "species": null,
-      "conditions": "Observação documental contextual; não é recomendação. Não converter volume em massa, nem extrapolar para outro produto.",
+      "conditions": "Observação documental contextual; não é recomendação. Não converter volume em massa, nem extrapolar para outro produto. Acidez do vinagre não especificada; a receita inclui molho Worcestershire, cuja composição não foi auditada.",
       "applicability": "documentary_display_only",
       "verificationStatus": "recipe_verified",
       "safetyValidation": "não demonstrada para NaCl isolado",
       "comparisonPolicy": "display_only",
-      "doseEvidenceClass": "published_culinary_practice"
+      "doseEvidenceClass": "published_culinary_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_recipe_ingredients",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     }
   ]
 }

@@ -126,3 +126,6 @@ Workflow 435 aprovado. Conferência de 78 registros: 48 FAO 1991 tabela 7 HTML; 
 
 ### Correção workflow 437
 Browser aprovado, static falhou na linha 222: expectativa de contagem 48 mixture_context_only e 43 display_only desatualizada após restrição de três registros de pimenta genérica. Corrigida para 45 e 46, preservando as restrições, os 92 registros e a asserção individual. Sem mudança de cache ou dados. CI pendente.
+
+### 12A.02A.7 — conclusão da reconferência das dosagens
+Workflow 439 aprovado. Restantes 14 registros conferidos nas sete fontes originais: EUR-Lex seção 3.6 por URL alternativa; RGM2025 métodos HTML; AFDO p. 77–78 visual (índices PDF 83–84); Carnitas, Butifarra, Biltong e Clube da Charcutaria listas originais de ingredientes HTML. Valores correspondentes. Zimbro forma triturada e base inclui gordura; AFDO massa crua; Carnitas pernil 70/30 e alho em duas formas; Biltong ano 2026, acidez desconhecida; RGM denominador não determinado adicionalmente; sal de cura na Calabresa. 92/92 com escopo registrado; não validação sanitária ou recomendação. Cache R37. Pendências: CI, revisão taxonômica residual e aceite final do módulo.
