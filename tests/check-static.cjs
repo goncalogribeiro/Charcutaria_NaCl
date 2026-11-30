@@ -79,3 +79,44 @@ try {
  assert.equal(index.counts.identified,index.counts.superseded+index.counts.excludedNonSuperseded+index.counts.canonicalCandidates);
  console.log('Persistent research index CLI verified');
 } finally {fs.rmSync(outputDir,{recursive:true,force:true});}
+
+
+/* Full documentary inventory: preserve legacy canonical status and all auxiliary arrays. */
+const {buildInventory}=require('../scripts/build-research-inventory.cjs');
+const inventory=buildInventory(researchDir);
+assert.equal(inventory.counts.files,researchFiles);
+assert.equal(new Set(inventory.entries.map(e=>e.key)).size,inventory.entries.length);
+assert.equal(inventory.counts.legacyCanonicalCandidates,index.counts.canonicalCandidates);
+assert.deepEqual(inventory,buildInventory(researchDir));
+assert.ok(inventory.entries.every(e=>e.safetyValidation===false&&e.operationalUse===false));
+for(const f of inventory.files){
+ const raw=JSON.parse(fs.readFileSync(path.join(researchDir,f.file),'utf8'));
+ for(const a of f.arrays){
+  assert.equal(a.count,raw[a.field].length);
+  assert.equal(inventory.entries.filter(e=>e.file===f.file&&e.field===a.field).length,a.count);
+ }
+}
+for(const e of index.entries){
+ const found=inventory.entries.find(z=>z.file===e.file&&z.field==='records'&&z.originalId===e.id);
+ assert.ok(found,e.id);assert.equal(found.legacyCanonicalCandidate,e.canonicalCandidate);assert.equal(found.legacySupersededBy,e.supersededBy);
+ if(e.quarantined)assert.equal(found.quarantined,true);
+}
+const fixture=fs.mkdtempSync(path.join(os.tmpdir(),'inventory-'));
+try{
+ const put=(name,d)=>fs.writeFileSync(path.join(fixture,name),JSON.stringify(d));
+ put('old-10d.json',{status:'research_only',records:[{id:'same'},{id:'q',status:'quarantined'}],links:[{canonical:'same'}]});
+ put('new-12a.json',{status:'research_only',records:[{id:'same'},{id:'same'}]});
+ put('fixture-11b.json',{status:'research_only',records:[{id:'a'},{id:'b',supersedes:'a'}]});
+ const v=buildInventory(fixture);
+ assert.equal(v.counts.files,3);assert.equal(v.counts.recordLocations,6);assert.equal(v.counts.locations,7);
+ assert.equal(v.collisions.find(c=>c.id==='same').locations.length,3);
+ assert.equal(new Set(v.entries.map(e=>e.key)).size,7);
+ assert.equal(v.entries.find(e=>e.originalId==='q').quarantined,true);
+ assert.equal(v.entries.find(e=>e.originalId==='a').legacyCanonicalCandidate,false);
+ assert.equal(v.entries.find(e=>e.originalId==='b').legacyCanonicalCandidate,true);
+ assert.ok(v.entries.filter(e=>e.originalId==='same').every(e=>e.legacyCanonicalCandidate===null));
+ const out=path.join(fixture,'output.tmp');
+ execFileSync(process.execPath,['scripts/build-research-inventory.cjs',fixture,out]);
+ assert.deepEqual(JSON.parse(fs.readFileSync(out,'utf8')),v);
+}finally{fs.rmSync(fixture,{recursive:true,force:true});}
+console.log('Unified documentary inventory tests passed: '+JSON.stringify(inventory.counts));
