@@ -48,6 +48,12 @@ const ingredientCatalog = {
         "limitations": "Aroma não generalizado entre formas.",
         "safetyValidation": false,
         "operationalUse": false
+      },
+      "sensoryReview": {
+        "status": "documentary_attribute_available",
+        "reason": "Aroma não generalizado entre formas.",
+        "safetyValidation": false,
+        "operationalUse": false
       }
     },
     {
@@ -88,6 +94,12 @@ const ingredientCatalog = {
         "limitations": "Descrição da forma especificada na fonte, não avaliação sensorial de carne. Sem intensidade validada.",
         "safetyValidation": false,
         "operationalUse": false
+      },
+      "sensoryReview": {
+        "status": "documentary_attribute_available",
+        "reason": "Descrição da forma especificada na fonte, não avaliação sensorial de carne. Sem intensidade validada.",
+        "safetyValidation": false,
+        "operationalUse": false
       }
     },
     {
@@ -119,7 +131,29 @@ const ingredientCatalog = {
       "phytochemistryIds": [],
       "historicalCoverageId": "COVER11A-03",
       "safetyValidation": false,
-      "operationalUse": false
+      "operationalUse": false,
+      "sensoryDocumentary": {
+        "source": {
+          "id": "CHOI2017",
+          "year": 2017,
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28450021/",
+          "locator": "Resumo, análise descritiva e voláteis"
+        },
+        "form": "bulbo fresco e pós secos por convecção",
+        "aroma": "Notas verdes na cebola fresca; notas caramelizadas associadas à secagem",
+        "taste": null,
+        "chemesthesis": null,
+        "status": "experimental_olfactory_observation",
+        "limitations": "Atributos dependem da secagem; impressão adocicada não foi classificada como gosto doce. Resumo consultado; tabelas integrais não auditadas.",
+        "safetyValidation": false,
+        "operationalUse": false
+      },
+      "sensoryReview": {
+        "status": "documentary_attribute_available",
+        "reason": "Atributos dependem da secagem; impressão adocicada não foi classificada como gosto doce. Resumo consultado; tabelas integrais não auditadas.",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "name": "Alho",
@@ -164,6 +198,12 @@ const ingredientCatalog = {
         "chemesthesis": null,
         "status": "identity_or_processing_context_only",
         "limitations": "Perfil volátil varia com processamento; confirmar apresentação antes de atribuir descritor.",
+        "safetyValidation": false,
+        "operationalUse": false
+      },
+      "sensoryReview": {
+        "status": "context_only",
+        "reason": "Perfil volátil varia com processamento; confirmar apresentação antes de atribuir descritor.",
         "safetyValidation": false,
         "operationalUse": false
       }
@@ -224,6 +264,12 @@ const ingredientCatalog = {
         "limitations": "Descrição da forma especificada na fonte, não avaliação sensorial de carne. Sem intensidade validada.",
         "safetyValidation": false,
         "operationalUse": false
+      },
+      "sensoryReview": {
+        "status": "documentary_attribute_available",
+        "reason": "Descrição da forma especificada na fonte, não avaliação sensorial de carne. Sem intensidade validada.",
+        "safetyValidation": false,
+        "operationalUse": false
       }
     },
     {
@@ -272,6 +318,12 @@ const ingredientCatalog = {
         "chemesthesis": null,
         "status": "institutional_qualitative_description",
         "limitations": "Descrição da forma especificada na fonte, não avaliação sensorial de carne. Sem intensidade validada.",
+        "safetyValidation": false,
+        "operationalUse": false
+      },
+      "sensoryReview": {
+        "status": "documentary_attribute_available",
+        "reason": "Descrição da forma especificada na fonte, não avaliação sensorial de carne. Sem intensidade validada.",
         "safetyValidation": false,
         "operationalUse": false
       }
@@ -324,6 +376,12 @@ const ingredientCatalog = {
         "chemesthesis": null,
         "status": "identity_or_processing_context_only",
         "limitations": "A fonte descreve sabor aromático e identifica d-carvona, sem distinguir modalidades; não atribuir aroma mentolado.",
+        "safetyValidation": false,
+        "operationalUse": false
+      },
+      "sensoryReview": {
+        "status": "context_only",
+        "reason": "A fonte descreve sabor aromático e identifica d-carvona, sem distinguir modalidades; não atribuir aroma mentolado.",
         "safetyValidation": false,
         "operationalUse": false
       }
@@ -382,6 +440,12 @@ const ingredientCatalog = {
         "limitations": "Descrição da forma especificada na fonte, não avaliação sensorial de carne. Sem intensidade validada.",
         "safetyValidation": false,
         "operationalUse": false
+      },
+      "sensoryReview": {
+        "status": "documentary_attribute_available",
+        "reason": "Descrição da forma especificada na fonte, não avaliação sensorial de carne. Sem intensidade validada.",
+        "safetyValidation": false,
+        "operationalUse": false
       }
     },
     {
@@ -430,6 +494,12 @@ const ingredientCatalog = {
         "chemesthesis": null,
         "status": "institutional_qualitative_description",
         "limitations": "Descrição da forma especificada na fonte, não avaliação sensorial de carne. Sem intensidade validada.",
+        "safetyValidation": false,
+        "operationalUse": false
+      },
+      "sensoryReview": {
+        "status": "documentary_attribute_available",
+        "reason": "Descrição da forma especificada na fonte, não avaliação sensorial de carne. Sem intensidade validada.",
         "safetyValidation": false,
         "operationalUse": false
       }
@@ -486,6 +556,12 @@ const ingredientCatalog = {
         "limitations": "Descrição da forma especificada na fonte, não avaliação sensorial de carne. Sem intensidade validada.",
         "safetyValidation": false,
         "operationalUse": false
+      },
+      "sensoryReview": {
+        "status": "documentary_attribute_available",
+        "reason": "Descrição da forma especificada na fonte, não avaliação sensorial de carne. Sem intensidade validada.",
+        "safetyValidation": false,
+        "operationalUse": false
       }
     },
     {
@@ -525,6 +601,12 @@ const ingredientCatalog = {
         "chemesthesis": null,
         "status": "identity_or_processing_context_only",
         "limitations": "Espécie e preparo precisam ser identificados; não atribuir pungência uniforme.",
+        "safetyValidation": false,
+        "operationalUse": false
+      },
+      "sensoryReview": {
+        "status": "context_only",
+        "reason": "Espécie e preparo precisam ser identificados; não atribuir pungência uniforme.",
         "safetyValidation": false,
         "operationalUse": false
       }
@@ -568,6 +650,12 @@ const ingredientCatalog = {
         "chemesthesis": "Depende da apresentação",
         "status": "documentary_qualitative_description",
         "limitations": "Definição FDA abrange não pungente e ligeiramente pungente; não extrapolar a todas as pápricas comerciais.",
+        "safetyValidation": false,
+        "operationalUse": false
+      },
+      "sensoryReview": {
+        "status": "documentary_attribute_available",
+        "reason": "Definição FDA abrange não pungente e ligeiramente pungente; não extrapolar a todas as pápricas comerciais.",
         "safetyValidation": false,
         "operationalUse": false
       }
@@ -661,6 +749,12 @@ const ingredientCatalog = {
         "limitations": "Descrição da forma especificada na fonte, não avaliação sensorial de carne. Sem intensidade validada.",
         "safetyValidation": false,
         "operationalUse": false
+      },
+      "sensoryReview": {
+        "status": "documentary_attribute_available",
+        "reason": "Descrição da forma especificada na fonte, não avaliação sensorial de carne. Sem intensidade validada.",
+        "safetyValidation": false,
+        "operationalUse": false
       }
     },
     {
@@ -713,6 +807,12 @@ const ingredientCatalog = {
         "limitations": "Descrição da forma especificada na fonte, não avaliação sensorial de carne. Sem intensidade validada.",
         "safetyValidation": false,
         "operationalUse": false
+      },
+      "sensoryReview": {
+        "status": "documentary_attribute_available",
+        "reason": "Descrição da forma especificada na fonte, não avaliação sensorial de carne. Sem intensidade validada.",
+        "safetyValidation": false,
+        "operationalUse": false
       }
     },
     {
@@ -763,6 +863,12 @@ const ingredientCatalog = {
         "chemesthesis": null,
         "status": "experimental_olfactory_observation",
         "limitations": "Oito amostras comerciais de alho em pó; não transferir a alho granulado ou fresco.",
+        "safetyValidation": false,
+        "operationalUse": false
+      },
+      "sensoryReview": {
+        "status": "documentary_attribute_available",
+        "reason": "Oito amostras comerciais de alho em pó; não transferir a alho granulado ou fresco.",
         "safetyValidation": false,
         "operationalUse": false
       }
@@ -818,6 +924,12 @@ const ingredientCatalog = {
         "limitations": "A formação de alicina após ruptura dos tecidos e sua degradação alteram o aroma; não transferir a alho seco.",
         "safetyValidation": false,
         "operationalUse": false
+      },
+      "sensoryReview": {
+        "status": "documentary_attribute_available",
+        "reason": "A formação de alicina após ruptura dos tecidos e sua degradação alteram o aroma; não transferir a alho seco.",
+        "safetyValidation": false,
+        "operationalUse": false
       }
     },
     {
@@ -858,6 +970,12 @@ const ingredientCatalog = {
         "limitations": "Descrição da forma especificada na fonte, não avaliação sensorial de carne. Sem intensidade validada.",
         "safetyValidation": false,
         "operationalUse": false
+      },
+      "sensoryReview": {
+        "status": "documentary_attribute_available",
+        "reason": "Descrição da forma especificada na fonte, não avaliação sensorial de carne. Sem intensidade validada.",
+        "safetyValidation": false,
+        "operationalUse": false
       }
     },
     {
@@ -889,7 +1007,29 @@ const ingredientCatalog = {
       "phytochemistryIds": [],
       "historicalCoverageId": "COVER11A-19",
       "safetyValidation": false,
-      "operationalUse": false
+      "operationalUse": false,
+      "sensoryDocumentary": {
+        "source": {
+          "id": "EU-VERA-2025",
+          "year": 2025,
+          "url": "https://eur-lex.europa.eu/eli/C/2025/3697/oj/eng",
+          "locator": "Descrição do produto, Pimentón de la Vera"
+        },
+        "form": "frutos secos com fumaça de madeira e moídos",
+        "aroma": "Defumado, característico da secagem com fumaça de madeira",
+        "taste": null,
+        "chemesthesis": null,
+        "status": "institutional_qualitative_description",
+        "limitations": "Especificação DOP; não generalizar intensidade ou pungência a outras pápricas, nem inferir segurança.",
+        "safetyValidation": false,
+        "operationalUse": false
+      },
+      "sensoryReview": {
+        "status": "documentary_attribute_available",
+        "reason": "Especificação DOP; não generalizar intensidade ou pungência a outras pápricas, nem inferir segurança.",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "name": "Alecrim",
@@ -945,6 +1085,12 @@ const ingredientCatalog = {
         "chemesthesis": null,
         "status": "institutional_qualitative_description",
         "limitations": "Descrição da forma especificada na fonte, não avaliação sensorial de carne. Sem intensidade validada.",
+        "safetyValidation": false,
+        "operationalUse": false
+      },
+      "sensoryReview": {
+        "status": "documentary_attribute_available",
+        "reason": "Descrição da forma especificada na fonte, não avaliação sensorial de carne. Sem intensidade validada.",
         "safetyValidation": false,
         "operationalUse": false
       }
@@ -1007,6 +1153,12 @@ const ingredientCatalog = {
         "limitations": "Descrição da forma especificada na fonte, não avaliação sensorial de carne. Sem intensidade validada.",
         "safetyValidation": false,
         "operationalUse": false
+      },
+      "sensoryReview": {
+        "status": "documentary_attribute_available",
+        "reason": "Descrição da forma especificada na fonte, não avaliação sensorial de carne. Sem intensidade validada.",
+        "safetyValidation": false,
+        "operationalUse": false
       }
     },
     {
@@ -1061,6 +1213,12 @@ const ingredientCatalog = {
         "limitations": "Descrição da forma especificada na fonte, não avaliação sensorial de carne. Sem intensidade validada.",
         "safetyValidation": false,
         "operationalUse": false
+      },
+      "sensoryReview": {
+        "status": "documentary_attribute_available",
+        "reason": "Descrição da forma especificada na fonte, não avaliação sensorial de carne. Sem intensidade validada.",
+        "safetyValidation": false,
+        "operationalUse": false
       }
     },
     {
@@ -1108,7 +1266,29 @@ const ingredientCatalog = {
       ],
       "historicalCoverageId": "COVER11A-23",
       "safetyValidation": false,
-      "operationalUse": false
+      "operationalUse": false,
+      "sensoryDocumentary": {
+        "source": {
+          "id": "FALASCA2016",
+          "year": 2016,
+          "url": "https://www.sciencedirect.com/science/article/pii/S0305197816301880",
+          "locator": "Introdução"
+        },
+        "form": "gálbulos de Juniperus communis",
+        "aroma": "Aroma de conífera, balsâmico, com nota frutada discreta",
+        "taste": "Ligeiramente amargo",
+        "chemesthesis": null,
+        "status": "literature_qualitative_description",
+        "limitations": "Descrição bibliográfica na introdução, não ensaio sensorial do estudo. Composição depende de origem e maturação.",
+        "safetyValidation": false,
+        "operationalUse": false
+      },
+      "sensoryReview": {
+        "status": "documentary_attribute_available",
+        "reason": "Descrição bibliográfica na introdução, não ensaio sensorial do estudo. Composição depende de origem e maturação.",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "name": "Coentro",
@@ -1168,6 +1348,12 @@ const ingredientCatalog = {
         "limitations": "Descrição da forma especificada na fonte, não avaliação sensorial de carne. Sem intensidade validada.",
         "safetyValidation": false,
         "operationalUse": false
+      },
+      "sensoryReview": {
+        "status": "documentary_attribute_available",
+        "reason": "Descrição da forma especificada na fonte, não avaliação sensorial de carne. Sem intensidade validada.",
+        "safetyValidation": false,
+        "operationalUse": false
       }
     },
     {
@@ -1221,6 +1407,12 @@ const ingredientCatalog = {
         "chemesthesis": null,
         "status": "experimental_olfactory_observation",
         "limitations": "Descrição de compostos odoríferos em extratos; não é perfil sensorial integral ou intensidade no produto.",
+        "safetyValidation": false,
+        "operationalUse": false
+      },
+      "sensoryReview": {
+        "status": "documentary_attribute_available",
+        "reason": "Descrição de compostos odoríferos em extratos; não é perfil sensorial integral ou intensidade no produto.",
         "safetyValidation": false,
         "operationalUse": false
       }
@@ -1279,6 +1471,12 @@ const ingredientCatalog = {
         "chemesthesis": null,
         "status": "institutional_qualitative_description",
         "limitations": "Descrição da forma especificada na fonte, não avaliação sensorial de carne. Sem intensidade validada.",
+        "safetyValidation": false,
+        "operationalUse": false
+      },
+      "sensoryReview": {
+        "status": "documentary_attribute_available",
+        "reason": "Descrição da forma especificada na fonte, não avaliação sensorial de carne. Sem intensidade validada.",
         "safetyValidation": false,
         "operationalUse": false
       }
@@ -1341,6 +1539,12 @@ const ingredientCatalog = {
         "limitations": "Descrição da forma especificada na fonte, não avaliação sensorial de carne. Sem intensidade validada.",
         "safetyValidation": false,
         "operationalUse": false
+      },
+      "sensoryReview": {
+        "status": "documentary_attribute_available",
+        "reason": "Descrição da forma especificada na fonte, não avaliação sensorial de carne. Sem intensidade validada.",
+        "safetyValidation": false,
+        "operationalUse": false
       }
     },
     {
@@ -1395,6 +1599,12 @@ const ingredientCatalog = {
         "chemesthesis": "Pungente",
         "status": "institutional_qualitative_description",
         "limitations": "Descrição da forma especificada na fonte, não avaliação sensorial de carne. Sem intensidade validada.",
+        "safetyValidation": false,
+        "operationalUse": false
+      },
+      "sensoryReview": {
+        "status": "documentary_attribute_available",
+        "reason": "Descrição da forma especificada na fonte, não avaliação sensorial de carne. Sem intensidade validada.",
         "safetyValidation": false,
         "operationalUse": false
       }
@@ -1453,6 +1663,12 @@ const ingredientCatalog = {
         "limitations": "Descrição da forma especificada na fonte, não avaliação sensorial de carne. Sem intensidade validada.",
         "safetyValidation": false,
         "operationalUse": false
+      },
+      "sensoryReview": {
+        "status": "documentary_attribute_available",
+        "reason": "Descrição da forma especificada na fonte, não avaliação sensorial de carne. Sem intensidade validada.",
+        "safetyValidation": false,
+        "operationalUse": false
       }
     },
     {
@@ -1506,6 +1722,12 @@ const ingredientCatalog = {
         "chemesthesis": "Pungente",
         "status": "documentary_qualitative_description",
         "limitations": "Não adotar atribuição histórica da pungência ao zingibereno; não transferir a rizoma fresco.",
+        "safetyValidation": false,
+        "operationalUse": false
+      },
+      "sensoryReview": {
+        "status": "documentary_attribute_available",
+        "reason": "Não adotar atribuição histórica da pungência ao zingibereno; não transferir a rizoma fresco.",
         "safetyValidation": false,
         "operationalUse": false
       }
@@ -1563,6 +1785,12 @@ const ingredientCatalog = {
         "limitations": "Descrição da forma especificada na fonte, não avaliação sensorial de carne. Sem intensidade validada.",
         "safetyValidation": false,
         "operationalUse": false
+      },
+      "sensoryReview": {
+        "status": "documentary_attribute_available",
+        "reason": "Descrição da forma especificada na fonte, não avaliação sensorial de carne. Sem intensidade validada.",
+        "safetyValidation": false,
+        "operationalUse": false
       }
     },
     {
@@ -1606,6 +1834,12 @@ const ingredientCatalog = {
         "chemesthesis": null,
         "status": "identity_or_processing_context_only",
         "limitations": "Não equiparar semente, farinha e pasta.",
+        "safetyValidation": false,
+        "operationalUse": false
+      },
+      "sensoryReview": {
+        "status": "context_only",
+        "reason": "Não equiparar semente, farinha e pasta.",
         "safetyValidation": false,
         "operationalUse": false
       }
@@ -1662,6 +1896,12 @@ const ingredientCatalog = {
         "limitations": "Descrição da forma especificada na fonte, não avaliação sensorial de carne. Sem intensidade validada.",
         "safetyValidation": false,
         "operationalUse": false
+      },
+      "sensoryReview": {
+        "status": "documentary_attribute_available",
+        "reason": "Descrição da forma especificada na fonte, não avaliação sensorial de carne. Sem intensidade validada.",
+        "safetyValidation": false,
+        "operationalUse": false
       }
     },
     {
@@ -1700,6 +1940,12 @@ const ingredientCatalog = {
         "chemesthesis": null,
         "status": "institutional_qualitative_description",
         "limitations": "Descrição da forma especificada na fonte, não avaliação sensorial de carne. Sem intensidade validada.",
+        "safetyValidation": false,
+        "operationalUse": false
+      },
+      "sensoryReview": {
+        "status": "documentary_attribute_available",
+        "reason": "Descrição da forma especificada na fonte, não avaliação sensorial de carne. Sem intensidade validada.",
         "safetyValidation": false,
         "operationalUse": false
       }
@@ -1805,6 +2051,12 @@ const ingredientCatalog = {
         "limitations": "Descrição da forma especificada na fonte, não avaliação sensorial de carne. Sem intensidade validada.",
         "safetyValidation": false,
         "operationalUse": false
+      },
+      "sensoryReview": {
+        "status": "documentary_attribute_available",
+        "reason": "Descrição da forma especificada na fonte, não avaliação sensorial de carne. Sem intensidade validada.",
+        "safetyValidation": false,
+        "operationalUse": false
       }
     },
     {
@@ -1854,6 +2106,12 @@ const ingredientCatalog = {
         "limitations": "Fonte relativa a dedo-de-moça; não transferir faixa Scoville nem aroma a todos os produtos comerciais.",
         "safetyValidation": false,
         "operationalUse": false
+      },
+      "sensoryReview": {
+        "status": "documentary_attribute_available",
+        "reason": "Fonte relativa a dedo-de-moça; não transferir faixa Scoville nem aroma a todos os produtos comerciais.",
+        "safetyValidation": false,
+        "operationalUse": false
       }
     },
     {
@@ -1885,7 +2143,29 @@ const ingredientCatalog = {
       "phytochemistryIds": [],
       "historicalCoverageId": "COVER11A-37",
       "safetyValidation": false,
-      "operationalUse": false
+      "operationalUse": false,
+      "sensoryDocumentary": {
+        "source": {
+          "id": "CITRUS-DRY-2020",
+          "year": 2020,
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6977496/",
+          "locator": "Introdução e métodos; composição do óleo essencial"
+        },
+        "form": "flavedo de Citrus sinensis cv. Thomson navel, fresco e submetido à secagem",
+        "aroma": null,
+        "taste": null,
+        "chemesthesis": null,
+        "status": "identity_or_processing_context_only",
+        "limitations": "Óleo essencial localizado no flavedo; método de secagem altera composição. Não equiparar raspas frescas, casca seca e óleo essencial; estudo não estabelece descritor sensorial integral.",
+        "safetyValidation": false,
+        "operationalUse": false
+      },
+      "sensoryReview": {
+        "status": "context_only",
+        "reason": "Óleo essencial localizado no flavedo; método de secagem altera composição. Não equiparar raspas frescas, casca seca e óleo essencial; estudo não estabelece descritor sensorial integral.",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "name": "NaCl",

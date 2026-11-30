@@ -236,10 +236,12 @@ assert.throws(()=>selectHistoricalDoses(historicalFile,[historicalDecisions[0],h
 console.log('Historical field selection gate verified: 92 existing documentary records');
 
 const sensoryEntries=ingredientEntries.filter(e=>e.sensoryDocumentary);
-assert.equal(sensoryEntries.length,32);for(const e of sensoryEntries){const s=e.sensoryDocumentary;assert.ok(s.form&&s.source.url&&s.source.locator&&s.limitations);assert.equal(s.safetyValidation,false);assert.equal(s.operationalUse,false);assert.ok(['aroma','taste','chemesthesis'].every(k=>s[k]===null||typeof s[k]==='string'));}
+assert.equal(sensoryEntries.length,36);for(const e of sensoryEntries){const s=e.sensoryDocumentary;assert.ok(s.form&&s.source.url&&s.source.locator&&s.limitations);assert.equal(s.safetyValidation,false);assert.equal(s.operationalUse,false);assert.ok(['aroma','taste','chemesthesis'].every(k=>s[k]===null||typeof s[k]==='string'));}
 assert.equal(registryPhy.descriptors.filter(d=>d.sourceId).length,16);
-console.log('Documentary sensory descriptions verified: 32 ingredients, 16 sourced compound descriptors');
+console.log('Documentary sensory descriptions verified: 36 ingredients, 16 sourced compound descriptors');
 
 assert.ok(registryPhy.descriptors.every(d=>registryPhy.sources.some(s=>s.id===d.sourceId)));assert.equal(ingredientEntries.find(e=>e.name==='Alho fresco').sensoryDocumentary.source.id,'ABE2020');assert.equal(ingredientEntries.find(e=>e.name==='Pimenta não especificada').sensoryDocumentary,undefined);
 
-assert.equal(ingredientEntries.find(e=>e.name==='Pimenta não especificada').sensoryReview.status,'identity_required');assert.equal(ingredientEntries.find(e=>e.name==='Mostarda').sensoryDocumentary.chemesthesis,null);assert.equal(sensoryEntries.filter(e=>e.sensoryDocumentary.status==='identity_or_processing_context_only').length,4);
+assert.equal(ingredientEntries.find(e=>e.name==='Pimenta não especificada').sensoryReview.status,'identity_required');assert.equal(ingredientEntries.find(e=>e.name==='Mostarda').sensoryDocumentary.chemesthesis,null);assert.equal(sensoryEntries.filter(e=>e.sensoryDocumentary.status==='identity_or_processing_context_only').length,5);
+
+assert.equal(ingredientEntries.filter(e=>e.category==='spice'&&e.sensoryReview).length,37);assert.equal(sensoryEntries.filter(e=>['aroma','taste','chemesthesis'].some(k=>e.sensoryDocumentary[k]!==null)).length,31);assert.equal(ingredientEntries.find(e=>e.name==='Casca de laranja').sensoryDocumentary.aroma,null);
