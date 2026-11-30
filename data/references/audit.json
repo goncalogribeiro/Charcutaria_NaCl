@@ -92,6 +92,16 @@
       "isbn": "978-974-7946-99-4",
       "status": "table_verified",
       "fullTextStatus": "obtained"
+    },
+    {
+      "id": "RGM-2025",
+      "author": "Rodríguez-González, M.; Martínez, S.; Carballo, J.",
+      "year": 2025,
+      "title": "Impact of Added Spices on Biogenic Amine Generation During the Manufacture of Two Traditional Spanish Sausages",
+      "doi": "10.31083/JFSFQ44461",
+      "url": "https://www.imrpress.com/journal/JFSFQ/76/4/10.31083/JFSFQ44461",
+      "status": "methods_verified",
+      "fullTextStatus": "obtained"
     }
   ],
   "claims": [
@@ -1930,6 +1940,110 @@
       "verificationStatus": "table_verified",
       "safetyValidation": "não demonstrada para NaCl isolado",
       "commercialForm": null
+    },
+    {
+      "id": "FAO-SSSP-FRESH2-garlic",
+      "sourceId": "FAO-SSSP",
+      "ingredient": "Alho fresco",
+      "originalValue": [
+        0.1,
+        0.1
+      ],
+      "originalUnit": "g/kg",
+      "normalizedValue": [
+        0.1,
+        0.1
+      ],
+      "denominator": "formulação",
+      "product": "Linguiça suína fresca",
+      "locator": "Capítulo Fresh sausages, formulação 2",
+      "commercialForm": "fresh garlic",
+      "kind": "manual",
+      "curingAgents": "não informado explicitamente",
+      "species": null,
+      "conditions": "Formulação específica; não extrapolar a outras formas ou produtos. Comparação automática indisponível.",
+      "applicability": "referência documental de condimentação",
+      "verificationStatus": "formula_verified",
+      "safetyValidation": "não demonstrada para NaCl isolado",
+      "sourceUrl": "https://www.fao.org/4/x6556e/X6556E04.htm"
+    },
+    {
+      "id": "FAO-SSSP-MERGUEZ1-garlic",
+      "sourceId": "FAO-SSSP",
+      "ingredient": "Alho fresco",
+      "originalValue": [
+        0.4,
+        0.4
+      ],
+      "originalUnit": "g/kg",
+      "normalizedValue": [
+        0.4,
+        0.4
+      ],
+      "denominator": "formulação",
+      "product": "Merguez",
+      "locator": "Capítulo Fresh sausages, seção 5, formulação 1",
+      "commercialForm": "garlic, fresh",
+      "kind": "manual",
+      "curingAgents": "não informado explicitamente",
+      "species": null,
+      "conditions": "Formulação específica; não extrapolar a outras formas ou produtos. Comparação automática indisponível.",
+      "applicability": "referência documental de condimentação",
+      "verificationStatus": "formula_verified",
+      "safetyValidation": "não demonstrada para NaCl isolado",
+      "sourceUrl": "https://www.fao.org/4/x6556e/X6556E04.htm"
+    },
+    {
+      "id": "RGM2025-C-garlic",
+      "sourceId": "RGM-2025",
+      "ingredient": "Alho fresco",
+      "originalValue": [
+        4,
+        4
+      ],
+      "originalUnit": "g/kg",
+      "normalizedValue": [
+        4,
+        4
+      ],
+      "denominator": "base de massa não explicitada além de g/kg na formulação",
+      "product": "Chouriço galego experimental",
+      "locator": "Seções 2.1 e 2.3, lotes C/E",
+      "commercialForm": "dentes frescos finamente picados",
+      "kind": "experimento",
+      "curingAgents": "nitrito/nitrato não listados nos lotes de chouriço",
+      "species": null,
+      "conditions": "Formulação específica; não extrapolar a outras formas ou produtos. Comparação automática indisponível.",
+      "applicability": "referência documental de condimentação",
+      "verificationStatus": "methods_verified",
+      "safetyValidation": "não demonstrada para NaCl isolado",
+      "sourceUrl": "https://www.imrpress.com/journal/JFSFQ/76/4/10.31083/JFSFQ44461"
+    },
+    {
+      "id": "RGM2025-A-paprika",
+      "sourceId": "RGM-2025",
+      "ingredient": "Páprica doce",
+      "originalValue": [
+        22,
+        22
+      ],
+      "originalUnit": "g/kg",
+      "normalizedValue": [
+        22,
+        22
+      ],
+      "denominator": "base de massa não explicitada além de g/kg na formulação",
+      "product": "Chouriço galego experimental",
+      "locator": "Seções 2.1 e 2.3, lotes A–E",
+      "commercialForm": "páprica doce comercial; defumação não especificada",
+      "kind": "experimento",
+      "curingAgents": "nitrito/nitrato não listados nos lotes de chouriço",
+      "species": null,
+      "conditions": "Formulação específica; não extrapolar a outras formas ou produtos. Comparação automática indisponível.",
+      "applicability": "referência documental de condimentação",
+      "verificationStatus": "methods_verified",
+      "safetyValidation": "não demonstrada para NaCl isolado",
+      "sourceUrl": "https://www.imrpress.com/journal/JFSFQ/76/4/10.31083/JFSFQ44461"
     }
   ]
 }

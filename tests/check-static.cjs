@@ -204,7 +204,7 @@ assert.ok(html.indexOf('./'+registryPath)<html.indexOf('./src/catalog.js')&&html
 assert.ok(sw.includes('./'+registryPath));
 assert.ok(!/const spices=\{/.test(fs.readFileSync('src/catalog.js','utf8')));
 assert.ok(!/const culinaryProfiles = \[/.test(fs.readFileSync('src/app.js','utf8')));
-console.log('Ingredient registry verified: 43 entries, 37 spices, 76 documentary links, 58 phytochemistry links');
+console.log('Ingredient registry verified: 43 entries, 37 spices, 80 documentary links, 58 phytochemistry links');
 
 /* Shared evidence access is the sole runtime link resolver. */
 const adapterPath='src/ingredient-evidence.js';

@@ -561,7 +561,11 @@ const ingredientCatalog = {
         "status": "legacy_preliminary_not_validated",
         "order": 21
       },
-      "documentaryClaimIds": [],
+      "documentaryClaimIds": [
+        "FAO-SSSP-FRESH2-garlic",
+        "FAO-SSSP-MERGUEZ1-garlic",
+        "RGM2025-C-garlic"
+      ],
       "phytochemistryIds": [],
       "historicalCoverageId": "COVER11A-17",
       "safetyValidation": false,
@@ -583,7 +587,9 @@ const ingredientCatalog = {
       },
       "preliminaryChemistry": null,
       "preliminaryCulinary": null,
-      "documentaryClaimIds": [],
+      "documentaryClaimIds": [
+        "RGM2025-A-paprika"
+      ],
       "phytochemistryIds": [],
       "historicalCoverageId": "COVER11A-18",
       "safetyValidation": false,
