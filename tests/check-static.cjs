@@ -6,6 +6,7 @@ const audit=JSON.parse(fs.readFileSync('data/references/audit.json'));const ids=
 /* Research data guard: structural checks, not scientific validation. */
 const researchDir='data/research';
 const researchIds=new Set();
+const researchSupersession=new Map();
 let researchFiles=0;
 for(const name of fs.readdirSync(researchDir).filter(n=>n.endsWith('.json'))){
   const d=JSON.parse(fs.readFileSync(researchDir+'/'+name,'utf8'));
@@ -25,6 +26,7 @@ for(const name of fs.readdirSync(researchDir).filter(n=>n.endsWith('.json'))){
   for(const rec of d.records||[]){
     assert.equal(rec.safetyValidation,false,name);
     if(name.endsWith('-11b.json')){assert.equal(rec.operationalUse,false,name);assert.ok(typeof rec.id==='string'&&rec.id.trim(),name+': missing id');}
+    if(rec.id&&rec.supersedes){assert.equal(typeof rec.supersedes,'string',name);researchSupersession.set(rec.id,rec.supersedes);}
     if(rec.id){assert.ok(!localIds.has(rec.id),name+': duplicate '+rec.id);localIds.add(rec.id);assert.ok(!researchIds.has(rec.id),'duplicate 11A/11B id '+rec.id);researchIds.add(rec.id);}
     if(d.status==='quarantined')assert.equal(rec.operationalUse,false,name);
   }
@@ -32,3 +34,12 @@ for(const name of fs.readdirSync(researchDir).filter(n=>n.endsWith('.json'))){
 }
 assert.ok(researchFiles>0);
 console.log('Research JSON guard passed: '+researchFiles+' files; '+researchIds.size+' identified 11A/11B records');
+
+/* Resolve known supersession chains; report legacy missing targets without silently dropping records. */
+const replaced=new Set();const missing=[];
+for(const [id,target] of researchSupersession){
+  const seen=new Set([id]);let next=target;
+  while(next){assert.ok(!seen.has(next),'supersession cycle: '+id);seen.add(next);next=researchSupersession.get(next);}
+  if(researchIds.has(target))replaced.add(target);else missing.push([id,target]);
+}
+console.log('Canonical candidate IDs: '+(researchIds.size-replaced.size)+'; missing targets: '+JSON.stringify(missing));
