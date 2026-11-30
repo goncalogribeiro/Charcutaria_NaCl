@@ -162,3 +162,21 @@ try{
  assert.throws(()=>materialize(researchDir,path.join(researchDir,'generated')),/outside/);
  console.log('Materialized research manifest verified: '+m.inventorySha256);
 }finally{fs.rmSync(materialized,{recursive:true,force:true});}
+
+/* Explicit field-level selection: fail closed; no safety or operational approval. */
+const {selectFields}=require('../scripts/select-research-fields.cjs');
+const selectionTmp=fs.mkdtempSync(path.join(os.tmpdir(),'selection-'));
+try{
+ const file='example-12a.json';
+ const raw={status:'research_only',records:[{id:'a',locator:'Table 1',ingredient:'Example',form:'seed',originalValue:[1,2],originalUnit:'g/kg',denominator:'mixture',product:'example'},{id:'q',locator:'Table 2',status:'quarantined'}]};
+ const write=()=>fs.writeFileSync(path.join(selectionTmp,file),JSON.stringify(raw));
+ write();
+ const d={ingredient:'Example',form:'seed',field:'documentedDose',sourceFile:file,recordId:'a',sourceSha256:crypto.createHash('sha256').update(fs.readFileSync(path.join(selectionTmp,file))).digest('hex'),locator:'Table 1',reviewNote:'Synthetic test only',applicability:'example mixture',sourceReference:'Synthetic test',evidenceClass:'documented_practice',decision:'approved_for_field',safetyValidation:false,operationalUse:false,value:[1,2],unit:'g/kg',denominator:'mixture',product:'example'};
+ assert.equal(selectFields(selectionTmp,[d]).entries.length,1);
+ assert.equal(selectFields(selectionTmp,[]).entries.length,0);
+ for(const change of [{value:[1,3]},{unit:'mg/kg'},{denominator:'meat'},{form:'oil'},{ingredient:'Other'},{product:'other'},{locator:'Table 9'},{sourceSha256:'bad'},{safetyValidation:true},{operationalUse:true},{recordId:'missing'},{recordId:'q'},{reviewNote:''},{decision:'pending'}])assert.throws(()=>selectFields(selectionTmp,[{...d,...change}]));
+ assert.throws(()=>selectFields(selectionTmp,[d,d]),/duplicate selection/);
+ raw.records[0].originalValue=[2,3];write();
+ assert.throws(()=>selectFields(selectionTmp,[d]),/source changed/);
+}finally{fs.rmSync(selectionTmp,{recursive:true,force:true});}
+console.log('Field-level documentary selection gate verified');
