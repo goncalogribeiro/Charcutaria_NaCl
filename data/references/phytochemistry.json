@@ -1187,10 +1187,11 @@
     },
     {
       "compound": "Carvona",
-      "plain": "Aroma característico de alcaravia; depende do enantiômero",
-      "sourceId": null,
+      "plain": "Herbal e mentolado na descrição geral; enantiômero não indicado na tabela, não transferir para alcaravia",
+      "sourceId": "ODOR-2021",
       "modality": "olfação",
-      "status": "hipótese culinária; referência sensorial específica pendente"
+      "status": "descritor qualitativo do composto; intensidade no produto não validada",
+      "locator": "Tabela 4"
     },
     {
       "compound": "Estragol",
@@ -1201,10 +1202,11 @@
     },
     {
       "compound": "α-pineno",
-      "plain": "Pinheiro e resina",
-      "sourceId": null,
+      "plain": "Pinheiro, madeira, notas frescas e canforadas",
+      "sourceId": "ODOR-2021",
       "modality": "olfação",
-      "status": "hipótese culinária; referência sensorial específica pendente"
+      "status": "descritor qualitativo do composto; intensidade no produto não validada",
+      "locator": "Tabela 4"
     },
     {
       "compound": "Timol",
@@ -1229,10 +1231,11 @@
     },
     {
       "compound": "Miristicina",
-      "plain": "Associação preliminar ao perfil especiado da noz-moscada",
-      "sourceId": null,
+      "plain": "Especiado, balsâmico e amadeirado",
+      "sourceId": "ODOR-2021",
       "modality": "olfação",
-      "status": "hipótese culinária; referência sensorial específica pendente"
+      "status": "descritor qualitativo do composto; intensidade no produto não validada",
+      "locator": "Tabela 4"
     }
   ]
 }

@@ -56,7 +56,23 @@ const ingredientCatalog = {
       "phytochemistryIds": [],
       "historicalCoverageId": "COVER11A-02",
       "safetyValidation": false,
-      "operationalUse": false
+      "operationalUse": false,
+      "sensoryDocumentary": {
+        "source": {
+          "id": "FDA-CPG-525750",
+          "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/cpg-sec-525750-spices-definitions",
+          "year": 1980,
+          "locator": "Definitions, item 8"
+        },
+        "form": "fruto seco",
+        "aroma": "Aroma de aipo",
+        "taste": "Amargo",
+        "chemesthesis": null,
+        "status": "institutional_qualitative_description",
+        "limitations": "Descrição da forma especificada na fonte, não avaliação sensorial de carne. Sem intensidade validada.",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "name": "Cebola",
@@ -160,7 +176,23 @@ const ingredientCatalog = {
       ],
       "historicalCoverageId": "COVER11A-05",
       "safetyValidation": false,
-      "operationalUse": false
+      "operationalUse": false,
+      "sensoryDocumentary": {
+        "source": {
+          "id": "FDA-CPG-525750",
+          "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/cpg-sec-525750-spices-definitions",
+          "year": 1980,
+          "locator": "Definitions, item 7"
+        },
+        "form": "sementes de frutos secos",
+        "aroma": "Aromático",
+        "taste": null,
+        "chemesthesis": "Ligeiramente pungente",
+        "status": "institutional_qualitative_description",
+        "limitations": "Descrição da forma especificada na fonte, não avaliação sensorial de carne. Sem intensidade validada.",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "name": "Anis",
@@ -194,7 +226,23 @@ const ingredientCatalog = {
       ],
       "historicalCoverageId": "COVER11A-06",
       "safetyValidation": false,
-      "operationalUse": false
+      "operationalUse": false,
+      "sensoryDocumentary": {
+        "source": {
+          "id": "FDA-CPG-525750",
+          "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/cpg-sec-525750-spices-definitions",
+          "year": 1980,
+          "locator": "Definitions, item 3"
+        },
+        "form": "fruto seco",
+        "aroma": "Anisado, lembra alcaçuz",
+        "taste": null,
+        "chemesthesis": null,
+        "status": "institutional_qualitative_description",
+        "limitations": "Descrição da forma especificada na fonte, não avaliação sensorial de carne. Sem intensidade validada.",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "name": "Alcaravia",
@@ -270,7 +318,23 @@ const ingredientCatalog = {
       ],
       "historicalCoverageId": "COVER11A-08",
       "safetyValidation": false,
-      "operationalUse": false
+      "operationalUse": false,
+      "sensoryDocumentary": {
+        "source": {
+          "id": "FDA-CPG-525750",
+          "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/cpg-sec-525750-spices-definitions",
+          "year": 1980,
+          "locator": "Definitions, item 19"
+        },
+        "form": "arilo seco",
+        "aroma": "Lembra noz-moscada",
+        "taste": null,
+        "chemesthesis": null,
+        "status": "institutional_qualitative_description",
+        "limitations": "Descrição da forma especificada na fonte, não avaliação sensorial de carne. Sem intensidade validada.",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "name": "Manjerona",
@@ -304,7 +368,23 @@ const ingredientCatalog = {
       "phytochemistryIds": [],
       "historicalCoverageId": "COVER11A-09",
       "safetyValidation": false,
-      "operationalUse": false
+      "operationalUse": false,
+      "sensoryDocumentary": {
+        "source": {
+          "id": "FDA-CPG-525750",
+          "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/cpg-sec-525750-spices-definitions",
+          "year": 1980,
+          "locator": "Definitions, item 20"
+        },
+        "form": "folhas secas e possíveis ápices florais",
+        "aroma": "Herbal aromático",
+        "taste": "Ligeiramente amargo",
+        "chemesthesis": null,
+        "status": "institutional_qualitative_description",
+        "limitations": "Descrição da forma especificada na fonte, não avaliação sensorial de carne. Sem intensidade validada.",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "name": "Estragão",
@@ -342,7 +422,23 @@ const ingredientCatalog = {
       ],
       "historicalCoverageId": "COVER11A-10",
       "safetyValidation": false,
-      "operationalUse": false
+      "operationalUse": false,
+      "sensoryDocumentary": {
+        "source": {
+          "id": "FDA-CPG-525750",
+          "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/cpg-sec-525750-spices-definitions",
+          "year": 1980,
+          "locator": "Definitions, item 35"
+        },
+        "form": "folhas e ápices florais secos",
+        "aroma": "Anisado",
+        "taste": null,
+        "chemesthesis": null,
+        "status": "institutional_qualitative_description",
+        "limitations": "Descrição da forma especificada na fonte, não avaliação sensorial de carne. Sem intensidade validada.",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "name": "Mostarda em semente",
@@ -463,7 +559,23 @@ const ingredientCatalog = {
       ],
       "historicalCoverageId": "COVER11A-14",
       "safetyValidation": false,
-      "operationalUse": false
+      "operationalUse": false,
+      "sensoryDocumentary": {
+        "source": {
+          "id": "FDA-CPG-525750",
+          "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/cpg-sec-525750-spices-definitions",
+          "year": 1980,
+          "locator": "Definitions, item 27"
+        },
+        "form": "fruto imaturo seco, moído",
+        "aroma": "Aroma penetrante característico",
+        "taste": null,
+        "chemesthesis": "Pungente",
+        "status": "institutional_qualitative_description",
+        "limitations": "Descrição da forma especificada na fonte, não avaliação sensorial de carne. Sem intensidade validada.",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "name": "Pimenta-branca",
@@ -499,7 +611,23 @@ const ingredientCatalog = {
       "phytochemistryIds": [],
       "historicalCoverageId": "COVER11A-15",
       "safetyValidation": false,
-      "operationalUse": false
+      "operationalUse": false,
+      "sensoryDocumentary": {
+        "source": {
+          "id": "FDA-CPG-525750",
+          "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/cpg-sec-525750-spices-definitions",
+          "year": 1980,
+          "locator": "Definitions, item 29"
+        },
+        "form": "fruto maduro seco sem envoltório externo",
+        "aroma": null,
+        "taste": null,
+        "chemesthesis": "Pungência associada à piperina",
+        "status": "institutional_qualitative_description",
+        "limitations": "Descrição da forma especificada na fonte, não avaliação sensorial de carne. Sem intensidade validada.",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "name": "Alho seco",
@@ -596,7 +724,23 @@ const ingredientCatalog = {
       "phytochemistryIds": [],
       "historicalCoverageId": "COVER11A-18",
       "safetyValidation": false,
-      "operationalUse": false
+      "operationalUse": false,
+      "sensoryDocumentary": {
+        "source": {
+          "id": "FDA-CPG-525750",
+          "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/cpg-sec-525750-spices-definitions",
+          "year": 1980,
+          "locator": "Definitions, item 25"
+        },
+        "form": "fruto maduro seco e moído",
+        "aroma": null,
+        "taste": null,
+        "chemesthesis": "Não pungente na definição de páprica doce",
+        "status": "institutional_qualitative_description",
+        "limitations": "Descrição da forma especificada na fonte, não avaliação sensorial de carne. Sem intensidade validada.",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "name": "Páprica defumada",
@@ -669,7 +813,23 @@ const ingredientCatalog = {
       ],
       "historicalCoverageId": "COVER11A-20",
       "safetyValidation": false,
-      "operationalUse": false
+      "operationalUse": false,
+      "sensoryDocumentary": {
+        "source": {
+          "id": "FDA-CPG-525750",
+          "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/cpg-sec-525750-spices-definitions",
+          "year": 1980,
+          "locator": "Definitions, item 30"
+        },
+        "form": "folha seca triturada",
+        "aroma": "Lembra chá, levemente canforado",
+        "taste": null,
+        "chemesthesis": null,
+        "status": "institutional_qualitative_description",
+        "limitations": "Descrição da forma especificada na fonte, não avaliação sensorial de carne. Sem intensidade validada.",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "name": "Tomilho",
@@ -713,7 +873,23 @@ const ingredientCatalog = {
       ],
       "historicalCoverageId": "COVER11A-21",
       "safetyValidation": false,
-      "operationalUse": false
+      "operationalUse": false,
+      "sensoryDocumentary": {
+        "source": {
+          "id": "FDA-CPG-525750",
+          "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/cpg-sec-525750-spices-definitions",
+          "year": 1980,
+          "locator": "Definitions, item 36"
+        },
+        "form": "folhas e ápices florais secos",
+        "aroma": "Aroma característico",
+        "taste": null,
+        "chemesthesis": "Pungente",
+        "status": "institutional_qualitative_description",
+        "limitations": "Descrição da forma especificada na fonte, não avaliação sensorial de carne. Sem intensidade validada.",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "name": "Louro",
@@ -751,7 +927,23 @@ const ingredientCatalog = {
       ],
       "historicalCoverageId": "COVER11A-22",
       "safetyValidation": false,
-      "operationalUse": false
+      "operationalUse": false,
+      "sensoryDocumentary": {
+        "source": {
+          "id": "FDA-CPG-525750",
+          "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/cpg-sec-525750-spices-definitions",
+          "year": 1980,
+          "locator": "Definitions, item 5"
+        },
+        "form": "folha seca triturada",
+        "aroma": "Aroma delicado característico",
+        "taste": "Amargo",
+        "chemesthesis": null,
+        "status": "institutional_qualitative_description",
+        "limitations": "Descrição da forma especificada na fonte, não avaliação sensorial de carne. Sem intensidade validada.",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "name": "Zimbro",
@@ -842,7 +1034,23 @@ const ingredientCatalog = {
       ],
       "historicalCoverageId": "COVER11A-24",
       "safetyValidation": false,
-      "operationalUse": false
+      "operationalUse": false,
+      "sensoryDocumentary": {
+        "source": {
+          "id": "FDA-CPG-525750",
+          "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/cpg-sec-525750-spices-definitions",
+          "year": 1980,
+          "locator": "Definitions, item 12"
+        },
+        "form": "fruto seco",
+        "aroma": "Aroma característico suave",
+        "taste": null,
+        "chemesthesis": null,
+        "status": "institutional_qualitative_description",
+        "limitations": "Descrição da forma especificada na fonte, não avaliação sensorial de carne. Sem intensidade validada.",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "name": "Erva-doce",
@@ -922,7 +1130,23 @@ const ingredientCatalog = {
       ],
       "historicalCoverageId": "COVER11A-26",
       "safetyValidation": false,
-      "operationalUse": false
+      "operationalUse": false,
+      "sensoryDocumentary": {
+        "source": {
+          "id": "FDA-CPG-525750",
+          "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/cpg-sec-525750-spices-definitions",
+          "year": 1980,
+          "locator": "Definitions, item 13"
+        },
+        "form": "fruto seco",
+        "aroma": "Aroma característico",
+        "taste": null,
+        "chemesthesis": null,
+        "status": "institutional_qualitative_description",
+        "limitations": "Descrição da forma especificada na fonte, não avaliação sensorial de carne. Sem intensidade validada.",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "name": "Noz-moscada",
@@ -966,7 +1190,23 @@ const ingredientCatalog = {
       ],
       "historicalCoverageId": "COVER11A-27",
       "safetyValidation": false,
-      "operationalUse": false
+      "operationalUse": false,
+      "sensoryDocumentary": {
+        "source": {
+          "id": "FDA-CPG-525750",
+          "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/cpg-sec-525750-spices-definitions",
+          "year": 1980,
+          "locator": "Definitions, item 23"
+        },
+        "form": "semente seca",
+        "aroma": "Aroma especiado característico",
+        "taste": "Ligeiramente amargo",
+        "chemesthesis": null,
+        "status": "institutional_qualitative_description",
+        "limitations": "Descrição da forma especificada na fonte, não avaliação sensorial de carne. Sem intensidade validada.",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "name": "Cravo",
@@ -1006,7 +1246,23 @@ const ingredientCatalog = {
       ],
       "historicalCoverageId": "COVER11A-28",
       "safetyValidation": false,
-      "operationalUse": false
+      "operationalUse": false,
+      "sensoryDocumentary": {
+        "source": {
+          "id": "FDA-CPG-525750",
+          "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/cpg-sec-525750-spices-definitions",
+          "year": 1980,
+          "locator": "Definitions, item 11"
+        },
+        "form": "botão floral seco",
+        "aroma": "Aroma característico",
+        "taste": null,
+        "chemesthesis": "Pungente",
+        "status": "institutional_qualitative_description",
+        "limitations": "Descrição da forma especificada na fonte, não avaliação sensorial de carne. Sem intensidade validada.",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "name": "Canela",
@@ -1046,7 +1302,23 @@ const ingredientCatalog = {
       ],
       "historicalCoverageId": "COVER11A-29",
       "safetyValidation": false,
-      "operationalUse": false
+      "operationalUse": false,
+      "sensoryDocumentary": {
+        "source": {
+          "id": "FDA-CPG-525750",
+          "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/cpg-sec-525750-spices-definitions",
+          "year": 1980,
+          "locator": "Definitions, item 10"
+        },
+        "form": "casca seca",
+        "aroma": "Aroma típico de canela",
+        "taste": null,
+        "chemesthesis": null,
+        "status": "institutional_qualitative_description",
+        "limitations": "Descrição da forma especificada na fonte, não avaliação sensorial de carne. Sem intensidade validada.",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "name": "Gengibre",
@@ -1124,7 +1396,23 @@ const ingredientCatalog = {
       ],
       "historicalCoverageId": "COVER11A-31",
       "safetyValidation": false,
-      "operationalUse": false
+      "operationalUse": false,
+      "sensoryDocumentary": {
+        "source": {
+          "id": "FDA-CPG-525750",
+          "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/cpg-sec-525750-spices-definitions",
+          "year": 1980,
+          "locator": "Definitions, item 24"
+        },
+        "form": "folha seca triturada",
+        "aroma": "Canforado",
+        "taste": "Ligeiramente amargo",
+        "chemesthesis": "Pungente",
+        "status": "institutional_qualitative_description",
+        "limitations": "Descrição da forma especificada na fonte, não avaliação sensorial de carne. Sem intensidade validada.",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "name": "Mostarda",
@@ -1191,7 +1479,23 @@ const ingredientCatalog = {
       "phytochemistryIds": [],
       "historicalCoverageId": "COVER11A-33",
       "safetyValidation": false,
-      "operationalUse": false
+      "operationalUse": false,
+      "sensoryDocumentary": {
+        "source": {
+          "id": "FDA-CPG-525750",
+          "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/cpg-sec-525750-spices-definitions",
+          "year": 1980,
+          "locator": "Definitions, item 2"
+        },
+        "form": "fruto seco",
+        "aroma": "Lembra cravo (eugenol)",
+        "taste": null,
+        "chemesthesis": "Pungente",
+        "status": "institutional_qualitative_description",
+        "limitations": "Descrição da forma especificada na fonte, não avaliação sensorial de carne. Sem intensidade validada.",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "name": "Feno-grego",
@@ -1215,7 +1519,23 @@ const ingredientCatalog = {
       "phytochemistryIds": [],
       "historicalCoverageId": "COVER11A-34",
       "safetyValidation": false,
-      "operationalUse": false
+      "operationalUse": false,
+      "sensoryDocumentary": {
+        "source": {
+          "id": "FDA-CPG-525750",
+          "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/cpg-sec-525750-spices-definitions",
+          "year": 1980,
+          "locator": "Definitions, item 16"
+        },
+        "form": "semente seca",
+        "aroma": "Lembra açúcar caramelizado",
+        "taste": "Ligeiramente amargo",
+        "chemesthesis": null,
+        "status": "institutional_qualitative_description",
+        "limitations": "Descrição da forma especificada na fonte, não avaliação sensorial de carne. Sem intensidade validada.",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "name": "Açúcar mascavo",
@@ -1302,7 +1622,23 @@ const ingredientCatalog = {
       "phytochemistryIds": [],
       "historicalCoverageId": "COVER11A-35",
       "safetyValidation": false,
-      "operationalUse": false
+      "operationalUse": false,
+      "sensoryDocumentary": {
+        "source": {
+          "id": "FDA-CPG-525750",
+          "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/cpg-sec-525750-spices-definitions",
+          "year": 1980,
+          "locator": "Definitions, item 32"
+        },
+        "form": "folha seca",
+        "aroma": "Aroma característico, pouco canforado",
+        "taste": null,
+        "chemesthesis": null,
+        "status": "institutional_qualitative_description",
+        "limitations": "Descrição da forma especificada na fonte, não avaliação sensorial de carne. Sem intensidade validada.",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "name": "Pimenta-calabresa",

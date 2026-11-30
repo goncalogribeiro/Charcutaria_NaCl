@@ -234,3 +234,8 @@ assert.ok(historicalSelected.every(x=>!x.safetyValidation&&!x.operationalUse));
 for(const patch of [{commercialForm:'powder'},{originalValue:[9,9]},{sourceId:'wrong'},{sourceSha256:'wrong'},{comparisonPolicy:'display_only'},{decision:'pending'},{safetyValidation:true},{operationalUse:true},{reviewNote:''}])assert.throws(()=>selectHistoricalDoses(historicalFile,[{...historicalDecisions[0],...patch}]));
 assert.throws(()=>selectHistoricalDoses(historicalFile,[historicalDecisions[0],historicalDecisions[0]]));
 console.log('Historical field selection gate verified: 92 existing documentary records');
+
+const sensoryEntries=ingredientEntries.filter(e=>e.sensoryDocumentary);
+assert.equal(sensoryEntries.length,21);for(const e of sensoryEntries){const s=e.sensoryDocumentary;assert.ok(s.form&&s.source.url&&s.source.locator&&s.limitations);assert.equal(s.safetyValidation,false);assert.equal(s.operationalUse,false);assert.ok(['aroma','taste','chemesthesis'].every(k=>s[k]===null||typeof s[k]==='string'));}
+assert.equal(registryPhy.descriptors.filter(d=>d.sourceId).length,12);
+console.log('Documentary sensory descriptions verified: 21 ingredients, 12 sourced compound descriptors');
