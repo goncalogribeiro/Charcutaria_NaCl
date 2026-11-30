@@ -1,0 +1,1386 @@
+'use strict';
+// Single ingredient registry; legacy migration, not a scientific approval.
+const ingredientCatalog = {
+  "schemaVersion": 1,
+  "status": "legacy_migration_pending_field_review",
+  "sourceCommit": "df3af136402ba203ab259e2c4e4e16e2e201fd85",
+  "limitations": [
+    "Legacy defaults are software values, not recommendations.",
+    "Taxonomy and sensory profiles are preliminary; no new scientific approvals.",
+    "Documentary identifiers refer to preserved historical sources; exact form and matrix required."
+  ],
+  "entries": [
+    {
+      "name": "Pimenta-do-reino preta ou branca",
+      "category": "spice",
+      "legacyDefaultGPerKg": 0,
+      "defaultStatus": "legacy_software_value_not_recommendation",
+      "taxonomy": {
+        "name": "Pimenta-do-reino preta ou branca",
+        "taxon": "Piper nigrum",
+        "family": "Piperaceae",
+        "part": "fruto",
+        "processing": null,
+        "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes",
+        "source": "data/references/taxonomy.json"
+      },
+      "preliminaryChemistry": null,
+      "preliminaryCulinary": null,
+      "documentaryClaimIds": [
+        "HH2007-T3-pepper"
+      ],
+      "phytochemistryIds": [],
+      "historicalCoverageId": "COVER11A-01",
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "name": "Semente de aipo",
+      "category": "spice",
+      "legacyDefaultGPerKg": 0,
+      "defaultStatus": "legacy_software_value_not_recommendation",
+      "taxonomy": {
+        "name": "Semente de aipo",
+        "taxon": "Apium graveolens",
+        "family": "Apiaceae",
+        "part": "fruto seco comercializado como semente",
+        "processing": null,
+        "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes",
+        "source": "data/references/taxonomy.json"
+      },
+      "preliminaryChemistry": null,
+      "preliminaryCulinary": null,
+      "documentaryClaimIds": [
+        "HH2007-T3-celery"
+      ],
+      "phytochemistryIds": [],
+      "historicalCoverageId": "COVER11A-02",
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "name": "Cebola",
+      "category": "spice",
+      "legacyDefaultGPerKg": 0,
+      "defaultStatus": "legacy_software_value_not_recommendation",
+      "taxonomy": {
+        "name": "Cebola",
+        "taxon": "Allium cepa",
+        "family": "Amaryllidaceae",
+        "part": "bulbo",
+        "processing": null,
+        "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes",
+        "source": "data/references/taxonomy.json"
+      },
+      "preliminaryChemistry": null,
+      "preliminaryCulinary": {
+        "description": "Sulfuroso, aroma de cebola",
+        "families": [
+          "Sulfuroso"
+        ],
+        "status": "legacy_preliminary_not_validated"
+      },
+      "documentaryClaimIds": [
+        "HH2007-T3-onion"
+      ],
+      "phytochemistryIds": [],
+      "historicalCoverageId": "COVER11A-03",
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "name": "Alho",
+      "category": "spice",
+      "legacyDefaultGPerKg": 0,
+      "defaultStatus": "legacy_software_value_not_recommendation",
+      "taxonomy": {
+        "name": "Alho",
+        "taxon": "Allium sativum",
+        "family": "Amaryllidaceae",
+        "part": "bulbo",
+        "processing": null,
+        "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes",
+        "source": "data/references/taxonomy.json"
+      },
+      "preliminaryChemistry": null,
+      "preliminaryCulinary": {
+        "description": "Sulfuroso; processamento não especificado",
+        "families": [
+          "Sulfuroso"
+        ],
+        "status": "legacy_preliminary_not_validated"
+      },
+      "documentaryClaimIds": [
+        "HH2007-T3-garlic"
+      ],
+      "phytochemistryIds": [],
+      "historicalCoverageId": "COVER11A-04",
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "name": "Cardamomo",
+      "category": "spice",
+      "legacyDefaultGPerKg": 0,
+      "defaultStatus": "legacy_software_value_not_recommendation",
+      "taxonomy": {
+        "name": "Cardamomo",
+        "taxon": "Elettaria cardamomum",
+        "family": "Zingiberaceae",
+        "part": "fruto/semente",
+        "processing": null,
+        "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes",
+        "source": "data/references/taxonomy.json"
+      },
+      "preliminaryChemistry": null,
+      "preliminaryCulinary": {
+        "description": "Floral, fresco e especiado",
+        "families": [
+          "Floral",
+          "Cítrico",
+          "Especiado"
+        ],
+        "status": "legacy_preliminary_not_validated"
+      },
+      "documentaryClaimIds": [
+        "FAO1991-T7-cardamom-0",
+        "FAO1991-T7-cardamom-1",
+        "FAO1991-T7-cardamom-2",
+        "HH2007-T3-cardamom"
+      ],
+      "phytochemistryIds": [
+        "BLAZ-2025-19",
+        "BLAZ-2025-20",
+        "BLAZ-2025-21",
+        "BLAZ-2025-22",
+        "BLAZ-2025-23"
+      ],
+      "historicalCoverageId": "COVER11A-05",
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "name": "Anis",
+      "category": "spice",
+      "legacyDefaultGPerKg": 0,
+      "defaultStatus": "legacy_software_value_not_recommendation",
+      "taxonomy": {
+        "name": "Anis",
+        "taxon": "Pimpinella anisum",
+        "family": "Apiaceae",
+        "part": "fruto",
+        "processing": null,
+        "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes",
+        "source": "data/references/taxonomy.json"
+      },
+      "preliminaryChemistry": null,
+      "preliminaryCulinary": {
+        "description": "Anisado, impressão adocicada",
+        "families": [
+          "Anisado"
+        ],
+        "status": "legacy_preliminary_not_validated"
+      },
+      "documentaryClaimIds": [
+        "FAO1991-T7-anise-1"
+      ],
+      "phytochemistryIds": [
+        "PLANTS-2022-2617-38",
+        "PLANTS-2022-2617-39"
+      ],
+      "historicalCoverageId": "COVER11A-06",
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "name": "Alcaravia",
+      "category": "spice",
+      "legacyDefaultGPerKg": 0,
+      "defaultStatus": "legacy_software_value_not_recommendation",
+      "taxonomy": {
+        "name": "Alcaravia",
+        "taxon": "Carum carvi",
+        "family": "Apiaceae",
+        "part": "fruto",
+        "processing": null,
+        "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes",
+        "source": "data/references/taxonomy.json"
+      },
+      "preliminaryChemistry": null,
+      "preliminaryCulinary": {
+        "description": "Especiado, herbal e toque cítrico",
+        "families": [
+          "Especiado",
+          "Cítrico"
+        ],
+        "status": "legacy_preliminary_not_validated"
+      },
+      "documentaryClaimIds": [
+        "FAO1991-T7-caraway-0",
+        "FAO1991-T7-caraway-1"
+      ],
+      "phytochemistryIds": [
+        "PLANTS-2022-2617-40",
+        "PLANTS-2022-2617-41"
+      ],
+      "historicalCoverageId": "COVER11A-07",
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "name": "Macis",
+      "category": "spice",
+      "legacyDefaultGPerKg": 0,
+      "defaultStatus": "legacy_software_value_not_recommendation",
+      "taxonomy": {
+        "name": "Macis",
+        "taxon": "Myristica fragrans",
+        "family": "Myristicaceae",
+        "part": "arilo",
+        "processing": null,
+        "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes",
+        "source": "data/references/taxonomy.json"
+      },
+      "preliminaryChemistry": null,
+      "preliminaryCulinary": {
+        "description": "Quente e especiado",
+        "families": [
+          "Especiado"
+        ],
+        "status": "legacy_preliminary_not_validated"
+      },
+      "documentaryClaimIds": [
+        "FAO1991-T7-mace-0",
+        "FAO1991-T7-mace-1",
+        "FAO1991-T7-mace-2",
+        "HH2007-T3-mace"
+      ],
+      "phytochemistryIds": [
+        "MACE-32515616-46",
+        "MACE-32515616-47",
+        "MACE-32515616-48",
+        "MACE-32515616-49",
+        "MACE-32515616-50"
+      ],
+      "historicalCoverageId": "COVER11A-08",
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "name": "Manjerona",
+      "category": "spice",
+      "legacyDefaultGPerKg": 0,
+      "defaultStatus": "legacy_software_value_not_recommendation",
+      "taxonomy": {
+        "name": "Manjerona",
+        "taxon": "Origanum majorana",
+        "family": "Lamiaceae",
+        "part": "partes aéreas",
+        "processing": null,
+        "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes",
+        "source": "data/references/taxonomy.json"
+      },
+      "preliminaryChemistry": null,
+      "preliminaryCulinary": {
+        "description": "Herbal e floral",
+        "families": [
+          "Herbal",
+          "Floral"
+        ],
+        "status": "legacy_preliminary_not_validated"
+      },
+      "documentaryClaimIds": [
+        "FAO1991-T7-marjoram-0",
+        "FAO1991-T7-marjoram-1",
+        "FAO1991-T7-marjoram-2"
+      ],
+      "phytochemistryIds": [],
+      "historicalCoverageId": "COVER11A-09",
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "name": "Estragão",
+      "category": "spice",
+      "legacyDefaultGPerKg": 0,
+      "defaultStatus": "legacy_software_value_not_recommendation",
+      "taxonomy": {
+        "name": "Estragão",
+        "taxon": "Artemisia dracunculus",
+        "family": "Asteraceae",
+        "part": "partes aéreas",
+        "processing": null,
+        "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes",
+        "source": "data/references/taxonomy.json"
+      },
+      "preliminaryChemistry": null,
+      "preliminaryCulinary": {
+        "description": "Herbal e anisado",
+        "families": [
+          "Herbal",
+          "Anisado"
+        ],
+        "status": "legacy_preliminary_not_validated"
+      },
+      "documentaryClaimIds": [
+        "FAO1991-T7-tarragon-1",
+        "FAO1991-T7-tarragon-2"
+      ],
+      "phytochemistryIds": [
+        "TARR-2020-42",
+        "TARR-2020-43",
+        "TARR-2020-44",
+        "TARR-2020-45"
+      ],
+      "historicalCoverageId": "COVER11A-10",
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "name": "Mostarda em semente",
+      "category": "spice",
+      "legacyDefaultGPerKg": 0,
+      "defaultStatus": "legacy_software_value_not_recommendation",
+      "taxonomy": {
+        "name": "Mostarda em semente",
+        "taxon": "Sinapis / Brassica",
+        "family": "Brassicaceae",
+        "part": "semente",
+        "processing": null,
+        "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes",
+        "source": "data/references/taxonomy.json"
+      },
+      "preliminaryChemistry": null,
+      "preliminaryCulinary": null,
+      "documentaryClaimIds": [
+        "FAO1991-T7-mustard-0",
+        "FAO1991-T7-mustard-1"
+      ],
+      "phytochemistryIds": [],
+      "historicalCoverageId": "COVER11A-11",
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "name": "Páprica não especificada",
+      "category": "spice",
+      "legacyDefaultGPerKg": 0,
+      "defaultStatus": "legacy_software_value_not_recommendation",
+      "taxonomy": {
+        "name": "Páprica não especificada",
+        "taxon": "Capsicum spp.",
+        "family": "Solanaceae",
+        "part": "fruto",
+        "processing": null,
+        "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes",
+        "source": "data/references/taxonomy.json"
+      },
+      "preliminaryChemistry": null,
+      "preliminaryCulinary": null,
+      "documentaryClaimIds": [
+        "FAO1991-T7-paprika-0",
+        "FAO1991-T7-paprika-1",
+        "FAO1991-T7-paprika-2",
+        "HH2007-T3-paprika"
+      ],
+      "phytochemistryIds": [],
+      "historicalCoverageId": "COVER11A-12",
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "name": "Pimenta não especificada",
+      "category": "spice",
+      "legacyDefaultGPerKg": 0,
+      "defaultStatus": "legacy_software_value_not_recommendation",
+      "taxonomy": {
+        "name": "Pimenta não especificada",
+        "taxon": null,
+        "family": null,
+        "part": null,
+        "processing": null,
+        "status": "identidade botânica indeterminada ou não aplicável",
+        "source": "data/references/taxonomy.json"
+      },
+      "preliminaryChemistry": null,
+      "preliminaryCulinary": null,
+      "documentaryClaimIds": [
+        "FAO1991-T7-pepper-0",
+        "FAO1991-T7-pepper-1",
+        "FAO1991-T7-pepper-2"
+      ],
+      "phytochemistryIds": [],
+      "historicalCoverageId": "COVER11A-13",
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "name": "Pimenta-do-reino",
+      "category": "spice",
+      "legacyDefaultGPerKg": 3,
+      "defaultStatus": "legacy_software_value_not_recommendation",
+      "taxonomy": {
+        "name": "Pimenta-do-reino",
+        "taxon": "Piper nigrum",
+        "family": "Piperaceae",
+        "part": "fruto",
+        "processing": null,
+        "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes",
+        "source": "data/references/taxonomy.json"
+      },
+      "preliminaryChemistry": [
+        "Piper nigrum",
+        "Piperina; β-cariofileno",
+        "Pungente; amadeirado"
+      ],
+      "preliminaryCulinary": {
+        "description": "Amadeirado e especiado; pungência separada",
+        "families": [
+          "Amadeirado",
+          "Especiado"
+        ],
+        "status": "legacy_preliminary_not_validated"
+      },
+      "documentaryClaimIds": [],
+      "phytochemistryIds": [
+        "SP21-14",
+        "PIP-KOREA-71-1",
+        "PIP-VIETNAM-160-1",
+        "PIP-THAI-28-1"
+      ],
+      "historicalCoverageId": "COVER11A-14",
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "name": "Pimenta-branca",
+      "category": "spice",
+      "legacyDefaultGPerKg": 2,
+      "defaultStatus": "legacy_software_value_not_recommendation",
+      "taxonomy": {
+        "name": "Pimenta-branca",
+        "taxon": "Piper nigrum",
+        "family": "Piperaceae",
+        "part": "fruto",
+        "processing": null,
+        "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes",
+        "source": "data/references/taxonomy.json"
+      },
+      "preliminaryChemistry": [
+        "Piper nigrum",
+        "Piperina",
+        "Pungente"
+      ],
+      "preliminaryCulinary": {
+        "description": "Especiado; pungência separada",
+        "families": [
+          "Especiado"
+        ],
+        "status": "legacy_preliminary_not_validated"
+      },
+      "documentaryClaimIds": [],
+      "phytochemistryIds": [],
+      "historicalCoverageId": "COVER11A-15",
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "name": "Alho seco",
+      "category": "spice",
+      "legacyDefaultGPerKg": 3,
+      "defaultStatus": "legacy_software_value_not_recommendation",
+      "taxonomy": {
+        "name": "Alho seco",
+        "taxon": "Allium sativum",
+        "family": "Amaryllidaceae",
+        "part": "bulbo",
+        "processing": "seco",
+        "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes",
+        "source": "data/references/taxonomy.json"
+      },
+      "preliminaryChemistry": [
+        "Allium sativum",
+        "Compostos organossulfurados",
+        "Sulfuroso"
+      ],
+      "preliminaryCulinary": {
+        "description": "Sulfuroso, aroma de alho seco",
+        "families": [
+          "Sulfuroso"
+        ],
+        "status": "legacy_preliminary_not_validated"
+      },
+      "documentaryClaimIds": [],
+      "phytochemistryIds": [],
+      "historicalCoverageId": "COVER11A-16",
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "name": "Alho fresco",
+      "category": "spice",
+      "legacyDefaultGPerKg": 8,
+      "defaultStatus": "legacy_software_value_not_recommendation",
+      "taxonomy": {
+        "name": "Alho fresco",
+        "taxon": "Allium sativum",
+        "family": "Amaryllidaceae",
+        "part": "bulbo",
+        "processing": "fresco",
+        "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes",
+        "source": "data/references/taxonomy.json"
+      },
+      "preliminaryChemistry": [
+        "Allium sativum",
+        "Alicina e derivados",
+        "Sulfuroso"
+      ],
+      "preliminaryCulinary": {
+        "description": "Sulfuroso, aroma de alho",
+        "families": [
+          "Sulfuroso"
+        ],
+        "status": "legacy_preliminary_not_validated"
+      },
+      "documentaryClaimIds": [],
+      "phytochemistryIds": [],
+      "historicalCoverageId": "COVER11A-17",
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "name": "Páprica doce",
+      "category": "spice",
+      "legacyDefaultGPerKg": 5,
+      "defaultStatus": "legacy_software_value_not_recommendation",
+      "taxonomy": {
+        "name": "Páprica doce",
+        "taxon": "Capsicum spp.",
+        "family": "Solanaceae",
+        "part": "fruto",
+        "processing": null,
+        "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes",
+        "source": "data/references/taxonomy.json"
+      },
+      "preliminaryChemistry": null,
+      "preliminaryCulinary": null,
+      "documentaryClaimIds": [],
+      "phytochemistryIds": [],
+      "historicalCoverageId": "COVER11A-18",
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "name": "Páprica defumada",
+      "category": "spice",
+      "legacyDefaultGPerKg": 3,
+      "defaultStatus": "legacy_software_value_not_recommendation",
+      "taxonomy": {
+        "name": "Páprica defumada",
+        "taxon": "Capsicum spp.",
+        "family": "Solanaceae",
+        "part": "fruto",
+        "processing": "defumada",
+        "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes",
+        "source": "data/references/taxonomy.json"
+      },
+      "preliminaryChemistry": null,
+      "preliminaryCulinary": {
+        "description": "Defumado, aroma de pimentão",
+        "families": [
+          "Defumado"
+        ],
+        "status": "legacy_preliminary_not_validated"
+      },
+      "documentaryClaimIds": [],
+      "phytochemistryIds": [],
+      "historicalCoverageId": "COVER11A-19",
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "name": "Alecrim",
+      "category": "spice",
+      "legacyDefaultGPerKg": 1,
+      "defaultStatus": "legacy_software_value_not_recommendation",
+      "taxonomy": {
+        "name": "Alecrim",
+        "taxon": "Salvia rosmarinus",
+        "family": "Lamiaceae",
+        "part": "folhas",
+        "processing": null,
+        "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes",
+        "source": "data/references/taxonomy.json"
+      },
+      "preliminaryChemistry": [
+        "Salvia rosmarinus",
+        "Cineol; cânfora",
+        "Herbal"
+      ],
+      "preliminaryCulinary": {
+        "description": "Herbal, resinoso e fresco",
+        "families": [
+          "Herbal",
+          "Resinoso"
+        ],
+        "status": "legacy_preliminary_not_validated"
+      },
+      "documentaryClaimIds": [],
+      "phytochemistryIds": [
+        "PLANTS-2023-RO-33",
+        "PLANTS-2023-RO-34",
+        "PLANTS-2023-RO-35"
+      ],
+      "historicalCoverageId": "COVER11A-20",
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "name": "Tomilho",
+      "category": "spice",
+      "legacyDefaultGPerKg": 1,
+      "defaultStatus": "legacy_software_value_not_recommendation",
+      "taxonomy": {
+        "name": "Tomilho",
+        "taxon": "Thymus vulgaris",
+        "family": "Lamiaceae",
+        "part": "partes aéreas",
+        "processing": null,
+        "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes",
+        "source": "data/references/taxonomy.json"
+      },
+      "preliminaryChemistry": [
+        "Thymus vulgaris",
+        "Timol; carvacrol",
+        "Herbal; fenólico"
+      ],
+      "preliminaryCulinary": {
+        "description": "Herbal e especiado",
+        "families": [
+          "Herbal",
+          "Especiado"
+        ],
+        "status": "legacy_preliminary_not_validated"
+      },
+      "documentaryClaimIds": [
+        "FAO1991-T7-thyme-1",
+        "FAO1991-T7-thyme-2"
+      ],
+      "phytochemistryIds": [
+        "FFT-2021-77-24",
+        "FFT-2021-77-25",
+        "FFT-2021-77-26",
+        "FFT-2021-77-27",
+        "LIFE-2022-1783-36",
+        "LIFE-2022-1783-37"
+      ],
+      "historicalCoverageId": "COVER11A-21",
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "name": "Louro",
+      "category": "spice",
+      "legacyDefaultGPerKg": 0.5,
+      "defaultStatus": "legacy_software_value_not_recommendation",
+      "taxonomy": {
+        "name": "Louro",
+        "taxon": "Laurus nobilis",
+        "family": "Lauraceae",
+        "part": "folhas",
+        "processing": null,
+        "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes",
+        "source": "data/references/taxonomy.json"
+      },
+      "preliminaryChemistry": [
+        "Laurus nobilis",
+        "1,8-cineol",
+        "Herbal"
+      ],
+      "preliminaryCulinary": {
+        "description": "Herbal, balsâmico",
+        "families": [
+          "Herbal"
+        ],
+        "status": "legacy_preliminary_not_validated"
+      },
+      "documentaryClaimIds": [
+        "FAO1991-T7-bay-0",
+        "FAO1991-T7-bay-1"
+      ],
+      "phytochemistryIds": [
+        "SP21-13"
+      ],
+      "historicalCoverageId": "COVER11A-22",
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "name": "Zimbro",
+      "category": "spice",
+      "legacyDefaultGPerKg": 2,
+      "defaultStatus": "legacy_software_value_not_recommendation",
+      "taxonomy": {
+        "name": "Zimbro",
+        "taxon": "Juniperus communis",
+        "family": "Cupressaceae",
+        "part": "gálbulo",
+        "processing": null,
+        "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes",
+        "source": "data/references/taxonomy.json"
+      },
+      "preliminaryChemistry": [
+        "Juniperus communis L. (gálbulos maduros)",
+        "α-pineno; sabineno; mirceno; germacreno D (óleo essencial; Chatzopoulou e Katsiotis 1993; Orav et al. 2010)",
+        "Resinoso; amadeirado (descritores preliminares, não intensidade medida)"
+      ],
+      "preliminaryCulinary": {
+        "description": "Resinoso, pinheiro, madeira e toque cítrico",
+        "families": [
+          "Resinoso",
+          "Amadeirado",
+          "Cítrico"
+        ],
+        "status": "legacy_preliminary_not_validated"
+      },
+      "documentaryClaimIds": [
+        "FAO-SSSP-T4-juniper",
+        "EU-2016-JUN-36"
+      ],
+      "phytochemistryIds": [
+        "JEO-2020-1",
+        "JEO-2020-2",
+        "JEO-2020-3",
+        "JEO-2020-4",
+        "JEO-2020-5",
+        "JEO-2020-6",
+        "JEO-2020-7",
+        "JEO-2020-8"
+      ],
+      "historicalCoverageId": "COVER11A-23",
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "name": "Coentro",
+      "category": "spice",
+      "legacyDefaultGPerKg": 3,
+      "defaultStatus": "legacy_software_value_not_recommendation",
+      "taxonomy": {
+        "name": "Coentro",
+        "taxon": "Coriandrum sativum",
+        "family": "Apiaceae",
+        "part": "fruto ou folha não especificado",
+        "processing": null,
+        "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes",
+        "source": "data/references/taxonomy.json"
+      },
+      "preliminaryChemistry": [
+        "Coriandrum sativum",
+        "Linalol",
+        "Floral; cítrico"
+      ],
+      "preliminaryCulinary": {
+        "description": "Se em grão: floral e cítrico; folhas têm perfil diferente",
+        "families": [
+          "Floral",
+          "Cítrico"
+        ],
+        "status": "legacy_preliminary_not_validated"
+      },
+      "documentaryClaimIds": [
+        "FAO1991-T7-coriander-0",
+        "FAO1991-T7-coriander-1",
+        "FAO1991-T7-coriander-2",
+        "HH2007-T3-coriander"
+      ],
+      "phytochemistryIds": [
+        "SATYAL-2020-15",
+        "SATYAL-2020-16",
+        "SATYAL-2020-17",
+        "SATYAL-2020-18"
+      ],
+      "historicalCoverageId": "COVER11A-24",
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "name": "Erva-doce",
+      "category": "spice",
+      "legacyDefaultGPerKg": 2,
+      "defaultStatus": "legacy_software_value_not_recommendation",
+      "taxonomy": {
+        "name": "Erva-doce",
+        "taxon": "Foeniculum vulgare",
+        "family": "Apiaceae",
+        "part": "fruto",
+        "processing": null,
+        "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes",
+        "source": "data/references/taxonomy.json"
+      },
+      "preliminaryChemistry": [
+        "Foeniculum vulgare (confirmar espécie)",
+        "Anetol",
+        "Anisado"
+      ],
+      "preliminaryCulinary": {
+        "description": "Anisado, impressão adocicada",
+        "families": [
+          "Anisado"
+        ],
+        "status": "legacy_preliminary_not_validated"
+      },
+      "documentaryClaimIds": [],
+      "phytochemistryIds": [
+        "FFT-2021-77-31",
+        "FFT-2021-77-32"
+      ],
+      "historicalCoverageId": "COVER11A-25",
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "name": "Cominho",
+      "category": "spice",
+      "legacyDefaultGPerKg": 1,
+      "defaultStatus": "legacy_software_value_not_recommendation",
+      "taxonomy": {
+        "name": "Cominho",
+        "taxon": "Cuminum cyminum",
+        "family": "Apiaceae",
+        "part": "fruto",
+        "processing": null,
+        "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes",
+        "source": "data/references/taxonomy.json"
+      },
+      "preliminaryChemistry": [
+        "Cuminum cyminum",
+        "Cuminaldeído",
+        "Terroso"
+      ],
+      "preliminaryCulinary": {
+        "description": "Terroso, quente e especiado",
+        "families": [
+          "Terroso",
+          "Especiado"
+        ],
+        "status": "legacy_preliminary_not_validated"
+      },
+      "documentaryClaimIds": [
+        "FAO1991-T7-cumin-0",
+        "FAO1991-T7-cumin-1",
+        "FAO1991-T7-cumin-2",
+        "HH2007-T3-cumin"
+      ],
+      "phytochemistryIds": [
+        "SP21-11",
+        "SP21-12"
+      ],
+      "historicalCoverageId": "COVER11A-26",
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "name": "Noz-moscada",
+      "category": "spice",
+      "legacyDefaultGPerKg": 0.5,
+      "defaultStatus": "legacy_software_value_not_recommendation",
+      "taxonomy": {
+        "name": "Noz-moscada",
+        "taxon": "Myristica fragrans",
+        "family": "Myristicaceae",
+        "part": "semente",
+        "processing": null,
+        "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes",
+        "source": "data/references/taxonomy.json"
+      },
+      "preliminaryChemistry": [
+        "Myristica fragrans",
+        "Sabineno; miristicina",
+        "Amadeirado"
+      ],
+      "preliminaryCulinary": {
+        "description": "Quente, amadeirado e especiado",
+        "families": [
+          "Amadeirado",
+          "Especiado"
+        ],
+        "status": "legacy_preliminary_not_validated"
+      },
+      "documentaryClaimIds": [
+        "FAO1991-T7-nutmeg-0",
+        "FAO1991-T7-nutmeg-1",
+        "FAO1991-T7-nutmeg-2",
+        "HH2007-T3-nutmeg"
+      ],
+      "phytochemistryIds": [
+        "NUTMEG-2010-51",
+        "NUTMEG-2010-52",
+        "NUTMEG-2010-53",
+        "NUTMEG-2010-54"
+      ],
+      "historicalCoverageId": "COVER11A-27",
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "name": "Cravo",
+      "category": "spice",
+      "legacyDefaultGPerKg": 0.2,
+      "defaultStatus": "legacy_software_value_not_recommendation",
+      "taxonomy": {
+        "name": "Cravo",
+        "taxon": "Syzygium aromaticum",
+        "family": "Myrtaceae",
+        "part": "botão floral",
+        "processing": null,
+        "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes",
+        "source": "data/references/taxonomy.json"
+      },
+      "preliminaryChemistry": [
+        "Syzygium aromaticum",
+        "Eugenol",
+        "Fenólico"
+      ],
+      "preliminaryCulinary": {
+        "description": "Quente, aroma característico de cravo",
+        "families": [
+          "Especiado"
+        ],
+        "status": "legacy_preliminary_not_validated"
+      },
+      "documentaryClaimIds": [
+        "FAO1991-T7-clove-0",
+        "FAO1991-T7-clove-1",
+        "FAO1991-T7-clove-2",
+        "HH2007-T3-clove"
+      ],
+      "phytochemistryIds": [
+        "SP21-8"
+      ],
+      "historicalCoverageId": "COVER11A-28",
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "name": "Canela",
+      "category": "spice",
+      "legacyDefaultGPerKg": 0.3,
+      "defaultStatus": "legacy_software_value_not_recommendation",
+      "taxonomy": {
+        "name": "Canela",
+        "taxon": "Cinnamomum spp.",
+        "family": "Lauraceae",
+        "part": "casca",
+        "processing": null,
+        "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes",
+        "source": "data/references/taxonomy.json"
+      },
+      "preliminaryChemistry": [
+        "Cinnamomum spp.",
+        "Cinamaldeído",
+        "Quente"
+      ],
+      "preliminaryCulinary": {
+        "description": "Quente, amadeirado, impressão adocicada",
+        "families": [
+          "Especiado",
+          "Amadeirado"
+        ],
+        "status": "legacy_preliminary_not_validated"
+      },
+      "documentaryClaimIds": [
+        "FAO1991-T7-cinnamon-1",
+        "HH2007-T3-cinnamon"
+      ],
+      "phytochemistryIds": [
+        "SP21-9",
+        "SP21-10"
+      ],
+      "historicalCoverageId": "COVER11A-29",
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "name": "Gengibre",
+      "category": "spice",
+      "legacyDefaultGPerKg": 1,
+      "defaultStatus": "legacy_software_value_not_recommendation",
+      "taxonomy": {
+        "name": "Gengibre",
+        "taxon": "Zingiber officinale",
+        "family": "Zingiberaceae",
+        "part": "rizoma",
+        "processing": null,
+        "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes",
+        "source": "data/references/taxonomy.json"
+      },
+      "preliminaryChemistry": [
+        "Zingiber officinale",
+        "Gingeróis; shogaóis",
+        "Pungente"
+      ],
+      "preliminaryCulinary": {
+        "description": "Cítrico e especiado; pungência separada",
+        "families": [
+          "Cítrico",
+          "Especiado"
+        ],
+        "status": "legacy_preliminary_not_validated"
+      },
+      "documentaryClaimIds": [
+        "FAO1991-T7-ginger-0",
+        "FAO1991-T7-ginger-1",
+        "FAO1991-T7-ginger-2",
+        "HH2007-T3-ginger"
+      ],
+      "phytochemistryIds": [],
+      "historicalCoverageId": "COVER11A-30",
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "name": "Orégano",
+      "category": "spice",
+      "legacyDefaultGPerKg": 1,
+      "defaultStatus": "legacy_software_value_not_recommendation",
+      "taxonomy": {
+        "name": "Orégano",
+        "taxon": "Origanum spp.",
+        "family": "Lamiaceae",
+        "part": "partes aéreas",
+        "processing": null,
+        "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes",
+        "source": "data/references/taxonomy.json"
+      },
+      "preliminaryChemistry": [
+        "Origanum spp.",
+        "Carvacrol; timol",
+        "Herbal"
+      ],
+      "preliminaryCulinary": {
+        "description": "Herbal, típico de orégano",
+        "families": [
+          "Herbal"
+        ],
+        "status": "legacy_preliminary_not_validated"
+      },
+      "documentaryClaimIds": [],
+      "phytochemistryIds": [
+        "FFT-2021-77-28",
+        "FFT-2021-77-29",
+        "FFT-2021-77-30"
+      ],
+      "historicalCoverageId": "COVER11A-31",
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "name": "Mostarda",
+      "category": "spice",
+      "legacyDefaultGPerKg": 2,
+      "defaultStatus": "legacy_software_value_not_recommendation",
+      "taxonomy": {
+        "name": "Mostarda",
+        "taxon": "Sinapis / Brassica",
+        "family": "Brassicaceae",
+        "part": "semente",
+        "processing": null,
+        "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes",
+        "source": "data/references/taxonomy.json"
+      },
+      "preliminaryChemistry": [
+        "Brassica spp. / Sinapis alba",
+        "Isotiocianatos (dependem da espécie)",
+        "Pungente"
+      ],
+      "preliminaryCulinary": null,
+      "documentaryClaimIds": [],
+      "phytochemistryIds": [],
+      "historicalCoverageId": "COVER11A-32",
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "name": "Pimenta-da-jamaica",
+      "category": "spice",
+      "legacyDefaultGPerKg": 0.5,
+      "defaultStatus": "legacy_software_value_not_recommendation",
+      "taxonomy": {
+        "name": "Pimenta-da-jamaica",
+        "taxon": "Pimenta dioica",
+        "family": "Myrtaceae",
+        "part": "fruto",
+        "processing": null,
+        "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes",
+        "source": "data/references/taxonomy.json"
+      },
+      "preliminaryChemistry": [
+        "Pimenta dioica",
+        "Eugenol",
+        "Quente"
+      ],
+      "preliminaryCulinary": {
+        "description": "Quente, lembra cravo e canela",
+        "families": [
+          "Especiado"
+        ],
+        "status": "legacy_preliminary_not_validated"
+      },
+      "documentaryClaimIds": [
+        "FAO1991-T7-allspice-0",
+        "FAO1991-T7-allspice-1",
+        "FAO1991-T7-allspice-2",
+        "HH2007-T3-allspice"
+      ],
+      "phytochemistryIds": [],
+      "historicalCoverageId": "COVER11A-33",
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "name": "Feno-grego",
+      "category": "spice",
+      "legacyDefaultGPerKg": 3,
+      "defaultStatus": "legacy_software_value_not_recommendation",
+      "taxonomy": {
+        "name": "Feno-grego",
+        "taxon": "Trigonella foenum-graecum",
+        "family": "Fabaceae",
+        "part": "semente",
+        "processing": null,
+        "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes",
+        "source": "data/references/taxonomy.json"
+      },
+      "preliminaryChemistry": null,
+      "preliminaryCulinary": null,
+      "documentaryClaimIds": [],
+      "phytochemistryIds": [],
+      "historicalCoverageId": "COVER11A-34",
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "name": "Açúcar mascavo",
+      "category": "complementary",
+      "legacyDefaultGPerKg": 5,
+      "defaultStatus": "legacy_software_value_not_recommendation",
+      "taxonomy": {
+        "name": "Açúcar mascavo",
+        "taxon": "Saccharum spp.",
+        "family": "Poaceae",
+        "part": "derivado processado",
+        "processing": "processado",
+        "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes",
+        "source": "data/references/taxonomy.json"
+      },
+      "preliminaryChemistry": null,
+      "preliminaryCulinary": null,
+      "documentaryClaimIds": [],
+      "phytochemistryIds": [],
+      "historicalCoverageId": null,
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "name": "Mel",
+      "category": "complementary",
+      "legacyDefaultGPerKg": 5,
+      "defaultStatus": "legacy_software_value_not_recommendation",
+      "taxonomy": {
+        "name": "Mel",
+        "taxon": null,
+        "family": null,
+        "part": null,
+        "processing": null,
+        "status": "identidade botânica indeterminada ou não aplicável",
+        "source": "data/references/taxonomy.json"
+      },
+      "preliminaryChemistry": null,
+      "preliminaryCulinary": null,
+      "documentaryClaimIds": [],
+      "phytochemistryIds": [],
+      "historicalCoverageId": null,
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "name": "Sálvia",
+      "category": "spice",
+      "legacyDefaultGPerKg": 1,
+      "defaultStatus": "legacy_software_value_not_recommendation",
+      "taxonomy": {
+        "name": "Sálvia",
+        "taxon": "Salvia officinalis",
+        "family": "Lamiaceae",
+        "part": "folhas",
+        "processing": null,
+        "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes",
+        "source": "data/references/taxonomy.json"
+      },
+      "preliminaryChemistry": [
+        "Salvia officinalis",
+        "Tujona; cineol",
+        "Herbal"
+      ],
+      "preliminaryCulinary": {
+        "description": "Herbal e balsâmico",
+        "families": [
+          "Herbal"
+        ],
+        "status": "legacy_preliminary_not_validated"
+      },
+      "documentaryClaimIds": [
+        "FAO1991-T7-sage-0",
+        "FAO1991-T7-sage-1",
+        "FAO1991-T7-sage-2"
+      ],
+      "phytochemistryIds": [],
+      "historicalCoverageId": "COVER11A-35",
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "name": "Pimenta-calabresa",
+      "category": "spice",
+      "legacyDefaultGPerKg": 1.5,
+      "defaultStatus": "legacy_software_value_not_recommendation",
+      "taxonomy": {
+        "name": "Pimenta-calabresa",
+        "taxon": "Capsicum spp.",
+        "family": "Solanaceae",
+        "part": "fruto",
+        "processing": null,
+        "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes",
+        "source": "data/references/taxonomy.json"
+      },
+      "preliminaryChemistry": [
+        "Capsicum spp.",
+        "Capsaicinoides",
+        "Pungente"
+      ],
+      "preliminaryCulinary": null,
+      "documentaryClaimIds": [],
+      "phytochemistryIds": [],
+      "historicalCoverageId": "COVER11A-36",
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "name": "Casca de laranja",
+      "category": "spice",
+      "legacyDefaultGPerKg": 1,
+      "defaultStatus": "legacy_software_value_not_recommendation",
+      "taxonomy": {
+        "name": "Casca de laranja",
+        "taxon": "Citrus spp.",
+        "family": "Rutaceae",
+        "part": "casca",
+        "processing": null,
+        "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes",
+        "source": "data/references/taxonomy.json"
+      },
+      "preliminaryChemistry": null,
+      "preliminaryCulinary": {
+        "description": "Cítrico, casca de laranja",
+        "families": [
+          "Cítrico"
+        ],
+        "status": "legacy_preliminary_not_validated"
+      },
+      "documentaryClaimIds": [],
+      "phytochemistryIds": [],
+      "historicalCoverageId": "COVER11A-37",
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "name": "NaCl",
+      "category": "complementary",
+      "legacyDefaultGPerKg": 0,
+      "defaultStatus": "legacy_software_value_not_recommendation",
+      "taxonomy": {
+        "name": "NaCl",
+        "taxon": null,
+        "family": null,
+        "part": null,
+        "processing": null,
+        "status": "identidade botânica indeterminada ou não aplicável",
+        "source": "data/references/taxonomy.json"
+      },
+      "preliminaryChemistry": null,
+      "preliminaryCulinary": null,
+      "documentaryClaimIds": [],
+      "phytochemistryIds": [],
+      "historicalCoverageId": null,
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "name": "Água",
+      "category": "complementary",
+      "legacyDefaultGPerKg": 0,
+      "defaultStatus": "legacy_software_value_not_recommendation",
+      "taxonomy": {
+        "name": "Água",
+        "taxon": null,
+        "family": null,
+        "part": null,
+        "processing": null,
+        "status": "identidade botânica indeterminada ou não aplicável",
+        "source": "data/references/taxonomy.json"
+      },
+      "preliminaryChemistry": null,
+      "preliminaryCulinary": null,
+      "documentaryClaimIds": [],
+      "phytochemistryIds": [],
+      "historicalCoverageId": null,
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "name": "Vinho",
+      "category": "complementary",
+      "legacyDefaultGPerKg": 0,
+      "defaultStatus": "legacy_software_value_not_recommendation",
+      "taxonomy": {
+        "name": "Vinho",
+        "taxon": null,
+        "family": null,
+        "part": null,
+        "processing": null,
+        "status": "identidade botânica indeterminada ou não aplicável",
+        "source": "data/references/taxonomy.json"
+      },
+      "preliminaryChemistry": null,
+      "preliminaryCulinary": null,
+      "documentaryClaimIds": [],
+      "phytochemistryIds": [],
+      "historicalCoverageId": null,
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "name": "Vinagre",
+      "category": "complementary",
+      "legacyDefaultGPerKg": 0,
+      "defaultStatus": "legacy_software_value_not_recommendation",
+      "taxonomy": {
+        "name": "Vinagre",
+        "taxon": null,
+        "family": null,
+        "part": null,
+        "processing": null,
+        "status": "identidade botânica indeterminada ou não aplicável",
+        "source": "data/references/taxonomy.json"
+      },
+      "preliminaryChemistry": null,
+      "preliminaryCulinary": null,
+      "documentaryClaimIds": [],
+      "phytochemistryIds": [],
+      "historicalCoverageId": null,
+      "safetyValidation": false,
+      "operationalUse": false
+    }
+  ]
+};
