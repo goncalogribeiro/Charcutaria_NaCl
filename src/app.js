@@ -75,36 +75,7 @@ Array.from(document.querySelectorAll('#editor > section')).forEach((el,i)=>{if(!
 showSources10();report();
 
 /* Guia culinário qualitativo: hipóteses sensoriais, não intensidades medidas. */
-const culinaryProfiles = [
-['Zimbro','Resinoso, pinheiro, madeira e toque cítrico',['Resinoso','Amadeirado','Cítrico']],
-['Coentro','Se em grão: floral e cítrico; folhas têm perfil diferente',['Floral','Cítrico']],
-['Cardamomo','Floral, fresco e especiado',['Floral','Cítrico','Especiado']],
-['Cravo','Quente, aroma característico de cravo',['Especiado']],
-['Canela','Quente, amadeirado, impressão adocicada',['Especiado','Amadeirado']],
-['Cominho','Terroso, quente e especiado',['Terroso','Especiado']],
-['Alecrim','Herbal, resinoso e fresco',['Herbal','Resinoso']],
-['Tomilho','Herbal e especiado',['Herbal','Especiado']],
-['Orégano','Herbal, típico de orégano',['Herbal']],
-['Manjerona','Herbal e floral',['Herbal','Floral']],
-['Sálvia','Herbal e balsâmico',['Herbal']],
-['Louro','Herbal, balsâmico',['Herbal']],
-['Anis','Anisado, impressão adocicada',['Anisado']],
-['Erva-doce','Anisado, impressão adocicada',['Anisado']],
-['Estragão','Herbal e anisado',['Herbal','Anisado']],
-['Alcaravia','Especiado, herbal e toque cítrico',['Especiado','Cítrico']],
-['Noz-moscada','Quente, amadeirado e especiado',['Amadeirado','Especiado']],
-['Macis','Quente e especiado',['Especiado']],
-['Pimenta-da-jamaica','Quente, lembra cravo e canela',['Especiado']],
-['Casca de laranja','Cítrico, casca de laranja',['Cítrico']],
-['Páprica defumada','Defumado, aroma de pimentão',['Defumado']],
-['Alho fresco','Sulfuroso, aroma de alho',['Sulfuroso']],
-['Alho seco','Sulfuroso, aroma de alho seco',['Sulfuroso']],
-['Alho','Sulfuroso; processamento não especificado',['Sulfuroso']],
-['Cebola','Sulfuroso, aroma de cebola',['Sulfuroso']],
-['Pimenta-do-reino','Amadeirado e especiado; pungência separada',['Amadeirado','Especiado']],
-['Pimenta-branca','Especiado; pungência separada',['Especiado']],
-['Gengibre','Cítrico e especiado; pungência separada',['Cítrico','Especiado']]
-];
+const culinaryProfiles = ingredientCatalog.entries.filter(e=>e.preliminaryCulinary!==null).sort((a,b)=>a.preliminaryCulinary.order-b.preliminaryCulinary.order).map(e=>[e.name,e.preliminaryCulinary.description,e.preliminaryCulinary.families]);
 (()=>{const table=$('ingredients');const host=document.createElement('div');const label=document.createElement('label');label.textContent='Explorar ingredientes por aroma (guia preliminar) ';const select=document.createElement('select');select.setAttribute('aria-label','Família aromática');select.add(new Option('Todas as famílias',''));for(const name of [...new Set(culinaryProfiles.flatMap(r=>r[2]))].sort())select.add(new Option(name,name));label.append(select);const mode=document.createElement('label'),check=document.createElement('input');check.type='checkbox';check.checked=true;mode.append(check,document.createTextNode(' Mostrar descrições culinárias'));const result=document.createElement('div');const science=document.createElement('input');science.type='checkbox';const scienceLabel=document.createElement('label');scienceLabel.append(science,document.createTextNode(' Mostrar evidências científicas'));let chemical=null,taxonomy=null,loadError=false;host.append(label,mode,scienceLabel,result);table.closest('table').before(host);function draw(){result.replaceChildren();const matches=culinaryProfiles.filter(r=>!select.value||r[2].includes(select.value));for(const [name,description] of matches){const p=document.createElement('p');p.textContent=name+(check.checked?' — '+description:'');const b=document.createElement('button');b.type='button';const item=ingredients.find(x=>x.n===name);b.textContent=item?.on?'Retirar da receita':'Selecionar (dose zero)';b.setAttribute('aria-label',b.textContent+' — '+name);b.onclick=()=>{const x=ingredients.find(x=>x.n===name);if(x?.on)x.on=false;else if(x){x.on=true;x.d=0;}else ingredients.push({n:name,d:0,on:true});render();};p.append(' ',b);result.append(p);if(science.checked){const detail=document.createElement('div');const tax=taxonomy?.records.find(x=>x.name===name);const records=chemical?.records.filter(x=>x.ingredient===name)||[];detail.textContent=loadError?'Banco científico indisponível':!chemical||!taxonomy?'Carregando dados científicos…':(tax?.taxon||'Táxon não determinado')+' | Identificação preliminar | '+(records.length?'Resultados cadastrados (não equivalem a intensidade):':'Sem composição quantitativa cadastrada');for(const c of records){const line=document.createElement('p'),a=document.createElement('a');const source=chemical.sources.find(x=>x.id===c.sourceId);line.textContent=c.compound+' — '+(c.range?c.range.map(fmt).join('–'):fmt(c.value))+' '+c.unit+' | '+c.matrix+' | '+c.method+' | '+c.verificationStatus+' | ';if(source?.url){a.href=source.url;a.textContent=c.sourceId;line.append(a);}const desc=chemical.descriptors?.find(x=>x.compound===c.compound);if(desc)line.append(' | Aroma qualitativo: '+desc.plain);detail.append(line);}result.append(detail);}} }const previousRender=render;render=function(){previousRender();draw();};select.addEventListener('change',draw);check.addEventListener('change',draw);science.addEventListener('change',draw);Promise.all(['phytochemistry','taxonomy'].map(n=>fetch('./data/references/'+n+'.json').then(r=>{if(!r.ok)throw Error('HTTP '+r.status);return r.json();}))).then(([c,t])=>{chemical=c;taxonomy=t;draw();}).catch(()=>{loadError=true;draw();});draw();})();
 
 /* Roda de presença qualitativa: contagem de ingredientes ativos, sem inferir intensidade. */
