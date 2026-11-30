@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "status": "partial_documentary_screening",
+  "status": "partial_documentary_review",
   "sourceCommit": "dab8296a528d9f4d9d2623a4d9c04a03f47ccb8d",
   "sources": [
     {
@@ -16,7 +16,10 @@
     {
       "id": "BR22",
       "url": "https://www.gov.br/agricultura/pt-br/assuntos/inspecao/produtos-animal/legislacao/IN222000RTsalamesalaminhocopaprescrupresparmalingcolpepperoni.pdf",
-      "scope": "indexed official excerpts only; PDF pages not inspected"
+      "scope": "pp. 1,3,5–6,8–9,12,16; relevant clauses read; snapshot 17/07/2025",
+      "attachment": "Instrucao-Normativa-MAPA-no-22-de-31-de-julho-de-2000.pdf",
+      "pageCount": 53,
+      "access": "user_supplied_pdf_relevant_passages_read"
     },
     {
       "id": "COPA-UTFPR",
@@ -36,17 +39,26 @@
     {
       "id": "PARMA2025",
       "url": "https://eur-lex.europa.eu/eli/C/2025/4525/oj/eng",
-      "scope": "indexed excerpt; full page blocked"
+      "scope": "pp. 2–5, sections 3.2–3.6",
+      "attachment": "OJ_C_202504525_PT_TXT.pdf",
+      "pageCount": 6,
+      "access": "user_supplied_pdf_relevant_passages_read"
     },
     {
       "id": "BRESAOLA2010",
       "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A52010XC1126%2805%29",
-      "scope": "indexed muscle groups; current specification not verified"
+      "scope": "pp. 2–4, proposed amendment and single document",
+      "attachment": "CELEX_52010XC1126(05)_PT_TXT.pdf",
+      "pageCount": 5,
+      "access": "user_supplied_pdf_relevant_passages_read"
     },
     {
       "id": "COPPA2026",
       "url": "https://eur-lex.europa.eu/eli/C/2026/2560/oj/eng",
-      "scope": "indexed protected name; full page blocked"
+      "scope": "p. 14 section 4.2, cervical muscles; approved amendment notice",
+      "attachment": "OJ_C_202602560_PT_TXT.pdf",
+      "pageCount": 16,
+      "access": "user_supplied_pdf_relevant_passages_read"
     },
     {
       "id": "PANCETTA2010",
@@ -66,7 +78,10 @@
     {
       "id": "FENALAR2017",
       "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A52017XC0603%2803%29",
-      "scope": "indexed raw material and geographic scope; full page blocked"
+      "scope": "pp. 1–2 sections 3.2–3.4, application notice",
+      "attachment": "CELEX_52017XC0603(03)_PT_TXT.pdf",
+      "pageCount": 3,
+      "access": "user_supplied_pdf_relevant_passages_read"
     },
     {
       "id": "LARDO2004",
@@ -76,7 +91,18 @@
     {
       "id": "FSIS2023",
       "url": "https://fsistraining.fsis.usda.gov/pluginfile.php/34201/mod_resource/content/1/FSIS%20Ready-to-Eat%20Fermented%2C%20Salt-Cured%2C%20and%20Dried%20Products%20Guideline%20.pdf",
-      "scope": "indexed excerpt biltong only; PDF not inspected"
+      "scope": "pp. 4–12, 82–86; secondary summaries; no process validation",
+      "attachment": "FSIS Ready-to-Eat Fermented, Salt-Cured, and Dried Products Guideline.pdf",
+      "pageCount": 105,
+      "access": "user_supplied_pdf_relevant_passages_read"
+    },
+    {
+      "id": "FSIS2014",
+      "url": "https://fsistraining.fsis.usda.gov/pluginfile.php/17046/mod_resource/content/2/Jerky%20Compliance%20Guidelines%20.pdf",
+      "attachment": "Jerky Compliance Guidelines.pdf",
+      "pageCount": 54,
+      "scope": "pp. 4–11, guidance not regulatory standard",
+      "access": "user_supplied_pdf_relevant_passages_read"
     }
   ],
   "records": [
@@ -108,32 +134,52 @@
       "legacyName": "Prosciutto di Parma",
       "groupId": "suina",
       "legacyCutId": "suina-pernil",
-      "reviewStatus": "indexed_partial",
+      "reviewStatus": "pdf_relevant_passages_reviewed",
       "sourceIds": [
-        "PARMA2025"
+        "PARMA2025",
+        "BR22"
       ],
-      "locator": "single document excerpt",
-      "documentaryNote": "Nome geográfico específico; especificação integral pendente.",
-      "naclIdentityAssessment": "undetermined",
+      "locator": "C/2025/4525 §§3.2,3.3,3.6 pp.2,4,5; BR22 Anexo III pp.8–9",
+      "documentaryNote": "DOP: pernil e sal marinho, origem restrita; presunto tipo Parma brasileiro: pernil íntegro e sal obrigatórios, nitrito/nitrato opcionais. Identidades distintas.",
+      "naclIdentityAssessment": "ingredient_basis_compatible_not_safety",
       "existingResearchLinks": [],
       "safetyValidation": false,
-      "operationalUse": false
+      "operationalUse": false,
+      "previousScreening": {
+        "reviewStatus": "indexed_partial",
+        "sourceIds": [
+          "PARMA2025"
+        ],
+        "locator": "single document excerpt",
+        "documentaryNote": "Nome geográfico específico; especificação integral pendente.",
+        "naclIdentityAssessment": "undetermined"
+      }
     },
     {
       "id": "suina-pancetta",
       "legacyName": "Pancetta",
       "groupId": "suina",
       "legacyCutId": "suina-barriga",
-      "reviewStatus": "indexed_partial",
+      "reviewStatus": "pdf_relevant_passages_reviewed",
       "sourceIds": [
-        "PANCETTA2010"
+        "PANCETTA2010",
+        "FSIS2023"
       ],
-      "locator": "indexed specification summary",
-      "documentaryNote": "Variante Pancetta Piacentina protegida; não definir pancetta genérica por extrapolação.",
+      "locator": "FSIS p.8; especificação protegida indexada previamente",
+      "documentaryNote": "Pancetta listada no grupo salt-cured; variante protegida não revalidada.",
       "naclIdentityAssessment": "undetermined",
       "existingResearchLinks": [],
       "safetyValidation": false,
-      "operationalUse": false
+      "operationalUse": false,
+      "previousScreening": {
+        "reviewStatus": "indexed_partial",
+        "sourceIds": [
+          "PANCETTA2010"
+        ],
+        "locator": "indexed specification summary",
+        "documentaryNote": "Variante Pancetta Piacentina protegida; não definir pancetta genérica por extrapolação.",
+        "naclIdentityAssessment": "undetermined"
+      }
     },
     {
       "id": "suina-guanciale",
@@ -154,15 +200,14 @@
       "legacyName": "Coppa",
       "groupId": "suina",
       "legacyCutId": "suina-sobrepaleta",
-      "reviewStatus": "indexed_partial",
+      "reviewStatus": "pdf_relevant_passages_reviewed",
       "sourceIds": [
         "BR22",
-        "COPA-UTFPR",
         "COPPA2026"
       ],
-      "locator": "IN22 Anexo I; manual UTFPR seção 4; EU single document excerpt",
-      "documentaryNote": "Copa brasileira: nuca ou sobrepaleta; agentes de cura obrigatórios segundo manual. Coppa Piacentina é variante protegida.",
-      "naclIdentityAssessment": "probable_incompatibility_pending_primary_review",
+      "locator": "BR22 Anexo I 2.1,4.1.1 pp.1,3; C/2026/2560 p.14 §4.2",
+      "documentaryNote": "Copa brasileira: nuca ou sobrepaleta íntegra, agentes de cura obrigatórios. Coppa Piacentina: músculos cervicais superiores, variante DOP; não equiparar limites dos cortes.",
+      "naclIdentityAssessment": "incompatible_with_br_identity",
       "existingResearchLinks": [
         {
           "path": "data/research/ingredient-dose-context-12a.json",
@@ -186,7 +231,18 @@
         }
       ],
       "safetyValidation": false,
-      "operationalUse": false
+      "operationalUse": false,
+      "previousScreening": {
+        "reviewStatus": "indexed_partial",
+        "sourceIds": [
+          "BR22",
+          "COPA-UTFPR",
+          "COPPA2026"
+        ],
+        "locator": "IN22 Anexo I; manual UTFPR seção 4; EU single document excerpt",
+        "documentaryNote": "Copa brasileira: nuca ou sobrepaleta; agentes de cura obrigatórios segundo manual. Coppa Piacentina é variante protegida.",
+        "naclIdentityAssessment": "probable_incompatibility_pending_primary_review"
+      }
     },
     {
       "id": "suina-lonza",
@@ -229,10 +285,12 @@
       "legacyName": "Chouriço",
       "groupId": "suina",
       "legacyCutId": "suina-paleta",
-      "reviewStatus": "pending_source_review",
-      "sourceIds": [],
-      "locator": null,
-      "documentaryNote": null,
+      "reviewStatus": "pdf_relevant_passages_reviewed",
+      "sourceIds": [
+        "FSIS2023"
+      ],
+      "locator": "p.8",
+      "documentaryNote": "Chourico listado no grupo fermentado; não generalizar a todas as variantes regionais.",
       "naclIdentityAssessment": "undetermined",
       "existingResearchLinks": [
         {
@@ -252,23 +310,40 @@
         }
       ],
       "safetyValidation": false,
-      "operationalUse": false
+      "operationalUse": false,
+      "previousScreening": {
+        "reviewStatus": "pending_source_review",
+        "sourceIds": [],
+        "locator": null,
+        "documentaryNote": null,
+        "naclIdentityAssessment": "undetermined"
+      }
     },
     {
       "id": "suina-salame",
       "legacyName": "Salame",
       "groupId": "suina",
       "legacyCutId": "suina-paleta-e-gordura",
-      "reviewStatus": "indexed_partial",
+      "reviewStatus": "pdf_relevant_passages_reviewed",
       "sourceIds": [
-        "BR22"
+        "BR22",
+        "FSIS2023"
       ],
-      "locator": "Art. 1; Anexo V a conferir",
-      "documentaryNote": "RTIQ identificado; ingredientes obrigatórios e alterações pendentes.",
-      "naclIdentityAssessment": "undetermined",
+      "locator": "BR22 Anexo V 4.1.1 p.16; FSIS p.8",
+      "documentaryNote": "Carne suína, toucinho, sal e nitrito/nitrato obrigatórios no texto recebido; classificação fermentada FSIS.",
+      "naclIdentityAssessment": "incompatible_with_br_identity",
       "existingResearchLinks": [],
       "safetyValidation": false,
-      "operationalUse": false
+      "operationalUse": false,
+      "previousScreening": {
+        "reviewStatus": "indexed_partial",
+        "sourceIds": [
+          "BR22"
+        ],
+        "locator": "Art. 1; Anexo V a conferir",
+        "documentaryNote": "RTIQ identificado; ingredientes obrigatórios e alterações pendentes.",
+        "naclIdentityAssessment": "undetermined"
+      }
     },
     {
       "id": "suina-speck",
@@ -305,28 +380,38 @@
       "legacyName": "Bresaola",
       "groupId": "bovina",
       "legacyCutId": "bovina-coxao-mole",
-      "reviewStatus": "indexed_partial",
+      "reviewStatus": "pdf_relevant_passages_reviewed",
       "sourceIds": [
-        "BRESAOLA2010"
+        "BRESAOLA2010",
+        "FSIS2023"
       ],
-      "locator": "indexed muscle groups",
-      "documentaryNote": "Variante Valtellina: fesa, punta d’anca, sottofesa, magatello, sottosso; não equiparar cortes brasileiros automaticamente.",
+      "locator": "2010/C 321/10 pp.2–3 §§3.2,3.3; FSIS p.86 Table 10",
+      "documentaryNote": "Cinco massas musculares: fesa (grácil/adutor/semimembranoso), punta d'anca sem adutor, sottofesa bíceps femoral, magatello semitendinoso, sottosso quadríceps. Pedido de alteração menciona nitrito; obrigatoriedade não estabelecida. Watson et al. 2021 usa nitrito/nitrato.",
       "naclIdentityAssessment": "undetermined",
       "existingResearchLinks": [],
       "safetyValidation": false,
-      "operationalUse": false
+      "operationalUse": false,
+      "previousScreening": {
+        "reviewStatus": "indexed_partial",
+        "sourceIds": [
+          "BRESAOLA2010"
+        ],
+        "locator": "indexed muscle groups",
+        "documentaryNote": "Variante Valtellina: fesa, punta d’anca, sottofesa, magatello, sottosso; não equiparar cortes brasileiros automaticamente.",
+        "naclIdentityAssessment": "undetermined"
+      }
     },
     {
       "id": "bovina-biltong",
       "legacyName": "Biltong",
       "groupId": "bovina",
       "legacyCutId": "bovina-coxao-duro",
-      "reviewStatus": "indexed_partial",
+      "reviewStatus": "pdf_relevant_passages_reviewed",
       "sourceIds": [
         "FSIS2023"
       ],
-      "locator": "indexed glossary excerpt",
-      "documentaryNote": "Produto bovino dessecado de origem sul-africana; não inferir processo validado.",
+      "locator": "p.8 e sumário p.3",
+      "documentaryNote": "Categoria dried; Apêndice 14 tabela 12 localizada; revisão linha a linha pendente.",
       "naclIdentityAssessment": "undetermined",
       "existingResearchLinks": [
         {
@@ -336,21 +421,39 @@
         }
       ],
       "safetyValidation": false,
-      "operationalUse": false
+      "operationalUse": false,
+      "previousScreening": {
+        "reviewStatus": "indexed_partial",
+        "sourceIds": [
+          "FSIS2023"
+        ],
+        "locator": "indexed glossary excerpt",
+        "documentaryNote": "Produto bovino dessecado de origem sul-africana; não inferir processo validado.",
+        "naclIdentityAssessment": "undetermined"
+      }
     },
     {
       "id": "bovina-jerky",
       "legacyName": "Jerky",
       "groupId": "bovina",
       "legacyCutId": "bovina-patinho",
-      "reviewStatus": "pending_source_review",
-      "sourceIds": [],
-      "locator": null,
-      "documentaryNote": null,
+      "reviewStatus": "pdf_relevant_passages_reviewed",
+      "sourceIds": [
+        "FSIS2014"
+      ],
+      "locator": "pp.4–11",
+      "documentaryNote": "Carne fatiada ou moída/formada em tiras, letalidade e secagem distintas. Não confundir com Jerked Beef brasileiro.",
       "naclIdentityAssessment": "undetermined",
       "existingResearchLinks": [],
       "safetyValidation": false,
-      "operationalUse": false
+      "operationalUse": false,
+      "previousScreening": {
+        "reviewStatus": "pending_source_review",
+        "sourceIds": [],
+        "locator": null,
+        "documentaryNote": null,
+        "naclIdentityAssessment": "undetermined"
+      }
     },
     {
       "id": "bovina-charque",
@@ -388,14 +491,23 @@
       "legacyName": "Basturma",
       "groupId": "bovina",
       "legacyCutId": "bovina-coxao-mole",
-      "reviewStatus": "pending_source_review",
-      "sourceIds": [],
-      "locator": null,
-      "documentaryNote": null,
+      "reviewStatus": "pdf_relevant_passages_reviewed",
+      "sourceIds": [
+        "FSIS2023"
+      ],
+      "locator": "pp.82–84 Table 8",
+      "documentaryNote": "Músculo inteiro bovino, prensado e recoberto de çemen. Ingham 2006: beef rounds, mistura proprietária com nitrito e ensaios não repetidos; eye round explicitado na linha Genigeorgis e Lindroth 1984, não atribuir a Ingham. Artigo pago não lido.",
       "naclIdentityAssessment": "undetermined",
       "existingResearchLinks": [],
       "safetyValidation": false,
-      "operationalUse": false
+      "operationalUse": false,
+      "previousScreening": {
+        "reviewStatus": "pending_source_review",
+        "sourceIds": [],
+        "locator": null,
+        "documentaryNote": null,
+        "naclIdentityAssessment": "undetermined"
+      }
     },
     {
       "id": "bovina-cecina",
@@ -432,16 +544,25 @@
       "legacyName": "Fenalår",
       "groupId": "ovina",
       "legacyCutId": "ovina-pernil",
-      "reviewStatus": "indexed_partial",
+      "reviewStatus": "pdf_relevant_passages_reviewed",
       "sourceIds": [
         "FENALAR2017"
       ],
-      "locator": "article 4 indexed",
-      "documentaryNote": "Fenalår fra Norge: pernil ovino de origem norueguesa; variante específica.",
+      "locator": "2017/C 177/06 pp.1–2 §§3.2–3.4",
+      "documentaryNote": "Perna de borrego ou carneiro, salgada, seca, curada, eventualmente fumada; origem norueguesa na variante IGP. Lista completa de ingredientes não estabelecida.",
       "naclIdentityAssessment": "undetermined",
       "existingResearchLinks": [],
       "safetyValidation": false,
-      "operationalUse": false
+      "operationalUse": false,
+      "previousScreening": {
+        "reviewStatus": "indexed_partial",
+        "sourceIds": [
+          "FENALAR2017"
+        ],
+        "locator": "article 4 indexed",
+        "documentaryNote": "Fenalår fra Norge: pernil ovino de origem norueguesa; variante específica.",
+        "naclIdentityAssessment": "undetermined"
+      }
     },
     {
       "id": "ovina-presunto-ovino",
@@ -562,19 +683,81 @@
       "legacyName": "Jerky de aves",
       "groupId": "aves",
       "legacyCutId": "aves-peito",
-      "reviewStatus": "pending_source_review",
-      "sourceIds": [],
-      "locator": null,
-      "documentaryNote": null,
+      "reviewStatus": "pdf_relevant_passages_reviewed",
+      "sourceIds": [
+        "FSIS2014"
+      ],
+      "locator": "pp.4–11",
+      "documentaryNote": "Jerky de aves, letalidade e secagem distintas; espécie e apresentação a confirmar.",
       "naclIdentityAssessment": "undetermined",
       "existingResearchLinks": [],
       "safetyValidation": false,
-      "operationalUse": false
+      "operationalUse": false,
+      "previousScreening": {
+        "reviewStatus": "pending_source_review",
+        "sourceIds": [],
+        "locator": null,
+        "documentaryNote": null,
+        "naclIdentityAssessment": "undetermined"
+      }
     }
   ],
   "limitations": [
     "Indexed excerpts are not full text verification. PDF sources not visually examined in this increment; no promotion.",
     "EUR-Lex full pages for Parma, Coppa and Fenalår blocked by anti-bot check.",
-    "Normative validity and commercial denomination alternatives pending; not safety validation."
-  ]
+    "Normative validity and commercial denomination alternatives pending; not safety validation.",
+    "Seven supplied PDFs: directed reading only; no complete legal currency or process validation audit.",
+    "Paid Ingham 2006 full article not received; secondary FSIS summary only.",
+    "Jerky distinct from Brazilian Jerked Beef; protected names not authorized by ingredient compatibility."
+  ],
+  "receivedDocuments": [
+    {
+      "sourceId": "BR22",
+      "filename": "Instrucao-Normativa-MAPA-no-22-de-31-de-julho-de-2000.pdf",
+      "pages": 53,
+      "scope": "pp. 1,3,5–6,8–9,12,16; relevant clauses read; snapshot 17/07/2025"
+    },
+    {
+      "sourceId": "PARMA2025",
+      "filename": "OJ_C_202504525_PT_TXT.pdf",
+      "pages": 6,
+      "scope": "pp. 2–5, sections 3.2–3.6"
+    },
+    {
+      "sourceId": "BRESAOLA2010",
+      "filename": "CELEX_52010XC1126(05)_PT_TXT.pdf",
+      "pages": 5,
+      "scope": "pp. 2–4, proposed amendment and single document"
+    },
+    {
+      "sourceId": "COPPA2026",
+      "filename": "OJ_C_202602560_PT_TXT.pdf",
+      "pages": 16,
+      "scope": "p. 14 section 4.2, cervical muscles; approved amendment notice"
+    },
+    {
+      "sourceId": "FENALAR2017",
+      "filename": "CELEX_52017XC0603(03)_PT_TXT.pdf",
+      "pages": 3,
+      "scope": "pp. 1–2 sections 3.2–3.4, application notice"
+    },
+    {
+      "sourceId": "FSIS2023",
+      "filename": "FSIS Ready-to-Eat Fermented, Salt-Cured, and Dried Products Guideline.pdf",
+      "pages": 105,
+      "scope": "pp. 4–12, 82–86; secondary summaries; no process validation"
+    },
+    {
+      "sourceId": "FSIS2014",
+      "filename": "Jerky Compliance Guidelines.pdf",
+      "pages": 54,
+      "scope": "pp. 4–11, guidance not regulatory standard"
+    }
+  ],
+  "unavailableDocument": {
+    "citation": "Ingham et al. 2006, Journal of Food Safety 26:160–172",
+    "reason": "paywall reported by user",
+    "secondarySource": "FSIS2023 Table 8",
+    "primaryVerified": false
+  }
 }
