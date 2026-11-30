@@ -1,0 +1,819 @@
+{
+  "schemaVersion": 1,
+  "status": "research_only",
+  "safetyValidation": false,
+  "operationalUse": false,
+  "source": {
+    "id": "OL2026",
+    "doi": "10.1038/s41538-025-00687-2"
+  },
+  "scope": "Published Table 2 thresholds in water and reported OAV across seasonings; not meat thresholds or sensory intensity",
+  "limitations": [
+    "Thresholds attributed by authors to references 51 and 52; original threshold studies not independently audited",
+    "Linalool identification MS/I in Table 2 versus standard in Table 1",
+    "Narrative conflicts with Table 2 ranges above one for Elemol, Spathulenol and δ-Cadinol",
+    "Caryophyllene oxide row spans column break"
+  ],
+  "records": [
+    {
+      "id": "OL11A-OT-1",
+      "sourceId": "OL2026",
+      "locator": "Table 2, p. 6",
+      "compound": "β-Pinene",
+      "odorOriginal": "pine, resin, turpentine",
+      "originalValue": 140,
+      "originalUnit": "µg/kg",
+      "denominator": "water",
+      "oavReported": [
+        0.01,
+        36.27
+      ],
+      "verificationStatus": "published_table_transcribed",
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "OL11A-OT-2",
+      "sourceId": "OL2026",
+      "locator": "Table 2, p. 6",
+      "compound": "3-Carene",
+      "odorOriginal": "lemon, resin",
+      "originalValue": 770,
+      "originalUnit": "µg/kg",
+      "denominator": "water",
+      "oavReported": [
+        0.01,
+        6.79
+      ],
+      "verificationStatus": "published_table_transcribed",
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "OL11A-OT-3",
+      "sourceId": "OL2026",
+      "locator": "Table 2, p. 6",
+      "compound": "α-Pinene",
+      "odorOriginal": "pine, turpentine",
+      "originalValue": 41,
+      "originalUnit": "µg/kg",
+      "denominator": "water",
+      "oavReported": [
+        0.03,
+        96.45
+      ],
+      "verificationStatus": "published_table_transcribed",
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "OL11A-OT-4",
+      "sourceId": "OL2026",
+      "locator": "Table 2, p. 6",
+      "compound": "Camphene",
+      "odorOriginal": "camphor",
+      "originalValue": 1980,
+      "originalUnit": "µg/kg",
+      "denominator": "water",
+      "oavReported": [
+        0.91
+      ],
+      "verificationStatus": "published_table_transcribed",
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "OL11A-OT-5",
+      "sourceId": "OL2026",
+      "locator": "Table 2, p. 6",
+      "compound": "Sabinene",
+      "odorOriginal": "pepper, turpentine",
+      "originalValue": 980,
+      "originalUnit": "µg/kg",
+      "denominator": "water",
+      "oavReported": [
+        0.01,
+        1.08
+      ],
+      "verificationStatus": "published_table_transcribed",
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "OL11A-OT-6",
+      "sourceId": "OL2026",
+      "locator": "Table 2, p. 6",
+      "compound": "β-Ocimene",
+      "odorOriginal": "sweet, herb",
+      "originalValue": 34,
+      "originalUnit": "µg/kg",
+      "denominator": "water",
+      "oavReported": [
+        29.47,
+        395.21
+      ],
+      "verificationStatus": "published_table_transcribed",
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "OL11A-OT-7",
+      "sourceId": "OL2026",
+      "locator": "Table 2, p. 6",
+      "compound": "α-Terpinene",
+      "odorOriginal": "lemon",
+      "originalValue": 65,
+      "originalUnit": "µg/kg",
+      "denominator": "water",
+      "oavReported": [
+        17.03
+      ],
+      "verificationStatus": "published_table_transcribed",
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "OL11A-OT-8",
+      "sourceId": "OL2026",
+      "locator": "Table 2, p. 6",
+      "compound": "α-Phellandrene",
+      "odorOriginal": "turpentine, mint, spice",
+      "originalValue": 40,
+      "originalUnit": "µg/kg",
+      "denominator": "water",
+      "oavReported": [
+        0.03,
+        21.8
+      ],
+      "verificationStatus": "published_table_transcribed",
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "OL11A-OT-9",
+      "sourceId": "OL2026",
+      "locator": "Table 2, p. 6",
+      "compound": "Limonene",
+      "odorOriginal": "lemon, orange",
+      "originalValue": 250,
+      "originalUnit": "µg/kg",
+      "denominator": "water",
+      "oavReported": [
+        0.01,
+        23.63
+      ],
+      "verificationStatus": "published_table_transcribed",
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "OL11A-OT-10",
+      "sourceId": "OL2026",
+      "locator": "Table 2, p. 6",
+      "compound": "β-Phellandrene",
+      "odorOriginal": "mint",
+      "originalValue": 36,
+      "originalUnit": "µg/kg",
+      "denominator": "water",
+      "oavReported": [
+        0.04,
+        138.15
+      ],
+      "verificationStatus": "published_table_transcribed",
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "OL11A-OT-11",
+      "sourceId": "OL2026",
+      "locator": "Table 2, p. 6",
+      "compound": "Terpinolene",
+      "odorOriginal": "wood, herbal, citrus",
+      "originalValue": 200,
+      "originalUnit": "µg/kg",
+      "denominator": "water",
+      "oavReported": [
+        0.01,
+        9.36
+      ],
+      "verificationStatus": "published_table_transcribed",
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "OL11A-OT-12",
+      "sourceId": "OL2026",
+      "locator": "Table 2, p. 6",
+      "compound": "γ-Terpinene",
+      "odorOriginal": "gasoline, turpentine",
+      "originalValue": 1000,
+      "originalUnit": "µg/kg",
+      "denominator": "water",
+      "oavReported": [
+        0.01,
+        8.74
+      ],
+      "verificationStatus": "published_table_transcribed",
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "OL11A-OT-13",
+      "sourceId": "OL2026",
+      "locator": "Table 2, p. 6",
+      "compound": "Eucalyptol",
+      "odorOriginal": "Spicy, camphor",
+      "originalValue": 1.1,
+      "originalUnit": "µg/kg",
+      "denominator": "water",
+      "oavReported": [
+        1.25,
+        1818.18
+      ],
+      "verificationStatus": "published_table_transcribed",
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "OL11A-OT-14",
+      "sourceId": "OL2026",
+      "locator": "Table 2, p. 6",
+      "compound": "Linalool",
+      "odorOriginal": "flower, lavender",
+      "originalValue": 100,
+      "originalUnit": "µg/kg",
+      "denominator": "water",
+      "oavReported": [
+        0.01,
+        151.44
+      ],
+      "verificationStatus": "published_table_transcribed",
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "OL11A-OT-15",
+      "sourceId": "OL2026",
+      "locator": "Table 2, p. 6",
+      "compound": "Camphor",
+      "odorOriginal": "camphor",
+      "originalValue": 4600,
+      "originalUnit": "µg/kg",
+      "denominator": "water",
+      "oavReported": [
+        0.01,
+        2.55
+      ],
+      "verificationStatus": "published_table_transcribed",
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "OL11A-OT-16",
+      "sourceId": "OL2026",
+      "locator": "Table 2, p. 6",
+      "compound": "Terpinen-4-ol",
+      "odorOriginal": "turpentine, nutmeg",
+      "originalValue": 1190,
+      "originalUnit": "µg/kg",
+      "denominator": "water",
+      "oavReported": [
+        0.11,
+        10.4
+      ],
+      "verificationStatus": "published_table_transcribed",
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "OL11A-OT-17",
+      "sourceId": "OL2026",
+      "locator": "Table 2, p. 6",
+      "compound": "Borneol",
+      "odorOriginal": "camphor",
+      "originalValue": 80,
+      "originalUnit": "µg/kg",
+      "denominator": "water",
+      "oavReported": [
+        0.02,
+        71.21
+      ],
+      "verificationStatus": "published_table_transcribed",
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "OL11A-OT-18",
+      "sourceId": "OL2026",
+      "locator": "Table 2, p. 6",
+      "compound": "α-Terpineol",
+      "odorOriginal": "oil, anise, mint",
+      "originalValue": 1200,
+      "originalUnit": "µg/kg",
+      "denominator": "water",
+      "oavReported": [
+        0.01,
+        8.71
+      ],
+      "verificationStatus": "published_table_transcribed",
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "OL11A-OT-19",
+      "sourceId": "OL2026",
+      "locator": "Table 2, p. 6",
+      "compound": "Isoborneol",
+      "odorOriginal": "must, camphor",
+      "originalValue": 8.5,
+      "originalUnit": "µg/kg",
+      "denominator": "water",
+      "oavReported": [
+        0.16,
+        31.09
+      ],
+      "verificationStatus": "published_table_transcribed",
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "OL11A-OT-20",
+      "sourceId": "OL2026",
+      "locator": "Table 2, p. 6",
+      "compound": "Menthol",
+      "odorOriginal": "menthol",
+      "originalValue": 920,
+      "originalUnit": "µg/kg",
+      "denominator": "water",
+      "oavReported": [
+        3.39
+      ],
+      "verificationStatus": "published_table_transcribed",
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "OL11A-OT-21",
+      "sourceId": "OL2026",
+      "locator": "Table 2, p. 6",
+      "compound": "δ-Terpineol",
+      "odorOriginal": "must",
+      "originalValue": 6000,
+      "originalUnit": "µg/kg",
+      "denominator": "water",
+      "oavReported": [
+        0.24
+      ],
+      "verificationStatus": "published_table_transcribed",
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "OL11A-OT-22",
+      "sourceId": "OL2026",
+      "locator": "Table 2, p. 6",
+      "compound": "Myrtenol",
+      "odorOriginal": "wood, herbal",
+      "originalValue": 7,
+      "originalUnit": "µg/kg",
+      "denominator": "water",
+      "oavReported": [
+        27.56
+      ],
+      "verificationStatus": "published_table_transcribed",
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "OL11A-OT-23",
+      "sourceId": "OL2026",
+      "locator": "Table 2, p. 6",
+      "compound": "Carvone",
+      "odorOriginal": "mint, basil, fennel",
+      "originalValue": 27,
+      "originalUnit": "µg/kg",
+      "denominator": "water",
+      "oavReported": [
+        0.05,
+        106.85
+      ],
+      "verificationStatus": "published_table_transcribed",
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "OL11A-OT-24",
+      "sourceId": "OL2026",
+      "locator": "Table 2, p. 6",
+      "compound": "Carveol",
+      "odorOriginal": "fresh, spearmint",
+      "originalValue": 250,
+      "originalUnit": "µg/kg",
+      "denominator": "water",
+      "oavReported": [
+        6.69
+      ],
+      "verificationStatus": "published_table_transcribed",
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "OL11A-OT-25",
+      "sourceId": "OL2026",
+      "locator": "Table 2, p. 6",
+      "compound": "Pulegone",
+      "odorOriginal": "mint, spicy",
+      "originalValue": 130,
+      "originalUnit": "µg/kg",
+      "denominator": "water",
+      "oavReported": [
+        144.81
+      ],
+      "verificationStatus": "published_table_transcribed",
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "OL11A-OT-26",
+      "sourceId": "OL2026",
+      "locator": "Table 2, p. 6",
+      "compound": "Geraniol",
+      "odorOriginal": "rose",
+      "originalValue": 6.6,
+      "originalUnit": "µg/kg",
+      "denominator": "water",
+      "oavReported": [
+        0.21,
+        143.6
+      ],
+      "verificationStatus": "published_table_transcribed",
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "OL11A-OT-27",
+      "sourceId": "OL2026",
+      "locator": "Table 2, p. 6",
+      "compound": "α-Terpinen-7-al",
+      "odorOriginal": "fatty, spicy",
+      "originalValue": 340,
+      "originalUnit": "µg/kg",
+      "denominator": "water",
+      "oavReported": [
+        0.01,
+        66.19
+      ],
+      "verificationStatus": "published_table_transcribed",
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "OL11A-OT-28",
+      "sourceId": "OL2026",
+      "locator": "Table 2, p. 6",
+      "compound": "p-Cymene",
+      "odorOriginal": "solvent, gasoline",
+      "originalValue": 5.01,
+      "originalUnit": "µg/kg",
+      "denominator": "water",
+      "oavReported": [
+        0.28,
+        49.92
+      ],
+      "verificationStatus": "published_table_transcribed",
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "OL11A-OT-29",
+      "sourceId": "OL2026",
+      "locator": "Table 2, p. 6",
+      "compound": "α-Longipinene",
+      "odorOriginal": "green, wood, spicy",
+      "originalValue": 920,
+      "originalUnit": "µg/kg",
+      "denominator": "water",
+      "oavReported": [
+        0.49
+      ],
+      "verificationStatus": "published_table_transcribed",
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "OL11A-OT-30",
+      "sourceId": "OL2026",
+      "locator": "Table 2, p. 6",
+      "compound": "β-Caryophyllene",
+      "odorOriginal": "wood, spice",
+      "originalValue": 64,
+      "originalUnit": "µg/kg",
+      "denominator": "water",
+      "oavReported": [
+        0.02,
+        40.61
+      ],
+      "verificationStatus": "published_table_transcribed",
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "OL11A-OT-31",
+      "sourceId": "OL2026",
+      "locator": "Table 2, p. 6",
+      "compound": "Humulene",
+      "odorOriginal": "wood",
+      "originalValue": 160,
+      "originalUnit": "µg/kg",
+      "denominator": "water",
+      "oavReported": [
+        1.01,
+        2.92
+      ],
+      "verificationStatus": "published_table_transcribed",
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "OL11A-OT-32",
+      "sourceId": "OL2026",
+      "locator": "Table 2, p. 6",
+      "compound": "Zingiberene",
+      "odorOriginal": "spicy, fresh, sharp",
+      "originalValue": 500,
+      "originalUnit": "µg/kg",
+      "denominator": "water",
+      "oavReported": [
+        0.31,
+        6.5
+      ],
+      "verificationStatus": "published_table_transcribed",
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "OL11A-OT-33",
+      "sourceId": "OL2026",
+      "locator": "Table 2, p. 6",
+      "compound": "β-Cadinene",
+      "odorOriginal": "wood",
+      "originalValue": 100,
+      "originalUnit": "µg/kg",
+      "denominator": "water",
+      "oavReported": [
+        27.85
+      ],
+      "verificationStatus": "published_table_transcribed",
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "OL11A-OT-34",
+      "sourceId": "OL2026",
+      "locator": "Table 2, p. 6",
+      "compound": "β-Bisabolene",
+      "odorOriginal": "balsamic",
+      "originalValue": 300,
+      "originalUnit": "µg/kg",
+      "denominator": "water",
+      "oavReported": [
+        1.64,
+        3.78
+      ],
+      "verificationStatus": "published_table_transcribed",
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "OL11A-OT-35",
+      "sourceId": "OL2026",
+      "locator": "Table 2, p. 6",
+      "compound": "cis-α-Bisabolene",
+      "odorOriginal": "balsamic",
+      "originalValue": 400,
+      "originalUnit": "µg/kg",
+      "denominator": "water",
+      "oavReported": [
+        0.01,
+        3.97
+      ],
+      "verificationStatus": "published_table_transcribed",
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "OL11A-OT-36",
+      "sourceId": "OL2026",
+      "locator": "Table 2, p. 6",
+      "compound": "Caryophyllene oxide",
+      "odorOriginal": "herb, sweet, spice",
+      "originalValue": 410,
+      "originalUnit": "µg/kg",
+      "denominator": "water",
+      "oavReported": [
+        0.01,
+        3.76
+      ],
+      "verificationStatus": "published_table_transcribed",
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "OL11A-OT-37",
+      "sourceId": "OL2026",
+      "locator": "Table 2, p. 6",
+      "compound": "Elemol",
+      "odorOriginal": "green, wood",
+      "originalValue": 100,
+      "originalUnit": "µg/kg",
+      "denominator": "water",
+      "oavReported": [
+        0.01,
+        2.54
+      ],
+      "verificationStatus": "published_table_transcribed",
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "OL11A-OT-38",
+      "sourceId": "OL2026",
+      "locator": "Table 2, p. 6",
+      "compound": "Spathulenol",
+      "odorOriginal": "herb, fruit",
+      "originalValue": 320,
+      "originalUnit": "µg/kg",
+      "denominator": "water",
+      "oavReported": [
+        0.01,
+        7.18
+      ],
+      "verificationStatus": "published_table_transcribed",
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "OL11A-OT-39",
+      "sourceId": "OL2026",
+      "locator": "Table 2, p. 6",
+      "compound": "δ-Cadinol",
+      "odorOriginal": "herb",
+      "originalValue": 320,
+      "originalUnit": "µg/kg",
+      "denominator": "water",
+      "oavReported": [
+        0.01,
+        13.23
+      ],
+      "verificationStatus": "published_table_transcribed",
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "OL11A-OT-40",
+      "sourceId": "OL2026",
+      "locator": "Table 2, p. 6",
+      "compound": "T-cadinol",
+      "odorOriginal": "herb, wood",
+      "originalValue": 320,
+      "originalUnit": "µg/kg",
+      "denominator": "water",
+      "oavReported": [
+        0.01,
+        0.02
+      ],
+      "verificationStatus": "published_table_transcribed",
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "OL11A-OT-41",
+      "sourceId": "OL2026",
+      "locator": "Table 2, p. 6",
+      "compound": "T-muurolol",
+      "odorOriginal": "herb, weak spice",
+      "originalValue": 320,
+      "originalUnit": "µg/kg",
+      "denominator": "water",
+      "oavReported": [
+        0.01,
+        0.72
+      ],
+      "verificationStatus": "published_table_transcribed",
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "OL11A-OT-42",
+      "sourceId": "OL2026",
+      "locator": "Table 2, p. 6",
+      "compound": "Humulene oxide II",
+      "odorOriginal": "herb",
+      "originalValue": 320,
+      "originalUnit": "µg/kg",
+      "denominator": "water",
+      "oavReported": [
+        0.51
+      ],
+      "verificationStatus": "published_table_transcribed",
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "OL11A-OT-43",
+      "sourceId": "OL2026",
+      "locator": "Table 2, p. 6",
+      "compound": "β-Eudesmol",
+      "odorOriginal": "wood, green",
+      "originalValue": 320,
+      "originalUnit": "µg/kg",
+      "denominator": "water",
+      "oavReported": [
+        0.01
+      ],
+      "verificationStatus": "published_table_transcribed",
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "OL11A-OT-44",
+      "sourceId": "OL2026",
+      "locator": "Table 2, p. 6",
+      "compound": "β-Bisabolol",
+      "odorOriginal": "sweet, herb",
+      "originalValue": 81,
+      "originalUnit": "µg/kg",
+      "denominator": "water",
+      "oavReported": [
+        0.02
+      ],
+      "verificationStatus": "published_table_transcribed",
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "OL11A-OT-45",
+      "sourceId": "OL2026",
+      "locator": "Table 2, p. 6",
+      "compound": "Levomenol",
+      "odorOriginal": "herb",
+      "originalValue": 320,
+      "originalUnit": "µg/kg",
+      "denominator": "water",
+      "oavReported": [
+        0.01
+      ],
+      "verificationStatus": "published_table_transcribed",
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "OL11A-OT-46",
+      "sourceId": "OL2026",
+      "locator": "Table 2, p. 6",
+      "compound": "epi-γ-eudesmol",
+      "odorOriginal": "sweet, wood, flower",
+      "originalValue": 320,
+      "originalUnit": "µg/kg",
+      "denominator": "water",
+      "oavReported": [
+        0.01
+      ],
+      "verificationStatus": "published_table_transcribed",
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "OL11A-OT-47",
+      "sourceId": "OL2026",
+      "locator": "Table 2, p. 6",
+      "compound": "epi-β-Santalol",
+      "odorOriginal": "wood, balsamic",
+      "originalValue": 7.1,
+      "originalUnit": "µg/kg",
+      "denominator": "water",
+      "oavReported": [
+        0.19
+      ],
+      "verificationStatus": "published_table_transcribed",
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "OL11A-OT-48",
+      "sourceId": "OL2026",
+      "locator": "Table 2, p. 6",
+      "compound": "trans-Farnesol",
+      "odorOriginal": "flower, oil",
+      "originalValue": 1000,
+      "originalUnit": "µg/kg",
+      "denominator": "water",
+      "oavReported": [
+        0.01
+      ],
+      "verificationStatus": "published_table_transcribed",
+      "safetyValidation": false,
+      "operationalUse": false
+    }
+  ]
+}
