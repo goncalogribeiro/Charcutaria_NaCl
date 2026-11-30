@@ -282,3 +282,5 @@ const actualR=JSON.parse(vm.runInNewContext(fs.readFileSync(registryPath,'utf8')
 assert.deepEqual(actualR,legacyR);assert.ok(!/const R=\{/.test(fs.readFileSync('src/catalog.js','utf8')));assert.ok(html.indexOf('./'+meatPath)<html.indexOf('./src/catalog.js')&&html.includes('./'+meatPath));assert.ok(sw.includes('./'+meatPath));
 for(const p of meat.products){assert.equal(p.documentary.safetyValidation,false);assert.equal(p.documentary.legalApproval,false);assert.equal(p.documentary.operationalUse,false);assert.ok(meat.materials.some(c=>c.id===p.legacyCutId&&c.groupId===p.groupId));for(const id of p.alternativeMaterialCandidates)assert.ok(meat.additionalMaterialCandidates.some(c=>c.id===id));}
 console.log('Meat registry: exact legacy projection verified');
+
+assert.ok(html.includes('id="meatDocumentationBody"'));assert.ok(fs.readFileSync('src/app.js','utf8').includes('function meatDocumentation()'));assert.ok(fs.readFileSync('src/app.js','utf8').includes('IDENTIDADE DOCUMENTAL — NÃO VALIDADA'));

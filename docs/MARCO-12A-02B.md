@@ -52,3 +52,6 @@ Workflow 465 aprovado. Conferência direta nesta rodada: MAPA Portaria 5/1988 PD
 
 ### 12A.02B.08 — migração cadastral
 Workflow 467 aprovado. Cadastro data/catalog/meats.js: 4 grupos, 16 matérias-primas, 29 produtos, 2 candidatos a cortes e 1 candidato a produto. R derivada do cadastro, igualdade literal com a estrutura anterior conferida antes do commit. Nomes, ordem, cortes, ingredientes, técnicas e referências preservados. Notas documentais herdadas com escopo e flags negativas; não houve reconferência externa. Candidatos não entram na seleção automática. Carregamento e cache R43, testes estático e navegador adicionados. Exibição de notas na interface ainda pendente; CI pendente. Sem alteração de main.
+
+### 12A.02B.09 — integração documental na interface
+P33 aplicado; workflow 469 aprovado. Painel expansível da seleção de produto mostra nota, escopo, fontes, região anatômica e limitações, candidatos não automáticos e compatibilidade documental com NaCl. Relatório recebe as mesmas ressalvas; formulação livre não herda identidade. Não há nova auditoria externa nesta rodada: notas selecionadas anteriormente mantidas, inclusive lacunas e escopos parciais. Sem alteração de receitas ou dados, cache R44; CI pendente.
