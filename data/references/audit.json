@@ -1630,6 +1630,306 @@
       "applicability": "sensorial",
       "verificationStatus": "table_verified",
       "safetyValidation": "não demonstrada"
+    },
+    {
+      "id": "FAO-SSSP-T3-rosemary",
+      "sourceId": "FAO-SSSP",
+      "locator": "Tabela 3",
+      "kind": "manual",
+      "ingredient": "Alecrim",
+      "originalValue": [
+        0.3,
+        0.3
+      ],
+      "originalUnit": "g/kg",
+      "denominator": "formulação",
+      "normalizedValue": [
+        0.3,
+        0.3
+      ],
+      "product": "Embutidos secos e semissecos",
+      "species": null,
+      "curingAgents": "desconhecidos",
+      "conditions": "Tabela original consultada em 2026-11-30; forma comercial e granulometria não especificadas; referência documental, não dose recomendada",
+      "applicability": "sensorial; contexto específico",
+      "verificationStatus": "table_verified",
+      "safetyValidation": "não demonstrada para NaCl isolado",
+      "commercialForm": null
+    },
+    {
+      "id": "FAO-SSSP-T3-fenugreek",
+      "sourceId": "FAO-SSSP",
+      "locator": "Tabela 3",
+      "kind": "manual",
+      "ingredient": "Feno-grego",
+      "originalValue": [
+        0.5,
+        1
+      ],
+      "originalUnit": "g/kg",
+      "denominator": "formulação",
+      "normalizedValue": [
+        0.5,
+        1
+      ],
+      "product": "Embutidos secos e semissecos",
+      "species": null,
+      "curingAgents": "desconhecidos",
+      "conditions": "Tabela original consultada em 2026-11-30; forma comercial e granulometria não especificadas; referência documental, não dose recomendada",
+      "applicability": "sensorial; contexto específico",
+      "verificationStatus": "table_verified",
+      "safetyValidation": "não demonstrada para NaCl isolado",
+      "commercialForm": null
+    },
+    {
+      "id": "FAO-SSSP-T3-mustard",
+      "sourceId": "FAO-SSSP",
+      "locator": "Tabela 3",
+      "kind": "manual",
+      "ingredient": "Mostarda",
+      "originalValue": [
+        1,
+        2
+      ],
+      "originalUnit": "g/kg",
+      "denominator": "formulação",
+      "normalizedValue": [
+        1,
+        2
+      ],
+      "product": "Embutidos secos e semissecos",
+      "species": null,
+      "curingAgents": "desconhecidos",
+      "conditions": "Tabela original consultada em 2026-11-30; forma comercial e granulometria não especificadas; referência documental, não dose recomendada",
+      "applicability": "sensorial; contexto específico",
+      "verificationStatus": "table_verified",
+      "safetyValidation": "não demonstrada para NaCl isolado",
+      "commercialForm": null
+    },
+    {
+      "id": "FAO-SSSP-T4-white-pepper",
+      "sourceId": "FAO-SSSP",
+      "locator": "Tabela 4",
+      "kind": "manual",
+      "ingredient": "Pimenta-branca",
+      "originalValue": [
+        2.1,
+        2.5
+      ],
+      "originalUnit": "g/kg",
+      "denominator": "formulação",
+      "normalizedValue": [
+        2.1,
+        2.5
+      ],
+      "product": "Embutido emulsionado de pequeno diâmetro",
+      "species": null,
+      "curingAgents": "desconhecidos",
+      "conditions": "Tabela original consultada em 2026-11-30; forma comercial e granulometria não especificadas; referência documental, não dose recomendada",
+      "applicability": "sensorial; contexto específico",
+      "verificationStatus": "table_verified",
+      "safetyValidation": "não demonstrada para NaCl isolado",
+      "commercialForm": null
+    },
+    {
+      "id": "FAO-SSSP-T4-black-pepper",
+      "sourceId": "FAO-SSSP",
+      "locator": "Tabela 4",
+      "kind": "manual",
+      "ingredient": "Pimenta-do-reino",
+      "originalValue": [
+        2,
+        2.5
+      ],
+      "originalUnit": "g/kg",
+      "denominator": "formulação",
+      "normalizedValue": [
+        2,
+        2.5
+      ],
+      "product": "Embutido emulsionado de pequeno diâmetro",
+      "species": null,
+      "curingAgents": "desconhecidos",
+      "conditions": "Tabela original consultada em 2026-11-30; forma comercial e granulometria não especificadas; referência documental, não dose recomendada",
+      "applicability": "sensorial; contexto específico",
+      "verificationStatus": "table_verified",
+      "safetyValidation": "não demonstrada para NaCl isolado",
+      "commercialForm": null
+    },
+    {
+      "id": "FAO-SSSP-T5-black-pepper",
+      "sourceId": "FAO-SSSP",
+      "locator": "Tabela 5",
+      "kind": "manual",
+      "ingredient": "Pimenta-do-reino",
+      "originalValue": [
+        1,
+        2.5
+      ],
+      "originalUnit": "g/kg",
+      "denominator": "formulação",
+      "normalizedValue": [
+        1,
+        2.5
+      ],
+      "product": "Embutido emulsionado de grande diâmetro",
+      "species": null,
+      "curingAgents": "desconhecidos",
+      "conditions": "Tabela original consultada em 2026-11-30; forma comercial e granulometria não especificadas; referência documental, não dose recomendada",
+      "applicability": "sensorial; contexto específico",
+      "verificationStatus": "table_verified",
+      "safetyValidation": "não demonstrada para NaCl isolado",
+      "commercialForm": null
+    },
+    {
+      "id": "FAO-SSSP-T5-rosemary",
+      "sourceId": "FAO-SSSP",
+      "locator": "Tabela 5",
+      "kind": "manual",
+      "ingredient": "Alecrim",
+      "originalValue": [
+        0.1,
+        0.3
+      ],
+      "originalUnit": "g/kg",
+      "denominator": "formulação",
+      "normalizedValue": [
+        0.1,
+        0.3
+      ],
+      "product": "Embutido emulsionado de grande diâmetro",
+      "species": null,
+      "curingAgents": "desconhecidos",
+      "conditions": "Tabela original consultada em 2026-11-30; forma comercial e granulometria não especificadas; referência documental, não dose recomendada",
+      "applicability": "sensorial; contexto específico",
+      "verificationStatus": "table_verified",
+      "safetyValidation": "não demonstrada para NaCl isolado",
+      "commercialForm": null
+    },
+    {
+      "id": "FAO-SSSP-T5-oregano",
+      "sourceId": "FAO-SSSP",
+      "locator": "Tabela 5",
+      "kind": "manual",
+      "ingredient": "Orégano",
+      "originalValue": [
+        0.3,
+        0.5
+      ],
+      "originalUnit": "g/kg",
+      "denominator": "formulação",
+      "normalizedValue": [
+        0.3,
+        0.5
+      ],
+      "product": "Embutido emulsionado de grande diâmetro",
+      "species": null,
+      "curingAgents": "desconhecidos",
+      "conditions": "Tabela original consultada em 2026-11-30; forma comercial e granulometria não especificadas; referência documental, não dose recomendada",
+      "applicability": "sensorial; contexto específico",
+      "verificationStatus": "table_verified",
+      "safetyValidation": "não demonstrada para NaCl isolado",
+      "commercialForm": null
+    },
+    {
+      "id": "FAO-SSSP-T5-mustard",
+      "sourceId": "FAO-SSSP",
+      "locator": "Tabela 5",
+      "kind": "manual",
+      "ingredient": "Mostarda",
+      "originalValue": [
+        1.5,
+        1.5
+      ],
+      "originalUnit": "g/kg",
+      "denominator": "formulação",
+      "normalizedValue": [
+        1.5,
+        1.5
+      ],
+      "product": "Embutido emulsionado de grande diâmetro",
+      "species": null,
+      "curingAgents": "desconhecidos",
+      "conditions": "Tabela original consultada em 2026-11-30; forma comercial e granulometria não especificadas; referência documental, não dose recomendada",
+      "applicability": "sensorial; contexto específico",
+      "verificationStatus": "table_verified",
+      "safetyValidation": "não demonstrada para NaCl isolado",
+      "commercialForm": null
+    },
+    {
+      "id": "FAO-SSSP-T6-white-pepper",
+      "sourceId": "FAO-SSSP",
+      "locator": "Tabela 6",
+      "kind": "manual",
+      "ingredient": "Pimenta-branca",
+      "originalValue": [
+        2,
+        4
+      ],
+      "originalUnit": "g/kg",
+      "denominator": "formulação",
+      "normalizedValue": [
+        2,
+        4
+      ],
+      "product": "Embutidos cozidos",
+      "species": null,
+      "curingAgents": "desconhecidos",
+      "conditions": "Tabela original consultada em 2026-11-30; forma comercial e granulometria não especificadas; referência documental, não dose recomendada",
+      "applicability": "sensorial; contexto específico",
+      "verificationStatus": "table_verified",
+      "safetyValidation": "não demonstrada para NaCl isolado",
+      "commercialForm": null
+    },
+    {
+      "id": "FAO-SSSP-T6-black-pepper",
+      "sourceId": "FAO-SSSP",
+      "locator": "Tabela 6",
+      "kind": "manual",
+      "ingredient": "Pimenta-do-reino",
+      "originalValue": [
+        2,
+        2
+      ],
+      "originalUnit": "g/kg",
+      "denominator": "formulação",
+      "normalizedValue": [
+        2,
+        2
+      ],
+      "product": "Embutidos cozidos",
+      "species": null,
+      "curingAgents": "desconhecidos",
+      "conditions": "Tabela original consultada em 2026-11-30; forma comercial e granulometria não especificadas; referência documental, não dose recomendada",
+      "applicability": "sensorial; contexto específico",
+      "verificationStatus": "table_verified",
+      "safetyValidation": "não demonstrada para NaCl isolado",
+      "commercialForm": null
+    },
+    {
+      "id": "FAO-SSSP-T6-rosemary",
+      "sourceId": "FAO-SSSP",
+      "locator": "Tabela 6",
+      "kind": "manual",
+      "ingredient": "Alecrim",
+      "originalValue": [
+        0.1,
+        0.3
+      ],
+      "originalUnit": "g/kg",
+      "denominator": "formulação",
+      "normalizedValue": [
+        0.1,
+        0.3
+      ],
+      "product": "Embutidos cozidos",
+      "species": null,
+      "curingAgents": "desconhecidos",
+      "conditions": "Tabela original consultada em 2026-11-30; forma comercial e granulometria não especificadas; referência documental, não dose recomendada",
+      "applicability": "sensorial; contexto específico",
+      "verificationStatus": "table_verified",
+      "safetyValidation": "não demonstrada para NaCl isolado",
+      "commercialForm": null
     }
   ]
 }
