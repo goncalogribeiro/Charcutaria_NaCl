@@ -28,3 +28,6 @@ Extraído da constante R de src/catalog.js no baseline cd801ba95c3bfa41f8f79e325
 7. Aceite somente após evidência selecionada, código integrado, testes confirmados e limitações registradas. Evitar expansão para harmonização ou receitas antes da consolidação.
 
 Status: aberto para inventário; nenhuma associação anatômica ou tecnológica nova aprovada neste marco.
+
+### 12A.02B.01 — inventário recuperado
+P33 aplicado; workflow 453 aprovado. Inventário versionado em data/inventory/meat-legacy-12b.json, extraído da constante R do commit fc8457c74f32a4cbe5dbb2cfb61ec6fa0fd23197 (blob f1e8e53d5196afe96e27f08f54d3e2522b52678c): 4 grupos comerciais, 16 rótulos de matéria-prima qualificados por grupo, 29 associações produto/grupo. Espécies biológicas e identidades anatômicas ainda null. Vínculos documentais contextuais recuperados de Merlo, Patarata, estudo de lombo, AFDO, RGM e Biltong; Botillo registrado como matriz adicional fora do cadastro. Não é revisão exaustiva dos 68 arquivos. Preservadas chaves legadas, ingredientes e índices de técnicas para futura migração. Sem alteração operacional, sem cache novo. Próximo: aprofundar acervo e verificar definições/cortes em fontes primárias antes de promover campos.
