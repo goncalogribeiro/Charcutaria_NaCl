@@ -49,7 +49,32 @@ function selectFields(dir,decisions){
  }
  return {schemaVersion:1,status:'reviewed_documentary_selection',safetyValidation:false,operationalUse:false,entries:out};
 }
-module.exports={selectFields};
+// Existing references are reviewed for documentary display, never promoted to safety guidance.
+// Explicit decisions must match the original record, including unknown form (null).
+function selectHistoricalDoses(file,decisions){
+ const bytes=fs.readFileSync(file), data=JSON.parse(bytes);
+ require('./audit-catalog-doses.cjs').auditCatalogDoses(data);
+ assert.ok(Array.isArray(decisions),'decisions must be array');
+ const byId=new Map(data.claims.map(c=>[c.id,c])),used=new Set();
+ return decisions.map(d=>{
+  assert.equal(d.decision,'approved_for_documentary_display');
+  assert.equal(d.safetyValidation,false);
+  assert.equal(d.operationalUse,false);
+  assert.equal(d.sourceSha256,digest(bytes),'source changed; review required');
+  assert.ok(nonblank(d.reviewNote),'missing review note');
+  const c=byId.get(d.recordId);
+  assert.ok(c&&!used.has(c.id),'missing or duplicate claim');
+  assert.ok(!/quarantin|conflict|supersed|disput|pending/i.test(c.verificationStatus),'blocked claim');
+  assert.ok(['table_verified','formula_verified','methods_verified','recipe_verified'].includes(c.verificationStatus),'unreviewed claim');
+  for(const k of ['ingredient','locator','sourceId','denominator','product','originalUnit','commercialForm','doseEvidenceClass','comparisonPolicy'])assert.deepEqual(d[k],c[k],'mismatch '+k);
+  assert.deepEqual(d.originalValue,c.originalValue,'value mismatch');
+  assert.deepEqual(d.normalizedValue,c.normalizedValue,'normalization mismatch');
+  assert.deepEqual(d.normalizedUnit,c.normalizedUnit,'normalized unit mismatch');
+  used.add(c.id);
+  return {recordId:c.id,ingredient:c.ingredient,status:'historical_documentary_display',safetyValidation:false,operationalUse:false,comparisonPolicy:c.comparisonPolicy};
+ });
+}
+module.exports={selectFields,selectHistoricalDoses};
 if(require.main===module){
  const [, ,dir,decisionFile,output]=process.argv;
  assert.ok(dir&&decisionFile&&output,'usage: node scripts/select-research-fields.cjs SOURCE DECISIONS OUTPUT');

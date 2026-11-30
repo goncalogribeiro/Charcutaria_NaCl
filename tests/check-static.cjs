@@ -222,3 +222,15 @@ const {auditCatalogDoses}=require('../scripts/audit-catalog-doses.cjs');
 assert.deepEqual(auditCatalogDoses(registryAudit),{claims:92,counts:{mixture_context_only:48,display_only:43,mass_basis_display_only:1}});
 for(const patch of [{originalValue:[-1,2]},{normalizedValue:[99,99]},{comparisonPolicy:'unknown'},{denominator:'carne'}]){const copy=JSON.parse(JSON.stringify(registryAudit));Object.assign(copy.claims[0],patch);assert.throws(()=>auditCatalogDoses(copy));}
 console.log('Historical catalog dosage structural audit verified: 92 records');
+
+/* Historical selection uses exact documentary data; no scientific promotion. */
+const {selectHistoricalDoses}=require('../scripts/select-research-fields.cjs');
+const historicalFile='data/references/audit.json';
+const historicalHash=crypto.createHash('sha256').update(fs.readFileSync(historicalFile)).digest('hex');
+const historicalDecisions=registryAudit.claims.map(c=>({...c,recordId:c.id,decision:'approved_for_documentary_display',sourceSha256:historicalHash,reviewNote:'Existing documentary display; structural verification only, source limitations retained.',safetyValidation:false,operationalUse:false}));
+const historicalSelected=selectHistoricalDoses(historicalFile,historicalDecisions);
+assert.equal(historicalSelected.length,92);
+assert.ok(historicalSelected.every(x=>!x.safetyValidation&&!x.operationalUse));
+for(const patch of [{commercialForm:'powder'},{originalValue:[9,9]},{sourceId:'wrong'},{sourceSha256:'wrong'},{comparisonPolicy:'display_only'},{decision:'pending'},{safetyValidation:true},{operationalUse:true},{reviewNote:''}])assert.throws(()=>selectHistoricalDoses(historicalFile,[{...historicalDecisions[0],...patch}]));
+assert.throws(()=>selectHistoricalDoses(historicalFile,[historicalDecisions[0],historicalDecisions[0]]));
+console.log('Historical field selection gate verified: 92 existing documentary records');
