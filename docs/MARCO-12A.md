@@ -111,3 +111,6 @@ Workflow 427 aprovado. Revisão estrutural e correspondência documental dos 43 
 
 ### Correção do workflow 429
 Job static aprovado; browser 31/32. Falha única na linha 100 de browser.spec.cjs: seletor getByText para Funcho (erva-doce) encontrou simultaneamente parágrafo do explorador e linha da tabela. Corrigido por seletores específicos e verificações independentes das duas superfícies; preservadas as asserções de identidade, chave histórica e ressalva normativa. Nenhuma mudança nos dados, aplicação, cache ou configuração de CI. Aviso Node 20 das actions v4 não é causa da falha. Nova execução CI necessária.
+
+### 12A.02A.6 — auditoria dirigida de fontes
+Workflow 431 aprovado. FDA CPG 525.750 definições reabertas integralmente: localizadores conferidos; sálvia relativamente livre de notas canforadas (item 32), retirada associação documental Canforado; manjerona e noz-moscada com aroma característico, famílias correspondentes mantidas apenas preliminares. Díaz-Maroto et al. 2005 DOI 10.1021/jf050340+ PMID 15969523 e Choi et al. 2017 PMID 28450021 conferidos no resumo. CINEOLE-2013 DOI e PMID compatíveis por metadados indexados, acesso direto bloqueado. Falasca e documento EUR-Lex com acesso direto bloqueado, não validados novamente. Cache R34. Revisão parcial, demais referências e doses ainda pendentes. 

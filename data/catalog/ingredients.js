@@ -67,7 +67,13 @@ const ingredientCatalog = {
         "status": "documentary_qualitative_description",
         "limitations": "Aroma não generalizado entre formas.",
         "safetyValidation": false,
-        "operationalUse": false
+        "operationalUse": false,
+        "sourceReview": {
+          "date": "2026-11-30",
+          "scope": "definition_text",
+          "status": "locator_reopened",
+          "limitations": "Terminologia histórica; não é ensaio sensorial moderno."
+        }
       },
       "sensoryReview": {
         "status": "documentary_attribute_available",
@@ -143,7 +149,13 @@ const ingredientCatalog = {
         "status": "institutional_qualitative_description",
         "limitations": "Descrição da forma especificada na fonte, não avaliação sensorial de carne. Sem intensidade validada.",
         "safetyValidation": false,
-        "operationalUse": false
+        "operationalUse": false,
+        "sourceReview": {
+          "date": "2026-11-30",
+          "scope": "definition_text",
+          "status": "locator_reopened",
+          "limitations": "Terminologia histórica; não é ensaio sensorial moderno."
+        }
       },
       "sensoryReview": {
         "status": "documentary_attribute_available",
@@ -226,7 +238,13 @@ const ingredientCatalog = {
         "status": "experimental_olfactory_observation",
         "limitations": "Atributos dependem da secagem; impressão adocicada não foi classificada como gosto doce. Resumo consultado; tabelas integrais não auditadas.",
         "safetyValidation": false,
-        "operationalUse": false
+        "operationalUse": false,
+        "sourceReview": {
+          "date": "2026-11-30",
+          "scope": "published_abstract",
+          "status": "bibliography_and_abstract_checked",
+          "limitations": "Texto integral não auditado."
+        }
       },
       "sensoryReview": {
         "status": "documentary_attribute_available",
@@ -438,7 +456,13 @@ const ingredientCatalog = {
         "status": "institutional_qualitative_description",
         "limitations": "Descrição da forma especificada na fonte, não avaliação sensorial de carne. Sem intensidade validada.",
         "safetyValidation": false,
-        "operationalUse": false
+        "operationalUse": false,
+        "sourceReview": {
+          "date": "2026-11-30",
+          "scope": "definition_text",
+          "status": "locator_reopened",
+          "limitations": "Terminologia histórica; não é ensaio sensorial moderno."
+        }
       },
       "sensoryReview": {
         "status": "documentary_attribute_available",
@@ -544,7 +568,13 @@ const ingredientCatalog = {
         "status": "institutional_qualitative_description",
         "limitations": "Descrição da forma especificada na fonte, não avaliação sensorial de carne. Sem intensidade validada.",
         "safetyValidation": false,
-        "operationalUse": false
+        "operationalUse": false,
+        "sourceReview": {
+          "date": "2026-11-30",
+          "scope": "definition_text",
+          "status": "locator_reopened",
+          "limitations": "Terminologia histórica; não é ensaio sensorial moderno."
+        }
       },
       "sensoryReview": {
         "status": "documentary_attribute_available",
@@ -641,7 +671,13 @@ const ingredientCatalog = {
         "status": "identity_or_processing_context_only",
         "limitations": "A fonte descreve sabor aromático e identifica d-carvona, sem distinguir modalidades; não atribuir aroma mentolado.",
         "safetyValidation": false,
-        "operationalUse": false
+        "operationalUse": false,
+        "sourceReview": {
+          "date": "2026-11-30",
+          "scope": "definition_text",
+          "status": "locator_reopened",
+          "limitations": "Terminologia histórica; não é ensaio sensorial moderno."
+        }
       },
       "sensoryReview": {
         "status": "context_only",
@@ -758,7 +794,13 @@ const ingredientCatalog = {
         "status": "institutional_qualitative_description",
         "limitations": "Descrição da forma especificada na fonte, não avaliação sensorial de carne. Sem intensidade validada.",
         "safetyValidation": false,
-        "operationalUse": false
+        "operationalUse": false,
+        "sourceReview": {
+          "date": "2026-11-30",
+          "scope": "definition_text",
+          "status": "locator_reopened",
+          "limitations": "Terminologia histórica; não é ensaio sensorial moderno."
+        }
       },
       "sensoryReview": {
         "status": "documentary_attribute_available",
@@ -847,13 +889,19 @@ const ingredientCatalog = {
           "locator": "Definitions, item 20"
         },
         "form": "folhas secas e possíveis ápices florais",
-        "aroma": "Herbal aromático",
+        "aroma": "Aroma agradável característico",
         "taste": "Ligeiramente amargo",
         "chemesthesis": null,
         "status": "institutional_qualitative_description",
         "limitations": "Descrição da forma especificada na fonte, não avaliação sensorial de carne. Sem intensidade validada.",
         "safetyValidation": false,
-        "operationalUse": false
+        "operationalUse": false,
+        "sourceReview": {
+          "date": "2026-11-30",
+          "scope": "definition_text",
+          "status": "locator_reopened",
+          "limitations": "Terminologia histórica; não é ensaio sensorial moderno."
+        }
       },
       "sensoryReview": {
         "status": "documentary_attribute_available",
@@ -867,11 +915,11 @@ const ingredientCatalog = {
         "families": [
           {
             "family": "Herbal",
-            "basis": "documentary_mapping",
-            "sourceId": "FDA-CPG-525750",
-            "locator": "Definitions, item 20",
+            "basis": "preliminary_culinary",
+            "sourceId": null,
+            "locator": null,
             "form": "folhas secas e possíveis ápices florais",
-            "qualification": "Classificação editorial do descritor cadastrado; não valida intensidade."
+            "qualification": "Classificação culinária preliminar; o documento não especifica esta família."
           },
           {
             "family": "Floral",
@@ -883,7 +931,7 @@ const ingredientCatalog = {
           }
         ],
         "conditionalFamilies": [],
-        "status": "documentary_and_or_preliminary",
+        "status": "preliminary_only",
         "safetyValidation": false,
         "operationalUse": false
       },
@@ -960,7 +1008,13 @@ const ingredientCatalog = {
         "status": "institutional_qualitative_description",
         "limitations": "Descrição da forma especificada na fonte, não avaliação sensorial de carne. Sem intensidade validada.",
         "safetyValidation": false,
-        "operationalUse": false
+        "operationalUse": false,
+        "sourceReview": {
+          "date": "2026-11-30",
+          "scope": "definition_text",
+          "status": "locator_reopened",
+          "limitations": "Terminologia histórica; não é ensaio sensorial moderno."
+        }
       },
       "sensoryReview": {
         "status": "documentary_attribute_available",
@@ -1054,7 +1108,13 @@ const ingredientCatalog = {
         "status": "identity_or_processing_context_only",
         "limitations": "Espécie e preparo precisam ser identificados; não atribuir pungência uniforme.",
         "safetyValidation": false,
-        "operationalUse": false
+        "operationalUse": false,
+        "sourceReview": {
+          "date": "2026-11-30",
+          "scope": "definition_text",
+          "status": "locator_reopened",
+          "limitations": "Terminologia histórica; não é ensaio sensorial moderno."
+        }
       },
       "sensoryReview": {
         "status": "context_only",
@@ -1133,7 +1193,13 @@ const ingredientCatalog = {
         "status": "documentary_qualitative_description",
         "limitations": "Definição FDA abrange não pungente e ligeiramente pungente; não extrapolar a todas as pápricas comerciais.",
         "safetyValidation": false,
-        "operationalUse": false
+        "operationalUse": false,
+        "sourceReview": {
+          "date": "2026-11-30",
+          "scope": "definition_text",
+          "status": "locator_reopened",
+          "limitations": "Terminologia histórica; não é ensaio sensorial moderno."
+        }
       },
       "sensoryReview": {
         "status": "documentary_attribute_available",
@@ -1290,7 +1356,13 @@ const ingredientCatalog = {
         "status": "institutional_qualitative_description",
         "limitations": "Descrição da forma especificada na fonte, não avaliação sensorial de carne. Sem intensidade validada.",
         "safetyValidation": false,
-        "operationalUse": false
+        "operationalUse": false,
+        "sourceReview": {
+          "date": "2026-11-30",
+          "scope": "definition_text",
+          "status": "locator_reopened",
+          "limitations": "Terminologia histórica; não é ensaio sensorial moderno."
+        }
       },
       "sensoryReview": {
         "status": "documentary_attribute_available",
@@ -1395,7 +1467,13 @@ const ingredientCatalog = {
         "status": "institutional_qualitative_description",
         "limitations": "Descrição da forma especificada na fonte, não avaliação sensorial de carne. Sem intensidade validada.",
         "safetyValidation": false,
-        "operationalUse": false
+        "operationalUse": false,
+        "sourceReview": {
+          "date": "2026-11-30",
+          "scope": "definition_text",
+          "status": "locator_reopened",
+          "limitations": "Terminologia histórica; não é ensaio sensorial moderno."
+        }
       },
       "sensoryReview": {
         "status": "documentary_attribute_available",
@@ -1675,7 +1753,13 @@ const ingredientCatalog = {
         "status": "institutional_qualitative_description",
         "limitations": "Descrição da forma especificada na fonte, não avaliação sensorial de carne. Sem intensidade validada.",
         "safetyValidation": false,
-        "operationalUse": false
+        "operationalUse": false,
+        "sourceReview": {
+          "date": "2026-11-30",
+          "scope": "definition_text",
+          "status": "locator_reopened",
+          "limitations": "Terminologia histórica; não é ensaio sensorial moderno."
+        }
       },
       "sensoryReview": {
         "status": "documentary_attribute_available",
@@ -1758,7 +1842,13 @@ const ingredientCatalog = {
         "status": "institutional_qualitative_description",
         "limitations": "Especificação DOP; não generalizar intensidade ou pungência a outras pápricas, nem inferir segurança.",
         "safetyValidation": false,
-        "operationalUse": false
+        "operationalUse": false,
+        "sourceReview": {
+          "date": "2026-11-30",
+          "scope": "access_attempt",
+          "status": "full_description_not_reopened",
+          "limitations": "Acesso direto bloqueado; não constitui nova validação."
+        }
       },
       "sensoryReview": {
         "status": "documentary_attribute_available",
@@ -1866,7 +1956,13 @@ const ingredientCatalog = {
         "status": "institutional_qualitative_description",
         "limitations": "Descrição da forma especificada na fonte, não avaliação sensorial de carne. Sem intensidade validada.",
         "safetyValidation": false,
-        "operationalUse": false
+        "operationalUse": false,
+        "sourceReview": {
+          "date": "2026-11-30",
+          "scope": "definition_text",
+          "status": "locator_reopened",
+          "limitations": "Terminologia histórica; não é ensaio sensorial moderno."
+        }
       },
       "sensoryReview": {
         "status": "documentary_attribute_available",
@@ -1987,7 +2083,13 @@ const ingredientCatalog = {
         "status": "institutional_qualitative_description",
         "limitations": "Descrição da forma especificada na fonte, não avaliação sensorial de carne. Sem intensidade validada.",
         "safetyValidation": false,
-        "operationalUse": false
+        "operationalUse": false,
+        "sourceReview": {
+          "date": "2026-11-30",
+          "scope": "definition_text",
+          "status": "locator_reopened",
+          "limitations": "Terminologia histórica; não é ensaio sensorial moderno."
+        }
       },
       "sensoryReview": {
         "status": "documentary_attribute_available",
@@ -2094,7 +2196,13 @@ const ingredientCatalog = {
         "status": "institutional_qualitative_description",
         "limitations": "Descrição da forma especificada na fonte, não avaliação sensorial de carne. Sem intensidade validada.",
         "safetyValidation": false,
-        "operationalUse": false
+        "operationalUse": false,
+        "sourceReview": {
+          "date": "2026-11-30",
+          "scope": "definition_text",
+          "status": "locator_reopened",
+          "limitations": "Terminologia histórica; não é ensaio sensorial moderno."
+        }
       },
       "sensoryReview": {
         "status": "documentary_attribute_available",
@@ -2202,7 +2310,13 @@ const ingredientCatalog = {
         "status": "literature_qualitative_description",
         "limitations": "Descrição bibliográfica na introdução, não ensaio sensorial do estudo. Composição depende de origem e maturação.",
         "safetyValidation": false,
-        "operationalUse": false
+        "operationalUse": false,
+        "sourceReview": {
+          "date": "2026-11-30",
+          "scope": "access_attempt",
+          "status": "full_description_not_reopened",
+          "limitations": "Acesso direto bloqueado; não constitui nova validação."
+        }
       },
       "sensoryReview": {
         "status": "documentary_attribute_available",
@@ -2331,7 +2445,13 @@ const ingredientCatalog = {
         "status": "institutional_qualitative_description",
         "limitations": "Descrição da forma especificada na fonte, não avaliação sensorial de carne. Sem intensidade validada.",
         "safetyValidation": false,
-        "operationalUse": false
+        "operationalUse": false,
+        "sourceReview": {
+          "date": "2026-11-30",
+          "scope": "definition_text",
+          "status": "locator_reopened",
+          "limitations": "Terminologia histórica; não é ensaio sensorial moderno."
+        }
       },
       "sensoryReview": {
         "status": "documentary_attribute_available",
@@ -2444,7 +2564,13 @@ const ingredientCatalog = {
         "status": "experimental_olfactory_observation",
         "limitations": "Descrição de compostos odoríferos em extratos; não é perfil sensorial integral ou intensidade no produto.",
         "safetyValidation": false,
-        "operationalUse": false
+        "operationalUse": false,
+        "sourceReview": {
+          "date": "2026-11-30",
+          "scope": "published_abstract",
+          "status": "bibliography_and_abstract_checked",
+          "limitations": "Texto integral não auditado."
+        }
       },
       "sensoryReview": {
         "status": "documentary_attribute_available",
@@ -2555,7 +2681,13 @@ const ingredientCatalog = {
         "status": "institutional_qualitative_description",
         "limitations": "Descrição da forma especificada na fonte, não avaliação sensorial de carne. Sem intensidade validada.",
         "safetyValidation": false,
-        "operationalUse": false
+        "operationalUse": false,
+        "sourceReview": {
+          "date": "2026-11-30",
+          "scope": "definition_text",
+          "status": "locator_reopened",
+          "limitations": "Terminologia histórica; não é ensaio sensorial moderno."
+        }
       },
       "sensoryReview": {
         "status": "documentary_attribute_available",
@@ -2662,13 +2794,19 @@ const ingredientCatalog = {
           "locator": "Definitions, item 23"
         },
         "form": "semente seca",
-        "aroma": "Aroma especiado característico",
+        "aroma": "Aroma característico marcante",
         "taste": "Ligeiramente amargo",
         "chemesthesis": null,
         "status": "institutional_qualitative_description",
         "limitations": "Descrição da forma especificada na fonte, não avaliação sensorial de carne. Sem intensidade validada.",
         "safetyValidation": false,
-        "operationalUse": false
+        "operationalUse": false,
+        "sourceReview": {
+          "date": "2026-11-30",
+          "scope": "definition_text",
+          "status": "locator_reopened",
+          "limitations": "Terminologia histórica; não é ensaio sensorial moderno."
+        }
       },
       "sensoryReview": {
         "status": "documentary_attribute_available",
@@ -2682,11 +2820,11 @@ const ingredientCatalog = {
         "families": [
           {
             "family": "Especiado",
-            "basis": "documentary_mapping",
-            "sourceId": "FDA-CPG-525750",
-            "locator": "Definitions, item 23",
+            "basis": "preliminary_culinary",
+            "sourceId": null,
+            "locator": null,
             "form": "semente seca",
-            "qualification": "Classificação editorial do descritor cadastrado; não valida intensidade."
+            "qualification": "Classificação culinária preliminar; o documento não especifica esta família."
           },
           {
             "family": "Amadeirado",
@@ -2698,7 +2836,7 @@ const ingredientCatalog = {
           }
         ],
         "conditionalFamilies": [],
-        "status": "documentary_and_or_preliminary",
+        "status": "preliminary_only",
         "safetyValidation": false,
         "operationalUse": false
       },
@@ -2777,7 +2915,13 @@ const ingredientCatalog = {
         "status": "institutional_qualitative_description",
         "limitations": "Descrição da forma especificada na fonte, não avaliação sensorial de carne. Sem intensidade validada.",
         "safetyValidation": false,
-        "operationalUse": false
+        "operationalUse": false,
+        "sourceReview": {
+          "date": "2026-11-30",
+          "scope": "definition_text",
+          "status": "locator_reopened",
+          "limitations": "Terminologia histórica; não é ensaio sensorial moderno."
+        }
       },
       "sensoryReview": {
         "status": "documentary_attribute_available",
@@ -2878,7 +3022,13 @@ const ingredientCatalog = {
         "status": "institutional_qualitative_description",
         "limitations": "Descrição da forma especificada na fonte, não avaliação sensorial de carne. Sem intensidade validada.",
         "safetyValidation": false,
-        "operationalUse": false
+        "operationalUse": false,
+        "sourceReview": {
+          "date": "2026-11-30",
+          "scope": "definition_text",
+          "status": "locator_reopened",
+          "limitations": "Terminologia histórica; não é ensaio sensorial moderno."
+        }
       },
       "sensoryReview": {
         "status": "documentary_attribute_available",
@@ -2986,7 +3136,13 @@ const ingredientCatalog = {
         "status": "documentary_qualitative_description",
         "limitations": "Não adotar atribuição histórica da pungência ao zingibereno; não transferir a rizoma fresco.",
         "safetyValidation": false,
-        "operationalUse": false
+        "operationalUse": false,
+        "sourceReview": {
+          "date": "2026-11-30",
+          "scope": "definition_text",
+          "status": "locator_reopened",
+          "limitations": "Terminologia histórica; não é ensaio sensorial moderno."
+        }
       },
       "sensoryReview": {
         "status": "documentary_attribute_available",
@@ -3094,7 +3250,13 @@ const ingredientCatalog = {
         "status": "institutional_qualitative_description",
         "limitations": "Descrição da forma especificada na fonte, não avaliação sensorial de carne. Sem intensidade validada.",
         "safetyValidation": false,
-        "operationalUse": false
+        "operationalUse": false,
+        "sourceReview": {
+          "date": "2026-11-30",
+          "scope": "definition_text",
+          "status": "locator_reopened",
+          "limitations": "Terminologia histórica; não é ensaio sensorial moderno."
+        }
       },
       "sensoryReview": {
         "status": "documentary_attribute_available",
@@ -3192,7 +3354,13 @@ const ingredientCatalog = {
         "status": "identity_or_processing_context_only",
         "limitations": "Não equiparar semente, farinha e pasta.",
         "safetyValidation": false,
-        "operationalUse": false
+        "operationalUse": false,
+        "sourceReview": {
+          "date": "2026-11-30",
+          "scope": "definition_text",
+          "status": "locator_reopened",
+          "limitations": "Terminologia histórica; não é ensaio sensorial moderno."
+        }
       },
       "sensoryReview": {
         "status": "context_only",
@@ -3282,7 +3450,13 @@ const ingredientCatalog = {
         "status": "institutional_qualitative_description",
         "limitations": "Descrição da forma especificada na fonte, não avaliação sensorial de carne. Sem intensidade validada.",
         "safetyValidation": false,
-        "operationalUse": false
+        "operationalUse": false,
+        "sourceReview": {
+          "date": "2026-11-30",
+          "scope": "definition_text",
+          "status": "locator_reopened",
+          "limitations": "Terminologia histórica; não é ensaio sensorial moderno."
+        }
       },
       "sensoryReview": {
         "status": "documentary_attribute_available",
@@ -3367,7 +3541,13 @@ const ingredientCatalog = {
         "status": "institutional_qualitative_description",
         "limitations": "Descrição da forma especificada na fonte, não avaliação sensorial de carne. Sem intensidade validada.",
         "safetyValidation": false,
-        "operationalUse": false
+        "operationalUse": false,
+        "sourceReview": {
+          "date": "2026-11-30",
+          "scope": "definition_text",
+          "status": "locator_reopened",
+          "limitations": "Terminologia histórica; não é ensaio sensorial moderno."
+        }
       },
       "sensoryReview": {
         "status": "documentary_attribute_available",
@@ -3551,13 +3731,19 @@ const ingredientCatalog = {
           "locator": "Definitions, item 32"
         },
         "form": "folha seca",
-        "aroma": "Aroma característico, pouco canforado",
+        "aroma": "Aroma marcante, relativamente livre de notas canforadas",
         "taste": null,
         "chemesthesis": null,
         "status": "institutional_qualitative_description",
         "limitations": "Descrição da forma especificada na fonte, não avaliação sensorial de carne. Sem intensidade validada.",
         "safetyValidation": false,
-        "operationalUse": false
+        "operationalUse": false,
+        "sourceReview": {
+          "date": "2026-11-30",
+          "scope": "definition_text",
+          "status": "locator_reopened",
+          "limitations": "Terminologia histórica; não é ensaio sensorial moderno."
+        }
       },
       "sensoryReview": {
         "status": "documentary_attribute_available",
@@ -3570,14 +3756,6 @@ const ingredientCatalog = {
         "order": 10,
         "families": [
           {
-            "family": "Canforado",
-            "basis": "documentary_mapping",
-            "sourceId": "FDA-CPG-525750",
-            "locator": "Definitions, item 32",
-            "form": "folha seca",
-            "qualification": "Classificação editorial do descritor cadastrado; não valida intensidade."
-          },
-          {
             "family": "Herbal",
             "basis": "preliminary_culinary",
             "sourceId": null,
@@ -3587,7 +3765,7 @@ const ingredientCatalog = {
           }
         ],
         "conditionalFamilies": [],
-        "status": "documentary_and_or_preliminary",
+        "status": "preliminary_only",
         "safetyValidation": false,
         "operationalUse": false
       },

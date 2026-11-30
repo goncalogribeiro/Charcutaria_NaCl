@@ -109,14 +109,26 @@
       "year": 2005,
       "doi": "10.1021/jf050340+",
       "url": "https://pubmed.ncbi.nlm.nih.gov/15969523/",
-      "locator": "Resumo, resultados GC-O"
+      "locator": "Resumo, resultados GC-O",
+      "author": "Díaz-Maroto et al.",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "published_abstract",
+        "status": "bibliography_and_abstract_checked"
+      }
     },
     {
       "id": "CINEOLE-2013",
       "year": 2013,
       "doi": "10.1002/cbdv.201300097",
       "url": "https://pubmed.ncbi.nlm.nih.gov/24078601/",
-      "locator": "Resumo"
+      "locator": "Resumo",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "indexed_metadata_and_abstract_excerpt",
+        "status": "doi_pmid_match",
+        "limitations": "Texto integral não reaberto."
+      }
     }
   ],
   "records": [
