@@ -63,3 +63,16 @@ test('persistência química distingue receita de lote e recupera parâmetros',a
 test('piperina conserva unidade mássica e faixa original',async({page})=>{await page.goto('http://localhost:8000/index.html');const d=await page.evaluate(()=>fetch('./data/references/phytochemistry.json').then(r=>r.json()));const p=d.records.filter(r=>r.compound==='Piperina');expect(p).toHaveLength(3);expect(p.every(r=>r.unit==='mg/kg'&&r.range[0]<=r.range[1])).toBe(true);expect(p.find(r=>r.sourceId==='PIP-KOREA-71').mean).toBe(44180);});
 
 test('cadastro único preserva valores legados e perfis preliminares',async({page})=>{await page.goto('http://localhost:8000/index.html');const result=await page.evaluate(()=>({count:ingredientCatalog.entries.length,spices:Object.keys(spices).length,culinary:culinaryProfiles.length,chemistry:Object.keys(chemistry).length,defaults:ingredientCatalog.entries.every(e=>spices[e.name]===e.legacyDefaultGPerKg),flags:ingredientCatalog.entries.every(e=>!e.safetyValidation&&!e.operationalUse)}));expect(result).toEqual({count:43,spices:43,culinary:28,chemistry:20,defaults:true,flags:true});});
+
+test('adaptador científico central resolve referências exatas e funciona offline',async({page,context})=>{
+ await page.goto('http://localhost:8000/index.html');
+ await expect.poll(()=>page.evaluate(()=>!!window.CharcutariaEvidence)).toBe(true);
+ const check=()=>page.evaluate(async()=>{const a=await ingredientEvidence.load(),b=await ingredientEvidence.load();return {same:a===b,claims:a.audit.claims.length,compounds:a.phytochemistry.records.length,taxonomy:a.taxonomy.records.length,links:ingredientCatalog.entries.every(e=>JSON.stringify(a.claimsFor(e.name).map(x=>x.id))===JSON.stringify(e.documentaryClaimIds)&&JSON.stringify(a.compoundsFor(e.name).map(x=>x.id))===JSON.stringify(e.phytochemistryIds)),unknown:a.claimsFor('desconhecido').length,pepper:!!CharcutariaEvidence.range('dry','Pimenta-branca')};});
+ const expected={same:true,claims:64,compounds:58,taxonomy:43,links:true,unknown:0,pepper:false};
+ expect(await check()).toEqual(expected);
+ await page.evaluate(async()=>{await navigator.serviceWorker.ready;});
+ await page.reload();await expect.poll(()=>page.evaluate(()=>!!navigator.serviceWorker.controller)).toBe(true);
+ await context.setOffline(true);await page.reload();
+ await expect.poll(()=>page.evaluate(()=>!!window.CharcutariaEvidence)).toBe(true);
+ expect(await check()).toEqual(expected);
+});
