@@ -135,3 +135,6 @@ Workflow 441 aprovado, P33 aplicado. Inventário recursivo dos 19 arquivos JS/CJ
 
 ### 12A.02A.8 — revisão taxonômica dirigida
 Workflow 443 aprovado. POWO consultado em 30/11/2026: Anis 846658-1, Funcho 842680-1, Alecrim 457138-1, Cardamomo 796556-1, Cravo 601421-1 (sinônimos Caryophyllus aromaticus L. e Eugenia caryophyllata Thunb.), Cominho 840882-1, Macis/Noz-moscada 586076-1, Pimenta-da-jamaica 196799-2. Nove fichas, oito espécies, sem confirmar identidade do lote. Nomes normativos históricos preservados. Cardamomo cápsula versus sementes permanece condicionado; Macis arilo distinto da semente. Não realizada nova verificação integral da vigência normativa; demais táxons e formas ambíguas não presumidos. Cache R39, CI pendente.
+
+### 12A.02A.8 — cinco espécies adicionais
+P33 aplicado; workflow 445 aprovado. Registros POWO indexados de nome aceito conferidos: Piper nigrum L. 682369-1, Allium sativum L. 528796-1, Allium cepa L. 527795-1, Apium graveolens L. 838067-1, Carum carvi L. 839677-1. Nove fichas adicionais, total 18 com referência taxonômica registrada. Sem confirmação de lote, transferência de doses, revisão normativa ou equivalência de processamento. Cache R40; CI pendente.

@@ -24,9 +24,14 @@ const ingredientCatalog = {
         "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes",
         "review": {
           "status": "documentary_crosswalk_review",
-          "acceptedScientificName": null,
+          "acceptedScientificName": "Piper nigrum L.",
           "synonyms": [],
-          "taxonomicReference": null,
+          "taxonomicReference": {
+            "url": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:682369-1",
+            "locator": "Accepted name",
+            "checkedDate": "2026-11-30",
+            "verificationScope": "indexed POWO accepted-name record"
+          },
           "botanicalPart": "fruto",
           "commercialForm": "preta ou branca; apresentação não especificada",
           "normative": {
@@ -106,9 +111,14 @@ const ingredientCatalog = {
         "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes",
         "review": {
           "status": "documentary_crosswalk_review",
-          "acceptedScientificName": null,
+          "acceptedScientificName": "Apium graveolens L.",
           "synonyms": [],
-          "taxonomicReference": null,
+          "taxonomicReference": {
+            "url": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:838067-1",
+            "locator": "Accepted name",
+            "checkedDate": "2026-11-30",
+            "verificationScope": "indexed POWO accepted-name record"
+          },
           "botanicalPart": "fruto seco comercializado como semente",
           "commercialForm": "fruto seco comercializado como semente",
           "normative": {
@@ -188,9 +198,14 @@ const ingredientCatalog = {
         "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes",
         "review": {
           "status": "documentary_crosswalk_review",
-          "acceptedScientificName": null,
+          "acceptedScientificName": "Allium cepa L.",
           "synonyms": [],
-          "taxonomicReference": null,
+          "taxonomicReference": {
+            "url": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:527795-1",
+            "locator": "Accepted name",
+            "checkedDate": "2026-11-30",
+            "verificationScope": "indexed POWO accepted-name record"
+          },
           "botanicalPart": "bulbo",
           "commercialForm": "não especificada; conferir insumo",
           "normative": {
@@ -303,9 +318,14 @@ const ingredientCatalog = {
         "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes",
         "review": {
           "status": "documentary_crosswalk_review",
-          "acceptedScientificName": null,
+          "acceptedScientificName": "Allium sativum L.",
           "synonyms": [],
-          "taxonomicReference": null,
+          "taxonomicReference": {
+            "url": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:528796-1",
+            "locator": "Accepted name",
+            "checkedDate": "2026-11-30",
+            "verificationScope": "indexed POWO accepted-name record"
+          },
           "botanicalPart": "bulbo",
           "commercialForm": "não especificada; conferir insumo",
           "normative": {
@@ -630,9 +650,14 @@ const ingredientCatalog = {
         "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes",
         "review": {
           "status": "documentary_crosswalk_review",
-          "acceptedScientificName": null,
+          "acceptedScientificName": "Carum carvi L.",
           "synonyms": [],
-          "taxonomicReference": null,
+          "taxonomicReference": {
+            "url": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:839677-1",
+            "locator": "Accepted name",
+            "checkedDate": "2026-11-30",
+            "verificationScope": "indexed POWO accepted-name record"
+          },
           "botanicalPart": "fruto",
           "commercialForm": "não especificada; conferir insumo",
           "normative": {
@@ -1312,9 +1337,14 @@ const ingredientCatalog = {
         "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes",
         "review": {
           "status": "documentary_crosswalk_review",
-          "acceptedScientificName": null,
+          "acceptedScientificName": "Piper nigrum L.",
           "synonyms": [],
-          "taxonomicReference": null,
+          "taxonomicReference": {
+            "url": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:682369-1",
+            "locator": "Accepted name",
+            "checkedDate": "2026-11-30",
+            "verificationScope": "indexed POWO accepted-name record"
+          },
           "botanicalPart": "fruto",
           "commercialForm": "fruto preto seco; moagem não especificada",
           "normative": {
@@ -1430,9 +1460,14 @@ const ingredientCatalog = {
         "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes",
         "review": {
           "status": "documentary_crosswalk_review",
-          "acceptedScientificName": null,
+          "acceptedScientificName": "Piper nigrum L.",
           "synonyms": [],
-          "taxonomicReference": null,
+          "taxonomicReference": {
+            "url": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:682369-1",
+            "locator": "Accepted name",
+            "checkedDate": "2026-11-30",
+            "verificationScope": "indexed POWO accepted-name record"
+          },
           "botanicalPart": "fruto",
           "commercialForm": "fruto sem envoltório externo; moagem não especificada",
           "normative": {
@@ -1533,9 +1568,14 @@ const ingredientCatalog = {
         "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes",
         "review": {
           "status": "documentary_crosswalk_review",
-          "acceptedScientificName": null,
+          "acceptedScientificName": "Allium sativum L.",
           "synonyms": [],
-          "taxonomicReference": null,
+          "taxonomicReference": {
+            "url": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:528796-1",
+            "locator": "Accepted name",
+            "checkedDate": "2026-11-30",
+            "verificationScope": "indexed POWO accepted-name record"
+          },
           "botanicalPart": "bulbo",
           "commercialForm": "seco; pó ou granulado não determinado",
           "normative": {
@@ -1646,9 +1686,14 @@ const ingredientCatalog = {
         "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes",
         "review": {
           "status": "documentary_crosswalk_review",
-          "acceptedScientificName": null,
+          "acceptedScientificName": "Allium sativum L.",
           "synonyms": [],
-          "taxonomicReference": null,
+          "taxonomicReference": {
+            "url": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:528796-1",
+            "locator": "Accepted name",
+            "checkedDate": "2026-11-30",
+            "verificationScope": "indexed POWO accepted-name record"
+          },
           "botanicalPart": "bulbo",
           "commercialForm": "bulbo fresco",
           "normative": {
