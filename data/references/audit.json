@@ -167,7 +167,11 @@
       "curingAgents": "desconhecidos",
       "applicability": "sensorial",
       "verificationStatus": "table_verified",
-      "safetyValidation": "não demonstrada"
+      "safetyValidation": "não demonstrada",
+      "comparisonPolicy": "mixture_context_only",
+      "normalizedUnit": "g/kg",
+      "commercialForm": null,
+      "doseEvidenceClass": "documented_practice"
     },
     {
       "id": "FAO1991-T7-allspice-1",
@@ -191,7 +195,11 @@
       "curingAgents": "desconhecidos",
       "applicability": "sensorial",
       "verificationStatus": "table_verified",
-      "safetyValidation": "não demonstrada"
+      "safetyValidation": "não demonstrada",
+      "comparisonPolicy": "mixture_context_only",
+      "normalizedUnit": "g/kg",
+      "commercialForm": null,
+      "doseEvidenceClass": "documented_practice"
     },
     {
       "id": "FAO1991-T7-allspice-2",
@@ -215,7 +223,11 @@
       "curingAgents": "desconhecidos",
       "applicability": "sensorial",
       "verificationStatus": "table_verified",
-      "safetyValidation": "não demonstrada"
+      "safetyValidation": "não demonstrada",
+      "comparisonPolicy": "mixture_context_only",
+      "normalizedUnit": "g/kg",
+      "commercialForm": null,
+      "doseEvidenceClass": "documented_practice"
     },
     {
       "id": "FAO1991-T7-cardamom-0",
@@ -239,7 +251,11 @@
       "curingAgents": "desconhecidos",
       "applicability": "sensorial",
       "verificationStatus": "table_verified",
-      "safetyValidation": "não demonstrada"
+      "safetyValidation": "não demonstrada",
+      "comparisonPolicy": "mixture_context_only",
+      "normalizedUnit": "g/kg",
+      "commercialForm": null,
+      "doseEvidenceClass": "documented_practice"
     },
     {
       "id": "FAO1991-T7-cardamom-1",
@@ -263,7 +279,11 @@
       "curingAgents": "desconhecidos",
       "applicability": "sensorial",
       "verificationStatus": "table_verified",
-      "safetyValidation": "não demonstrada"
+      "safetyValidation": "não demonstrada",
+      "comparisonPolicy": "mixture_context_only",
+      "normalizedUnit": "g/kg",
+      "commercialForm": null,
+      "doseEvidenceClass": "documented_practice"
     },
     {
       "id": "FAO1991-T7-cardamom-2",
@@ -287,7 +307,11 @@
       "curingAgents": "desconhecidos",
       "applicability": "sensorial",
       "verificationStatus": "table_verified",
-      "safetyValidation": "não demonstrada"
+      "safetyValidation": "não demonstrada",
+      "comparisonPolicy": "mixture_context_only",
+      "normalizedUnit": "g/kg",
+      "commercialForm": null,
+      "doseEvidenceClass": "documented_practice"
     },
     {
       "id": "FAO1991-T7-clove-0",
@@ -311,7 +335,11 @@
       "curingAgents": "desconhecidos",
       "applicability": "sensorial",
       "verificationStatus": "table_verified",
-      "safetyValidation": "não demonstrada"
+      "safetyValidation": "não demonstrada",
+      "comparisonPolicy": "mixture_context_only",
+      "normalizedUnit": "g/kg",
+      "commercialForm": null,
+      "doseEvidenceClass": "documented_practice"
     },
     {
       "id": "FAO1991-T7-clove-1",
@@ -335,7 +363,11 @@
       "curingAgents": "desconhecidos",
       "applicability": "sensorial",
       "verificationStatus": "table_verified",
-      "safetyValidation": "não demonstrada"
+      "safetyValidation": "não demonstrada",
+      "comparisonPolicy": "mixture_context_only",
+      "normalizedUnit": "g/kg",
+      "commercialForm": null,
+      "doseEvidenceClass": "documented_practice"
     },
     {
       "id": "FAO1991-T7-clove-2",
@@ -359,7 +391,11 @@
       "curingAgents": "desconhecidos",
       "applicability": "sensorial",
       "verificationStatus": "table_verified",
-      "safetyValidation": "não demonstrada"
+      "safetyValidation": "não demonstrada",
+      "comparisonPolicy": "mixture_context_only",
+      "normalizedUnit": "g/kg",
+      "commercialForm": null,
+      "doseEvidenceClass": "documented_practice"
     },
     {
       "id": "FAO1991-T7-coriander-0",
@@ -383,7 +419,11 @@
       "curingAgents": "desconhecidos",
       "applicability": "sensorial",
       "verificationStatus": "table_verified",
-      "safetyValidation": "não demonstrada"
+      "safetyValidation": "não demonstrada",
+      "comparisonPolicy": "mixture_context_only",
+      "normalizedUnit": "g/kg",
+      "commercialForm": null,
+      "doseEvidenceClass": "documented_practice"
     },
     {
       "id": "FAO1991-T7-coriander-1",
@@ -407,7 +447,11 @@
       "curingAgents": "desconhecidos",
       "applicability": "sensorial",
       "verificationStatus": "table_verified",
-      "safetyValidation": "não demonstrada"
+      "safetyValidation": "não demonstrada",
+      "comparisonPolicy": "mixture_context_only",
+      "normalizedUnit": "g/kg",
+      "commercialForm": null,
+      "doseEvidenceClass": "documented_practice"
     },
     {
       "id": "FAO1991-T7-coriander-2",
@@ -431,7 +475,11 @@
       "curingAgents": "desconhecidos",
       "applicability": "sensorial",
       "verificationStatus": "table_verified",
-      "safetyValidation": "não demonstrada"
+      "safetyValidation": "não demonstrada",
+      "comparisonPolicy": "mixture_context_only",
+      "normalizedUnit": "g/kg",
+      "commercialForm": null,
+      "doseEvidenceClass": "documented_practice"
     },
     {
       "id": "FAO1991-T7-cumin-0",
@@ -455,7 +503,11 @@
       "curingAgents": "desconhecidos",
       "applicability": "sensorial",
       "verificationStatus": "table_verified",
-      "safetyValidation": "não demonstrada"
+      "safetyValidation": "não demonstrada",
+      "comparisonPolicy": "mixture_context_only",
+      "normalizedUnit": "g/kg",
+      "commercialForm": null,
+      "doseEvidenceClass": "documented_practice"
     },
     {
       "id": "FAO1991-T7-cumin-1",
@@ -479,7 +531,11 @@
       "curingAgents": "desconhecidos",
       "applicability": "sensorial",
       "verificationStatus": "table_verified",
-      "safetyValidation": "não demonstrada"
+      "safetyValidation": "não demonstrada",
+      "comparisonPolicy": "mixture_context_only",
+      "normalizedUnit": "g/kg",
+      "commercialForm": null,
+      "doseEvidenceClass": "documented_practice"
     },
     {
       "id": "FAO1991-T7-cumin-2",
@@ -503,7 +559,11 @@
       "curingAgents": "desconhecidos",
       "applicability": "sensorial",
       "verificationStatus": "table_verified",
-      "safetyValidation": "não demonstrada"
+      "safetyValidation": "não demonstrada",
+      "comparisonPolicy": "mixture_context_only",
+      "normalizedUnit": "g/kg",
+      "commercialForm": null,
+      "doseEvidenceClass": "documented_practice"
     },
     {
       "id": "FAO1991-T7-ginger-0",
@@ -527,7 +587,11 @@
       "curingAgents": "desconhecidos",
       "applicability": "sensorial",
       "verificationStatus": "table_verified",
-      "safetyValidation": "não demonstrada"
+      "safetyValidation": "não demonstrada",
+      "comparisonPolicy": "mixture_context_only",
+      "normalizedUnit": "g/kg",
+      "commercialForm": null,
+      "doseEvidenceClass": "documented_practice"
     },
     {
       "id": "FAO1991-T7-ginger-1",
@@ -551,7 +615,11 @@
       "curingAgents": "desconhecidos",
       "applicability": "sensorial",
       "verificationStatus": "table_verified",
-      "safetyValidation": "não demonstrada"
+      "safetyValidation": "não demonstrada",
+      "comparisonPolicy": "mixture_context_only",
+      "normalizedUnit": "g/kg",
+      "commercialForm": null,
+      "doseEvidenceClass": "documented_practice"
     },
     {
       "id": "FAO1991-T7-ginger-2",
@@ -575,7 +643,11 @@
       "curingAgents": "desconhecidos",
       "applicability": "sensorial",
       "verificationStatus": "table_verified",
-      "safetyValidation": "não demonstrada"
+      "safetyValidation": "não demonstrada",
+      "comparisonPolicy": "mixture_context_only",
+      "normalizedUnit": "g/kg",
+      "commercialForm": null,
+      "doseEvidenceClass": "documented_practice"
     },
     {
       "id": "FAO1991-T7-nutmeg-0",
@@ -599,7 +671,11 @@
       "curingAgents": "desconhecidos",
       "applicability": "sensorial",
       "verificationStatus": "table_verified",
-      "safetyValidation": "não demonstrada"
+      "safetyValidation": "não demonstrada",
+      "comparisonPolicy": "mixture_context_only",
+      "normalizedUnit": "g/kg",
+      "commercialForm": null,
+      "doseEvidenceClass": "documented_practice"
     },
     {
       "id": "FAO1991-T7-nutmeg-1",
@@ -623,7 +699,11 @@
       "curingAgents": "desconhecidos",
       "applicability": "sensorial",
       "verificationStatus": "table_verified",
-      "safetyValidation": "não demonstrada"
+      "safetyValidation": "não demonstrada",
+      "comparisonPolicy": "mixture_context_only",
+      "normalizedUnit": "g/kg",
+      "commercialForm": null,
+      "doseEvidenceClass": "documented_practice"
     },
     {
       "id": "FAO1991-T7-nutmeg-2",
@@ -647,7 +727,11 @@
       "curingAgents": "desconhecidos",
       "applicability": "sensorial",
       "verificationStatus": "table_verified",
-      "safetyValidation": "não demonstrada"
+      "safetyValidation": "não demonstrada",
+      "comparisonPolicy": "mixture_context_only",
+      "normalizedUnit": "g/kg",
+      "commercialForm": null,
+      "doseEvidenceClass": "documented_practice"
     },
     {
       "id": "FAO1991-T7-paprika-0",
@@ -671,7 +755,11 @@
       "curingAgents": "desconhecidos",
       "applicability": "sensorial",
       "verificationStatus": "table_verified",
-      "safetyValidation": "não demonstrada"
+      "safetyValidation": "não demonstrada",
+      "comparisonPolicy": "mixture_context_only",
+      "normalizedUnit": "g/kg",
+      "commercialForm": null,
+      "doseEvidenceClass": "documented_practice"
     },
     {
       "id": "FAO1991-T7-paprika-1",
@@ -695,7 +783,11 @@
       "curingAgents": "desconhecidos",
       "applicability": "sensorial",
       "verificationStatus": "table_verified",
-      "safetyValidation": "não demonstrada"
+      "safetyValidation": "não demonstrada",
+      "comparisonPolicy": "mixture_context_only",
+      "normalizedUnit": "g/kg",
+      "commercialForm": null,
+      "doseEvidenceClass": "documented_practice"
     },
     {
       "id": "FAO1991-T7-paprika-2",
@@ -719,7 +811,11 @@
       "curingAgents": "desconhecidos",
       "applicability": "sensorial",
       "verificationStatus": "table_verified",
-      "safetyValidation": "não demonstrada"
+      "safetyValidation": "não demonstrada",
+      "comparisonPolicy": "mixture_context_only",
+      "normalizedUnit": "g/kg",
+      "commercialForm": null,
+      "doseEvidenceClass": "documented_practice"
     },
     {
       "id": "FAO1991-T7-pepper-0",
@@ -743,7 +839,11 @@
       "curingAgents": "desconhecidos",
       "applicability": "sensorial",
       "verificationStatus": "table_verified",
-      "safetyValidation": "não demonstrada"
+      "safetyValidation": "não demonstrada",
+      "comparisonPolicy": "mixture_context_only",
+      "normalizedUnit": "g/kg",
+      "commercialForm": null,
+      "doseEvidenceClass": "documented_practice"
     },
     {
       "id": "FAO1991-T7-pepper-1",
@@ -767,7 +867,11 @@
       "curingAgents": "desconhecidos",
       "applicability": "sensorial",
       "verificationStatus": "table_verified",
-      "safetyValidation": "não demonstrada"
+      "safetyValidation": "não demonstrada",
+      "comparisonPolicy": "mixture_context_only",
+      "normalizedUnit": "g/kg",
+      "commercialForm": null,
+      "doseEvidenceClass": "documented_practice"
     },
     {
       "id": "FAO1991-T7-pepper-2",
@@ -791,7 +895,11 @@
       "curingAgents": "desconhecidos",
       "applicability": "sensorial",
       "verificationStatus": "table_verified",
-      "safetyValidation": "não demonstrada"
+      "safetyValidation": "não demonstrada",
+      "comparisonPolicy": "mixture_context_only",
+      "normalizedUnit": "g/kg",
+      "commercialForm": null,
+      "doseEvidenceClass": "documented_practice"
     },
     {
       "id": "FAO1991-T7-sage-0",
@@ -815,7 +923,11 @@
       "curingAgents": "desconhecidos",
       "applicability": "sensorial",
       "verificationStatus": "table_verified",
-      "safetyValidation": "não demonstrada"
+      "safetyValidation": "não demonstrada",
+      "comparisonPolicy": "mixture_context_only",
+      "normalizedUnit": "g/kg",
+      "commercialForm": null,
+      "doseEvidenceClass": "documented_practice"
     },
     {
       "id": "FAO1991-T7-sage-1",
@@ -839,7 +951,11 @@
       "curingAgents": "desconhecidos",
       "applicability": "sensorial",
       "verificationStatus": "table_verified",
-      "safetyValidation": "não demonstrada"
+      "safetyValidation": "não demonstrada",
+      "comparisonPolicy": "mixture_context_only",
+      "normalizedUnit": "g/kg",
+      "commercialForm": null,
+      "doseEvidenceClass": "documented_practice"
     },
     {
       "id": "FAO1991-T7-sage-2",
@@ -863,7 +979,11 @@
       "curingAgents": "desconhecidos",
       "applicability": "sensorial",
       "verificationStatus": "table_verified",
-      "safetyValidation": "não demonstrada"
+      "safetyValidation": "não demonstrada",
+      "comparisonPolicy": "mixture_context_only",
+      "normalizedUnit": "g/kg",
+      "commercialForm": null,
+      "doseEvidenceClass": "documented_practice"
     },
     {
       "id": "FAO1991-T7-anise-1",
@@ -887,7 +1007,11 @@
       "curingAgents": "desconhecidos",
       "applicability": "sensorial",
       "verificationStatus": "table_verified",
-      "safetyValidation": "não demonstrada"
+      "safetyValidation": "não demonstrada",
+      "comparisonPolicy": "mixture_context_only",
+      "normalizedUnit": "g/kg",
+      "commercialForm": null,
+      "doseEvidenceClass": "documented_practice"
     },
     {
       "id": "FAO1991-T7-bay-0",
@@ -911,7 +1035,11 @@
       "curingAgents": "desconhecidos",
       "applicability": "sensorial",
       "verificationStatus": "table_verified",
-      "safetyValidation": "não demonstrada"
+      "safetyValidation": "não demonstrada",
+      "comparisonPolicy": "mixture_context_only",
+      "normalizedUnit": "g/kg",
+      "commercialForm": null,
+      "doseEvidenceClass": "documented_practice"
     },
     {
       "id": "FAO1991-T7-bay-1",
@@ -935,7 +1063,11 @@
       "curingAgents": "desconhecidos",
       "applicability": "sensorial",
       "verificationStatus": "table_verified",
-      "safetyValidation": "não demonstrada"
+      "safetyValidation": "não demonstrada",
+      "comparisonPolicy": "mixture_context_only",
+      "normalizedUnit": "g/kg",
+      "commercialForm": null,
+      "doseEvidenceClass": "documented_practice"
     },
     {
       "id": "FAO1991-T7-caraway-0",
@@ -959,7 +1091,11 @@
       "curingAgents": "desconhecidos",
       "applicability": "sensorial",
       "verificationStatus": "table_verified",
-      "safetyValidation": "não demonstrada"
+      "safetyValidation": "não demonstrada",
+      "comparisonPolicy": "mixture_context_only",
+      "normalizedUnit": "g/kg",
+      "commercialForm": null,
+      "doseEvidenceClass": "documented_practice"
     },
     {
       "id": "FAO1991-T7-caraway-1",
@@ -983,7 +1119,11 @@
       "curingAgents": "desconhecidos",
       "applicability": "sensorial",
       "verificationStatus": "table_verified",
-      "safetyValidation": "não demonstrada"
+      "safetyValidation": "não demonstrada",
+      "comparisonPolicy": "mixture_context_only",
+      "normalizedUnit": "g/kg",
+      "commercialForm": null,
+      "doseEvidenceClass": "documented_practice"
     },
     {
       "id": "FAO1991-T7-cinnamon-1",
@@ -1007,7 +1147,11 @@
       "curingAgents": "desconhecidos",
       "applicability": "sensorial",
       "verificationStatus": "table_verified",
-      "safetyValidation": "não demonstrada"
+      "safetyValidation": "não demonstrada",
+      "comparisonPolicy": "mixture_context_only",
+      "normalizedUnit": "g/kg",
+      "commercialForm": null,
+      "doseEvidenceClass": "documented_practice"
     },
     {
       "id": "FAO1991-T7-mace-0",
@@ -1031,7 +1175,11 @@
       "curingAgents": "desconhecidos",
       "applicability": "sensorial",
       "verificationStatus": "table_verified",
-      "safetyValidation": "não demonstrada"
+      "safetyValidation": "não demonstrada",
+      "comparisonPolicy": "mixture_context_only",
+      "normalizedUnit": "g/kg",
+      "commercialForm": null,
+      "doseEvidenceClass": "documented_practice"
     },
     {
       "id": "FAO1991-T7-mace-1",
@@ -1055,7 +1203,11 @@
       "curingAgents": "desconhecidos",
       "applicability": "sensorial",
       "verificationStatus": "table_verified",
-      "safetyValidation": "não demonstrada"
+      "safetyValidation": "não demonstrada",
+      "comparisonPolicy": "mixture_context_only",
+      "normalizedUnit": "g/kg",
+      "commercialForm": null,
+      "doseEvidenceClass": "documented_practice"
     },
     {
       "id": "FAO1991-T7-mace-2",
@@ -1079,7 +1231,11 @@
       "curingAgents": "desconhecidos",
       "applicability": "sensorial",
       "verificationStatus": "table_verified",
-      "safetyValidation": "não demonstrada"
+      "safetyValidation": "não demonstrada",
+      "comparisonPolicy": "mixture_context_only",
+      "normalizedUnit": "g/kg",
+      "commercialForm": null,
+      "doseEvidenceClass": "documented_practice"
     },
     {
       "id": "FAO1991-T7-marjoram-0",
@@ -1103,7 +1259,11 @@
       "curingAgents": "desconhecidos",
       "applicability": "sensorial",
       "verificationStatus": "table_verified",
-      "safetyValidation": "não demonstrada"
+      "safetyValidation": "não demonstrada",
+      "comparisonPolicy": "mixture_context_only",
+      "normalizedUnit": "g/kg",
+      "commercialForm": null,
+      "doseEvidenceClass": "documented_practice"
     },
     {
       "id": "FAO1991-T7-marjoram-1",
@@ -1127,7 +1287,11 @@
       "curingAgents": "desconhecidos",
       "applicability": "sensorial",
       "verificationStatus": "table_verified",
-      "safetyValidation": "não demonstrada"
+      "safetyValidation": "não demonstrada",
+      "comparisonPolicy": "mixture_context_only",
+      "normalizedUnit": "g/kg",
+      "commercialForm": null,
+      "doseEvidenceClass": "documented_practice"
     },
     {
       "id": "FAO1991-T7-marjoram-2",
@@ -1151,7 +1315,11 @@
       "curingAgents": "desconhecidos",
       "applicability": "sensorial",
       "verificationStatus": "table_verified",
-      "safetyValidation": "não demonstrada"
+      "safetyValidation": "não demonstrada",
+      "comparisonPolicy": "mixture_context_only",
+      "normalizedUnit": "g/kg",
+      "commercialForm": null,
+      "doseEvidenceClass": "documented_practice"
     },
     {
       "id": "FAO1991-T7-tarragon-1",
@@ -1175,7 +1343,11 @@
       "curingAgents": "desconhecidos",
       "applicability": "sensorial",
       "verificationStatus": "table_verified",
-      "safetyValidation": "não demonstrada"
+      "safetyValidation": "não demonstrada",
+      "comparisonPolicy": "mixture_context_only",
+      "normalizedUnit": "g/kg",
+      "commercialForm": null,
+      "doseEvidenceClass": "documented_practice"
     },
     {
       "id": "FAO1991-T7-tarragon-2",
@@ -1199,7 +1371,11 @@
       "curingAgents": "desconhecidos",
       "applicability": "sensorial",
       "verificationStatus": "table_verified",
-      "safetyValidation": "não demonstrada"
+      "safetyValidation": "não demonstrada",
+      "comparisonPolicy": "mixture_context_only",
+      "normalizedUnit": "g/kg",
+      "commercialForm": null,
+      "doseEvidenceClass": "documented_practice"
     },
     {
       "id": "FAO1991-T7-thyme-1",
@@ -1223,7 +1399,11 @@
       "curingAgents": "desconhecidos",
       "applicability": "sensorial",
       "verificationStatus": "table_verified",
-      "safetyValidation": "não demonstrada"
+      "safetyValidation": "não demonstrada",
+      "comparisonPolicy": "mixture_context_only",
+      "normalizedUnit": "g/kg",
+      "commercialForm": null,
+      "doseEvidenceClass": "documented_practice"
     },
     {
       "id": "FAO1991-T7-thyme-2",
@@ -1247,7 +1427,11 @@
       "curingAgents": "desconhecidos",
       "applicability": "sensorial",
       "verificationStatus": "table_verified",
-      "safetyValidation": "não demonstrada"
+      "safetyValidation": "não demonstrada",
+      "comparisonPolicy": "mixture_context_only",
+      "normalizedUnit": "g/kg",
+      "commercialForm": null,
+      "doseEvidenceClass": "documented_practice"
     },
     {
       "id": "FAO1991-T7-mustard-0",
@@ -1271,7 +1455,11 @@
       "curingAgents": "desconhecidos",
       "applicability": "sensorial",
       "verificationStatus": "table_verified",
-      "safetyValidation": "não demonstrada"
+      "safetyValidation": "não demonstrada",
+      "comparisonPolicy": "mixture_context_only",
+      "normalizedUnit": "g/kg",
+      "commercialForm": null,
+      "doseEvidenceClass": "documented_practice"
     },
     {
       "id": "FAO1991-T7-mustard-1",
@@ -1295,7 +1483,11 @@
       "curingAgents": "desconhecidos",
       "applicability": "sensorial",
       "verificationStatus": "table_verified",
-      "safetyValidation": "não demonstrada"
+      "safetyValidation": "não demonstrada",
+      "comparisonPolicy": "mixture_context_only",
+      "normalizedUnit": "g/kg",
+      "commercialForm": null,
+      "doseEvidenceClass": "documented_practice"
     },
     {
       "sourceId": "FAO-SSSP",
@@ -1319,7 +1511,11 @@
       "conditions": "Referência sensorial contextual; não aplicar como protocolo de cura",
       "applicability": "sensorial",
       "verificationStatus": "table_verified",
-      "safetyValidation": "não demonstrada para NaCl isolado"
+      "safetyValidation": "não demonstrada para NaCl isolado",
+      "comparisonPolicy": "display_only",
+      "normalizedUnit": "g/kg",
+      "commercialForm": null,
+      "doseEvidenceClass": "documented_practice"
     },
     {
       "sourceId": "EU-2016-JUN",
@@ -1343,7 +1539,11 @@
       "conditions": "Referência sensorial contextual; não aplicar como protocolo de cura",
       "applicability": "sensorial",
       "verificationStatus": "table_verified",
-      "safetyValidation": "não demonstrada para NaCl isolado"
+      "safetyValidation": "não demonstrada para NaCl isolado",
+      "comparisonPolicy": "mass_basis_display_only",
+      "normalizedUnit": "g/kg",
+      "commercialForm": null,
+      "doseEvidenceClass": "documented_practice"
     },
     {
       "id": "HH2007-T3-pepper",
@@ -1367,7 +1567,11 @@
       "curingAgents": "desconhecidos",
       "applicability": "sensorial",
       "verificationStatus": "table_verified",
-      "safetyValidation": "não demonstrada"
+      "safetyValidation": "não demonstrada",
+      "comparisonPolicy": "display_only",
+      "normalizedUnit": "g/kg",
+      "commercialForm": null,
+      "doseEvidenceClass": "documented_practice"
     },
     {
       "id": "HH2007-T3-paprika",
@@ -1391,7 +1595,11 @@
       "curingAgents": "desconhecidos",
       "applicability": "sensorial",
       "verificationStatus": "table_verified",
-      "safetyValidation": "não demonstrada"
+      "safetyValidation": "não demonstrada",
+      "comparisonPolicy": "display_only",
+      "normalizedUnit": "g/kg",
+      "commercialForm": null,
+      "doseEvidenceClass": "documented_practice"
     },
     {
       "id": "HH2007-T3-allspice",
@@ -1415,7 +1623,11 @@
       "curingAgents": "desconhecidos",
       "applicability": "sensorial",
       "verificationStatus": "table_verified",
-      "safetyValidation": "não demonstrada"
+      "safetyValidation": "não demonstrada",
+      "comparisonPolicy": "display_only",
+      "normalizedUnit": "g/kg",
+      "commercialForm": null,
+      "doseEvidenceClass": "documented_practice"
     },
     {
       "id": "HH2007-T3-mace",
@@ -1439,7 +1651,11 @@
       "curingAgents": "desconhecidos",
       "applicability": "sensorial",
       "verificationStatus": "table_verified",
-      "safetyValidation": "não demonstrada"
+      "safetyValidation": "não demonstrada",
+      "comparisonPolicy": "display_only",
+      "normalizedUnit": "g/kg",
+      "commercialForm": null,
+      "doseEvidenceClass": "documented_practice"
     },
     {
       "id": "HH2007-T3-ginger",
@@ -1463,7 +1679,11 @@
       "curingAgents": "desconhecidos",
       "applicability": "sensorial",
       "verificationStatus": "table_verified",
-      "safetyValidation": "não demonstrada"
+      "safetyValidation": "não demonstrada",
+      "comparisonPolicy": "display_only",
+      "normalizedUnit": "g/kg",
+      "commercialForm": null,
+      "doseEvidenceClass": "documented_practice"
     },
     {
       "id": "HH2007-T3-nutmeg",
@@ -1487,7 +1707,11 @@
       "curingAgents": "desconhecidos",
       "applicability": "sensorial",
       "verificationStatus": "table_verified",
-      "safetyValidation": "não demonstrada"
+      "safetyValidation": "não demonstrada",
+      "comparisonPolicy": "display_only",
+      "normalizedUnit": "g/kg",
+      "commercialForm": null,
+      "doseEvidenceClass": "documented_practice"
     },
     {
       "id": "HH2007-T3-clove",
@@ -1511,7 +1735,11 @@
       "curingAgents": "desconhecidos",
       "applicability": "sensorial",
       "verificationStatus": "table_verified",
-      "safetyValidation": "não demonstrada"
+      "safetyValidation": "não demonstrada",
+      "comparisonPolicy": "display_only",
+      "normalizedUnit": "g/kg",
+      "commercialForm": null,
+      "doseEvidenceClass": "documented_practice"
     },
     {
       "id": "HH2007-T3-cinnamon",
@@ -1535,7 +1763,11 @@
       "curingAgents": "desconhecidos",
       "applicability": "sensorial",
       "verificationStatus": "table_verified",
-      "safetyValidation": "não demonstrada"
+      "safetyValidation": "não demonstrada",
+      "comparisonPolicy": "display_only",
+      "normalizedUnit": "g/kg",
+      "commercialForm": null,
+      "doseEvidenceClass": "documented_practice"
     },
     {
       "id": "HH2007-T3-cardamom",
@@ -1559,7 +1791,11 @@
       "curingAgents": "desconhecidos",
       "applicability": "sensorial",
       "verificationStatus": "table_verified",
-      "safetyValidation": "não demonstrada"
+      "safetyValidation": "não demonstrada",
+      "comparisonPolicy": "display_only",
+      "normalizedUnit": "g/kg",
+      "commercialForm": null,
+      "doseEvidenceClass": "documented_practice"
     },
     {
       "id": "HH2007-T3-celery",
@@ -1583,7 +1819,11 @@
       "curingAgents": "desconhecidos",
       "applicability": "sensorial",
       "verificationStatus": "table_verified",
-      "safetyValidation": "não demonstrada"
+      "safetyValidation": "não demonstrada",
+      "comparisonPolicy": "display_only",
+      "normalizedUnit": "g/kg",
+      "commercialForm": null,
+      "doseEvidenceClass": "documented_practice"
     },
     {
       "id": "HH2007-T3-coriander",
@@ -1607,7 +1847,11 @@
       "curingAgents": "desconhecidos",
       "applicability": "sensorial",
       "verificationStatus": "table_verified",
-      "safetyValidation": "não demonstrada"
+      "safetyValidation": "não demonstrada",
+      "comparisonPolicy": "display_only",
+      "normalizedUnit": "g/kg",
+      "commercialForm": null,
+      "doseEvidenceClass": "documented_practice"
     },
     {
       "id": "HH2007-T3-cumin",
@@ -1631,7 +1875,11 @@
       "curingAgents": "desconhecidos",
       "applicability": "sensorial",
       "verificationStatus": "table_verified",
-      "safetyValidation": "não demonstrada"
+      "safetyValidation": "não demonstrada",
+      "comparisonPolicy": "display_only",
+      "normalizedUnit": "g/kg",
+      "commercialForm": null,
+      "doseEvidenceClass": "documented_practice"
     },
     {
       "id": "HH2007-T3-onion",
@@ -1655,7 +1903,11 @@
       "curingAgents": "desconhecidos",
       "applicability": "sensorial",
       "verificationStatus": "table_verified",
-      "safetyValidation": "não demonstrada"
+      "safetyValidation": "não demonstrada",
+      "comparisonPolicy": "display_only",
+      "normalizedUnit": "g/kg",
+      "commercialForm": null,
+      "doseEvidenceClass": "documented_practice"
     },
     {
       "id": "HH2007-T3-garlic",
@@ -1679,7 +1931,11 @@
       "curingAgents": "desconhecidos",
       "applicability": "sensorial",
       "verificationStatus": "table_verified",
-      "safetyValidation": "não demonstrada"
+      "safetyValidation": "não demonstrada",
+      "comparisonPolicy": "display_only",
+      "normalizedUnit": "g/kg",
+      "commercialForm": null,
+      "doseEvidenceClass": "documented_practice"
     },
     {
       "id": "FAO-SSSP-T3-rosemary",
@@ -1704,7 +1960,10 @@
       "applicability": "sensorial; contexto específico",
       "verificationStatus": "table_verified",
       "safetyValidation": "não demonstrada para NaCl isolado",
-      "commercialForm": null
+      "commercialForm": null,
+      "comparisonPolicy": "display_only",
+      "normalizedUnit": "g/kg",
+      "doseEvidenceClass": "documented_practice"
     },
     {
       "id": "FAO-SSSP-T3-fenugreek",
@@ -1729,7 +1988,10 @@
       "applicability": "sensorial; contexto específico",
       "verificationStatus": "table_verified",
       "safetyValidation": "não demonstrada para NaCl isolado",
-      "commercialForm": null
+      "commercialForm": null,
+      "comparisonPolicy": "display_only",
+      "normalizedUnit": "g/kg",
+      "doseEvidenceClass": "documented_practice"
     },
     {
       "id": "FAO-SSSP-T3-mustard",
@@ -1754,7 +2016,10 @@
       "applicability": "sensorial; contexto específico",
       "verificationStatus": "table_verified",
       "safetyValidation": "não demonstrada para NaCl isolado",
-      "commercialForm": null
+      "commercialForm": null,
+      "comparisonPolicy": "display_only",
+      "normalizedUnit": "g/kg",
+      "doseEvidenceClass": "documented_practice"
     },
     {
       "id": "FAO-SSSP-T4-white-pepper",
@@ -1779,7 +2044,10 @@
       "applicability": "sensorial; contexto específico",
       "verificationStatus": "table_verified",
       "safetyValidation": "não demonstrada para NaCl isolado",
-      "commercialForm": null
+      "commercialForm": null,
+      "comparisonPolicy": "display_only",
+      "normalizedUnit": "g/kg",
+      "doseEvidenceClass": "documented_practice"
     },
     {
       "id": "FAO-SSSP-T4-black-pepper",
@@ -1804,7 +2072,10 @@
       "applicability": "sensorial; contexto específico",
       "verificationStatus": "table_verified",
       "safetyValidation": "não demonstrada para NaCl isolado",
-      "commercialForm": null
+      "commercialForm": null,
+      "comparisonPolicy": "display_only",
+      "normalizedUnit": "g/kg",
+      "doseEvidenceClass": "documented_practice"
     },
     {
       "id": "FAO-SSSP-T5-black-pepper",
@@ -1829,7 +2100,10 @@
       "applicability": "sensorial; contexto específico",
       "verificationStatus": "table_verified",
       "safetyValidation": "não demonstrada para NaCl isolado",
-      "commercialForm": null
+      "commercialForm": null,
+      "comparisonPolicy": "display_only",
+      "normalizedUnit": "g/kg",
+      "doseEvidenceClass": "documented_practice"
     },
     {
       "id": "FAO-SSSP-T5-rosemary",
@@ -1854,7 +2128,10 @@
       "applicability": "sensorial; contexto específico",
       "verificationStatus": "table_verified",
       "safetyValidation": "não demonstrada para NaCl isolado",
-      "commercialForm": null
+      "commercialForm": null,
+      "comparisonPolicy": "display_only",
+      "normalizedUnit": "g/kg",
+      "doseEvidenceClass": "documented_practice"
     },
     {
       "id": "FAO-SSSP-T5-oregano",
@@ -1879,7 +2156,10 @@
       "applicability": "sensorial; contexto específico",
       "verificationStatus": "table_verified",
       "safetyValidation": "não demonstrada para NaCl isolado",
-      "commercialForm": null
+      "commercialForm": null,
+      "comparisonPolicy": "display_only",
+      "normalizedUnit": "g/kg",
+      "doseEvidenceClass": "documented_practice"
     },
     {
       "id": "FAO-SSSP-T5-mustard",
@@ -1904,7 +2184,10 @@
       "applicability": "sensorial; contexto específico",
       "verificationStatus": "table_verified",
       "safetyValidation": "não demonstrada para NaCl isolado",
-      "commercialForm": null
+      "commercialForm": null,
+      "comparisonPolicy": "display_only",
+      "normalizedUnit": "g/kg",
+      "doseEvidenceClass": "documented_practice"
     },
     {
       "id": "FAO-SSSP-T6-white-pepper",
@@ -1929,7 +2212,10 @@
       "applicability": "sensorial; contexto específico",
       "verificationStatus": "table_verified",
       "safetyValidation": "não demonstrada para NaCl isolado",
-      "commercialForm": null
+      "commercialForm": null,
+      "comparisonPolicy": "display_only",
+      "normalizedUnit": "g/kg",
+      "doseEvidenceClass": "documented_practice"
     },
     {
       "id": "FAO-SSSP-T6-black-pepper",
@@ -1954,7 +2240,10 @@
       "applicability": "sensorial; contexto específico",
       "verificationStatus": "table_verified",
       "safetyValidation": "não demonstrada para NaCl isolado",
-      "commercialForm": null
+      "commercialForm": null,
+      "comparisonPolicy": "display_only",
+      "normalizedUnit": "g/kg",
+      "doseEvidenceClass": "documented_practice"
     },
     {
       "id": "FAO-SSSP-T6-rosemary",
@@ -1979,7 +2268,10 @@
       "applicability": "sensorial; contexto específico",
       "verificationStatus": "table_verified",
       "safetyValidation": "não demonstrada para NaCl isolado",
-      "commercialForm": null
+      "commercialForm": null,
+      "comparisonPolicy": "display_only",
+      "normalizedUnit": "g/kg",
+      "doseEvidenceClass": "documented_practice"
     },
     {
       "id": "FAO-SSSP-FRESH2-garlic",
@@ -2005,7 +2297,10 @@
       "applicability": "referência documental de condimentação",
       "verificationStatus": "formula_verified",
       "safetyValidation": "não demonstrada para NaCl isolado",
-      "sourceUrl": "https://www.fao.org/4/x6556e/X6556E04.htm"
+      "sourceUrl": "https://www.fao.org/4/x6556e/X6556E04.htm",
+      "comparisonPolicy": "display_only",
+      "normalizedUnit": "g/kg",
+      "doseEvidenceClass": "documented_practice"
     },
     {
       "id": "FAO-SSSP-MERGUEZ1-garlic",
@@ -2031,7 +2326,10 @@
       "applicability": "referência documental de condimentação",
       "verificationStatus": "formula_verified",
       "safetyValidation": "não demonstrada para NaCl isolado",
-      "sourceUrl": "https://www.fao.org/4/x6556e/X6556E04.htm"
+      "sourceUrl": "https://www.fao.org/4/x6556e/X6556E04.htm",
+      "comparisonPolicy": "display_only",
+      "normalizedUnit": "g/kg",
+      "doseEvidenceClass": "documented_practice"
     },
     {
       "id": "RGM2025-C-garlic",
@@ -2057,7 +2355,10 @@
       "applicability": "referência documental de condimentação",
       "verificationStatus": "methods_verified",
       "safetyValidation": "não demonstrada para NaCl isolado",
-      "sourceUrl": "https://www.imrpress.com/journal/JFSFQ/76/4/10.31083/JFSFQ44461"
+      "sourceUrl": "https://www.imrpress.com/journal/JFSFQ/76/4/10.31083/JFSFQ44461",
+      "comparisonPolicy": "display_only",
+      "normalizedUnit": "g/kg",
+      "doseEvidenceClass": "experimental_observation"
     },
     {
       "id": "RGM2025-A-paprika",
@@ -2083,7 +2384,10 @@
       "applicability": "referência documental de condimentação",
       "verificationStatus": "methods_verified",
       "safetyValidation": "não demonstrada para NaCl isolado",
-      "sourceUrl": "https://www.imrpress.com/journal/JFSFQ/76/4/10.31083/JFSFQ44461"
+      "sourceUrl": "https://www.imrpress.com/journal/JFSFQ/76/4/10.31083/JFSFQ44461",
+      "comparisonPolicy": "display_only",
+      "normalizedUnit": "g/kg",
+      "doseEvidenceClass": "experimental_observation"
     },
     {
       "id": "AFDO23-garlic",
@@ -2109,7 +2413,9 @@
       "conditions": "Forma específica; referência de condimentação, não recomendação; não extrapolar a outro produto ou forma.",
       "applicability": "documentary_display_only",
       "verificationStatus": "formula_verified",
-      "safetyValidation": "não demonstrada para NaCl isolado"
+      "safetyValidation": "não demonstrada para NaCl isolado",
+      "comparisonPolicy": "display_only",
+      "doseEvidenceClass": "documented_practice"
     },
     {
       "id": "AFDO23-fennel",
@@ -2135,7 +2441,9 @@
       "conditions": "Forma específica; referência de condimentação, não recomendação; não extrapolar a outro produto ou forma.",
       "applicability": "documentary_display_only",
       "verificationStatus": "formula_verified",
-      "safetyValidation": "não demonstrada para NaCl isolado"
+      "safetyValidation": "não demonstrada para NaCl isolado",
+      "comparisonPolicy": "display_only",
+      "doseEvidenceClass": "documented_practice"
     },
     {
       "id": "AFDO23-paprika",
@@ -2161,7 +2469,9 @@
       "conditions": "Forma específica; referência de condimentação, não recomendação; não extrapolar a outro produto ou forma.",
       "applicability": "documentary_display_only",
       "verificationStatus": "formula_verified",
-      "safetyValidation": "não demonstrada para NaCl isolado"
+      "safetyValidation": "não demonstrada para NaCl isolado",
+      "comparisonPolicy": "display_only",
+      "doseEvidenceClass": "documented_practice"
     },
     {
       "id": "ERIC23-garlic",
@@ -2187,7 +2497,9 @@
       "conditions": "Forma específica; referência de condimentação, não recomendação; não extrapolar a outro produto ou forma.",
       "applicability": "documentary_display_only",
       "verificationStatus": "recipe_verified",
-      "safetyValidation": "não demonstrada para NaCl isolado"
+      "safetyValidation": "não demonstrada para NaCl isolado",
+      "comparisonPolicy": "display_only",
+      "doseEvidenceClass": "published_culinary_practice"
     },
     {
       "id": "ERIC23-orange",
@@ -2213,7 +2525,9 @@
       "conditions": "Forma específica; referência de condimentação, não recomendação; não extrapolar a outro produto ou forma.",
       "applicability": "documentary_display_only",
       "verificationStatus": "recipe_verified",
-      "safetyValidation": "não demonstrada para NaCl isolado"
+      "safetyValidation": "não demonstrada para NaCl isolado",
+      "comparisonPolicy": "display_only",
+      "doseEvidenceClass": "published_culinary_practice"
     },
     {
       "id": "CLUBE-CAL-PEPPER",
@@ -2240,7 +2554,8 @@
       "applicability": "documentary_display_only",
       "verificationStatus": "recipe_verified",
       "safetyValidation": "não demonstrada para NaCl isolado",
-      "comparisonPolicy": "display_only"
+      "comparisonPolicy": "display_only",
+      "doseEvidenceClass": "published_culinary_practice"
     },
     {
       "id": "ERIC23-BROWN",
@@ -2267,7 +2582,8 @@
       "applicability": "documentary_display_only",
       "verificationStatus": "recipe_verified",
       "safetyValidation": "não demonstrada para NaCl isolado",
-      "comparisonPolicy": "display_only"
+      "comparisonPolicy": "display_only",
+      "doseEvidenceClass": "published_culinary_practice"
     },
     {
       "id": "ERIC24-HONEY",
@@ -2294,7 +2610,8 @@
       "applicability": "documentary_display_only",
       "verificationStatus": "recipe_verified",
       "safetyValidation": "não demonstrada para NaCl isolado",
-      "comparisonPolicy": "display_only"
+      "comparisonPolicy": "display_only",
+      "doseEvidenceClass": "published_culinary_practice"
     },
     {
       "id": "FAO85-FRESH-SALT",
@@ -2321,7 +2638,8 @@
       "applicability": "documentary_display_only",
       "verificationStatus": "formula_verified",
       "safetyValidation": "não demonstrada para NaCl isolado",
-      "comparisonPolicy": "display_only"
+      "comparisonPolicy": "display_only",
+      "doseEvidenceClass": "documented_practice"
     },
     {
       "id": "ERIC23-WATER",
@@ -2345,7 +2663,8 @@
       "applicability": "documentary_display_only",
       "verificationStatus": "recipe_verified",
       "safetyValidation": "não demonstrada para NaCl isolado",
-      "comparisonPolicy": "display_only"
+      "comparisonPolicy": "display_only",
+      "doseEvidenceClass": "published_culinary_practice"
     },
     {
       "id": "ERIC24-WINE",
@@ -2372,7 +2691,8 @@
       "applicability": "documentary_display_only",
       "verificationStatus": "recipe_verified",
       "safetyValidation": "não demonstrada para NaCl isolado",
-      "comparisonPolicy": "display_only"
+      "comparisonPolicy": "display_only",
+      "doseEvidenceClass": "published_culinary_practice"
     },
     {
       "id": "ERIC-BILT-VINEGAR",
@@ -2396,7 +2716,8 @@
       "applicability": "documentary_display_only",
       "verificationStatus": "recipe_verified",
       "safetyValidation": "não demonstrada para NaCl isolado",
-      "comparisonPolicy": "display_only"
+      "comparisonPolicy": "display_only",
+      "doseEvidenceClass": "published_culinary_practice"
     }
   ]
 }
