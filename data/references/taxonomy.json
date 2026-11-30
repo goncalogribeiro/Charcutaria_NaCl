@@ -7,7 +7,27 @@
       "family": "Piperaceae",
       "part": "fruto",
       "processing": null,
-      "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes"
+      "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes",
+      "review": {
+        "status": "documentary_crosswalk_review",
+        "acceptedScientificName": null,
+        "synonyms": [],
+        "taxonomicReference": null,
+        "botanicalPart": "fruto",
+        "commercialForm": "preta ou branca; apresentação não especificada",
+        "normative": {
+          "taxon": "Piper nigrum L.",
+          "parts": "frutos",
+          "status": "correspondence",
+          "source": "https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&cod_menu=1686&cod_modulo=135&link=S&numeroAto=00000159&orgao=ANVISA%2FMS&seqAto=000&tipo=INM&valorAno=2022",
+          "locator": "Anexo II, linha correspondente ao ingrediente",
+          "checkedDate": "2026-11-30",
+          "legalApproval": false
+        },
+        "lotIdentityConfirmed": false,
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "name": "Pimenta-do-reino",
@@ -15,7 +35,27 @@
       "family": "Piperaceae",
       "part": "fruto",
       "processing": null,
-      "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes"
+      "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes",
+      "review": {
+        "status": "documentary_crosswalk_review",
+        "acceptedScientificName": null,
+        "synonyms": [],
+        "taxonomicReference": null,
+        "botanicalPart": "fruto",
+        "commercialForm": "fruto preto seco; moagem não especificada",
+        "normative": {
+          "taxon": "Piper nigrum L.",
+          "parts": "frutos",
+          "status": "correspondence",
+          "source": "https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&cod_menu=1686&cod_modulo=135&link=S&numeroAto=00000159&orgao=ANVISA%2FMS&seqAto=000&tipo=INM&valorAno=2022",
+          "locator": "Anexo II, linha correspondente ao ingrediente",
+          "checkedDate": "2026-11-30",
+          "legalApproval": false
+        },
+        "lotIdentityConfirmed": false,
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "name": "Pimenta-branca",
@@ -23,7 +63,27 @@
       "family": "Piperaceae",
       "part": "fruto",
       "processing": null,
-      "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes"
+      "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes",
+      "review": {
+        "status": "documentary_crosswalk_review",
+        "acceptedScientificName": null,
+        "synonyms": [],
+        "taxonomicReference": null,
+        "botanicalPart": "fruto",
+        "commercialForm": "fruto sem envoltório externo; moagem não especificada",
+        "normative": {
+          "taxon": "Piper nigrum L.",
+          "parts": "frutos",
+          "status": "correspondence",
+          "source": "https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&cod_menu=1686&cod_modulo=135&link=S&numeroAto=00000159&orgao=ANVISA%2FMS&seqAto=000&tipo=INM&valorAno=2022",
+          "locator": "Anexo II, linha correspondente ao ingrediente",
+          "checkedDate": "2026-11-30",
+          "legalApproval": false
+        },
+        "lotIdentityConfirmed": false,
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "name": "Semente de aipo",
@@ -31,7 +91,27 @@
       "family": "Apiaceae",
       "part": "fruto seco comercializado como semente",
       "processing": null,
-      "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes"
+      "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes",
+      "review": {
+        "status": "documentary_crosswalk_review",
+        "acceptedScientificName": null,
+        "synonyms": [],
+        "taxonomicReference": null,
+        "botanicalPart": "fruto seco comercializado como semente",
+        "commercialForm": "fruto seco comercializado como semente",
+        "normative": {
+          "taxon": "Apium graveolens L.",
+          "parts": "talos, folhas e sementes",
+          "status": "terminology_difference",
+          "source": "https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&cod_menu=1686&cod_modulo=135&link=S&numeroAto=00000159&orgao=ANVISA%2FMS&seqAto=000&tipo=INM&valorAno=2022",
+          "locator": "Anexo II, linha correspondente ao ingrediente",
+          "checkedDate": "2026-11-30",
+          "legalApproval": false
+        },
+        "lotIdentityConfirmed": false,
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "name": "Cebola",
@@ -39,7 +119,27 @@
       "family": "Amaryllidaceae",
       "part": "bulbo",
       "processing": null,
-      "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes"
+      "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes",
+      "review": {
+        "status": "documentary_crosswalk_review",
+        "acceptedScientificName": null,
+        "synonyms": [],
+        "taxonomicReference": null,
+        "botanicalPart": "bulbo",
+        "commercialForm": "não especificada; conferir insumo",
+        "normative": {
+          "taxon": "Allium cepa L.",
+          "parts": "bulbos",
+          "status": "correspondence",
+          "source": "https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&cod_menu=1686&cod_modulo=135&link=S&numeroAto=00000159&orgao=ANVISA%2FMS&seqAto=000&tipo=INM&valorAno=2022",
+          "locator": "Anexo II, linha correspondente ao ingrediente",
+          "checkedDate": "2026-11-30",
+          "legalApproval": false
+        },
+        "lotIdentityConfirmed": false,
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "name": "Alho",
@@ -47,7 +147,27 @@
       "family": "Amaryllidaceae",
       "part": "bulbo",
       "processing": null,
-      "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes"
+      "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes",
+      "review": {
+        "status": "documentary_crosswalk_review",
+        "acceptedScientificName": null,
+        "synonyms": [],
+        "taxonomicReference": null,
+        "botanicalPart": "bulbo",
+        "commercialForm": "não especificada; conferir insumo",
+        "normative": {
+          "taxon": "Allium sativum L.",
+          "parts": "bulbos",
+          "status": "correspondence",
+          "source": "https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&cod_menu=1686&cod_modulo=135&link=S&numeroAto=00000159&orgao=ANVISA%2FMS&seqAto=000&tipo=INM&valorAno=2022",
+          "locator": "Anexo II, linha correspondente ao ingrediente",
+          "checkedDate": "2026-11-30",
+          "legalApproval": false
+        },
+        "lotIdentityConfirmed": false,
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "name": "Alho seco",
@@ -55,7 +175,27 @@
       "family": "Amaryllidaceae",
       "part": "bulbo",
       "processing": "seco",
-      "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes"
+      "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes",
+      "review": {
+        "status": "documentary_crosswalk_review",
+        "acceptedScientificName": null,
+        "synonyms": [],
+        "taxonomicReference": null,
+        "botanicalPart": "bulbo",
+        "commercialForm": "seco; pó ou granulado não determinado",
+        "normative": {
+          "taxon": "Allium sativum L.",
+          "parts": "bulbos",
+          "status": "correspondence",
+          "source": "https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&cod_menu=1686&cod_modulo=135&link=S&numeroAto=00000159&orgao=ANVISA%2FMS&seqAto=000&tipo=INM&valorAno=2022",
+          "locator": "Anexo II, linha correspondente ao ingrediente",
+          "checkedDate": "2026-11-30",
+          "legalApproval": false
+        },
+        "lotIdentityConfirmed": false,
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "name": "Alho fresco",
@@ -63,7 +203,27 @@
       "family": "Amaryllidaceae",
       "part": "bulbo",
       "processing": "fresco",
-      "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes"
+      "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes",
+      "review": {
+        "status": "documentary_crosswalk_review",
+        "acceptedScientificName": null,
+        "synonyms": [],
+        "taxonomicReference": null,
+        "botanicalPart": "bulbo",
+        "commercialForm": "bulbo fresco",
+        "normative": {
+          "taxon": "Allium sativum L.",
+          "parts": "bulbos",
+          "status": "correspondence",
+          "source": "https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&cod_menu=1686&cod_modulo=135&link=S&numeroAto=00000159&orgao=ANVISA%2FMS&seqAto=000&tipo=INM&valorAno=2022",
+          "locator": "Anexo II, linha correspondente ao ingrediente",
+          "checkedDate": "2026-11-30",
+          "legalApproval": false
+        },
+        "lotIdentityConfirmed": false,
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "name": "Cardamomo",
@@ -71,7 +231,27 @@
       "family": "Zingiberaceae",
       "part": "fruto/semente",
       "processing": null,
-      "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes"
+      "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes",
+      "review": {
+        "status": "documentary_crosswalk_review",
+        "acceptedScientificName": null,
+        "synonyms": [],
+        "taxonomicReference": null,
+        "botanicalPart": "fruto/semente",
+        "commercialForm": "fruto inteiro ou sementes; confirmar",
+        "normative": {
+          "taxon": "Elettaria cardamomum L.",
+          "parts": "sementes",
+          "status": "part_requires_confirmation",
+          "source": "https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&cod_menu=1686&cod_modulo=135&link=S&numeroAto=00000159&orgao=ANVISA%2FMS&seqAto=000&tipo=INM&valorAno=2022",
+          "locator": "Anexo II, linha correspondente ao ingrediente",
+          "checkedDate": "2026-11-30",
+          "legalApproval": false
+        },
+        "lotIdentityConfirmed": false,
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "name": "Anis",
@@ -79,7 +259,30 @@
       "family": "Apiaceae",
       "part": "fruto",
       "processing": null,
-      "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes"
+      "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes",
+      "review": {
+        "status": "documentary_crosswalk_review",
+        "acceptedScientificName": "Pimpinella anisum L.",
+        "synonyms": [],
+        "taxonomicReference": {
+          "url": "https://powo.science.kew.org/taxon/846658-1",
+          "locator": "Accepted name; synonyms where applicable"
+        },
+        "botanicalPart": "fruto",
+        "commercialForm": "não especificada; conferir insumo",
+        "normative": {
+          "taxon": "Pimpinella anisum L.",
+          "parts": "frutos",
+          "status": "correspondence",
+          "source": "https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&cod_menu=1686&cod_modulo=135&link=S&numeroAto=00000159&orgao=ANVISA%2FMS&seqAto=000&tipo=INM&valorAno=2022",
+          "locator": "Anexo II, linha correspondente ao ingrediente",
+          "checkedDate": "2026-11-30",
+          "legalApproval": false
+        },
+        "lotIdentityConfirmed": false,
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "name": "Alcaravia",
@@ -87,7 +290,27 @@
       "family": "Apiaceae",
       "part": "fruto",
       "processing": null,
-      "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes"
+      "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes",
+      "review": {
+        "status": "documentary_crosswalk_review",
+        "acceptedScientificName": null,
+        "synonyms": [],
+        "taxonomicReference": null,
+        "botanicalPart": "fruto",
+        "commercialForm": "não especificada; conferir insumo",
+        "normative": {
+          "taxon": "Carum carvi L.",
+          "parts": "sementes",
+          "status": "terminology_difference",
+          "source": "https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&cod_menu=1686&cod_modulo=135&link=S&numeroAto=00000159&orgao=ANVISA%2FMS&seqAto=000&tipo=INM&valorAno=2022",
+          "locator": "Anexo II, linha correspondente ao ingrediente",
+          "checkedDate": "2026-11-30",
+          "legalApproval": false
+        },
+        "lotIdentityConfirmed": false,
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "name": "Macis",
@@ -95,7 +318,27 @@
       "family": "Myristicaceae",
       "part": "arilo",
       "processing": null,
-      "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes"
+      "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes",
+      "review": {
+        "status": "documentary_crosswalk_review",
+        "acceptedScientificName": null,
+        "synonyms": [],
+        "taxonomicReference": null,
+        "botanicalPart": "arilo",
+        "commercialForm": "não especificada; conferir insumo",
+        "normative": {
+          "taxon": "Myristica fragrans Houtt",
+          "parts": "sementes e arilos",
+          "status": "correspondence",
+          "source": "https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&cod_menu=1686&cod_modulo=135&link=S&numeroAto=00000159&orgao=ANVISA%2FMS&seqAto=000&tipo=INM&valorAno=2022",
+          "locator": "Anexo II, linha correspondente ao ingrediente",
+          "checkedDate": "2026-11-30",
+          "legalApproval": false
+        },
+        "lotIdentityConfirmed": false,
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "name": "Noz-moscada",
@@ -103,7 +346,27 @@
       "family": "Myristicaceae",
       "part": "semente",
       "processing": null,
-      "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes"
+      "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes",
+      "review": {
+        "status": "documentary_crosswalk_review",
+        "acceptedScientificName": null,
+        "synonyms": [],
+        "taxonomicReference": null,
+        "botanicalPart": "semente",
+        "commercialForm": "não especificada; conferir insumo",
+        "normative": {
+          "taxon": "Myristica fragrans Houtt",
+          "parts": "sementes e arilos",
+          "status": "correspondence",
+          "source": "https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&cod_menu=1686&cod_modulo=135&link=S&numeroAto=00000159&orgao=ANVISA%2FMS&seqAto=000&tipo=INM&valorAno=2022",
+          "locator": "Anexo II, linha correspondente ao ingrediente",
+          "checkedDate": "2026-11-30",
+          "legalApproval": false
+        },
+        "lotIdentityConfirmed": false,
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "name": "Manjerona",
@@ -111,7 +374,27 @@
       "family": "Lamiaceae",
       "part": "partes aéreas",
       "processing": null,
-      "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes"
+      "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes",
+      "review": {
+        "status": "documentary_crosswalk_review",
+        "acceptedScientificName": null,
+        "synonyms": [],
+        "taxonomicReference": null,
+        "botanicalPart": "partes aéreas",
+        "commercialForm": "não especificada; conferir insumo",
+        "normative": {
+          "taxon": "Majorana hortensis Moench. ou Origanum majorana L.",
+          "parts": "folhas e talos",
+          "status": "part_requires_confirmation",
+          "source": "https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&cod_menu=1686&cod_modulo=135&link=S&numeroAto=00000159&orgao=ANVISA%2FMS&seqAto=000&tipo=INM&valorAno=2022",
+          "locator": "Anexo II, linha correspondente ao ingrediente",
+          "checkedDate": "2026-11-30",
+          "legalApproval": false
+        },
+        "lotIdentityConfirmed": false,
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "name": "Estragão",
@@ -119,7 +402,27 @@
       "family": "Asteraceae",
       "part": "partes aéreas",
       "processing": null,
-      "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes"
+      "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes",
+      "review": {
+        "status": "documentary_crosswalk_review",
+        "acceptedScientificName": null,
+        "synonyms": [],
+        "taxonomicReference": null,
+        "botanicalPart": "partes aéreas",
+        "commercialForm": "não especificada; conferir insumo",
+        "normative": {
+          "taxon": "Artemisia dracunculus L.",
+          "parts": "folhas e talos",
+          "status": "part_requires_confirmation",
+          "source": "https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&cod_menu=1686&cod_modulo=135&link=S&numeroAto=00000159&orgao=ANVISA%2FMS&seqAto=000&tipo=INM&valorAno=2022",
+          "locator": "Anexo II, linha correspondente ao ingrediente",
+          "checkedDate": "2026-11-30",
+          "legalApproval": false
+        },
+        "lotIdentityConfirmed": false,
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "name": "Mostarda em semente",
@@ -127,7 +430,27 @@
       "family": "Brassicaceae",
       "part": "semente",
       "processing": null,
-      "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes"
+      "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes",
+      "review": {
+        "status": "documentary_crosswalk_review",
+        "acceptedScientificName": null,
+        "synonyms": [],
+        "taxonomicReference": null,
+        "botanicalPart": "semente",
+        "commercialForm": "semente; espécie indeterminada",
+        "normative": {
+          "taxon": "Sinapsis alba L. / Brassica alba Rabenth / Brassica nigra (L.) Koch / Sinapis nigra L. / Brassica hirta Moench. / Brassica juncea L.",
+          "parts": "sementes",
+          "status": "species_requires_confirmation",
+          "source": "https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&cod_menu=1686&cod_modulo=135&link=S&numeroAto=00000159&orgao=ANVISA%2FMS&seqAto=000&tipo=INM&valorAno=2022",
+          "locator": "Anexo II, linha correspondente ao ingrediente",
+          "checkedDate": "2026-11-30",
+          "legalApproval": false
+        },
+        "lotIdentityConfirmed": false,
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "name": "Mostarda",
@@ -135,7 +458,27 @@
       "family": "Brassicaceae",
       "part": "semente",
       "processing": null,
-      "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes"
+      "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes",
+      "review": {
+        "status": "documentary_crosswalk_review",
+        "acceptedScientificName": null,
+        "synonyms": [],
+        "taxonomicReference": null,
+        "botanicalPart": "semente",
+        "commercialForm": "semente, farinha ou outra apresentação; confirmar",
+        "normative": {
+          "taxon": "Sinapsis alba L. / Brassica alba Rabenth / Brassica nigra (L.) Koch / Sinapis nigra L. / Brassica hirta Moench. / Brassica juncea L.",
+          "parts": "sementes",
+          "status": "species_requires_confirmation",
+          "source": "https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&cod_menu=1686&cod_modulo=135&link=S&numeroAto=00000159&orgao=ANVISA%2FMS&seqAto=000&tipo=INM&valorAno=2022",
+          "locator": "Anexo II, linha correspondente ao ingrediente",
+          "checkedDate": "2026-11-30",
+          "legalApproval": false
+        },
+        "lotIdentityConfirmed": false,
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "name": "Páprica não especificada",
@@ -143,7 +486,27 @@
       "family": "Solanaceae",
       "part": "fruto",
       "processing": null,
-      "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes"
+      "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes",
+      "review": {
+        "status": "documentary_crosswalk_review",
+        "acceptedScientificName": null,
+        "synonyms": [],
+        "taxonomicReference": null,
+        "botanicalPart": "fruto",
+        "commercialForm": "tipo e processamento indeterminados",
+        "normative": {
+          "taxon": "Capsicum annuum L. var. annuum",
+          "parts": "frutos",
+          "status": "conditional_candidate_only",
+          "source": "https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&cod_menu=1686&cod_modulo=135&link=S&numeroAto=00000159&orgao=ANVISA%2FMS&seqAto=000&tipo=INM&valorAno=2022",
+          "locator": "Anexo II, linha correspondente ao ingrediente",
+          "checkedDate": "2026-11-30",
+          "legalApproval": false
+        },
+        "lotIdentityConfirmed": false,
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "name": "Páprica doce",
@@ -151,7 +514,27 @@
       "family": "Solanaceae",
       "part": "fruto",
       "processing": null,
-      "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes"
+      "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes",
+      "review": {
+        "status": "documentary_crosswalk_review",
+        "acceptedScientificName": null,
+        "synonyms": [],
+        "taxonomicReference": null,
+        "botanicalPart": "fruto",
+        "commercialForm": "fruto seco moído; confirmar identidade",
+        "normative": {
+          "taxon": "Capsicum annuum L. var. annuum",
+          "parts": "frutos",
+          "status": "species_requires_confirmation",
+          "source": "https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&cod_menu=1686&cod_modulo=135&link=S&numeroAto=00000159&orgao=ANVISA%2FMS&seqAto=000&tipo=INM&valorAno=2022",
+          "locator": "Anexo II, linha correspondente ao ingrediente",
+          "checkedDate": "2026-11-30",
+          "legalApproval": false
+        },
+        "lotIdentityConfirmed": false,
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "name": "Páprica defumada",
@@ -159,7 +542,27 @@
       "family": "Solanaceae",
       "part": "fruto",
       "processing": "defumada",
-      "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes"
+      "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes",
+      "review": {
+        "status": "documentary_crosswalk_review",
+        "acceptedScientificName": null,
+        "synonyms": [],
+        "taxonomicReference": null,
+        "botanicalPart": "fruto",
+        "commercialForm": "fruto seco moído; defumação declarada",
+        "normative": {
+          "taxon": "Capsicum annuum L. var. annuum",
+          "parts": "frutos",
+          "status": "conditional_candidate_only",
+          "source": "https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&cod_menu=1686&cod_modulo=135&link=S&numeroAto=00000159&orgao=ANVISA%2FMS&seqAto=000&tipo=INM&valorAno=2022",
+          "locator": "Anexo II, linha correspondente ao ingrediente",
+          "checkedDate": "2026-11-30",
+          "legalApproval": false
+        },
+        "lotIdentityConfirmed": false,
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "name": "Pimenta-calabresa",
@@ -169,7 +572,27 @@
       "processing": null,
       "status": "identidade normativa conferida; identificação do lote pendente",
       "normativeReference": "IN Anvisa 419/2025, retificação DOU 10/11/2026",
-      "normativeUrl": "https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=detalharAto&cod_menu=9434&cod_modulo=310&numeroAto=00000419&orgao=DC%2FANVISA%2FMS&seqAto=RET&tipo=INM&valorAno=2025"
+      "normativeUrl": "https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=detalharAto&cod_menu=9434&cod_modulo=310&numeroAto=00000419&orgao=DC%2FANVISA%2FMS&seqAto=RET&tipo=INM&valorAno=2025",
+      "review": {
+        "status": "documentary_crosswalk_review",
+        "acceptedScientificName": null,
+        "synonyms": [],
+        "taxonomicReference": null,
+        "botanicalPart": "fruto",
+        "commercialForm": "flocos ou outra apresentação; confirmar rótulo",
+        "normative": {
+          "taxon": "Capsicum annuum L. var. annuum / Capsicum baccatum L. var. umbilicatum",
+          "parts": "frutos",
+          "status": "species_requires_confirmation",
+          "source": "https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&cod_menu=1686&cod_modulo=135&link=S&numeroAto=00000159&orgao=ANVISA%2FMS&seqAto=000&tipo=INM&valorAno=2022",
+          "locator": "Anexo II, linha correspondente ao ingrediente",
+          "checkedDate": "2026-11-30",
+          "legalApproval": false
+        },
+        "lotIdentityConfirmed": false,
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "name": "Alecrim",
@@ -177,7 +600,32 @@
       "family": "Lamiaceae",
       "part": "folhas",
       "processing": null,
-      "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes"
+      "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes",
+      "review": {
+        "status": "documentary_crosswalk_review",
+        "acceptedScientificName": "Salvia rosmarinus Spenn.",
+        "synonyms": [
+          "Rosmarinus officinalis L."
+        ],
+        "taxonomicReference": {
+          "url": "https://powo.science.kew.org/taxon/457138-1",
+          "locator": "Accepted name; synonyms where applicable"
+        },
+        "botanicalPart": "folhas",
+        "commercialForm": "não especificada; conferir insumo",
+        "normative": {
+          "taxon": "Rosmarinus officinalis L.",
+          "parts": "folhas e talos",
+          "status": "synonym_correspondence",
+          "source": "https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&cod_menu=1686&cod_modulo=135&link=S&numeroAto=00000159&orgao=ANVISA%2FMS&seqAto=000&tipo=INM&valorAno=2022",
+          "locator": "Anexo II, linha correspondente ao ingrediente",
+          "checkedDate": "2026-11-30",
+          "legalApproval": false
+        },
+        "lotIdentityConfirmed": false,
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "name": "Tomilho",
@@ -185,7 +633,27 @@
       "family": "Lamiaceae",
       "part": "partes aéreas",
       "processing": null,
-      "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes"
+      "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes",
+      "review": {
+        "status": "documentary_crosswalk_review",
+        "acceptedScientificName": null,
+        "synonyms": [],
+        "taxonomicReference": null,
+        "botanicalPart": "partes aéreas",
+        "commercialForm": "não especificada; conferir insumo",
+        "normative": {
+          "taxon": "Thymus vulgaris L.",
+          "parts": "folhas e talos",
+          "status": "part_requires_confirmation",
+          "source": "https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&cod_menu=1686&cod_modulo=135&link=S&numeroAto=00000159&orgao=ANVISA%2FMS&seqAto=000&tipo=INM&valorAno=2022",
+          "locator": "Anexo II, linha correspondente ao ingrediente",
+          "checkedDate": "2026-11-30",
+          "legalApproval": false
+        },
+        "lotIdentityConfirmed": false,
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "name": "Louro",
@@ -193,7 +661,27 @@
       "family": "Lauraceae",
       "part": "folhas",
       "processing": null,
-      "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes"
+      "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes",
+      "review": {
+        "status": "documentary_crosswalk_review",
+        "acceptedScientificName": null,
+        "synonyms": [],
+        "taxonomicReference": null,
+        "botanicalPart": "folhas",
+        "commercialForm": "não especificada; conferir insumo",
+        "normative": {
+          "taxon": "Laurus nobilis L.",
+          "parts": "folhas",
+          "status": "correspondence",
+          "source": "https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&cod_menu=1686&cod_modulo=135&link=S&numeroAto=00000159&orgao=ANVISA%2FMS&seqAto=000&tipo=INM&valorAno=2022",
+          "locator": "Anexo II, linha correspondente ao ingrediente",
+          "checkedDate": "2026-11-30",
+          "legalApproval": false
+        },
+        "lotIdentityConfirmed": false,
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "name": "Zimbro",
@@ -201,7 +689,27 @@
       "family": "Cupressaceae",
       "part": "gálbulo",
       "processing": null,
-      "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes"
+      "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes",
+      "review": {
+        "status": "documentary_crosswalk_review",
+        "acceptedScientificName": null,
+        "synonyms": [],
+        "taxonomicReference": null,
+        "botanicalPart": "gálbulo",
+        "commercialForm": "não especificada; conferir insumo",
+        "normative": {
+          "taxon": "Juniperus communis L.",
+          "parts": "folhas e frutos",
+          "status": "terminology_difference",
+          "source": "https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&cod_menu=1686&cod_modulo=135&link=S&numeroAto=00000159&orgao=ANVISA%2FMS&seqAto=000&tipo=INM&valorAno=2022",
+          "locator": "Anexo II, linha correspondente ao ingrediente",
+          "checkedDate": "2026-11-30",
+          "legalApproval": false
+        },
+        "lotIdentityConfirmed": false,
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "name": "Coentro",
@@ -209,7 +717,27 @@
       "family": "Apiaceae",
       "part": "fruto ou folha não especificado",
       "processing": null,
-      "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes"
+      "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes",
+      "review": {
+        "status": "documentary_crosswalk_review",
+        "acceptedScientificName": null,
+        "synonyms": [],
+        "taxonomicReference": null,
+        "botanicalPart": "fruto ou folha não especificado",
+        "commercialForm": "fruto ou folha; confirmar",
+        "normative": {
+          "taxon": "Coriandrum sativum L.",
+          "parts": "talos, folhas e frutos",
+          "status": "part_requires_confirmation",
+          "source": "https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&cod_menu=1686&cod_modulo=135&link=S&numeroAto=00000159&orgao=ANVISA%2FMS&seqAto=000&tipo=INM&valorAno=2022",
+          "locator": "Anexo II, linha correspondente ao ingrediente",
+          "checkedDate": "2026-11-30",
+          "legalApproval": false
+        },
+        "lotIdentityConfirmed": false,
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "name": "Erva-doce",
@@ -217,7 +745,32 @@
       "family": "Apiaceae",
       "part": "fruto",
       "processing": null,
-      "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes"
+      "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes",
+      "review": {
+        "status": "documentary_crosswalk_review",
+        "acceptedScientificName": "Foeniculum vulgare Mill.",
+        "synonyms": [],
+        "taxonomicReference": {
+          "url": "https://powo.science.kew.org/taxon/842680-1",
+          "locator": "Accepted name; synonyms where applicable"
+        },
+        "botanicalPart": "fruto",
+        "commercialForm": "fruto; processamento não especificado",
+        "normative": {
+          "taxon": "Foeniculum vulgare Mill.",
+          "parts": "folhas e talos",
+          "status": "part_mismatch",
+          "source": "https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&cod_menu=1686&cod_modulo=135&link=S&numeroAto=00000159&orgao=ANVISA%2FMS&seqAto=000&tipo=INM&valorAno=2022",
+          "locator": "Anexo II, linha correspondente ao ingrediente",
+          "checkedDate": "2026-11-30",
+          "legalApproval": false,
+          "note": "Frutos constam do Anexo I (chás), não da linha de funcho no Anexo II (especiarias). Não inferir autorização para uso como especiaria.",
+          "teaAnnexParts": "frutos"
+        },
+        "lotIdentityConfirmed": false,
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "name": "Cominho",
@@ -225,7 +778,27 @@
       "family": "Apiaceae",
       "part": "fruto",
       "processing": null,
-      "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes"
+      "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes",
+      "review": {
+        "status": "documentary_crosswalk_review",
+        "acceptedScientificName": null,
+        "synonyms": [],
+        "taxonomicReference": null,
+        "botanicalPart": "fruto",
+        "commercialForm": "não especificada; conferir insumo",
+        "normative": {
+          "taxon": "Cuminun cyminum L.",
+          "parts": "frutos",
+          "status": "normative_spelling_difference",
+          "source": "https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&cod_menu=1686&cod_modulo=135&link=S&numeroAto=00000159&orgao=ANVISA%2FMS&seqAto=000&tipo=INM&valorAno=2022",
+          "locator": "Anexo II, linha correspondente ao ingrediente",
+          "checkedDate": "2026-11-30",
+          "legalApproval": false
+        },
+        "lotIdentityConfirmed": false,
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "name": "Cravo",
@@ -233,7 +806,27 @@
       "family": "Myrtaceae",
       "part": "botão floral",
       "processing": null,
-      "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes"
+      "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes",
+      "review": {
+        "status": "documentary_crosswalk_review",
+        "acceptedScientificName": null,
+        "synonyms": [],
+        "taxonomicReference": null,
+        "botanicalPart": "botão floral",
+        "commercialForm": "não especificada; conferir insumo",
+        "normative": {
+          "taxon": "Caryophyllus aromaticus L. ou Eugenia caryphyllata Thumb",
+          "parts": "botões florais",
+          "status": "synonym_review_required",
+          "source": "https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&cod_menu=1686&cod_modulo=135&link=S&numeroAto=00000159&orgao=ANVISA%2FMS&seqAto=000&tipo=INM&valorAno=2022",
+          "locator": "Anexo II, linha correspondente ao ingrediente",
+          "checkedDate": "2026-11-30",
+          "legalApproval": false
+        },
+        "lotIdentityConfirmed": false,
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "name": "Canela",
@@ -241,7 +834,27 @@
       "family": "Lauraceae",
       "part": "casca",
       "processing": null,
-      "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes"
+      "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes",
+      "review": {
+        "status": "documentary_crosswalk_review",
+        "acceptedScientificName": null,
+        "synonyms": [],
+        "taxonomicReference": null,
+        "botanicalPart": "casca",
+        "commercialForm": "não especificada; conferir insumo",
+        "normative": {
+          "taxon": "Cinnamomum cassia Ness ex Blume / Cinnamomum burmannii / Cinnamomum zeylanicum Ness",
+          "parts": "cascas",
+          "status": "species_requires_confirmation",
+          "source": "https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&cod_menu=1686&cod_modulo=135&link=S&numeroAto=00000159&orgao=ANVISA%2FMS&seqAto=000&tipo=INM&valorAno=2022",
+          "locator": "Anexo II, linha correspondente ao ingrediente",
+          "checkedDate": "2026-11-30",
+          "legalApproval": false
+        },
+        "lotIdentityConfirmed": false,
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "name": "Gengibre",
@@ -249,7 +862,27 @@
       "family": "Zingiberaceae",
       "part": "rizoma",
       "processing": null,
-      "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes"
+      "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes",
+      "review": {
+        "status": "documentary_crosswalk_review",
+        "acceptedScientificName": null,
+        "synonyms": [],
+        "taxonomicReference": null,
+        "botanicalPart": "rizoma",
+        "commercialForm": "não especificada; conferir insumo",
+        "normative": {
+          "taxon": "Zingiber officinale Roscoe",
+          "parts": "rizomas",
+          "status": "correspondence",
+          "source": "https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&cod_menu=1686&cod_modulo=135&link=S&numeroAto=00000159&orgao=ANVISA%2FMS&seqAto=000&tipo=INM&valorAno=2022",
+          "locator": "Anexo II, linha correspondente ao ingrediente",
+          "checkedDate": "2026-11-30",
+          "legalApproval": false
+        },
+        "lotIdentityConfirmed": false,
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "name": "Orégano",
@@ -257,7 +890,27 @@
       "family": "Lamiaceae",
       "part": "partes aéreas",
       "processing": null,
-      "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes"
+      "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes",
+      "review": {
+        "status": "documentary_crosswalk_review",
+        "acceptedScientificName": null,
+        "synonyms": [],
+        "taxonomicReference": null,
+        "botanicalPart": "partes aéreas",
+        "commercialForm": "não especificada; conferir insumo",
+        "normative": {
+          "taxon": "Origanum vulgare L. / Lippia graveolens Kunth",
+          "parts": "folhas e talos",
+          "status": "species_requires_confirmation",
+          "source": "https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&cod_menu=1686&cod_modulo=135&link=S&numeroAto=00000159&orgao=ANVISA%2FMS&seqAto=000&tipo=INM&valorAno=2022",
+          "locator": "Anexo II, linha correspondente ao ingrediente",
+          "checkedDate": "2026-11-30",
+          "legalApproval": false
+        },
+        "lotIdentityConfirmed": false,
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "name": "Pimenta-da-jamaica",
@@ -265,7 +918,27 @@
       "family": "Myrtaceae",
       "part": "fruto",
       "processing": null,
-      "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes"
+      "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes",
+      "review": {
+        "status": "documentary_crosswalk_review",
+        "acceptedScientificName": null,
+        "synonyms": [],
+        "taxonomicReference": null,
+        "botanicalPart": "fruto",
+        "commercialForm": "não especificada; conferir insumo",
+        "normative": {
+          "taxon": "Pimenta officinalis Lindl. ou Pimenta dioica (L.) Merr.",
+          "parts": "frutos",
+          "status": "correspondence",
+          "source": "https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&cod_menu=1686&cod_modulo=135&link=S&numeroAto=00000159&orgao=ANVISA%2FMS&seqAto=000&tipo=INM&valorAno=2022",
+          "locator": "Anexo II, linha correspondente ao ingrediente",
+          "checkedDate": "2026-11-30",
+          "legalApproval": false
+        },
+        "lotIdentityConfirmed": false,
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "name": "Feno-grego",
@@ -273,7 +946,27 @@
       "family": "Fabaceae",
       "part": "semente",
       "processing": null,
-      "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes"
+      "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes",
+      "review": {
+        "status": "documentary_crosswalk_review",
+        "acceptedScientificName": null,
+        "synonyms": [],
+        "taxonomicReference": null,
+        "botanicalPart": "semente",
+        "commercialForm": "não especificada; conferir insumo",
+        "normative": {
+          "taxon": "Trigonella foenum-graecum L.",
+          "parts": "sementes",
+          "status": "correspondence",
+          "source": "https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&cod_menu=1686&cod_modulo=135&link=S&numeroAto=00000159&orgao=ANVISA%2FMS&seqAto=000&tipo=INM&valorAno=2022",
+          "locator": "Anexo II, linha correspondente ao ingrediente",
+          "checkedDate": "2026-11-30",
+          "legalApproval": false
+        },
+        "lotIdentityConfirmed": false,
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "name": "Sálvia",
@@ -281,7 +974,27 @@
       "family": "Lamiaceae",
       "part": "folhas",
       "processing": null,
-      "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes"
+      "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes",
+      "review": {
+        "status": "documentary_crosswalk_review",
+        "acceptedScientificName": null,
+        "synonyms": [],
+        "taxonomicReference": null,
+        "botanicalPart": "folhas",
+        "commercialForm": "não especificada; conferir insumo",
+        "normative": {
+          "taxon": "Salvia officinalis L.",
+          "parts": "folhas",
+          "status": "correspondence",
+          "source": "https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&cod_menu=1686&cod_modulo=135&link=S&numeroAto=00000159&orgao=ANVISA%2FMS&seqAto=000&tipo=INM&valorAno=2022",
+          "locator": "Anexo II, linha correspondente ao ingrediente",
+          "checkedDate": "2026-11-30",
+          "legalApproval": false
+        },
+        "lotIdentityConfirmed": false,
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "name": "Casca de laranja",
@@ -289,7 +1002,28 @@
       "family": "Rutaceae",
       "part": "casca",
       "processing": null,
-      "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes"
+      "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes",
+      "review": {
+        "status": "documentary_crosswalk_review",
+        "acceptedScientificName": null,
+        "synonyms": [],
+        "taxonomicReference": null,
+        "botanicalPart": "casca",
+        "commercialForm": "casca; flavedo ou casca integral, fresca ou seca; confirmar",
+        "normative": {
+          "status": "not_matched_annex_II",
+          "taxon": null,
+          "parts": null,
+          "source": "https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&cod_menu=1686&cod_modulo=135&link=S&numeroAto=00000159&orgao=ANVISA%2FMS&seqAto=000&tipo=INM&valorAno=2022",
+          "locator": "Anexo II",
+          "checkedDate": "2026-11-30",
+          "legalApproval": false,
+          "note": "Casca de frutos consta de entradas de Citrus no Anexo I para chás; não localizada linha específica no Anexo II. Não concluir proibição geral."
+        },
+        "lotIdentityConfirmed": false,
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "name": "Açúcar mascavo",
@@ -297,7 +1031,27 @@
       "family": "Poaceae",
       "part": "derivado processado",
       "processing": "processado",
-      "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes"
+      "status": "proposta taxonômica; conferência documental e identificação do insumo pendentes",
+      "review": {
+        "status": "complementary_identity_review",
+        "acceptedScientificName": null,
+        "synonyms": [],
+        "taxonomicReference": null,
+        "botanicalPart": "derivado processado",
+        "commercialForm": "açúcar processado",
+        "normative": {
+          "status": "outside_spice_scope",
+          "taxon": null,
+          "parts": null,
+          "source": "https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&cod_menu=1686&cod_modulo=135&link=S&numeroAto=00000159&orgao=ANVISA%2FMS&seqAto=000&tipo=INM&valorAno=2022",
+          "locator": "Anexo II",
+          "checkedDate": "2026-11-30",
+          "legalApproval": false
+        },
+        "lotIdentityConfirmed": false,
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "name": "Pimenta não especificada",
@@ -305,7 +1059,27 @@
       "family": null,
       "part": null,
       "processing": null,
-      "status": "identidade botânica indeterminada ou não aplicável"
+      "status": "identidade botânica indeterminada ou não aplicável",
+      "review": {
+        "status": "identity_required",
+        "acceptedScientificName": null,
+        "synonyms": [],
+        "taxonomicReference": null,
+        "botanicalPart": null,
+        "commercialForm": "não especificada; conferir insumo",
+        "normative": {
+          "status": "identity_required",
+          "taxon": null,
+          "parts": null,
+          "source": "https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&cod_menu=1686&cod_modulo=135&link=S&numeroAto=00000159&orgao=ANVISA%2FMS&seqAto=000&tipo=INM&valorAno=2022",
+          "locator": "Anexo II",
+          "checkedDate": "2026-11-30",
+          "legalApproval": false
+        },
+        "lotIdentityConfirmed": false,
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "name": "Mel",
@@ -313,7 +1087,27 @@
       "family": null,
       "part": null,
       "processing": null,
-      "status": "identidade botânica indeterminada ou não aplicável"
+      "status": "identidade botânica indeterminada ou não aplicável",
+      "review": {
+        "status": "complementary_identity_review",
+        "acceptedScientificName": null,
+        "synonyms": [],
+        "taxonomicReference": null,
+        "botanicalPart": null,
+        "commercialForm": "produto apícola",
+        "normative": {
+          "status": "outside_spice_scope",
+          "taxon": null,
+          "parts": null,
+          "source": "https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&cod_menu=1686&cod_modulo=135&link=S&numeroAto=00000159&orgao=ANVISA%2FMS&seqAto=000&tipo=INM&valorAno=2022",
+          "locator": "Anexo II",
+          "checkedDate": "2026-11-30",
+          "legalApproval": false
+        },
+        "lotIdentityConfirmed": false,
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "name": "NaCl",
@@ -321,7 +1115,27 @@
       "family": null,
       "part": null,
       "processing": null,
-      "status": "identidade botânica indeterminada ou não aplicável"
+      "status": "identidade botânica indeterminada ou não aplicável",
+      "review": {
+        "status": "complementary_identity_review",
+        "acceptedScientificName": null,
+        "synonyms": [],
+        "taxonomicReference": null,
+        "botanicalPart": null,
+        "commercialForm": "sal; composição e aditivos conforme rótulo",
+        "normative": {
+          "status": "outside_spice_scope",
+          "taxon": null,
+          "parts": null,
+          "source": "https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&cod_menu=1686&cod_modulo=135&link=S&numeroAto=00000159&orgao=ANVISA%2FMS&seqAto=000&tipo=INM&valorAno=2022",
+          "locator": "Anexo II",
+          "checkedDate": "2026-11-30",
+          "legalApproval": false
+        },
+        "lotIdentityConfirmed": false,
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "name": "Água",
@@ -329,7 +1143,27 @@
       "family": null,
       "part": null,
       "processing": null,
-      "status": "identidade botânica indeterminada ou não aplicável"
+      "status": "identidade botânica indeterminada ou não aplicável",
+      "review": {
+        "status": "complementary_identity_review",
+        "acceptedScientificName": null,
+        "synonyms": [],
+        "taxonomicReference": null,
+        "botanicalPart": null,
+        "commercialForm": "água",
+        "normative": {
+          "status": "outside_spice_scope",
+          "taxon": null,
+          "parts": null,
+          "source": "https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&cod_menu=1686&cod_modulo=135&link=S&numeroAto=00000159&orgao=ANVISA%2FMS&seqAto=000&tipo=INM&valorAno=2022",
+          "locator": "Anexo II",
+          "checkedDate": "2026-11-30",
+          "legalApproval": false
+        },
+        "lotIdentityConfirmed": false,
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "name": "Vinho",
@@ -337,7 +1171,27 @@
       "family": null,
       "part": null,
       "processing": null,
-      "status": "identidade botânica indeterminada ou não aplicável"
+      "status": "identidade botânica indeterminada ou não aplicável",
+      "review": {
+        "status": "complementary_identity_review",
+        "acceptedScientificName": null,
+        "synonyms": [],
+        "taxonomicReference": null,
+        "botanicalPart": null,
+        "commercialForm": "bebida fermentada; tipo a confirmar",
+        "normative": {
+          "status": "outside_spice_scope",
+          "taxon": null,
+          "parts": null,
+          "source": "https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&cod_menu=1686&cod_modulo=135&link=S&numeroAto=00000159&orgao=ANVISA%2FMS&seqAto=000&tipo=INM&valorAno=2022",
+          "locator": "Anexo II",
+          "checkedDate": "2026-11-30",
+          "legalApproval": false
+        },
+        "lotIdentityConfirmed": false,
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "name": "Vinagre",
@@ -345,7 +1199,27 @@
       "family": null,
       "part": null,
       "processing": null,
-      "status": "identidade botânica indeterminada ou não aplicável"
+      "status": "identidade botânica indeterminada ou não aplicável",
+      "review": {
+        "status": "complementary_identity_review",
+        "acceptedScientificName": null,
+        "synonyms": [],
+        "taxonomicReference": null,
+        "botanicalPart": null,
+        "commercialForm": "produto de fermentação acética; matéria-prima a confirmar",
+        "normative": {
+          "status": "outside_spice_scope",
+          "taxon": null,
+          "parts": null,
+          "source": "https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&cod_menu=1686&cod_modulo=135&link=S&numeroAto=00000159&orgao=ANVISA%2FMS&seqAto=000&tipo=INM&valorAno=2022",
+          "locator": "Anexo II",
+          "checkedDate": "2026-11-30",
+          "legalApproval": false
+        },
+        "lotIdentityConfirmed": false,
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     }
   ]
 }
