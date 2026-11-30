@@ -32,7 +32,23 @@ const ingredientCatalog = {
       "phytochemistryIds": [],
       "historicalCoverageId": "COVER11A-01",
       "safetyValidation": false,
-      "operationalUse": false
+      "operationalUse": false,
+      "sensoryDocumentary": {
+        "source": {
+          "id": "FDA-CPG-525750",
+          "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/cpg-sec-525750-spices-definitions",
+          "year": 1980,
+          "locator": "Definitions, itens 27 e 29"
+        },
+        "form": "frutos secos de Piper nigrum com processamento distinto",
+        "aroma": null,
+        "taste": null,
+        "chemesthesis": "Pungência associada à piperina",
+        "status": "documentary_qualitative_description",
+        "limitations": "Aroma não generalizado entre formas.",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "name": "Semente de aipo",
@@ -134,7 +150,23 @@ const ingredientCatalog = {
       "phytochemistryIds": [],
       "historicalCoverageId": "COVER11A-04",
       "safetyValidation": false,
-      "operationalUse": false
+      "operationalUse": false,
+      "sensoryDocumentary": {
+        "source": {
+          "id": "ABE2020",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6966211/",
+          "year": 2020,
+          "locator": "Resumo e discussão do processamento"
+        },
+        "form": "bulbo; processamento indeterminado",
+        "aroma": null,
+        "taste": null,
+        "chemesthesis": null,
+        "status": "identity_or_processing_context_only",
+        "limitations": "Perfil volátil varia com processamento; confirmar apresentação antes de atribuir descritor.",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "name": "Cardamomo",
@@ -278,7 +310,23 @@ const ingredientCatalog = {
       ],
       "historicalCoverageId": "COVER11A-07",
       "safetyValidation": false,
-      "operationalUse": false
+      "operationalUse": false,
+      "sensoryDocumentary": {
+        "source": {
+          "id": "FDA-CPG-525750",
+          "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/cpg-sec-525750-spices-definitions",
+          "year": 1980,
+          "locator": "Definitions, item 6"
+        },
+        "form": "fruto seco",
+        "aroma": null,
+        "taste": null,
+        "chemesthesis": null,
+        "status": "identity_or_processing_context_only",
+        "limitations": "A fonte descreve sabor aromático e identifica d-carvona, sem distinguir modalidades; não atribuir aroma mentolado.",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "name": "Macis",
@@ -463,7 +511,23 @@ const ingredientCatalog = {
       "phytochemistryIds": [],
       "historicalCoverageId": "COVER11A-11",
       "safetyValidation": false,
-      "operationalUse": false
+      "operationalUse": false,
+      "sensoryDocumentary": {
+        "source": {
+          "id": "FDA-CPG-525750",
+          "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/cpg-sec-525750-spices-definitions",
+          "year": 1980,
+          "locator": "Definitions, item 21"
+        },
+        "form": "sementes de Brassica/Sinapis",
+        "aroma": null,
+        "taste": null,
+        "chemesthesis": null,
+        "status": "identity_or_processing_context_only",
+        "limitations": "Espécie e preparo precisam ser identificados; não atribuir pungência uniforme.",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "name": "Páprica não especificada",
@@ -490,7 +554,23 @@ const ingredientCatalog = {
       "phytochemistryIds": [],
       "historicalCoverageId": "COVER11A-12",
       "safetyValidation": false,
-      "operationalUse": false
+      "operationalUse": false,
+      "sensoryDocumentary": {
+        "source": {
+          "id": "FDA-CPG-525750",
+          "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/cpg-sec-525750-spices-definitions",
+          "year": 1980,
+          "locator": "Definitions, item 25"
+        },
+        "form": "fruto vermelho maduro seco moído",
+        "aroma": null,
+        "taste": null,
+        "chemesthesis": "Depende da apresentação",
+        "status": "documentary_qualitative_description",
+        "limitations": "Definição FDA abrange não pungente e ligeiramente pungente; não extrapolar a todas as pápricas comerciais.",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "name": "Pimenta não especificada",
@@ -516,7 +596,13 @@ const ingredientCatalog = {
       "phytochemistryIds": [],
       "historicalCoverageId": "COVER11A-13",
       "safetyValidation": false,
-      "operationalUse": false
+      "operationalUse": false,
+      "sensoryReview": {
+        "status": "identity_required",
+        "reason": "Nome genérico não identifica táxon, parte vegetal ou processamento; não atribuir aroma, gosto ou pungência.",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "name": "Pimenta-do-reino",
@@ -716,7 +802,23 @@ const ingredientCatalog = {
       "phytochemistryIds": [],
       "historicalCoverageId": "COVER11A-17",
       "safetyValidation": false,
-      "operationalUse": false
+      "operationalUse": false,
+      "sensoryDocumentary": {
+        "source": {
+          "id": "ABE2020",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6966211/",
+          "year": 2020,
+          "locator": "Seção Volatile compounds of fresh garlic"
+        },
+        "form": "bulbo fresco triturado",
+        "aroma": "Sulfuroso, característico de alho fresco",
+        "taste": null,
+        "chemesthesis": null,
+        "status": "documentary_qualitative_description",
+        "limitations": "A formação de alicina após ruptura dos tecidos e sua degradação alteram o aroma; não transferir a alho seco.",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "name": "Páprica doce",
@@ -1390,7 +1492,23 @@ const ingredientCatalog = {
       "phytochemistryIds": [],
       "historicalCoverageId": "COVER11A-30",
       "safetyValidation": false,
-      "operationalUse": false
+      "operationalUse": false,
+      "sensoryDocumentary": {
+        "source": {
+          "id": "FDA-CPG-525750",
+          "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/cpg-sec-525750-spices-definitions",
+          "year": 1980,
+          "locator": "Definitions, item 17"
+        },
+        "form": "rizoma seco",
+        "aroma": "Aroma característico",
+        "taste": null,
+        "chemesthesis": "Pungente",
+        "status": "documentary_qualitative_description",
+        "limitations": "Não adotar atribuição histórica da pungência ao zingibereno; não transferir a rizoma fresco.",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "name": "Orégano",
@@ -1474,7 +1592,23 @@ const ingredientCatalog = {
       "phytochemistryIds": [],
       "historicalCoverageId": "COVER11A-32",
       "safetyValidation": false,
-      "operationalUse": false
+      "operationalUse": false,
+      "sensoryDocumentary": {
+        "source": {
+          "id": "FDA-CPG-525750",
+          "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/cpg-sec-525750-spices-definitions",
+          "year": 1980,
+          "locator": "Definitions, itens 21–22"
+        },
+        "form": "semente ou farinha; apresentação cadastral indeterminada",
+        "aroma": null,
+        "taste": null,
+        "chemesthesis": null,
+        "status": "identity_or_processing_context_only",
+        "limitations": "Não equiparar semente, farinha e pasta.",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "name": "Pimenta-da-jamaica",
@@ -1704,7 +1838,23 @@ const ingredientCatalog = {
       "operationalUse": false,
       "relatedResearchIds": [
         "DOSE12A-RED-FLAKES"
-      ]
+      ],
+      "sensoryDocumentary": {
+        "source": {
+          "id": "EMBRAPA-DEDO-MOCA",
+          "url": "https://www.embrapa.br/web/hortalicas/hortalica-nao-e-so-salada/pimenta-dedo-de-moca",
+          "year": null,
+          "locator": "Como consumir; características da dedo-de-moça"
+        },
+        "form": "flocos desidratados com sementes, quando provenientes de dedo-de-moça",
+        "aroma": null,
+        "taste": null,
+        "chemesthesis": "Pungência variável",
+        "status": "documentary_qualitative_description",
+        "limitations": "Fonte relativa a dedo-de-moça; não transferir faixa Scoville nem aroma a todos os produtos comerciais.",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
     },
     {
       "name": "Casca de laranja",
