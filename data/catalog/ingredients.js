@@ -54,6 +54,15 @@ const ingredientCatalog = {
         "reason": "Aroma não generalizado entre formas.",
         "safetyValidation": false,
         "operationalUse": false
+      },
+      "aromaProfile": {
+        "description": "Perfil aromático ainda não determinado",
+        "order": 100,
+        "families": [],
+        "conditionalFamilies": [],
+        "status": "unclassified",
+        "safetyValidation": false,
+        "operationalUse": false
       }
     },
     {
@@ -98,6 +107,15 @@ const ingredientCatalog = {
       "sensoryReview": {
         "status": "documentary_attribute_available",
         "reason": "Descrição da forma especificada na fonte, não avaliação sensorial de carne. Sem intensidade validada.",
+        "safetyValidation": false,
+        "operationalUse": false
+      },
+      "aromaProfile": {
+        "description": "Aroma de aipo",
+        "order": 101,
+        "families": [],
+        "conditionalFamilies": [],
+        "status": "unclassified",
         "safetyValidation": false,
         "operationalUse": false
       }
@@ -153,6 +171,41 @@ const ingredientCatalog = {
         "reason": "Atributos dependem da secagem; impressão adocicada não foi classificada como gosto doce. Resumo consultado; tabelas integrais não auditadas.",
         "safetyValidation": false,
         "operationalUse": false
+      },
+      "aromaProfile": {
+        "description": "Sulfuroso, aroma de cebola",
+        "order": 24,
+        "families": [
+          {
+            "family": "Sulfuroso",
+            "basis": "preliminary_culinary",
+            "sourceId": null,
+            "locator": null,
+            "form": "bulbo",
+            "qualification": "Classificação culinária preliminar, sem validação sensorial."
+          }
+        ],
+        "conditionalFamilies": [
+          {
+            "family": "Vegetal",
+            "form": "bulbo fresco",
+            "basis": "documentary_mapping",
+            "sourceId": "CHOI2017",
+            "locator": "Resumo, análise descritiva e voláteis",
+            "qualification": "Forma específica não selecionável no cadastro atual; não contar na roda."
+          },
+          {
+            "family": "Caramelizado",
+            "form": "pó seco por convecção",
+            "basis": "documentary_mapping",
+            "sourceId": "CHOI2017",
+            "locator": "Resumo, análise descritiva e voláteis",
+            "qualification": "Forma específica não selecionável no cadastro atual; não contar na roda."
+          }
+        ],
+        "status": "preliminary_only",
+        "safetyValidation": false,
+        "operationalUse": false
       }
     },
     {
@@ -204,6 +257,24 @@ const ingredientCatalog = {
       "sensoryReview": {
         "status": "context_only",
         "reason": "Perfil volátil varia com processamento; confirmar apresentação antes de atribuir descritor.",
+        "safetyValidation": false,
+        "operationalUse": false
+      },
+      "aromaProfile": {
+        "description": "Sulfuroso; processamento não especificado",
+        "order": 23,
+        "families": [
+          {
+            "family": "Sulfuroso",
+            "basis": "preliminary_culinary",
+            "sourceId": null,
+            "locator": null,
+            "form": "bulbo",
+            "qualification": "Classificação culinária preliminar, sem validação sensorial."
+          }
+        ],
+        "conditionalFamilies": [],
+        "status": "preliminary_only",
         "safetyValidation": false,
         "operationalUse": false
       }
@@ -270,6 +341,32 @@ const ingredientCatalog = {
         "reason": "Descrição da forma especificada na fonte, não avaliação sensorial de carne. Sem intensidade validada.",
         "safetyValidation": false,
         "operationalUse": false
+      },
+      "aromaProfile": {
+        "description": "Floral, fresco e especiado",
+        "order": 2,
+        "families": [
+          {
+            "family": "Floral",
+            "basis": "preliminary_culinary",
+            "sourceId": null,
+            "locator": null,
+            "form": "fruto/semente",
+            "qualification": "Classificação culinária preliminar, sem validação sensorial."
+          },
+          {
+            "family": "Especiado",
+            "basis": "preliminary_culinary",
+            "sourceId": null,
+            "locator": null,
+            "form": "fruto/semente",
+            "qualification": "Classificação culinária preliminar, sem validação sensorial."
+          }
+        ],
+        "conditionalFamilies": [],
+        "status": "preliminary_only",
+        "safetyValidation": false,
+        "operationalUse": false
       }
     },
     {
@@ -324,6 +421,24 @@ const ingredientCatalog = {
       "sensoryReview": {
         "status": "documentary_attribute_available",
         "reason": "Descrição da forma especificada na fonte, não avaliação sensorial de carne. Sem intensidade validada.",
+        "safetyValidation": false,
+        "operationalUse": false
+      },
+      "aromaProfile": {
+        "description": "Anisado, impressão adocicada",
+        "order": 12,
+        "families": [
+          {
+            "family": "Anisado",
+            "basis": "documentary_mapping",
+            "sourceId": "FDA-CPG-525750",
+            "locator": "Definitions, item 3",
+            "form": "fruto seco",
+            "qualification": "Classificação editorial do descritor cadastrado; não valida intensidade."
+          }
+        ],
+        "conditionalFamilies": [],
+        "status": "documentary_and_or_preliminary",
         "safetyValidation": false,
         "operationalUse": false
       }
@@ -382,6 +497,40 @@ const ingredientCatalog = {
       "sensoryReview": {
         "status": "context_only",
         "reason": "A fonte descreve sabor aromático e identifica d-carvona, sem distinguir modalidades; não atribuir aroma mentolado.",
+        "safetyValidation": false,
+        "operationalUse": false
+      },
+      "aromaProfile": {
+        "description": "Especiado, herbal e toque cítrico",
+        "order": 15,
+        "families": [
+          {
+            "family": "Especiado",
+            "basis": "preliminary_culinary",
+            "sourceId": null,
+            "locator": null,
+            "form": "fruto",
+            "qualification": "Classificação culinária preliminar, sem validação sensorial."
+          },
+          {
+            "family": "Herbal",
+            "basis": "preliminary_culinary",
+            "sourceId": null,
+            "locator": null,
+            "form": "fruto",
+            "qualification": "Classificação culinária preliminar, sem validação sensorial."
+          },
+          {
+            "family": "Cítrico",
+            "basis": "preliminary_culinary",
+            "sourceId": null,
+            "locator": null,
+            "form": "fruto",
+            "qualification": "Classificação culinária preliminar, sem validação sensorial."
+          }
+        ],
+        "conditionalFamilies": [],
+        "status": "preliminary_only",
         "safetyValidation": false,
         "operationalUse": false
       }
@@ -446,6 +595,24 @@ const ingredientCatalog = {
         "reason": "Descrição da forma especificada na fonte, não avaliação sensorial de carne. Sem intensidade validada.",
         "safetyValidation": false,
         "operationalUse": false
+      },
+      "aromaProfile": {
+        "description": "Especiado, lembra noz-moscada",
+        "order": 17,
+        "families": [
+          {
+            "family": "Especiado",
+            "basis": "documentary_mapping",
+            "sourceId": "FDA-CPG-525750",
+            "locator": "Definitions, item 19",
+            "form": "arilo seco",
+            "qualification": "Classificação editorial do descritor cadastrado; não valida intensidade."
+          }
+        ],
+        "conditionalFamilies": [],
+        "status": "documentary_and_or_preliminary",
+        "safetyValidation": false,
+        "operationalUse": false
       }
     },
     {
@@ -500,6 +667,32 @@ const ingredientCatalog = {
       "sensoryReview": {
         "status": "documentary_attribute_available",
         "reason": "Descrição da forma especificada na fonte, não avaliação sensorial de carne. Sem intensidade validada.",
+        "safetyValidation": false,
+        "operationalUse": false
+      },
+      "aromaProfile": {
+        "description": "Herbal e floral",
+        "order": 9,
+        "families": [
+          {
+            "family": "Herbal",
+            "basis": "documentary_mapping",
+            "sourceId": "FDA-CPG-525750",
+            "locator": "Definitions, item 20",
+            "form": "folhas secas e possíveis ápices florais",
+            "qualification": "Classificação editorial do descritor cadastrado; não valida intensidade."
+          },
+          {
+            "family": "Floral",
+            "basis": "preliminary_culinary",
+            "sourceId": null,
+            "locator": null,
+            "form": "partes aéreas",
+            "qualification": "Classificação culinária preliminar, sem validação sensorial."
+          }
+        ],
+        "conditionalFamilies": [],
+        "status": "documentary_and_or_preliminary",
         "safetyValidation": false,
         "operationalUse": false
       }
@@ -562,6 +755,32 @@ const ingredientCatalog = {
         "reason": "Descrição da forma especificada na fonte, não avaliação sensorial de carne. Sem intensidade validada.",
         "safetyValidation": false,
         "operationalUse": false
+      },
+      "aromaProfile": {
+        "description": "Herbal e anisado",
+        "order": 14,
+        "families": [
+          {
+            "family": "Anisado",
+            "basis": "documentary_mapping",
+            "sourceId": "FDA-CPG-525750",
+            "locator": "Definitions, item 35",
+            "form": "folhas e ápices florais secos",
+            "qualification": "Classificação editorial do descritor cadastrado; não valida intensidade."
+          },
+          {
+            "family": "Herbal",
+            "basis": "preliminary_culinary",
+            "sourceId": null,
+            "locator": null,
+            "form": "partes aéreas",
+            "qualification": "Classificação culinária preliminar, sem validação sensorial."
+          }
+        ],
+        "conditionalFamilies": [],
+        "status": "documentary_and_or_preliminary",
+        "safetyValidation": false,
+        "operationalUse": false
       }
     },
     {
@@ -607,6 +826,15 @@ const ingredientCatalog = {
       "sensoryReview": {
         "status": "context_only",
         "reason": "Espécie e preparo precisam ser identificados; não atribuir pungência uniforme.",
+        "safetyValidation": false,
+        "operationalUse": false
+      },
+      "aromaProfile": {
+        "description": "Perfil aromático ainda não determinado",
+        "order": 110,
+        "families": [],
+        "conditionalFamilies": [],
+        "status": "unclassified",
         "safetyValidation": false,
         "operationalUse": false
       }
@@ -658,6 +886,15 @@ const ingredientCatalog = {
         "reason": "Definição FDA abrange não pungente e ligeiramente pungente; não extrapolar a todas as pápricas comerciais.",
         "safetyValidation": false,
         "operationalUse": false
+      },
+      "aromaProfile": {
+        "description": "Perfil aromático ainda não determinado",
+        "order": 111,
+        "families": [],
+        "conditionalFamilies": [],
+        "status": "unclassified",
+        "safetyValidation": false,
+        "operationalUse": false
       }
     },
     {
@@ -688,6 +925,15 @@ const ingredientCatalog = {
       "sensoryReview": {
         "status": "identity_required",
         "reason": "Nome genérico não identifica táxon, parte vegetal ou processamento; não atribuir aroma, gosto ou pungência.",
+        "safetyValidation": false,
+        "operationalUse": false
+      },
+      "aromaProfile": {
+        "description": "Perfil aromático ainda não determinado",
+        "order": 112,
+        "families": [],
+        "conditionalFamilies": [],
+        "status": "unclassified",
         "safetyValidation": false,
         "operationalUse": false
       }
@@ -755,6 +1001,32 @@ const ingredientCatalog = {
         "reason": "Descrição da forma especificada na fonte, não avaliação sensorial de carne. Sem intensidade validada.",
         "safetyValidation": false,
         "operationalUse": false
+      },
+      "aromaProfile": {
+        "description": "Amadeirado e especiado; pungência separada",
+        "order": 25,
+        "families": [
+          {
+            "family": "Amadeirado",
+            "basis": "preliminary_culinary",
+            "sourceId": null,
+            "locator": null,
+            "form": "fruto",
+            "qualification": "Classificação culinária preliminar, sem validação sensorial."
+          },
+          {
+            "family": "Especiado",
+            "basis": "preliminary_culinary",
+            "sourceId": null,
+            "locator": null,
+            "form": "fruto",
+            "qualification": "Classificação culinária preliminar, sem validação sensorial."
+          }
+        ],
+        "conditionalFamilies": [],
+        "status": "preliminary_only",
+        "safetyValidation": false,
+        "operationalUse": false
       }
     },
     {
@@ -813,6 +1085,24 @@ const ingredientCatalog = {
         "reason": "Descrição da forma especificada na fonte, não avaliação sensorial de carne. Sem intensidade validada.",
         "safetyValidation": false,
         "operationalUse": false
+      },
+      "aromaProfile": {
+        "description": "Especiado; pungência separada",
+        "order": 26,
+        "families": [
+          {
+            "family": "Especiado",
+            "basis": "preliminary_culinary",
+            "sourceId": null,
+            "locator": null,
+            "form": "fruto",
+            "qualification": "Classificação culinária preliminar, sem validação sensorial."
+          }
+        ],
+        "conditionalFamilies": [],
+        "status": "preliminary_only",
+        "safetyValidation": false,
+        "operationalUse": false
       }
     },
     {
@@ -869,6 +1159,24 @@ const ingredientCatalog = {
       "sensoryReview": {
         "status": "documentary_attribute_available",
         "reason": "Oito amostras comerciais de alho em pó; não transferir a alho granulado ou fresco.",
+        "safetyValidation": false,
+        "operationalUse": false
+      },
+      "aromaProfile": {
+        "description": "Sulfuroso, aroma de alho seco",
+        "order": 22,
+        "families": [
+          {
+            "family": "Sulfuroso",
+            "basis": "documentary_mapping",
+            "sourceId": "GARLIC-SENSORY-2022",
+            "locator": "Tabela 2 e conclusão",
+            "form": "alho comercial em pó",
+            "qualification": "Classificação editorial do descritor cadastrado; não valida intensidade."
+          }
+        ],
+        "conditionalFamilies": [],
+        "status": "documentary_and_or_preliminary",
         "safetyValidation": false,
         "operationalUse": false
       }
@@ -930,6 +1238,24 @@ const ingredientCatalog = {
         "reason": "A formação de alicina após ruptura dos tecidos e sua degradação alteram o aroma; não transferir a alho seco.",
         "safetyValidation": false,
         "operationalUse": false
+      },
+      "aromaProfile": {
+        "description": "Sulfuroso, aroma de alho",
+        "order": 21,
+        "families": [
+          {
+            "family": "Sulfuroso",
+            "basis": "documentary_mapping",
+            "sourceId": "ABE2020",
+            "locator": "Seção Volatile compounds of fresh garlic",
+            "form": "bulbo fresco triturado",
+            "qualification": "Classificação editorial do descritor cadastrado; não valida intensidade."
+          }
+        ],
+        "conditionalFamilies": [],
+        "status": "documentary_and_or_preliminary",
+        "safetyValidation": false,
+        "operationalUse": false
       }
     },
     {
@@ -974,6 +1300,15 @@ const ingredientCatalog = {
       "sensoryReview": {
         "status": "documentary_attribute_available",
         "reason": "Descrição da forma especificada na fonte, não avaliação sensorial de carne. Sem intensidade validada.",
+        "safetyValidation": false,
+        "operationalUse": false
+      },
+      "aromaProfile": {
+        "description": "Perfil aromático ainda não determinado",
+        "order": 117,
+        "families": [],
+        "conditionalFamilies": [],
+        "status": "unclassified",
         "safetyValidation": false,
         "operationalUse": false
       }
@@ -1027,6 +1362,24 @@ const ingredientCatalog = {
       "sensoryReview": {
         "status": "documentary_attribute_available",
         "reason": "Especificação DOP; não generalizar intensidade ou pungência a outras pápricas, nem inferir segurança.",
+        "safetyValidation": false,
+        "operationalUse": false
+      },
+      "aromaProfile": {
+        "description": "Defumado, aroma de pimentão",
+        "order": 20,
+        "families": [
+          {
+            "family": "Defumado",
+            "basis": "documentary_mapping",
+            "sourceId": "EU-VERA-2025",
+            "locator": "Descrição do produto, Pimentón de la Vera",
+            "form": "frutos secos com fumaça de madeira e moídos",
+            "qualification": "Classificação editorial do descritor cadastrado; não valida intensidade."
+          }
+        ],
+        "conditionalFamilies": [],
+        "status": "documentary_and_or_preliminary",
         "safetyValidation": false,
         "operationalUse": false
       }
@@ -1091,6 +1444,40 @@ const ingredientCatalog = {
       "sensoryReview": {
         "status": "documentary_attribute_available",
         "reason": "Descrição da forma especificada na fonte, não avaliação sensorial de carne. Sem intensidade validada.",
+        "safetyValidation": false,
+        "operationalUse": false
+      },
+      "aromaProfile": {
+        "description": "Herbal, resinoso e fresco",
+        "order": 6,
+        "families": [
+          {
+            "family": "Canforado",
+            "basis": "documentary_mapping",
+            "sourceId": "FDA-CPG-525750",
+            "locator": "Definitions, item 30",
+            "form": "folha seca triturada",
+            "qualification": "Classificação editorial do descritor cadastrado; não valida intensidade."
+          },
+          {
+            "family": "Herbal",
+            "basis": "preliminary_culinary",
+            "sourceId": null,
+            "locator": null,
+            "form": "folhas",
+            "qualification": "Classificação culinária preliminar, sem validação sensorial."
+          },
+          {
+            "family": "Resinoso",
+            "basis": "preliminary_culinary",
+            "sourceId": null,
+            "locator": null,
+            "form": "folhas",
+            "qualification": "Classificação culinária preliminar, sem validação sensorial."
+          }
+        ],
+        "conditionalFamilies": [],
+        "status": "documentary_and_or_preliminary",
         "safetyValidation": false,
         "operationalUse": false
       }
@@ -1159,6 +1546,32 @@ const ingredientCatalog = {
         "reason": "Descrição da forma especificada na fonte, não avaliação sensorial de carne. Sem intensidade validada.",
         "safetyValidation": false,
         "operationalUse": false
+      },
+      "aromaProfile": {
+        "description": "Herbal e especiado",
+        "order": 7,
+        "families": [
+          {
+            "family": "Herbal",
+            "basis": "preliminary_culinary",
+            "sourceId": null,
+            "locator": null,
+            "form": "partes aéreas",
+            "qualification": "Classificação culinária preliminar, sem validação sensorial."
+          },
+          {
+            "family": "Especiado",
+            "basis": "preliminary_culinary",
+            "sourceId": null,
+            "locator": null,
+            "form": "partes aéreas",
+            "qualification": "Classificação culinária preliminar, sem validação sensorial."
+          }
+        ],
+        "conditionalFamilies": [],
+        "status": "preliminary_only",
+        "safetyValidation": false,
+        "operationalUse": false
       }
     },
     {
@@ -1217,6 +1630,24 @@ const ingredientCatalog = {
       "sensoryReview": {
         "status": "documentary_attribute_available",
         "reason": "Descrição da forma especificada na fonte, não avaliação sensorial de carne. Sem intensidade validada.",
+        "safetyValidation": false,
+        "operationalUse": false
+      },
+      "aromaProfile": {
+        "description": "Herbal, balsâmico",
+        "order": 11,
+        "families": [
+          {
+            "family": "Herbal",
+            "basis": "preliminary_culinary",
+            "sourceId": null,
+            "locator": null,
+            "form": "folhas",
+            "qualification": "Classificação culinária preliminar, sem validação sensorial."
+          }
+        ],
+        "conditionalFamilies": [],
+        "status": "preliminary_only",
         "safetyValidation": false,
         "operationalUse": false
       }
@@ -1288,6 +1719,48 @@ const ingredientCatalog = {
         "reason": "Descrição bibliográfica na introdução, não ensaio sensorial do estudo. Composição depende de origem e maturação.",
         "safetyValidation": false,
         "operationalUse": false
+      },
+      "aromaProfile": {
+        "description": "Resinoso, pinheiro, madeira e toque cítrico",
+        "order": 0,
+        "families": [
+          {
+            "family": "Resinoso",
+            "basis": "documentary_mapping",
+            "sourceId": "FALASCA2016",
+            "locator": "Introdução",
+            "form": "gálbulos de Juniperus communis",
+            "qualification": "Classificação editorial do descritor cadastrado; não valida intensidade."
+          },
+          {
+            "family": "Frutado",
+            "basis": "documentary_mapping",
+            "sourceId": "FALASCA2016",
+            "locator": "Introdução",
+            "form": "gálbulos de Juniperus communis",
+            "qualification": "Classificação editorial do descritor cadastrado; não valida intensidade."
+          },
+          {
+            "family": "Amadeirado",
+            "basis": "preliminary_culinary",
+            "sourceId": null,
+            "locator": null,
+            "form": "gálbulo",
+            "qualification": "Classificação culinária preliminar, sem validação sensorial."
+          },
+          {
+            "family": "Cítrico",
+            "basis": "preliminary_culinary",
+            "sourceId": null,
+            "locator": null,
+            "form": "gálbulo",
+            "qualification": "Classificação culinária preliminar, sem validação sensorial."
+          }
+        ],
+        "conditionalFamilies": [],
+        "status": "documentary_and_or_preliminary",
+        "safetyValidation": false,
+        "operationalUse": false
       }
     },
     {
@@ -1354,6 +1827,32 @@ const ingredientCatalog = {
         "reason": "Descrição da forma especificada na fonte, não avaliação sensorial de carne. Sem intensidade validada.",
         "safetyValidation": false,
         "operationalUse": false
+      },
+      "aromaProfile": {
+        "description": "Se em grão: floral e cítrico; folhas têm perfil diferente",
+        "order": 1,
+        "families": [],
+        "conditionalFamilies": [
+          {
+            "family": "Floral",
+            "form": "fruto",
+            "basis": "preliminary_culinary",
+            "sourceId": null,
+            "locator": null,
+            "qualification": "Forma específica não selecionável no cadastro atual; não contar na roda."
+          },
+          {
+            "family": "Cítrico",
+            "form": "fruto",
+            "basis": "preliminary_culinary",
+            "sourceId": null,
+            "locator": null,
+            "qualification": "Forma específica não selecionável no cadastro atual; não contar na roda."
+          }
+        ],
+        "status": "unclassified",
+        "safetyValidation": false,
+        "operationalUse": false
       }
     },
     {
@@ -1413,6 +1912,32 @@ const ingredientCatalog = {
       "sensoryReview": {
         "status": "documentary_attribute_available",
         "reason": "Descrição de compostos odoríferos em extratos; não é perfil sensorial integral ou intensidade no produto.",
+        "safetyValidation": false,
+        "operationalUse": false
+      },
+      "aromaProfile": {
+        "description": "Anisado, impressão adocicada",
+        "order": 13,
+        "families": [],
+        "conditionalFamilies": [
+          {
+            "family": "Anisado",
+            "form": "extrato volátil de frutos",
+            "basis": "documentary_mapping",
+            "sourceId": "FENNEL-THYME-2005",
+            "locator": "Resumo, resultados GC-O",
+            "qualification": "Forma específica não selecionável no cadastro atual; não contar na roda."
+          },
+          {
+            "family": "Canforado",
+            "form": "extrato volátil de frutos",
+            "basis": "documentary_mapping",
+            "sourceId": "FENNEL-THYME-2005",
+            "locator": "Resumo, resultados GC-O",
+            "qualification": "Forma específica não selecionável no cadastro atual; não contar na roda."
+          }
+        ],
+        "status": "unclassified",
         "safetyValidation": false,
         "operationalUse": false
       }
@@ -1477,6 +2002,32 @@ const ingredientCatalog = {
       "sensoryReview": {
         "status": "documentary_attribute_available",
         "reason": "Descrição da forma especificada na fonte, não avaliação sensorial de carne. Sem intensidade validada.",
+        "safetyValidation": false,
+        "operationalUse": false
+      },
+      "aromaProfile": {
+        "description": "Terroso e especiado",
+        "order": 5,
+        "families": [
+          {
+            "family": "Terroso",
+            "basis": "preliminary_culinary",
+            "sourceId": null,
+            "locator": null,
+            "form": "fruto",
+            "qualification": "Classificação culinária preliminar, sem validação sensorial."
+          },
+          {
+            "family": "Especiado",
+            "basis": "preliminary_culinary",
+            "sourceId": null,
+            "locator": null,
+            "form": "fruto",
+            "qualification": "Classificação culinária preliminar, sem validação sensorial."
+          }
+        ],
+        "conditionalFamilies": [],
+        "status": "preliminary_only",
         "safetyValidation": false,
         "operationalUse": false
       }
@@ -1545,6 +2096,32 @@ const ingredientCatalog = {
         "reason": "Descrição da forma especificada na fonte, não avaliação sensorial de carne. Sem intensidade validada.",
         "safetyValidation": false,
         "operationalUse": false
+      },
+      "aromaProfile": {
+        "description": "Amadeirado e especiado",
+        "order": 16,
+        "families": [
+          {
+            "family": "Especiado",
+            "basis": "documentary_mapping",
+            "sourceId": "FDA-CPG-525750",
+            "locator": "Definitions, item 23",
+            "form": "semente seca",
+            "qualification": "Classificação editorial do descritor cadastrado; não valida intensidade."
+          },
+          {
+            "family": "Amadeirado",
+            "basis": "preliminary_culinary",
+            "sourceId": null,
+            "locator": null,
+            "form": "semente",
+            "qualification": "Classificação culinária preliminar, sem validação sensorial."
+          }
+        ],
+        "conditionalFamilies": [],
+        "status": "documentary_and_or_preliminary",
+        "safetyValidation": false,
+        "operationalUse": false
       }
     },
     {
@@ -1605,6 +2182,24 @@ const ingredientCatalog = {
       "sensoryReview": {
         "status": "documentary_attribute_available",
         "reason": "Descrição da forma especificada na fonte, não avaliação sensorial de carne. Sem intensidade validada.",
+        "safetyValidation": false,
+        "operationalUse": false
+      },
+      "aromaProfile": {
+        "description": "Especiado, aroma característico de cravo",
+        "order": 3,
+        "families": [
+          {
+            "family": "Especiado",
+            "basis": "preliminary_culinary",
+            "sourceId": null,
+            "locator": null,
+            "form": "botão floral",
+            "qualification": "Classificação culinária preliminar, sem validação sensorial."
+          }
+        ],
+        "conditionalFamilies": [],
+        "status": "preliminary_only",
         "safetyValidation": false,
         "operationalUse": false
       }
@@ -1669,6 +2264,32 @@ const ingredientCatalog = {
         "reason": "Descrição da forma especificada na fonte, não avaliação sensorial de carne. Sem intensidade validada.",
         "safetyValidation": false,
         "operationalUse": false
+      },
+      "aromaProfile": {
+        "description": "Especiado, amadeirado, impressão aromática adocicada",
+        "order": 4,
+        "families": [
+          {
+            "family": "Especiado",
+            "basis": "preliminary_culinary",
+            "sourceId": null,
+            "locator": null,
+            "form": "casca",
+            "qualification": "Classificação culinária preliminar, sem validação sensorial."
+          },
+          {
+            "family": "Amadeirado",
+            "basis": "preliminary_culinary",
+            "sourceId": null,
+            "locator": null,
+            "form": "casca",
+            "qualification": "Classificação culinária preliminar, sem validação sensorial."
+          }
+        ],
+        "conditionalFamilies": [],
+        "status": "preliminary_only",
+        "safetyValidation": false,
+        "operationalUse": false
       }
     },
     {
@@ -1728,6 +2349,32 @@ const ingredientCatalog = {
       "sensoryReview": {
         "status": "documentary_attribute_available",
         "reason": "Não adotar atribuição histórica da pungência ao zingibereno; não transferir a rizoma fresco.",
+        "safetyValidation": false,
+        "operationalUse": false
+      },
+      "aromaProfile": {
+        "description": "Cítrico e especiado; pungência separada",
+        "order": 27,
+        "families": [
+          {
+            "family": "Cítrico",
+            "basis": "preliminary_culinary",
+            "sourceId": null,
+            "locator": null,
+            "form": "rizoma",
+            "qualification": "Classificação culinária preliminar, sem validação sensorial."
+          },
+          {
+            "family": "Especiado",
+            "basis": "preliminary_culinary",
+            "sourceId": null,
+            "locator": null,
+            "form": "rizoma",
+            "qualification": "Classificação culinária preliminar, sem validação sensorial."
+          }
+        ],
+        "conditionalFamilies": [],
+        "status": "preliminary_only",
         "safetyValidation": false,
         "operationalUse": false
       }
@@ -1791,6 +2438,32 @@ const ingredientCatalog = {
         "reason": "Descrição da forma especificada na fonte, não avaliação sensorial de carne. Sem intensidade validada.",
         "safetyValidation": false,
         "operationalUse": false
+      },
+      "aromaProfile": {
+        "description": "Herbal, típico de orégano",
+        "order": 8,
+        "families": [
+          {
+            "family": "Canforado",
+            "basis": "documentary_mapping",
+            "sourceId": "FDA-CPG-525750",
+            "locator": "Definitions, item 24",
+            "form": "folha seca triturada",
+            "qualification": "Classificação editorial do descritor cadastrado; não valida intensidade."
+          },
+          {
+            "family": "Herbal",
+            "basis": "preliminary_culinary",
+            "sourceId": null,
+            "locator": null,
+            "form": "partes aéreas",
+            "qualification": "Classificação culinária preliminar, sem validação sensorial."
+          }
+        ],
+        "conditionalFamilies": [],
+        "status": "documentary_and_or_preliminary",
+        "safetyValidation": false,
+        "operationalUse": false
       }
     },
     {
@@ -1840,6 +2513,15 @@ const ingredientCatalog = {
       "sensoryReview": {
         "status": "context_only",
         "reason": "Não equiparar semente, farinha e pasta.",
+        "safetyValidation": false,
+        "operationalUse": false
+      },
+      "aromaProfile": {
+        "description": "Perfil aromático ainda não determinado",
+        "order": 131,
+        "families": [],
+        "conditionalFamilies": [],
+        "status": "unclassified",
         "safetyValidation": false,
         "operationalUse": false
       }
@@ -1902,6 +2584,24 @@ const ingredientCatalog = {
         "reason": "Descrição da forma especificada na fonte, não avaliação sensorial de carne. Sem intensidade validada.",
         "safetyValidation": false,
         "operationalUse": false
+      },
+      "aromaProfile": {
+        "description": "Especiado, lembra cravo e canela",
+        "order": 18,
+        "families": [
+          {
+            "family": "Especiado",
+            "basis": "documentary_mapping",
+            "sourceId": "FDA-CPG-525750",
+            "locator": "Definitions, item 2",
+            "form": "fruto seco",
+            "qualification": "Classificação editorial do descritor cadastrado; não valida intensidade."
+          }
+        ],
+        "conditionalFamilies": [],
+        "status": "documentary_and_or_preliminary",
+        "safetyValidation": false,
+        "operationalUse": false
       }
     },
     {
@@ -1946,6 +2646,24 @@ const ingredientCatalog = {
       "sensoryReview": {
         "status": "documentary_attribute_available",
         "reason": "Descrição da forma especificada na fonte, não avaliação sensorial de carne. Sem intensidade validada.",
+        "safetyValidation": false,
+        "operationalUse": false
+      },
+      "aromaProfile": {
+        "description": "Lembra açúcar caramelizado",
+        "order": 133,
+        "families": [
+          {
+            "family": "Caramelizado",
+            "basis": "documentary_mapping",
+            "sourceId": "FDA-CPG-525750",
+            "locator": "Definitions, item 16",
+            "form": "semente seca",
+            "qualification": "Classificação editorial do descritor cadastrado; não valida intensidade."
+          }
+        ],
+        "conditionalFamilies": [],
+        "status": "documentary_and_or_preliminary",
         "safetyValidation": false,
         "operationalUse": false
       }
@@ -2057,6 +2775,32 @@ const ingredientCatalog = {
         "reason": "Descrição da forma especificada na fonte, não avaliação sensorial de carne. Sem intensidade validada.",
         "safetyValidation": false,
         "operationalUse": false
+      },
+      "aromaProfile": {
+        "description": "Herbal e balsâmico",
+        "order": 10,
+        "families": [
+          {
+            "family": "Canforado",
+            "basis": "documentary_mapping",
+            "sourceId": "FDA-CPG-525750",
+            "locator": "Definitions, item 32",
+            "form": "folha seca",
+            "qualification": "Classificação editorial do descritor cadastrado; não valida intensidade."
+          },
+          {
+            "family": "Herbal",
+            "basis": "preliminary_culinary",
+            "sourceId": null,
+            "locator": null,
+            "form": "folhas",
+            "qualification": "Classificação culinária preliminar, sem validação sensorial."
+          }
+        ],
+        "conditionalFamilies": [],
+        "status": "documentary_and_or_preliminary",
+        "safetyValidation": false,
+        "operationalUse": false
       }
     },
     {
@@ -2112,6 +2856,15 @@ const ingredientCatalog = {
         "reason": "Fonte relativa a dedo-de-moça; não transferir faixa Scoville nem aroma a todos os produtos comerciais.",
         "safetyValidation": false,
         "operationalUse": false
+      },
+      "aromaProfile": {
+        "description": "Perfil aromático ainda não determinado",
+        "order": 137,
+        "families": [],
+        "conditionalFamilies": [],
+        "status": "unclassified",
+        "safetyValidation": false,
+        "operationalUse": false
       }
     },
     {
@@ -2163,6 +2916,24 @@ const ingredientCatalog = {
       "sensoryReview": {
         "status": "context_only",
         "reason": "Óleo essencial localizado no flavedo; método de secagem altera composição. Não equiparar raspas frescas, casca seca e óleo essencial; estudo não estabelece descritor sensorial integral.",
+        "safetyValidation": false,
+        "operationalUse": false
+      },
+      "aromaProfile": {
+        "description": "Cítrico, casca de laranja",
+        "order": 19,
+        "families": [
+          {
+            "family": "Cítrico",
+            "basis": "preliminary_culinary",
+            "sourceId": null,
+            "locator": null,
+            "form": "casca",
+            "qualification": "Classificação culinária preliminar, sem validação sensorial."
+          }
+        ],
+        "conditionalFamilies": [],
+        "status": "preliminary_only",
         "safetyValidation": false,
         "operationalUse": false
       }
@@ -2267,5 +3038,21 @@ const ingredientCatalog = {
       "operationalUse": false,
       "technicalNote": "Acidez declarada pelo fornecedor; não inferir pH da carne nem letalidade."
     }
+  ],
+  "aromaFamilies": [
+    "Herbal",
+    "Resinoso",
+    "Amadeirado",
+    "Cítrico",
+    "Floral",
+    "Anisado",
+    "Especiado",
+    "Terroso",
+    "Sulfuroso",
+    "Defumado",
+    "Canforado",
+    "Caramelizado",
+    "Vegetal",
+    "Frutado"
   ]
 };
