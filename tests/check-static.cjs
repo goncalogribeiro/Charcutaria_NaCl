@@ -120,3 +120,26 @@ try{
  assert.deepEqual(JSON.parse(fs.readFileSync(out,'utf8')),v);
 }finally{fs.rmSync(fixture,{recursive:true,force:true});}
 console.log('Unified documentary inventory tests passed: '+JSON.stringify(inventory.counts));
+
+/* Historical deduplication is documentary only; never promote linked observations. */
+assert.equal(inventory.counts.historicalDuplicates,72);
+assert.equal(inventory.counts.historicalUnresolved,0);
+assert.equal(inventory.counts.historicalDisputed,2);
+assert.equal(inventory.relations.length,74);
+for(const relation of inventory.relations){
+ const e=inventory.entries.find(x=>x.key===relation.from);
+ assert.ok(e);
+ assert.equal(e.historicalRelation,relation.status);
+ assert.equal(e.operationalUse,false);
+ if(relation.kind==='duplicate'){
+  assert.ok(inventory.entries.some(x=>x.key===relation.to));
+  assert.equal(relation.numericMatch,true);
+  assert.equal(relation.claimMatch,true);
+  assert.equal(relation.groupMatch,true);
+  assert.equal(relation.censorMatch,true);
+ }else{
+  assert.equal(e.quarantined,true);
+  assert.ok(inventory.files.some(x=>x.file===relation.replacementFile));
+ }
+}
+console.log('Historical documentary relations verified: '+inventory.relations.length);
