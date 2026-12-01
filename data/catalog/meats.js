@@ -1328,22 +1328,22 @@ const meatCatalog = {
       "safetyValidation": false,
       "operationalUse": false,
       "documentary": {
-        "reviewStatus": "indexed_partial",
-        "note": "Carne bovina e NaCl obrigatórios; demais requisitos pendentes.",
-        "locator": "IN92 art. 4; definição RIISPOA",
+        "reviewStatus": "html_relevant_passages_reviewed",
+        "note": "Identidade bovina com sal e dessecação; requisitos do produto acabado não constituem dosagem de formulação.",
+        "locator": "IN92 art. 2 e § 3; RIISPOA art. 311 e parágrafo único",
         "sources": [
           {
             "id": "BR92",
             "url": "https://legislacao.regoola.io/instrucao-normativa-no-92-de-18-de-setembro-de-2020-sda-mapa",
-            "scope": "indexed reproduction art 4"
+            "scope": "art. 2 including paragraph 3"
           },
           {
             "id": "RIISPOA",
             "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/decreto/d9013.htm",
-            "scope": "indexed charque definition"
+            "scope": "art. 311 including sole paragraph"
           }
         ],
-        "displayPolicy": "legacy_with_partial_documentary_note",
+        "displayPolicy": "documentary_note_subject_to_scope",
         "ingredientCompatibility": "ingredient_basis_compatible_not_safety",
         "qualification": "Preserve historical association; no automatic substitution.",
         "legalApproval": false,
@@ -1653,18 +1653,23 @@ const meatCatalog = {
       "safetyValidation": false,
       "operationalUse": false,
       "documentary": {
-        "reviewStatus": "indexed_partial",
-        "note": "Definição brasileira de charque é bovina; avaliar denominação alternativa, sem inferir proibição geral.",
-        "locator": "definição de charque",
+        "reviewStatus": "html_relevant_passages_reviewed",
+        "note": "Charque ovino admitido mediante declaração da espécie na denominação de venda; interpretação anterior de conflito superada. Não implica aprovação legal ou sanitária.",
+        "locator": "IN92 art. 2 e § 3; RIISPOA art. 311 e parágrafo único",
         "sources": [
+          {
+            "id": "BR92",
+            "url": "https://legislacao.regoola.io/instrucao-normativa-no-92-de-18-de-setembro-de-2020-sda-mapa",
+            "scope": "art. 2 paragraph 3"
+          },
           {
             "id": "RIISPOA",
             "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/decreto/d9013.htm",
-            "scope": "indexed charque definition"
+            "scope": "art. 311 including sole paragraph"
           }
         ],
-        "displayPolicy": "legacy_with_partial_documentary_note",
-        "ingredientCompatibility": "denomination_conflict",
+        "displayPolicy": "documentary_note_subject_to_scope",
+        "ingredientCompatibility": "ingredient_basis_compatible_not_safety",
         "qualification": "Preserve historical association; no automatic substitution.",
         "legalApproval": false,
         "safetyValidation": false,
