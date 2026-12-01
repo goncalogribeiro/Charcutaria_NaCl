@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "status": "partial_documentary_review",
-  "sourceCommit": "4105ba0ad8a0e32f8ba7da309398403526940fda",
+  "sourceCommit": "d0def54f8e41e7c3623aa8d9edd275601d868974",
   "sources": [
     {
       "id": "BR748",
@@ -157,7 +157,7 @@
     {
       "id": "MAGRET-EU2026",
       "url": "https://data.europa.eu/eli/reg_del/2026/343/oj",
-      "scope": "PDF integral oficial recebido: art. 2(2)(n), art. 2(3), arts. 17–18, Anexo I; identificação anatômica, não produto processado"
+      "scope": "PDF oficial em português, art. 2(2)(n), art. 2(3), arts. 17–18 e Anexo I; definição e vigência revistas"
     },
     {
       "id": "FSIS-POLICYBOOK",
@@ -182,7 +182,7 @@
     {
       "id": "TURKEY-PASTRAMI2026",
       "url": "https://doi.org/10.3389/fnut.2026.1943445",
-      "scope": "PDF integral recebido e passagens relevantes conferidas: materiais, fluxograma, tabelas 1–4; inconsistências internas documentadas; sem evidência de validação NaCl exclusivo"
+      "scope": "PDF integral recebido: seção 2.1, Figura 1, Tabelas 1–4; inconsistências de aw, sal e texto vs. tabelas registradas"
     },
     {
       "id": "LARDO2003-SPEC",
@@ -418,7 +418,9 @@
       "legacyCutId": "suina-toucinho",
       "reviewStatus": "indexed_partial",
       "sourceIds": [
-        "LARDO2004"
+        "LARDO2004",
+        "LARDO2003-SPEC",
+        "LARDO-RINA"
       ],
       "locator": "Reg. 1856/2004 Annex II §4.2; disciplinare 2003 art. 3.1; RINA Lardo di Colonnata",
       "documentaryNote": "Lardo di Colonnata IGP: tecido adiposo dorsal da região occipital até nádegas e lateralmente até barriga; sal marinho, pimenta-preta, alecrim fresco e alho; conservantes e aditivos excluídos na especificação de 2003. Compatibilidade de ingredientes restrita à variante, não ao lardo genérico.",
@@ -768,6 +770,7 @@
       "legacyCutId": "ovina-pernil",
       "reviewStatus": "html_relevant_passages_reviewed",
       "sourceIds": [
+        "BR92",
         "RIISPOA"
       ],
       "locator": "IN92 art. 2 e § 3; RIISPOA art. 311 e parágrafo único",
@@ -784,7 +787,9 @@
       "legacyCutId": "ovina-pernil",
       "reviewStatus": "related_source_only",
       "sourceIds": [
-        "BILTONG-FAO"
+        "BILTONG-FAO",
+        "BILTONG-PETIT2014",
+        "BILTONG-JONES2017"
       ],
       "locator": "FAO Biltong section; Petit et al. (2014) abstract; Jones et al. (2017) review excerpt",
       "documentaryNote": "FAO e Petit et al. (2014) documentam bovinos e antílopes; revisão de Jones et al. (2017) fornece contexto. Evidência específica ovina não recuperada; FAO também descreve nitrito/nitrato em variantes.",
@@ -897,7 +902,8 @@
     "Lote bovino 2026-12-01: IMPS 600 versão rascunho 2020; Cecina 2023 excertos mais aprovação normativa 2024; Corned beef legislação EUA. Nenhuma dessas fontes valida processo exclusivamente NaCl ou permite equivalência automática de cortes brasileiros.",
     "Ovinos: Villalobos-Delgado et al. (2014) paywall, somente resumo; substituído por Teixeira et al. (2017), Almeida et al. (2021) e Tolentino et al. (2017) sem conversão de formulações ou inferência de segurança. O PDF completo IPB Teixeira não foi revisado visualmente.",
     "Revisão de 3 PDFs enviados em 2026-12-01. Teixeira 2017: 4,7% NaCl é concentração final e ±0,24 erro-padrão (não sal por kg da carne fresca), aw 0,87 é observação, não validação de segurança. Almeida 2021 é apenas resumo; Teixeira 2020 é revisão secundária. Dados de temperatura/duração da experiência não são recomendações operacionais.",
-    "Aves 2026-12-01: USDA AMS FPPS 2025 descreve peito de peru reconstituído defumado e cozido; não constitui identidade universal de peru defumado, validação NaCl ou autorização brasileira. FSIS smoking é guia de cocção, não valida especificamente peito de frango ou defumação a frio."
+    "Aves 2026-12-01: USDA AMS FPPS 2025 descreve peito de peru reconstituído defumado e cozido; não constitui identidade universal de peru defumado, validação NaCl ou autorização brasileira. FSIS smoking é guia de cocção, não valida especificamente peito de frango ou defumação a frio.",
+    "Correção de auditoria estática 2026-12-01: sourceIds nos 29 produtos agora replicam estritamente as referências do catálogo SSOT; não constitui revisão científica adicional ou aprovação sanitária."
   ],
   "receivedDocuments": [
     {
