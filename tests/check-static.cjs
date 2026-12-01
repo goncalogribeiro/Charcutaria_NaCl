@@ -463,6 +463,6 @@ for(const step of hazardResearch.steps){
  for(const id of step.hazardIds)assert.ok(hazardKeys.has(id),'step orphaned hazard '+id);
 }
 for(const d of ['growth_vs_survival','toxin_formation_vs_cell_viability','lethality_vs_shelf_stability','aw_final_vs_whole_process_history'])assert.ok(hazardResearch.distinctions.includes(d));
-assert.ok(fs.readFileSync('docs/AUDITORIA-12A-02E-03.md','utf8').includes('NÃO foram prescritos limiares'));
+assert.ok(fs.readFileSync('docs/AUDITORIA-12A-02E-03.md','utf8').includes('Não foram prescritos limiares numéricos nem dosagens de cura.'));
 assert.ok(fs.readFileSync('docs/MARCO-12A-02E.md','utf8').includes('AUDITORIA-12A-02E-03.md'));
 console.log('Conservation hazard screening: 7 hazards, 7 process stages and negative safety gates');
