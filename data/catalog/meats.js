@@ -789,27 +789,27 @@ const meatCatalog = {
       "safetyValidation": false,
       "operationalUse": false,
       "documentary": {
-        "reviewStatus": "indexed_partial",
-        "note": "Bochecha suína; produtos comerciais com e sem agentes de cura declarados. Não equiparar toda papada nem validar ausência de nitrito.",
-        "locator": "regional description; ingredient declarations",
+        "reviewStatus": "html_relevant_passages_reviewed",
+        "note": "Bochecha suína; Wolf declara nitrato de potássio e Geca E252/E250. Ambas as variantes são incompatíveis com NaCl exclusivo; descrição regional indisponível nesta revisão. Não generalizar para toda papada ou Guanciale.",
+        "locator": "Wolf Ingredients; Geca Description and Ingredients",
         "sources": [
           {
             "id": "GUANC-PARK",
             "url": "https://gransassolagapark.it/dettaglio_prodotto.php?id_prodotti=2485",
-            "scope": "indexed regional description"
+            "scope": "previous indexed description; reopening timed out"
           },
           {
             "id": "GUANC-WOLF",
             "url": "https://shop-en.wolfsauris.com/prodotto/chef-selection/guanciale-2/",
-            "scope": "indexed commercial ingredient declaration"
+            "scope": "HTML Ingredients; potassium nitrate declared"
           },
           {
             "id": "GUANC-GECA",
             "url": "https://www.salumigeca.it/en/prodotti/tradizionale/guanciale-artigianale-calabrese/",
-            "scope": "indexed commercial ingredient declaration includes curing salts"
+            "scope": "HTML Description and Ingredients; E252 and E250 declared"
           }
         ],
-        "displayPolicy": "legacy_with_partial_documentary_note",
+        "displayPolicy": "documentary_note_subject_to_scope",
         "ingredientCompatibility": "undetermined",
         "qualification": "Preserve historical association; no automatic substitution.",
         "legalApproval": false,
@@ -959,16 +959,26 @@ const meatCatalog = {
       "operationalUse": false,
       "documentary": {
         "reviewStatus": "indexed_partial",
-        "note": "Variante Lardo di Colonnata protegida; não definir lardo genérico por extrapolação.",
-        "locator": "indexed specification",
+        "note": "Lardo di Colonnata IGP: tecido adiposo dorsal da região occipital até nádegas e lateralmente até barriga; sal marinho, pimenta-preta, alecrim fresco e alho; conservantes e aditivos excluídos na especificação de 2003. Compatibilidade de ingredientes restrita à variante, não ao lardo genérico.",
+        "locator": "Reg. 1856/2004 Annex II §4.2; disciplinare 2003 art. 3.1; RINA Lardo di Colonnata",
         "sources": [
           {
             "id": "LARDO2004",
             "url": "https://eur-lex.europa.eu/eli/reg/2004/1856/oj/eng",
-            "scope": "indexed protected variant only"
+            "scope": "Annex II section 4.2 indexed passage; protected variant only"
+          },
+          {
+            "id": "LARDO2003-SPEC",
+            "url": "https://gazzettaufficiale.biz/atti/2003/20030279/03A12794.htm",
+            "scope": "indexed art. 3.1 reproduction; ingredients and anatomical scope"
+          },
+          {
+            "id": "LARDO-RINA",
+            "url": "https://www.rina.org/it/agroqualita/prodotti-tipici/prodotti-tipici-igp",
+            "scope": "indexed Lardo di Colonnata section; certification context"
           }
         ],
-        "displayPolicy": "legacy_with_partial_documentary_note",
+        "displayPolicy": "documentary_note_subject_to_scope",
         "ingredientCompatibility": "undetermined",
         "qualification": "Preserve historical association; no automatic substitution.",
         "legalApproval": false,
