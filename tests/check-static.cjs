@@ -542,3 +542,20 @@ assert.ok(instrumentResearch.sources.some(s=>s.id==='ISO_18787_2017'&&s.accessLe
 assert.ok(fs.readFileSync('docs/AUDITORIA-12A-02E-06.md','utf8').includes('não é protocolo de produção'));
 assert.ok(fs.readFileSync('docs/MARCO-12A-02E.md','utf8').includes('AUDITORIA-12A-02E-06.md'));
 console.log('Instrumentation: 9 methods, 6 claim-blocking rules, evidence links and negative safety gates verified');
+
+
+// 12A.02E.07: legal index or proposal cannot certify an individual recipe or curing agent.
+const legalResearch=JSON.parse(fs.readFileSync('data/research/conservation-brazilian-regulation-12a02e.json','utf8'));
+assert.equal(legalResearch.stage,'12A.02E.07');
+for(const key of ['safetyValidation','legalApproval','operationalUse','scienceValidated','normVersionConfirmedForProduct'])assert.equal(legalResearch[key],false,'legal nonrelease '+key);
+for(const key of ['validatedLegalDosage','validatedMandatoryCuringAgent','validatedShelfLifeDays','approvedProcess','approvedProductIdentity','criticalMicrobiologicalLimits','additiveAnnexVersion'])assert.equal(legalResearch[key],null,'unreviewed legal parameter '+key);
+assert.ok(legalResearch.sources.length>=10&&legalResearch.gates.length>=7&&legalResearch.cases.length>=5);
+const legalSourceIds=new Set(legalResearch.sources.map(s=>s.id));assert.equal(legalSourceIds.size,legalResearch.sources.length);
+for(const s of legalResearch.sources)assert.ok(s.url.startsWith('https://')&&s.locator&&s.access&&s.caveat&&s.kind,'legal source provenance');
+const legalGateIds=new Set();for(const g of legalResearch.gates){assert.ok(g.id&&!legalGateIds.has(g.id));legalGateIds.add(g.id);assert.ok(g.question&&g.domain&&g.required.length&&g.verdict&&g.sourceIds.length);for(const id of g.sourceIds)assert.ok(legalSourceIds.has(id),'legal gate orphan source '+id);}
+for(const c of legalResearch.cases){assert.ok(c.identity&&c.species.length&&c.structure&&c.consumerUse&&c.status&&c.limitation&&c.sourceIds.length);for(const id of c.sourceIds)assert.ok(legalSourceIds.has(id),'legal case orphan source '+id);}
+assert.ok(legalResearch.sources.some(s=>s.id==='MAPA_2026_PROPOSALS'&&s.kind==='regulatory_proposal_not_binding_text'));
+assert.ok(legalResearch.gates.some(g=>g.domain==='curing_agents'&&g.verdict==='unknown_until_article_level_review'));
+assert.ok(fs.readFileSync('docs/AUDITORIA-12A-02E-07.md','utf8').includes('Não foi estabelecido que todo produto registrado no MAPA necessite de nitrito/nitrato'));
+assert.ok(fs.readFileSync('docs/MARCO-12A-02E.md','utf8').includes('AUDITORIA-12A-02E-07.md'));
+console.log('Brazilian regulation research: 12 sources, 7 conditional gates, 5 product families, no legal release');

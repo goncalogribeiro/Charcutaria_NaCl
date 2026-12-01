@@ -72,3 +72,7 @@ Criados [AUDITORIA-12A-02E-05.md](AUDITORIA-12A-02E-05.md) e `data/research/cons
 
 ### Incremento 12A.02E.06 — instrumentação pragmática (01/12/2026)
 Criados [AUDITORIA-12A-02E-06.md](AUDITORIA-12A-02E-06.md) e `data/research/conservation-instrumentation-12a02e.json` com 9 instrumentos/métodos, 6 regras documentais para bloquear inferências indevidas e 6 fontes (FAO, FDA, escopo público ISO e 9 CFR como analogia). Distingue acompanhamento acessível e exames condicionais necessários às alegações. **Não simula aw, pH, letalidade nem aprova lote.** Próxima etapa: **02E.07 — legislação brasileira aplicável por produto**.
+
+
+### Incremento 12A.02E.07 — triagem normativa brasileira (01/12/2026)
+Criados [AUDITORIA-12A-02E-07.md](AUDITORIA-12A-02E-07.md) e `data/research/conservation-brazilian-regulation-12a02e.json`: 12 registros oficiais, 7 gates legais e 5 famílias de produtos, com grau real de acesso, vigência pendente por dispositivo, proposta ≠ norma, e sem presumir obrigação universal de nitrito/nitrato. **Nenhum produto/receita considerado legalmente aprovado**. **Primeira rodada documental do eixo 12A.02E.01–07 concluída, com pendências dirigidas; próximo eixo 12A.02C (sais de cura).**
