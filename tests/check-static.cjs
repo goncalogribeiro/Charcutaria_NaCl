@@ -410,3 +410,27 @@ const metrologyAudit=fs.readFileSync('docs/AUDITORIA-12A-02E-01.md','utf8');
 assert.ok(metrologyAudit.includes('02E.01')&&metrologyAudit.includes('atividade de água'));
 assert.ok(fs.readFileSync('docs/MARCO-12A-02E.md','utf8').includes('AUDITORIA-12A-02E-01.md'));
 console.log('Conservation metrology: 9 variables, source traceability and negative safety gates verified');
+
+
+// Solute/matrix audit must never produce automatic safety or curing doses.
+const soluteResearch=JSON.parse(fs.readFileSync('data/research/conservation-solutes-12a02e.json','utf8'));
+assert.equal(soluteResearch.stage,'12A.02E.02');
+assert.equal(soluteResearch.safetyValidation,false);
+assert.equal(soluteResearch.legalApproval,false);
+assert.equal(soluteResearch.operationalUse,false);
+for(const k of ['awPredicted','shelfLifePredicted','validatedDosage','referenceLimits'])assert.equal(soluteResearch[k],null);
+assert.equal(soluteResearch.relations.length,7);
+assert.equal(new Set(soluteResearch.relations.map(x=>x.id)).size,7);
+assert.equal(new Set(soluteResearch.sources.map(x=>x.id)).size,soluteResearch.sources.length);
+const soluteSourceIds=new Set(soluteResearch.sources.map(x=>x.id));
+for(const relation of soluteResearch.relations){
+ assert.equal(relation.processValidation,false);
+ assert.ok(relation.claim&&relation.evidence&&relation.transferability&&relation.sourceIds.length>0);
+ for(const id of relation.sourceIds)assert.ok(soluteSourceIds.has(id),'orphaned source '+id);
+}
+for(const s of soluteResearch.sources)assert.ok(s.url.startsWith('https://')&&s.locator&&s.limits&&s.reviewStatus);
+assert.ok(soluteResearch.nonEquivalences.includes('mass_loss_does_not_equal_water_activity'));
+assert.ok(soluteResearch.nonEquivalences.includes('KCl_sorption_similarity_is_not_microbiological_equivalence'));
+assert.ok(fs.readFileSync('docs/MARCO-12A-02E.md','utf8').includes('AUDITORIA-12A-02E-02.md'));
+assert.ok(fs.readFileSync('docs/AUDITORIA-12A-02E-02.md','utf8').includes('NÃO demonstra'));
+console.log('Conservation solute/matrix sources and safety non-equivalences verified');
