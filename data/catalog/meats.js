@@ -1116,17 +1116,17 @@ const meatCatalog = {
       "safetyValidation": false,
       "operationalUse": false,
       "documentary": {
-        "reviewStatus": "indexed_partial",
-        "note": "Variante Speck Alto Adige IGP; definição genérica pendente.",
-        "locator": "indexed amendment",
+        "reviewStatus": "html_relevant_passages_reviewed",
+        "note": "Speck Alto Adige IGP: alteração aprovada C/2026/2789 distingue defumação e maturação, apresentações do pernil suíno e categoria Riserva. Requisitos de perda de massa são de identidade, não validação sanitária. Compatibilidade NaCl e identidade genérica não estabelecidas.",
+        "locator": "C/2026/2789 section 7, amendments 1–2, 5–14",
         "sources": [
           {
             "id": "SPECK2026",
             "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A52026XC02789",
-            "scope": "indexed PGI amendment"
+            "scope": "official HTML approved amendment; relevant passages 1–2 and 5–14 reviewed"
           }
         ],
-        "displayPolicy": "legacy_with_partial_documentary_note",
+        "displayPolicy": "documentary_note_subject_to_scope",
         "ingredientCompatibility": "undetermined",
         "qualification": "Preserve historical association; no automatic substitution.",
         "legalApproval": false,
