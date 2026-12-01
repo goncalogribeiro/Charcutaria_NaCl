@@ -576,3 +576,30 @@ for(const key of ['ANVISA_IN432','ANVISA_IN466','ANVISA_IN476'])assert.ok(curing
 assert.ok(fs.readFileSync('docs/MARCO-12A-02C.md','utf8').includes('12A.02C.02'));
 assert.ok(fs.readFileSync('docs/AUDITORIA-12A-02C-01.md','utf8').includes('Não é receita'));
 console.log('Conventional curing chemistry: 4 INS, 6 mechanisms, 5 C0 contexts, negative gates verified');
+
+
+// 12A.02C.02: regulatory evidence must not imply universal curing requirement or recipe release.
+const rtiq=JSON.parse(fs.readFileSync('data/research/curing-rtiq-additives-12a02c.json','utf8'));
+assert.equal(rtiq.stage,'12A.02C.02');
+assert.equal(rtiq.legalVersionFullyReconciled,false);
+for(const k of ['safetyValidation','scienceValidated','legalApproval','operationalUse'])assert.equal(rtiq[k],false);
+for(const k of ['validatedLegalDose','validatedSafetyEndpoint','approvedProductIdentity','verifiedIngredientDose','verifiedNitriteAddedToResidualConversion','approvedCuringStrategy','catalogMappedProducts'])assert.equal(rtiq[k],null);
+assert.equal(rtiq.sources.length,11);assert.equal(rtiq.rtiqFindings.length,9);assert.equal(rtiq.additiveCategories.length,4);assert.equal(rtiq.amendmentFindings.length,3);
+const rtiqSources=new Set(rtiq.sources.map(s=>s.id));assert.equal(rtiqSources.size,rtiq.sources.length);
+for(const s of rtiq.sources)assert.ok(s.url.startsWith('https://')&&s.locator&&s.reviewStatus&&s.limitation);
+const rtiqIds=new Set();for(const f of rtiq.rtiqFindings){assert.ok(f.id&&!rtiqIds.has(f.id));rtiqIds.add(f.id);assert.ok(rtiqSources.has(f.document)&&f.locator&&f.curingAgentStatus&&f.evidence&&f.caveat);for(const k of ['safetyValidation','legalApproval','operationalUse'])assert.equal(f[k],false);}
+const statuses=new Map(rtiq.rtiqFindings.map(f=>[f.identity,f.curingAgentStatus]));
+assert.equal(statuses.get('charque'),'not_listed_as_mandatory');
+assert.equal(statuses.get('carne salgada curada dessecada / jerked beef se bovina'),'explicitly_mandatory_for_this_identity');
+assert.equal(statuses.get('copa'),'explicitly_mandatory_for_this_identity');
+assert.equal(statuses.get('salame'),'explicitly_mandatory_for_this_identity');
+assert.equal(statuses.get('presunto tipo Parma'),'explicitly_optional_in_this_RTIQ');
+assert.equal(statuses.get('presunto cru'),'not_listed_as_mandatory');
+for(const a of rtiq.additiveCategories){assert.ok(rtiqSources.has(a.sourceId)&&a.categoryCode&&a.locator&&a.regulatoryObservation);assert.equal(a.approvalForCatalogProduct,false);assert.equal(a.maxUseLevel,null);assert.equal(a.residualLimit,null);}
+for(const a of rtiq.amendmentFindings)assert.ok(rtiqSources.has(a.sourceId)&&a.claimLimit);
+assert.equal(rtiq.amendmentFindings.find(a=>a.id==='AM-476').affectsMeat,true);
+assert.equal(rtiq.amendmentFindings.find(a=>a.id==='AM-466').affectsMeat,null);
+for(const g of ['charque_is_not_jerked_beef','rtiq_ingredient_mandate_is_not_allowed_dosage','category_08_2_1_2_is_not_08_2_2_1'])assert.ok(rtiq.assertionGuards.includes(g));
+assert.ok(fs.readFileSync('docs/AUDITORIA-12A-02C-02.md','utf8').includes('não é prova da história sanitária'));
+assert.ok(fs.readFileSync('docs/MARCO-12A-02C.md','utf8').includes('AUDITORIA-12A-02C-02.md'));
+console.log('Curing legal audit: 9 identity decisions, 4 additive classes, 2026 amendment corrections and negative gates verified');

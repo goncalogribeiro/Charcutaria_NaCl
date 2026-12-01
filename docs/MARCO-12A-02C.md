@@ -9,8 +9,12 @@ Pesquisa estratificada de nitritos INS 249/250 e nitratos INS 251/252, química,
 | Etapa | Conteúdo | Estado |
 |---|---|---|
 | [12A.02C.01](AUDITORIA-12A-02C-01.md) | Quatro compostos, mecanismos, exposição, fonte e limitação por matriz | Primeira rodada documental concluída |
-| 12A.02C.02 | Revisão dirigida de RTIQ, IN 211 e atos alteradores por categoria e artigo | Pendente |
+| [12A.02C.02](AUDITORIA-12A-02C-02.md) | Matriz RTIQ×Anvisa por artigo, obrigatoriedade condicional e alterações de 2026 | Primeira rodada documental concluída; normas por produto pendentes |
 | 12A.02C.03 | Matriz de evidência por risco e modalidade C1–C4; perguntas por variante | Pendente |
 | 12A.02D | Fontes vegetais e cura indireta separadas | Posterior a 02C |
 
 **Restrições:** não alterar `data/catalog/meats.js`, `src/*`, formulações, dosagens, catálogo/índices nem `sw.js`; `safetyValidation=false`, `scienceValidated=false`, `legalApproval=false`, `operationalUse=false`. Estados sem prova permanecem `null`.
+
+
+### Incremento 12A.02C.02 — RTIQ e aditivos por identidade (01/12/2026)
+Adicionados [AUDITORIA-12A-02C-02.md](AUDITORIA-12A-02C-02.md) e `data/research/curing-rtiq-additives-12a02c.json`, com 11 fontes, 9 identidades, 4 subcategorias Anvisa e 3 atualizações de 2026. Comprovada obrigatoriedade localizada para carne salgada curada dessecada, copa e salame, ausência de obrigatoriedade listada para charque/presunto cru e opcionalidade para presunto tipo Parma, conforme RTIQ consultados. Mudanças 432 e 476/2026 atingem categorias cárneas em coadjuvantes, **não se inferindo mudança de limites INS 249–252**. Sem dosagem, limite operacional ou aprovação. Próximo gate: **12A.02C.03**.
