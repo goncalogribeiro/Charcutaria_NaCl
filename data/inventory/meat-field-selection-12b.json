@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "sourceCommit": "4105ba0ad8a0e32f8ba7da309398403526940fda",
+  "sourceCommit": "a382fefa27312afe988735d4147260f6707b2b40",
   "status": "field_selection_draft_not_operational",
   "sources": [
     {
@@ -112,6 +112,36 @@
       "sourceId": "OVINE-REVIEW2020",
       "locator": "Foods 2020, PDF p. 4 §2.2, embutidos fermentados",
       "status": "identity_candidate_not_selected; revisão descreve formulações com possível nitrito/nitrato",
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "name": "Jamón Serrano ETG",
+      "groupId": "suina",
+      "sourceId": "MAPA-ES-SERRANO-ETG",
+      "sourceUrl": "https://www.mapa.gob.es/es/alimentacion/temas/calidad-diferenciada/etg/jamonserrano",
+      "locator": "Ministerio de Agricultura de España, ETG Jamón Serrano: Método de elaboración, salazón y tratamiento con sales nitrificantes",
+      "status": "identity_candidate_not_selected; ETG protegido; sal nitrificante declarado na especificação; incompatibilidade com NaCl como único agente de cura na variante documentada",
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "name": "Bündnerfleisch IGP",
+      "groupId": "bovina",
+      "sourceId": "CH-BLW-BUENDNERFLEISCH-SPEC2017",
+      "sourceUrl": "https://www.blw.admin.ch/dam/de/sd-web/bQV8MdCpOgk8/B%C3%BCndnerfleisch%20Pflichtenheft.pdf",
+      "locator": "Suíça BLW, Pflichtenheft Bündnerfleisch GGA (rev. 2017), PDF pp. 1–2, arts. 1, 3, 7, 8; mistura de sal e agentes de cura declarada sem composição isolada",
+      "status": "identity_candidate_not_selected; IG protegida; perna traseira bovina de diferentes músculos; composição de agentes de cura não demonstrada como NaCl exclusivo",
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "name": "Magret de canard séché",
+      "groupId": "aves",
+      "sourceId": "LE-GAULOIS-MAGRET-SECHE",
+      "sourceUrl": "https://www.legaulois.fr/produits/magret-de-canard-seche",
+      "locator": "Le Gaulois, Fiche produit Magret de Canard Séché, seção ingrédients; nitrite de sodium e érythorbate de sodium",
+      "status": "identity_candidate_not_selected; produto derivado distinto da matéria-prima Magret; variante comercial declara nitrito de sódio, fora do escopo NaCl exclusivo",
       "safetyValidation": false,
       "operationalUse": false
     }
@@ -594,6 +624,7 @@
     "No numerical safety thresholds or recipes selected.",
     "Classificações de identidade e compatibilidade reconciliadas do catálogo SSOT; cortes legados e seleção automática não alterados.",
     "Candidatos ovinos da revisão Foods 2020 em quarentena documental; não expandir catálogo selecionável antes da auditoria 12A.02B.11-E.",
-    "Peito de peru defumado qualificado por variante USDA 2025; frango defumado mantido como related_source_only por ausência de estudo específico da identidade do peito. Nenhuma substituição automática dos cortes legados."
+    "Peito de peru defumado qualificado por variante USDA 2025; frango defumado mantido como related_source_only por ausência de estudo específico da identidade do peito. Nenhuma substituição automática dos cortes legados.",
+    "Auditoria 12A.02B.11-E: candidatos Jamón Serrano ETG, Bündnerfleisch IGP e Magret séché incorporados somente como identidades em quarentena; especificações/rotulagens não validam NaCl exclusivo nem autorização brasileira."
   ]
 }

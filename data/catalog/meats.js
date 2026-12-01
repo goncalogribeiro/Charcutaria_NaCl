@@ -2053,6 +2053,36 @@ const meatCatalog = {
       "status": "identity_candidate_not_selected; revisão descreve formulações com possível nitrito/nitrato",
       "safetyValidation": false,
       "operationalUse": false
+    },
+    {
+      "name": "Jamón Serrano ETG",
+      "groupId": "suina",
+      "sourceId": "MAPA-ES-SERRANO-ETG",
+      "sourceUrl": "https://www.mapa.gob.es/es/alimentacion/temas/calidad-diferenciada/etg/jamonserrano",
+      "locator": "Ministerio de Agricultura de España, ETG Jamón Serrano: Método de elaboración, salazón y tratamiento con sales nitrificantes",
+      "status": "identity_candidate_not_selected; ETG protegido; sal nitrificante declarado na especificação; incompatibilidade com NaCl como único agente de cura na variante documentada",
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "name": "Bündnerfleisch IGP",
+      "groupId": "bovina",
+      "sourceId": "CH-BLW-BUENDNERFLEISCH-SPEC2017",
+      "sourceUrl": "https://www.blw.admin.ch/dam/de/sd-web/bQV8MdCpOgk8/B%C3%BCndnerfleisch%20Pflichtenheft.pdf",
+      "locator": "Suíça BLW, Pflichtenheft Bündnerfleisch GGA (rev. 2017), PDF pp. 1–2, arts. 1, 3, 7, 8; mistura de sal e agentes de cura declarada sem composição isolada",
+      "status": "identity_candidate_not_selected; IG protegida; perna traseira bovina de diferentes músculos; composição de agentes de cura não demonstrada como NaCl exclusivo",
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "name": "Magret de canard séché",
+      "groupId": "aves",
+      "sourceId": "LE-GAULOIS-MAGRET-SECHE",
+      "sourceUrl": "https://www.legaulois.fr/produits/magret-de-canard-seche",
+      "locator": "Le Gaulois, Fiche produit Magret de Canard Séché, seção ingrédients; nitrite de sodium e érythorbate de sodium",
+      "status": "identity_candidate_not_selected; produto derivado distinto da matéria-prima Magret; variante comercial declara nitrito de sódio, fora do escopo NaCl exclusivo",
+      "safetyValidation": false,
+      "operationalUse": false
     }
   ],
   "limitations": [

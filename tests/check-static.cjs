@@ -304,6 +304,7 @@ for(const p of meat.products){
  assert.equal(selection.legalApproval,false,p.id+' selection legal');
  for(const source of d.sources){const registered=identityInventory.sources.find(x=>x.id===source.id);assert.ok(registered&&registered.url===source.url,p.id+' registered source '+source.id);}
 }
+assert.deepEqual(meat.additionalProductCandidates,selectionInventory.additionalProductCandidates,'candidate documentary inventory parity');
 console.log('Meat documentary SSOT consistency: 29 records reconciled');
 
 
