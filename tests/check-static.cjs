@@ -484,3 +484,13 @@ for(const k of ['internal_moisture_gradient','case_hardening','external_resistan
 assert.ok(fs.readFileSync('docs/MARCO-12A-02E.md','utf8').includes('AUDITORIA-12A-02E-04.md'));
 assert.ok(fs.readFileSync('docs/AUDITORIA-12A-02E-04.md','utf8').includes('não estudo experimental'));
 console.log('Drying dynamics: 8 scoped relations, 8 measurements and no safety inference');
+
+
+// Handoff checkpoint: durable documentation and next-stage prompt, no product release.
+const handoff=fs.readFileSync('docs/MARCO-TRANSICAO-12A-02E-2026-12-01.md','utf8');
+const handoffPrompt=fs.readFileSync('docs/PROMPT-RETOMADA-12A-02E-2026-12-01.md','utf8');
+for(const term of ['12A.02E.01','12A.02E.02','12A.02E.03','12A.02E.04','12A.02E.05','P51','P60','37/37','DRAFT','UNMERGED'])assert.ok(handoff.includes(term),'handoff term missing '+term);
+for(const term of ['12A.02E.05','expected_sha','operationalUse=false','safetyValidation=false','legalApproval=false','main'])assert.ok(handoffPrompt.includes(term),'handoff prompt missing '+term);
+assert.ok(handoff.includes('sem parâmetro de processo')||handoff.includes('sem validação'));
+assert.ok(fs.readFileSync('README.md','utf8').includes('MARCO-TRANSICAO-12A-02E-2026-12-01.md'));
+console.log('Scientific handoff checkpoint and continuation prompt verified');
