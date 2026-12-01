@@ -1754,17 +1754,17 @@ const meatCatalog = {
       "safetyValidation": false,
       "operationalUse": false,
       "documentary": {
-        "reviewStatus": "indexed_partial",
-        "note": "Magret é filé peitoral com pele e gordura subcutânea, sem peitoral profundo; definição de matéria-prima, não produto curado.",
-        "locator": "indexed definition (n)",
+        "reviewStatus": "pdf_relevant_passages_reviewed",
+        "note": "Reg. Delegado (UE) 2026/343, art. 2(2)(n) e (3), define Magret/maigret como carne peitoral de pato ou ganso das aves descritas para foie gras, com pele e gordura subcutânea, sem peitoral profundo; denominação de corte, não valida produto curado. Publicado 17/02/2026, vigente desde 09/03/2026 (art. 18).",
+        "locator": "OJ L 2026/343 PT, pp. 3–5, art. 2(2)(n), art. 2(3); p. 11, art. 18",
         "sources": [
           {
             "id": "MAGRET-EU2026",
-            "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32026R0343",
+            "url": "https://data.europa.eu/eli/reg_del/2026/343/oj",
             "scope": "indexed definition (n); entry into application not reviewed"
           }
         ],
-        "displayPolicy": "legacy_with_partial_documentary_note",
+        "displayPolicy": "documentary_note_subject_to_scope",
         "ingredientCompatibility": "undetermined",
         "qualification": "Preserve historical association; no automatic substitution.",
         "legalApproval": false,
@@ -1836,17 +1836,17 @@ const meatCatalog = {
       "safetyValidation": false,
       "operationalUse": false,
       "documentary": {
-        "reviewStatus": "indexed_partial",
-        "note": "Estudo usa peito de peru; distinguir variante experimental de produto cozido comercial.",
-        "locator": "indexed abstract",
+        "reviewStatus": "pdf_relevant_passages_reviewed",
+        "note": "Çavuş et al. (2026) produziram pastırma experimental de peito de peru, com sal-gema, feno-grego e alho declarados, sem defumação ou tratamento térmico no fluxo; não equiparar ao pastrami bovino defumado/cozido. Nitrito/nitrato não declarados, mas ausência não verificada analiticamente. Tabela 1: sal final 9,62%, aw 0,76; texto conflita (aw 0,78) e reporta desconformidade de sal. Dados finais não constituem dosagem nem validação sanitária.",
+        "locator": "Çavuş et al. 2026, Frontiers in Nutrition 13:1943445, PDF pp. 1–5 (seções 2.1–2.2, Figura 1, Tabela 1), pp. 6–8 (Tabelas 2–4)",
         "sources": [
           {
             "id": "TURKEY-PASTRAMI2026",
-            "url": "https://www.frontiersin.org/journals/nutrition/articles/10.3389/fnut.2026.1943445/full",
+            "url": "https://doi.org/10.3389/fnut.2026.1943445",
             "scope": "indexed abstract only"
           }
         ],
-        "displayPolicy": "legacy_with_partial_documentary_note",
+        "displayPolicy": "documentary_note_subject_to_scope",
         "ingredientCompatibility": "undetermined",
         "qualification": "Preserve historical association; no automatic substitution.",
         "legalApproval": false,

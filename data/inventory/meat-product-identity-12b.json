@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "status": "partial_documentary_review",
-  "sourceCommit": "dab8296a528d9f4d9d2623a4d9c04a03f47ccb8d",
+  "sourceCommit": "adbe25a3b3f234f01b7d67fe8811dd3ea15acea9",
   "sources": [
     {
       "id": "BR748",
@@ -156,8 +156,8 @@
     },
     {
       "id": "MAGRET-EU2026",
-      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32026R0343",
-      "scope": "indexed definition (n); entry into application not reviewed"
+      "url": "https://data.europa.eu/eli/reg_del/2026/343/oj",
+      "scope": "PDF integral oficial recebido: art. 2(2)(n), art. 2(3), arts. 17–18, Anexo I; identificação anatômica, não produto processado"
     },
     {
       "id": "FSIS-POLICYBOOK",
@@ -181,8 +181,8 @@
     },
     {
       "id": "TURKEY-PASTRAMI2026",
-      "url": "https://www.frontiersin.org/journals/nutrition/articles/10.3389/fnut.2026.1943445/full",
-      "scope": "indexed abstract only"
+      "url": "https://doi.org/10.3389/fnut.2026.1943445",
+      "scope": "PDF integral recebido e passagens relevantes conferidas: materiais, fluxograma, tabelas 1–4; inconsistências internas documentadas; sem evidência de validação NaCl exclusivo"
     }
   ],
   "records": [
@@ -736,12 +736,12 @@
       "legacyName": "Magret de pato",
       "groupId": "aves",
       "legacyCutId": "aves-peito",
-      "reviewStatus": "indexed_partial",
+      "reviewStatus": "pdf_relevant_passages_reviewed",
       "sourceIds": [
         "MAGRET-EU2026"
       ],
-      "locator": "indexed definition (n)",
-      "documentaryNote": "Magret é filé peitoral com pele e gordura subcutânea, sem peitoral profundo; definição de matéria-prima, não produto curado.",
+      "locator": "OJ L 2026/343 PT, pp. 3–5, art. 2(2)(n), art. 2(3); p. 11, art. 18",
+      "documentaryNote": "Reg. Delegado (UE) 2026/343, art. 2(2)(n) e (3), define Magret/maigret como carne peitoral de pato ou ganso das aves descritas para foie gras, com pele e gordura subcutânea, sem peitoral profundo; denominação de corte, não valida produto curado. Publicado 17/02/2026, vigente desde 09/03/2026 (art. 18).",
       "naclIdentityAssessment": "undetermined",
       "existingResearchLinks": [],
       "safetyValidation": false,
@@ -768,12 +768,12 @@
       "legacyName": "Pastrami de peru",
       "groupId": "aves",
       "legacyCutId": "aves-peito",
-      "reviewStatus": "indexed_partial",
+      "reviewStatus": "pdf_relevant_passages_reviewed",
       "sourceIds": [
         "TURKEY-PASTRAMI2026"
       ],
-      "locator": "indexed abstract",
-      "documentaryNote": "Estudo usa peito de peru; distinguir variante experimental de produto cozido comercial.",
+      "locator": "Çavuş et al. 2026, Frontiers in Nutrition 13:1943445, PDF pp. 1–5 (seções 2.1–2.2, Figura 1, Tabela 1), pp. 6–8 (Tabelas 2–4)",
+      "documentaryNote": "Çavuş et al. (2026) produziram pastırma experimental de peito de peru, com sal-gema, feno-grego e alho declarados, sem defumação ou tratamento térmico no fluxo; não equiparar ao pastrami bovino defumado/cozido. Nitrito/nitrato não declarados, mas ausência não verificada analiticamente. Tabela 1: sal final 9,62%, aw 0,76; texto conflita (aw 0,78) e reporta desconformidade de sal. Dados finais não constituem dosagem nem validação sanitária.",
       "naclIdentityAssessment": "undetermined",
       "existingResearchLinks": [],
       "safetyValidation": false,
@@ -826,7 +826,9 @@
     "Seven supplied PDFs: directed reading only; no complete legal currency or process validation audit.",
     "Paid Ingham 2006 full article not received; secondary FSIS summary only.",
     "Jerky distinct from Brazilian Jerked Beef; protected names not authorized by ingredient compatibility.",
-    "12 remaining products screened; three related-source-only records do not establish product identity. Indexed sources remain partial. Marche screenshot timeout. No full legal or safety review."
+    "12 remaining products screened; three related-source-only records do not establish product identity. Indexed sources remain partial. Marche screenshot timeout. No full legal or safety review.",
+    "Magret: identidade europeia de matéria-prima não configura aprovação de processo de charcutaria nem equivalência regulatória no Brasil.",
+    "Pastırma de peru (Çavuş et al. 2026): sal no produto acabado não é dosagem inicial; valores e alegações divergentes entre texto e tabelas; ausência de nitritos/nitratos não confirmada por análise; sem validação sanitária."
   ],
   "receivedDocuments": [
     {
@@ -870,6 +872,18 @@
       "filename": "Jerky Compliance Guidelines.pdf",
       "pages": 54,
       "scope": "pp. 4–11, guidance not regulatory standard"
+    },
+    {
+      "sourceId": "MAGRET-EU2026",
+      "filename": "OJ_L_202600343_PT_TXT.pdf",
+      "pages": 33,
+      "scope": "pp. 3–5: art. 2(2)(n), 2(3); pp. 10–11: arts. 17–18; Anexo I nomenclatura"
+    },
+    {
+      "sourceId": "TURKEY-PASTRAMI2026",
+      "filename": "fnut-13-1943445.pdf",
+      "pages": 14,
+      "scope": "pp. 1–5: materiais, Figura 1, Tabela 1; pp. 6–8: microbiologia, sensorial, Tabelas 2–4; inconsistências texto/tabelas"
     }
   ],
   "unavailableDocument": {
