@@ -151,3 +151,7 @@ Workflow 451 aprovado: static e 34/34 Playwright. Aceitação funcional com ress
 
 ## ADITIVO DE ESCOPO 01/12/2026 — ALTERAÇÃO APROVADA
 **Precedência prospectiva:** o mandato histórico de usar NaCl como único sal de conservação deixa de ser restrição absoluta a partir desta decisão. NaCl permanece preferencial se comprovadamente seguro e legal; nitrito, nitrato, sais de cura e cura vegetal indireta são admitidos para pesquisa e, eventualmente, variantes específicas **após validação e conformidade**. Preservar registros históricos sem reescrever etapas concluídas. Leia **[MARCO-ESCOPO-CURA-2026-12-01.md](MARCO-ESCOPO-CURA-2026-12-01.md)** antes de interpretar antigas exclusões de nitrito. Novas premissas **P34–P50** e cronograma revisado constam desse aditivo. P33, restrições de `main`, merge/publicação, separação ciência/operação e aceites permanecem em vigor.
+
+
+## ADITIVO DE CRONOGRAMA 01/12/2026 — CONSERVAÇÃO ANTES DE FORMULAÇÃO
+A ordem das tarefas do 12A foi reorganizada por deliberação do responsável pelo projeto. P51–P60 e sequência atualizada: **[MARCO-12A-CONSERVACAO-BARREIRAS-2026-12-01.md](MARCO-12A-CONSERVACAO-BARREIRAS-2026-12-01.md)**. A nota antiga de próximas frentes é histórica, não o cronograma ativo. Preservar P33, controles de segurança e rastreabilidade.

@@ -360,3 +360,22 @@ console.log('Meat documentary SSOT consistency: 29 records reconciled');
 
 
 assert.ok(html.includes('id="meatDocumentationBody"'));assert.ok(fs.readFileSync('src/app.js','utf8').includes('function meatDocumentation()'));assert.ok(fs.readFileSync('src/app.js','utf8').includes('IDENTIDADE DOCUMENTAL — NÃO VALIDADA'));
+
+
+// Planning safety contract: a revised schedule must put conservation and process barriers before recipes.
+const conservationPlan=fs.readFileSync('docs/MARCO-12A-CONSERVACAO-BARREIRAS-2026-12-01.md','utf8');
+const scopePlan=fs.readFileSync('docs/MARCO-ESCOPO-CURA-2026-12-01.md','utf8');
+const readmePlan=fs.readFileSync('README.md','utf8');
+assert.ok(conservationPlan.includes('P51')&&conservationPlan.includes('P60'),'conservation premises incomplete');
+assert.ok(conservationPlan.includes('perda de massa')&&conservationPlan.includes('atividade de água'),'water activity distinctions missing');
+for(const phrase of ['12A.02E','12A.02C','12A.02D','12A.06','12A.05','12A.07','12A.03','12A.04','12A.08']){
+ assert.ok(conservationPlan.includes(phrase),'planning task missing '+phrase);
+}
+const schedule=conservationPlan.slice(conservationPlan.indexOf('## Roteiro revisado'),conservationPlan.indexOf('## Matriz básica'));
+const stage=(id)=>schedule.split('\\n').find(x=>x.startsWith('|')&&x.includes(' | '+id+' |'));
+const stages=['12A.02E','12A.02C','12A.02D','12A.06','12A.05','12A.07','12A.03','12A.04','12A.08'];
+const indexes=stages.map(id=>{const s=stage(id);assert.ok(s,'missing schedule row '+id);return schedule.indexOf(s);});
+assert.ok(indexes.every((v,i)=>i===0||v>indexes[i-1]),'schedule must put conservation/processes before formulations');
+assert.ok(scopePlan.includes('MARCO-12A-CONSERVACAO-BARREIRAS-2026-12-01.md'));
+assert.ok(readmePlan.includes('MARCO-12A-CONSERVACAO-BARREIRAS-2026-12-01.md'));
+console.log('Conservation governance: P51-P60 and revised schedule verified');

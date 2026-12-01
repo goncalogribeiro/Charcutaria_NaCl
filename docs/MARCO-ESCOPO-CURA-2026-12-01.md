@@ -80,3 +80,7 @@ Numeração 12A.02C/02D e subsequentes é o **plano prospectivo aprovado**, pres
 
 ## Registro de aprovação e incerteza
 Mudança de escopo aprovada pelo usuário em 01/12/2026; revisão da terminologia **Charcutaria Científica** igualmente aprovada na sequência. Este marco não determina doses, regulamentação detalhada por produto, eficácia ou segurança; esses são temas explicitamente pendentes.
+
+
+## Aditivo aprovado em 01/12/2026 — cronograma orientado à ciência da conservação
+**A tabela histórica do cronograma acima foi substituída apenas quanto à ordem de execução**, não quanto aos identificadores nem à preservação dos registros. Nova sequência oficial e premissas **P51–P60** em **[MARCO-12A-CONSERVACAO-BARREIRAS-2026-12-01.md](MARCO-12A-CONSERVACAO-BARREIRAS-2026-12-01.md)**. Ordem: aceite funcional de carnes → fundamentos transversais 12A.02E → sais de cura 12A.02C → vegetais 12A.02D → processos 12A.06 → defumação 12A.05 → maturação 12A.07 → harmonização 12A.03 → formulação 12A.04 → integração 12A.08. **Formulações são posteriores ao estudo de barreiras e processos**. Nenhuma medição inexistente ou inferência por perda de massa pode liberar produto.
