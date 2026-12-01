@@ -1761,7 +1761,7 @@ const meatCatalog = {
           {
             "id": "MAGRET-EU2026",
             "url": "https://data.europa.eu/eli/reg_del/2026/343/oj",
-            "scope": "indexed definition (n); entry into application not reviewed"
+            "scope": "PDF oficial em português, art. 2(2)(n), art. 2(3), arts. 17–18 e Anexo I; definição e vigência revistas"
           }
         ],
         "displayPolicy": "documentary_note_subject_to_scope",
@@ -1843,7 +1843,7 @@ const meatCatalog = {
           {
             "id": "TURKEY-PASTRAMI2026",
             "url": "https://doi.org/10.3389/fnut.2026.1943445",
-            "scope": "indexed abstract only"
+            "scope": "PDF integral recebido: seção 2.1, Figura 1, Tabelas 1–4; inconsistências de aw, sal e texto vs. tabelas registradas"
           }
         ],
         "displayPolicy": "documentary_note_subject_to_scope",
