@@ -9,9 +9,13 @@ Estruturar processos de charcutaria **antes de formulações**, por espécie, ge
 | Etapa | Entrega | Estado |
 |---|---|---|
 | [12A.06.01](AUDITORIA-12A-06-01.md) | 16 operações, 8 famílias, 10 gates por perigo e etapa | Primeira rodada documental concluída |
-| 12A.06.02 | Profundidade por operação, metrologia proporcional, gradientes e variáveis | Pendente |
+| [12A.06.02](AUDITORIA-12A-06-02.md) | Comparabilidade de oito módulos, nove instrumentos e oito bloqueios de inferência | Primeira rodada documental concluída, sem liberação |
 | 12A.06.03 | Matriz de rastreabilidade das variantes e agenda de evidência ainda faltante | Pendente |
 | 12A.05 | Madeiras, fumaça, HAPs e processos de defumação | Posterior, sem receitas |
 | 12A.07 | Maturação, transferência de massa e gradientes | Posterior, sem modelos automáticos de segurança |
 
 **Regras negativas:** `safetyValidation=false`, `scienceValidated=false`, `legalApproval=false`, `operationalUse=false`; campos quantitativos por validar `null`. Toda norma estrangeira é referência científica, não norma brasileira. PR #2 permanece draft e main não é afetada.
+
+
+### Incremento 12A.06.02 — método e monitoramento proporcional (01/12/2026)
+Adicionados [AUDITORIA-12A-06-02.md](AUDITORIA-12A-06-02.md) e `data/research/meat-process-technology-12a06.json`: 9 fontes, 8 módulos, 9 instrumentos e 8 bloqueios. Diferencia medidas de rotina de validação sanitária, sal de formulação versus sal na fase aquosa, cinética de secagem e letalidade versus estabilização; sem receita ou parâmetros. Próximo gate: **12A.06.03**, rastreabilidade por variante.

@@ -707,3 +707,22 @@ for(const required of ['mass_loss_not_water_activity','cooking_lethality_not_coo
 assert.ok(fs.readFileSync('docs/AUDITORIA-12A-06-01.md','utf8').includes('Não existe tempo, temperatura'));
 assert.ok(fs.readFileSync('docs/MARCO-12A-06.md','utf8').includes('12A.06.02'));
 console.log('12A.06 technology process matrix: 16 operations, 8 flow families, 10 gates, no safety approval');
+
+
+// 12A.06.02: monitoring data must not grant safe processing or shelf-life.
+const procTech=JSON.parse(fs.readFileSync('data/research/meat-process-technology-12a06.json','utf8'));
+assert.equal(procTech.stage,'12A.06.02');
+for(const k of ['safetyValidation','scienceValidated','legalApproval','operationalUse'])assert.equal(procTech[k],false);
+for(const k of ['validatedRecipe','validatedCriticalLimits','validatedAw','validatedPh','validatedWaterPhaseSalt','validatedThermalHistory','validatedShelfLife','approvedHACCP','approvedCoolingProcedure','approvedProcess'])assert.equal(procTech[k],null);
+assert.equal(procTech.sources.length,9);assert.equal(procTech.modules.length,8);assert.equal(procTech.instruments.length,9);assert.equal(procTech.comparability.length,8);
+const techSources=new Set(procTech.sources.map(s=>s.id));assert.equal(techSources.size,9);
+for(const s of procTech.sources)assert.ok(s.url.startsWith('https://')&&s.locator&&s.limitation);
+const techOperations=new Set(procFlow.operations.map(x=>x.id));
+for(const m of procTech.modules){assert.ok(m.id&&m.mechanisms.length&&m.observables.length&&m.instruments.length&&m.criticalEvidence.length&&m.nonEquivalences.length);for(const id of m.operationIds)assert.ok(techOperations.has(id),'orphan operation '+id);for(const id of m.sourceIds)assert.ok(techSources.has(id),'orphan technical source '+id);}
+for(const i of procTech.instruments)assert.ok(i.measures.length&&i.doesNotProve.length&&i.qualification);
+for(const c of procTech.comparability)assert.ok(c.issue&&c.requiredEvidence&&c.blockingIfUnknown===true);
+assert.ok(procTech.guards.includes('mass_loss_is_not_aw'));
+assert.ok(procTech.guards.includes('cooking_not_cooling_stabilization'));
+assert.ok(fs.readFileSync('docs/AUDITORIA-12A-06-02.md','utf8').includes('sem receitas'));
+assert.ok(fs.readFileSync('docs/MARCO-12A-06.md','utf8').includes('AUDITORIA-12A-06-02.md'));
+console.log('12A.06.02: 8 modules, 9 instruments, 8 non-equivalence gates and all negative approvals');
