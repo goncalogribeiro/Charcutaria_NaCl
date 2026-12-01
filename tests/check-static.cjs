@@ -689,3 +689,21 @@ assert.ok(indirectRisk.scenarios.find(x=>x.id==='V05').disposition.includes('blo
 assert.ok(fs.readFileSync('docs/AUDITORIA-12A-02D-03.md','utf8').includes('não vinculante'));
 assert.ok(fs.readFileSync('docs/MARCO-12A-02D.md','utf8').includes('AUDITORIA-12A-02D-03.md'));
 console.log('Vegetal indirect curing legal synthesis: 14 sources, 7 claims, 7 hazards, 8 gates, no regulatory approval');
+
+
+// 12A.06.01 process flows: non-operational, validated neither thermally nor by aw.
+const procFlow=JSON.parse(fs.readFileSync('data/research/meat-process-flows-12a06.json','utf8'));
+assert.equal(procFlow.stage,'12A.06.01');
+for(const k of ['scienceValidated','safetyValidation','legalApproval','operationalUse'])assert.equal(procFlow[k],false);
+for(const k of ['validatedTemperature','validatedTime','validatedAw','validatedPh','validatedSaltWaterPhase','validatedMassLoss','validatedShelfLife','approvedHazardControl','approvedProcessFlow','processSpecificLegalClearance'])assert.equal(procFlow[k],null);
+assert.equal(procFlow.sources.length,10);assert.equal(procFlow.operations.length,16);assert.equal(procFlow.flowFamilies.length,8);assert.equal(procFlow.gates.length,10);
+const processSources=new Set(procFlow.sources.map(s=>s.id));assert.equal(processSources.size,procFlow.sources.length);
+for(const s of procFlow.sources)assert.ok(s.url.startsWith('https://')&&s.locator&&s.access&&s.caution);
+const opIds=new Set(procFlow.operations.map(o=>o.id));assert.equal(opIds.size,procFlow.operations.length);
+for(const o of procFlow.operations){assert.ok(o.name&&o.category&&o.mechanisms.length&&o.hazards.length&&o.records.length&&o.requiresValidation.length&&o.sources.length);for(const id of o.sources)assert.ok(processSources.has(id),'orphan operation source '+id);}
+for(const f of procFlow.flowFamilies){assert.ok(f.family&&f.examples.length&&f.sequence.length&&f.essentialHazards.length&&f.consumptionStatus&&f.limitations.length);for(const op of f.sequence)assert.ok(opIds.has(op),'unknown flow operation '+op);for(const b of f.branches){assert.ok(b.condition&&b.status&&b.placement);assert.ok(opIds.has(b.insert),'unknown branch operation '+b.insert);}}
+for(const g of procFlow.gates)assert.ok(g.id&&g.question&&g.evidence&&g.unknownEffect==='hold');
+for(const required of ['mass_loss_not_water_activity','cooking_lethality_not_cooling_stabilization','RTE_requires_product_specific_validation','smoking_is_not_automatic_lethality','foreign_guideline_not_Brazilian_rule'])assert.ok(procFlow.crossCuttingGuards.includes(required));
+assert.ok(fs.readFileSync('docs/AUDITORIA-12A-06-01.md','utf8').includes('Não existe tempo, temperatura'));
+assert.ok(fs.readFileSync('docs/MARCO-12A-06.md','utf8').includes('12A.06.02'));
+console.log('12A.06 technology process matrix: 16 operations, 8 flow families, 10 gates, no safety approval');
