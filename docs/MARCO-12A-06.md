@@ -10,7 +10,7 @@ Estruturar processos de charcutaria **antes de formulações**, por espécie, ge
 |---|---|---|
 | [12A.06.01](AUDITORIA-12A-06-01.md) | 16 operações, 8 famílias, 10 gates por perigo e etapa | Primeira rodada documental concluída |
 | [12A.06.02](AUDITORIA-12A-06-02.md) | Comparabilidade de oito módulos, nove instrumentos e oito bloqueios de inferência | Primeira rodada documental concluída, sem liberação |
-| 12A.06.03 | Matriz de rastreabilidade das variantes e agenda de evidência ainda faltante | Pendente |
+| [12A.06.03](AUDITORIA-12A-06-03.md) | Vínculo documental de 29 históricos e 13 candidatos a F01–F08 e oito prioridades bloqueantes | Primeira rodada documental concluída, sem liberação |
 | 12A.05 | Madeiras, fumaça, HAPs e processos de defumação | Posterior, sem receitas |
 | 12A.07 | Maturação, transferência de massa e gradientes | Posterior, sem modelos automáticos de segurança |
 
@@ -19,3 +19,7 @@ Estruturar processos de charcutaria **antes de formulações**, por espécie, ge
 
 ### Incremento 12A.06.02 — método e monitoramento proporcional (01/12/2026)
 Adicionados [AUDITORIA-12A-06-02.md](AUDITORIA-12A-06-02.md) e `data/research/meat-process-technology-12a06.json`: 9 fontes, 8 módulos, 9 instrumentos e 8 bloqueios. Diferencia medidas de rotina de validação sanitária, sal de formulação versus sal na fase aquosa, cinética de secagem e letalidade versus estabilização; sem receita ou parâmetros. Próximo gate: **12A.06.03**, rastreabilidade por variante.
+
+
+### Incremento 12A.06.03 — rastreabilidade do catálogo (01/12/2026)
+Criados [AUDITORIA-12A-06-03.md](AUDITORIA-12A-06-03.md) e `data/research/meat-process-traceability-12a06.json`. Reconciliação por leitura do catálogo real: 29 produtos com IDs originais, 13 candidatos não selecionados indexados sem criar produto, 16 matérias-primas, quatro grupos, oito famílias e oito prioridades. Associações são **hipóteses documentais**, não confirmação tecnológica nem liberação de RTE/NaCl/qualquer dose. A primeira rodada 12A.06.01–03 encerra-se documentalmente, abrindo **12A.05.01 — madeiras, fumaça e perigos**.

@@ -726,3 +726,24 @@ assert.ok(procTech.guards.includes('cooking_not_cooling_stabilization'));
 assert.ok(fs.readFileSync('docs/AUDITORIA-12A-06-02.md','utf8').includes('sem receitas'));
 assert.ok(fs.readFileSync('docs/MARCO-12A-06.md','utf8').includes('AUDITORIA-12A-06-02.md'));
 console.log('12A.06.02: 8 modules, 9 instruments, 8 non-equivalence gates and all negative approvals');
+
+
+// 12A.06.03 traceability is checked against the actual static catalog without mutating it.
+const procTrace=JSON.parse(fs.readFileSync('data/research/meat-process-traceability-12a06.json','utf8'));
+assert.equal(procTrace.stage,'12A.06.03');
+for(const k of ['scienceValidated','safetyValidation','legalApproval','operationalUse'])assert.equal(procTrace[k],false);
+for(const k of ['approvedRecipe','approvedProcess','validatedAw','validatedPh','validatedTimeTemperature','validatedShelfLife','validatedCuringStrategy','validatedHazardControl','approvedProductPromotion'])assert.equal(procTrace[k],null);
+assert.equal(procTrace.links.length,42);assert.equal(procTrace.priorities.length,8);assert.equal(procTrace.sources.length,7);
+assert.equal(procTrace.catalogSignature.historicalProducts,29);assert.equal(procTrace.catalogSignature.additionalProductCandidates,13);
+const catalogNow=(()=>{const t=fs.readFileSync('data/catalog/meats.js','utf8');return JSON.parse(t.slice(t.indexOf('{'),t.lastIndexOf(';')));})();
+assert.equal(catalogNow.products.length,29);assert.equal(catalogNow.additionalProductCandidates.length,13);assert.equal(catalogNow.materials.length,16);
+const traceIds=new Set();const traceFamilies=new Set(procFlow.flowFamilies.map(x=>x.id));
+for(const link of procTrace.links){assert.ok(!traceIds.has(link.id));traceIds.add(link.id);assert.ok(link.groupId&&link.sourceName&&link.familyHypotheses.length&&link.validationGaps.length&&link.targetHazards.length);assert.equal(link.safetyValidated,false);assert.equal(link.legalApproved,false);assert.equal(link.operationalUse,false);for(const k of ['approvedProcess','validatedParameters','validatedShelfLife','consumptionClass','specificLegalIdentity'])assert.equal(link[k],null);for(const family of link.familyHypotheses)assert.ok(traceFamilies.has(family),'unknown flow family '+family);const actual=(link.sourceCollection==='products'?catalogNow.products:catalogNow.additionalProductCandidates)[link.sourceIndex];assert.ok(actual,'out of bounds catalog index');assert.equal(actual.groupId,link.groupId);assert.equal(actual.legacyName||actual.name,link.sourceName);if(link.sourceCollection==='products')assert.equal(actual.id,link.sourceId);else assert.equal(actual.sourceId,link.sourceEvidenceId);}
+assert.equal(procTrace.links.filter(x=>x.sourceCollection==='products').length,29);
+assert.equal(procTrace.links.filter(x=>x.sourceCollection==='additionalProductCandidates').length,13);
+for(const s of procTrace.sources)assert.ok(s.url.startsWith('https://')&&s.locator&&s.caution);
+for(const p of procTrace.priorities)assert.ok(p.id&&p.priority&&p.scope&&p.blockingQuestion&&p.requiredEvidence);
+for(const g of ['family_links_are_hypotheses_not_methods','all_candidates_remain_not_selected','RTE_not_assumed','no_automatic_nitrite_omission'])assert.ok(procTrace.guardrails.includes(g));
+assert.ok(fs.readFileSync('docs/AUDITORIA-12A-06-03.md','utf8').includes('42 vínculos'));
+assert.ok(fs.readFileSync('docs/MARCO-12A-06.md','utf8').includes('AUDITORIA-12A-06-03.md'));
+console.log('12A.06.03 traceability: 29 original products, 13 non-selected candidates, 8 process families, no safety promotion');

@@ -1,0 +1,1834 @@
+{
+  "schemaVersion": 1,
+  "stage": "12A.06.03",
+  "asOf": "2026-12-01",
+  "baselineCommit": "ff220f9109d5e916121c34939115ea425abd383c",
+  "status": "live_catalog_reconciled_research_only_no_recipe_or_method_assignment",
+  "catalogPath": "data/catalog/meats.js",
+  "catalogSignature": {
+    "historicalProducts": 29,
+    "additionalProductCandidates": 13,
+    "materialCount": 16,
+    "commercialGroups": 4,
+    "distribution": {
+      "suina": {
+        "legacy": 10,
+        "candidates": 3
+      },
+      "bovina": {
+        "legacy": 9,
+        "candidates": 1
+      },
+      "ovina": {
+        "legacy": 5,
+        "candidates": 7
+      },
+      "aves": {
+        "legacy": 5,
+        "candidates": 2
+      }
+    }
+  },
+  "sources": [
+    {
+      "id": "REPO_CATALOG",
+      "title": "Catálogo documental dos 29 produtos e 13 candidatos",
+      "url": "https://github.com/goncalogribeiro/Charcutaria_NaCl/blob/research/base-cientifica-v1.1/data/catalog/meats.js",
+      "locator": "products e additionalProductCandidates; identificadores originais, grupo e ressalvas",
+      "type": "repository_baseline",
+      "caution": "Nomes/ingredientes históricos não comprovam processo de fabricação ou segurança."
+    },
+    {
+      "id": "REPO_FLOW",
+      "title": "12A.06.01, matriz de famílias e operações",
+      "url": "https://github.com/goncalogribeiro/Charcutaria_NaCl/blob/research/base-cientifica-v1.1/data/research/meat-process-flows-12a06.json",
+      "locator": "operations, flowFamilies F01–F08 e gates G1–G10",
+      "type": "repository_baseline",
+      "caution": "Fluxos são exemplos documentais não operacionais."
+    },
+    {
+      "id": "REPO_TECH",
+      "title": "12A.06.02, processos e metrologia",
+      "url": "https://github.com/goncalogribeiro/Charcutaria_NaCl/blob/research/base-cientifica-v1.1/data/research/meat-process-technology-12a06.json",
+      "locator": "modules M01–M08, instruments e comparability",
+      "type": "repository_baseline",
+      "caution": "Monitoramento não constitui validação."
+    },
+    {
+      "id": "MAPA_IN92",
+      "title": "MAPA IN 92/2020",
+      "url": "https://www.gov.br/agricultura/pt-br/assuntos/inspecao/produtos-animal/legislacao/IN922020RTCharqueCarneSalgadaMidoSalgado.pdf",
+      "locator": "Arts. 4º e 16, obrigações segundo identidade",
+      "type": "Brazilian_RTIQ",
+      "caution": "Não equiparar charque, jerky e carne salgada curada dessecada."
+    },
+    {
+      "id": "MAPA_IN22",
+      "title": "MAPA IN 22/2000",
+      "url": "https://www.gov.br/agricultura/pt-br/assuntos/inspecao/produtos-animal/legislacao/IN222000RTsalamesalaminhocopaprescrupresparmalingcolpepperoni.pdf/@@download/file",
+      "locator": "RTIQ copa/salame/Parma/presunto cru, conforme 12A.02C.02",
+      "type": "Brazilian_RTIQ",
+      "caution": "Um nome estrangeiro não comprova correspondência legal."
+    },
+    {
+      "id": "FSIS_RTE",
+      "title": "USDA-FSIS Ready-to-Eat Fermented, Salt-Cured, and Dried Products Guideline",
+      "url": "https://fsistraining.fsis.usda.gov/pluginfile.php/34201/mod_resource/content/1/FSIS%20Ready-to-Eat%20Fermented%2C%20Salt-Cured%2C%20and%20Dried%20Products%20Guideline%20.pdf",
+      "locator": "2023, validação científica e registros por matriz, previamente documentados em 12A.06.01",
+      "type": "foreign_reference",
+      "caution": "Não concede aprovação brasileira ou receita."
+    },
+    {
+      "id": "CODEX_HACCP",
+      "title": "Codex Alimentarius CXC 1-1969, princípios gerais de higiene",
+      "url": "https://www.fao.org/4/w6419e/w6419e03.htm",
+      "locator": "princípios APPCC e confirmação de fluxograma; página histórica de apoio metodológico",
+      "type": "international_reference",
+      "caution": "Documento online histórico, não análise integral da edição atual."
+    }
+  ],
+  "familyDefinitionsRef": "data/research/meat-process-flows-12a06.json",
+  "technologyDefinitionsRef": "data/research/meat-process-technology-12a06.json",
+  "links": [
+    {
+      "id": "suina-bacon",
+      "sourceCollection": "products",
+      "sourceIndex": 0,
+      "sourceId": "suina-bacon",
+      "sourceName": "Bacon",
+      "groupId": "suina",
+      "familyHypotheses": [
+        "F07"
+      ],
+      "candidateStatus": "historical_product_documentary_only",
+      "identificationConfidence": "name_only_hypothesis_not_production_method",
+      "safetyValidated": false,
+      "legalApproved": false,
+      "operationalUse": false,
+      "approvedProcess": null,
+      "validatedParameters": null,
+      "validatedShelfLife": null,
+      "consumptionClass": null,
+      "specificLegalIdentity": null,
+      "validationGaps": [
+        "Identificar método e ingredientes reais da variante sem transplantar processo por nome",
+        "Reconhecer a finalidade de consumo e condições de armazenamento",
+        "Determinar geometria, anatomia e matéria-prima quando não documentadas",
+        "Verificar RTIQ e conformidade de agentes de cura por identidade",
+        "Demonstrar controle dos perigos relevantes antes, durante e após barreiras"
+      ],
+      "targetHazards": [
+        "Salmonella",
+        "Listeria",
+        "S. aureus / enterotoxina",
+        "C. botulinum",
+        "Trichinella se pertinente"
+      ],
+      "sourceStatus": "live_catalog_legacy_research_only",
+      "qualification": "Vínculo por denominação, não equivalente a confirmação tecnológica.",
+      "sourceCitation": "data/catalog/meats.js — products",
+      "sourceEvidenceId": null
+    },
+    {
+      "id": "suina-prosciutto-di-parma",
+      "sourceCollection": "products",
+      "sourceIndex": 1,
+      "sourceId": "suina-prosciutto-di-parma",
+      "sourceName": "Prosciutto di Parma",
+      "groupId": "suina",
+      "familyHypotheses": [
+        "F02"
+      ],
+      "candidateStatus": "historical_product_documentary_only",
+      "identificationConfidence": "name_only_hypothesis_not_production_method",
+      "safetyValidated": false,
+      "legalApproved": false,
+      "operationalUse": false,
+      "approvedProcess": null,
+      "validatedParameters": null,
+      "validatedShelfLife": null,
+      "consumptionClass": null,
+      "specificLegalIdentity": null,
+      "validationGaps": [
+        "Identificar método e ingredientes reais da variante sem transplantar processo por nome",
+        "Reconhecer a finalidade de consumo e condições de armazenamento",
+        "Determinar geometria, anatomia e matéria-prima quando não documentadas",
+        "Verificar RTIQ e conformidade de agentes de cura por identidade",
+        "Demonstrar controle dos perigos relevantes antes, durante e após barreiras"
+      ],
+      "targetHazards": [
+        "Salmonella",
+        "Listeria",
+        "S. aureus / enterotoxina",
+        "C. botulinum",
+        "Trichinella se pertinente"
+      ],
+      "sourceStatus": "live_catalog_legacy_research_only",
+      "qualification": "Identidade italiana e designação protegida; não presumir equivalência ao RTIQ brasileiro presunto tipo Parma.",
+      "sourceCitation": "data/catalog/meats.js — products",
+      "sourceEvidenceId": null
+    },
+    {
+      "id": "suina-pancetta",
+      "sourceCollection": "products",
+      "sourceIndex": 2,
+      "sourceId": "suina-pancetta",
+      "sourceName": "Pancetta",
+      "groupId": "suina",
+      "familyHypotheses": [
+        "F02"
+      ],
+      "candidateStatus": "historical_product_documentary_only",
+      "identificationConfidence": "name_only_hypothesis_not_production_method",
+      "safetyValidated": false,
+      "legalApproved": false,
+      "operationalUse": false,
+      "approvedProcess": null,
+      "validatedParameters": null,
+      "validatedShelfLife": null,
+      "consumptionClass": null,
+      "specificLegalIdentity": null,
+      "validationGaps": [
+        "Identificar método e ingredientes reais da variante sem transplantar processo por nome",
+        "Reconhecer a finalidade de consumo e condições de armazenamento",
+        "Determinar geometria, anatomia e matéria-prima quando não documentadas",
+        "Verificar RTIQ e conformidade de agentes de cura por identidade",
+        "Demonstrar controle dos perigos relevantes antes, durante e após barreiras"
+      ],
+      "targetHazards": [
+        "Salmonella",
+        "Listeria",
+        "S. aureus / enterotoxina",
+        "C. botulinum",
+        "Trichinella se pertinente"
+      ],
+      "sourceStatus": "live_catalog_legacy_research_only",
+      "qualification": "Vínculo por denominação, não equivalente a confirmação tecnológica.",
+      "sourceCitation": "data/catalog/meats.js — products",
+      "sourceEvidenceId": null
+    },
+    {
+      "id": "suina-guanciale",
+      "sourceCollection": "products",
+      "sourceIndex": 3,
+      "sourceId": "suina-guanciale",
+      "sourceName": "Guanciale",
+      "groupId": "suina",
+      "familyHypotheses": [
+        "F02"
+      ],
+      "candidateStatus": "historical_product_documentary_only",
+      "identificationConfidence": "name_only_hypothesis_not_production_method",
+      "safetyValidated": false,
+      "legalApproved": false,
+      "operationalUse": false,
+      "approvedProcess": null,
+      "validatedParameters": null,
+      "validatedShelfLife": null,
+      "consumptionClass": null,
+      "specificLegalIdentity": null,
+      "validationGaps": [
+        "Identificar método e ingredientes reais da variante sem transplantar processo por nome",
+        "Reconhecer a finalidade de consumo e condições de armazenamento",
+        "Determinar geometria, anatomia e matéria-prima quando não documentadas",
+        "Verificar RTIQ e conformidade de agentes de cura por identidade",
+        "Demonstrar controle dos perigos relevantes antes, durante e após barreiras"
+      ],
+      "targetHazards": [
+        "Salmonella",
+        "Listeria",
+        "S. aureus / enterotoxina",
+        "C. botulinum",
+        "Trichinella se pertinente"
+      ],
+      "sourceStatus": "live_catalog_legacy_research_only",
+      "qualification": "Vínculo por denominação, não equivalente a confirmação tecnológica.",
+      "sourceCitation": "data/catalog/meats.js — products",
+      "sourceEvidenceId": null
+    },
+    {
+      "id": "suina-coppa",
+      "sourceCollection": "products",
+      "sourceIndex": 4,
+      "sourceId": "suina-coppa",
+      "sourceName": "Coppa",
+      "groupId": "suina",
+      "familyHypotheses": [
+        "F02"
+      ],
+      "candidateStatus": "historical_product_documentary_only",
+      "identificationConfidence": "name_only_hypothesis_not_production_method",
+      "safetyValidated": false,
+      "legalApproved": false,
+      "operationalUse": false,
+      "approvedProcess": null,
+      "validatedParameters": null,
+      "validatedShelfLife": null,
+      "consumptionClass": null,
+      "specificLegalIdentity": null,
+      "validationGaps": [
+        "Identificar método e ingredientes reais da variante sem transplantar processo por nome",
+        "Reconhecer a finalidade de consumo e condições de armazenamento",
+        "Determinar geometria, anatomia e matéria-prima quando não documentadas",
+        "Verificar RTIQ e conformidade de agentes de cura por identidade",
+        "Demonstrar controle dos perigos relevantes antes, durante e após barreiras"
+      ],
+      "targetHazards": [
+        "Salmonella",
+        "Listeria",
+        "S. aureus / enterotoxina",
+        "C. botulinum",
+        "Trichinella se pertinente"
+      ],
+      "sourceStatus": "live_catalog_legacy_research_only",
+      "qualification": "Verificar correspondência Coppa/Copa e RTIQ específico para nitrito/nitrato; identidade cultural não é liberação.",
+      "sourceCitation": "data/catalog/meats.js — products",
+      "sourceEvidenceId": null
+    },
+    {
+      "id": "suina-lonza",
+      "sourceCollection": "products",
+      "sourceIndex": 5,
+      "sourceId": "suina-lonza",
+      "sourceName": "Lonza",
+      "groupId": "suina",
+      "familyHypotheses": [
+        "F02"
+      ],
+      "candidateStatus": "historical_product_documentary_only",
+      "identificationConfidence": "name_only_hypothesis_not_production_method",
+      "safetyValidated": false,
+      "legalApproved": false,
+      "operationalUse": false,
+      "approvedProcess": null,
+      "validatedParameters": null,
+      "validatedShelfLife": null,
+      "consumptionClass": null,
+      "specificLegalIdentity": null,
+      "validationGaps": [
+        "Identificar método e ingredientes reais da variante sem transplantar processo por nome",
+        "Reconhecer a finalidade de consumo e condições de armazenamento",
+        "Determinar geometria, anatomia e matéria-prima quando não documentadas",
+        "Verificar RTIQ e conformidade de agentes de cura por identidade",
+        "Demonstrar controle dos perigos relevantes antes, durante e após barreiras"
+      ],
+      "targetHazards": [
+        "Salmonella",
+        "Listeria",
+        "S. aureus / enterotoxina",
+        "C. botulinum",
+        "Trichinella se pertinente"
+      ],
+      "sourceStatus": "live_catalog_legacy_research_only",
+      "qualification": "Vínculo por denominação, não equivalente a confirmação tecnológica.",
+      "sourceCitation": "data/catalog/meats.js — products",
+      "sourceEvidenceId": null
+    },
+    {
+      "id": "suina-lardo",
+      "sourceCollection": "products",
+      "sourceIndex": 6,
+      "sourceId": "suina-lardo",
+      "sourceName": "Lardo",
+      "groupId": "suina",
+      "familyHypotheses": [
+        "F02"
+      ],
+      "candidateStatus": "historical_product_documentary_only",
+      "identificationConfidence": "name_only_hypothesis_not_production_method",
+      "safetyValidated": false,
+      "legalApproved": false,
+      "operationalUse": false,
+      "approvedProcess": null,
+      "validatedParameters": null,
+      "validatedShelfLife": null,
+      "consumptionClass": null,
+      "specificLegalIdentity": null,
+      "validationGaps": [
+        "Identificar método e ingredientes reais da variante sem transplantar processo por nome",
+        "Reconhecer a finalidade de consumo e condições de armazenamento",
+        "Determinar geometria, anatomia e matéria-prima quando não documentadas",
+        "Verificar RTIQ e conformidade de agentes de cura por identidade",
+        "Demonstrar controle dos perigos relevantes antes, durante e após barreiras"
+      ],
+      "targetHazards": [
+        "Salmonella",
+        "Listeria",
+        "S. aureus / enterotoxina",
+        "C. botulinum",
+        "Trichinella se pertinente"
+      ],
+      "sourceStatus": "live_catalog_legacy_research_only",
+      "qualification": "Vínculo por denominação, não equivalente a confirmação tecnológica.",
+      "sourceCitation": "data/catalog/meats.js — products",
+      "sourceEvidenceId": null
+    },
+    {
+      "id": "suina-chourico",
+      "sourceCollection": "products",
+      "sourceIndex": 7,
+      "sourceId": "suina-chourico",
+      "sourceName": "Chouriço",
+      "groupId": "suina",
+      "familyHypotheses": [
+        "F03",
+        "F07",
+        "F08"
+      ],
+      "candidateStatus": "historical_product_documentary_only",
+      "identificationConfidence": "name_only_hypothesis_not_production_method",
+      "safetyValidated": false,
+      "legalApproved": false,
+      "operationalUse": false,
+      "approvedProcess": null,
+      "validatedParameters": null,
+      "validatedShelfLife": null,
+      "consumptionClass": null,
+      "specificLegalIdentity": null,
+      "validationGaps": [
+        "Identificar método e ingredientes reais da variante sem transplantar processo por nome",
+        "Reconhecer a finalidade de consumo e condições de armazenamento",
+        "Determinar geometria, anatomia e matéria-prima quando não documentadas",
+        "Verificar RTIQ e conformidade de agentes de cura por identidade",
+        "Demonstrar controle dos perigos relevantes antes, durante e após barreiras"
+      ],
+      "targetHazards": [
+        "Salmonella",
+        "Listeria",
+        "S. aureus / enterotoxina",
+        "C. botulinum",
+        "Trichinella se pertinente"
+      ],
+      "sourceStatus": "live_catalog_legacy_research_only",
+      "qualification": "Chouriço agrupa variantes frescas, secas/fermentadas e defumadas; os três fluxos são hipóteses alternativas, não sequência conjunta.",
+      "sourceCitation": "data/catalog/meats.js — products",
+      "sourceEvidenceId": null
+    },
+    {
+      "id": "suina-salame",
+      "sourceCollection": "products",
+      "sourceIndex": 8,
+      "sourceId": "suina-salame",
+      "sourceName": "Salame",
+      "groupId": "suina",
+      "familyHypotheses": [
+        "F03"
+      ],
+      "candidateStatus": "historical_product_documentary_only",
+      "identificationConfidence": "name_only_hypothesis_not_production_method",
+      "safetyValidated": false,
+      "legalApproved": false,
+      "operationalUse": false,
+      "approvedProcess": null,
+      "validatedParameters": null,
+      "validatedShelfLife": null,
+      "consumptionClass": null,
+      "specificLegalIdentity": null,
+      "validationGaps": [
+        "Identificar método e ingredientes reais da variante sem transplantar processo por nome",
+        "Reconhecer a finalidade de consumo e condições de armazenamento",
+        "Determinar geometria, anatomia e matéria-prima quando não documentadas",
+        "Verificar RTIQ e conformidade de agentes de cura por identidade",
+        "Demonstrar controle dos perigos relevantes antes, durante e após barreiras"
+      ],
+      "targetHazards": [
+        "Salmonella",
+        "Listeria",
+        "S. aureus / enterotoxina",
+        "C. botulinum",
+        "Trichinella se pertinente"
+      ],
+      "sourceStatus": "live_catalog_legacy_research_only",
+      "qualification": "Categoria salame exige verificação do agente de cura e desfechos em embutido fermentado.",
+      "sourceCitation": "data/catalog/meats.js — products",
+      "sourceEvidenceId": null
+    },
+    {
+      "id": "suina-speck",
+      "sourceCollection": "products",
+      "sourceIndex": 9,
+      "sourceId": "suina-speck",
+      "sourceName": "Speck",
+      "groupId": "suina",
+      "familyHypotheses": [
+        "F02",
+        "F07"
+      ],
+      "candidateStatus": "historical_product_documentary_only",
+      "identificationConfidence": "name_only_hypothesis_not_production_method",
+      "safetyValidated": false,
+      "legalApproved": false,
+      "operationalUse": false,
+      "approvedProcess": null,
+      "validatedParameters": null,
+      "validatedShelfLife": null,
+      "consumptionClass": null,
+      "specificLegalIdentity": null,
+      "validationGaps": [
+        "Identificar método e ingredientes reais da variante sem transplantar processo por nome",
+        "Reconhecer a finalidade de consumo e condições de armazenamento",
+        "Determinar geometria, anatomia e matéria-prima quando não documentadas",
+        "Verificar RTIQ e conformidade de agentes de cura por identidade",
+        "Demonstrar controle dos perigos relevantes antes, durante e após barreiras"
+      ],
+      "targetHazards": [
+        "Salmonella",
+        "Listeria",
+        "S. aureus / enterotoxina",
+        "C. botulinum",
+        "Trichinella se pertinente"
+      ],
+      "sourceStatus": "live_catalog_legacy_research_only",
+      "qualification": "Defumação/fase de maturação depende da variante; detalhamento em 12A.05/07.",
+      "sourceCitation": "data/catalog/meats.js — products",
+      "sourceEvidenceId": null
+    },
+    {
+      "id": "bovina-pastrami",
+      "sourceCollection": "products",
+      "sourceIndex": 10,
+      "sourceId": "bovina-pastrami",
+      "sourceName": "Pastrami",
+      "groupId": "bovina",
+      "familyHypotheses": [
+        "F07",
+        "F04"
+      ],
+      "candidateStatus": "historical_product_documentary_only",
+      "identificationConfidence": "name_only_hypothesis_not_production_method",
+      "safetyValidated": false,
+      "legalApproved": false,
+      "operationalUse": false,
+      "approvedProcess": null,
+      "validatedParameters": null,
+      "validatedShelfLife": null,
+      "consumptionClass": null,
+      "specificLegalIdentity": null,
+      "validationGaps": [
+        "Identificar método e ingredientes reais da variante sem transplantar processo por nome",
+        "Reconhecer a finalidade de consumo e condições de armazenamento",
+        "Determinar geometria, anatomia e matéria-prima quando não documentadas",
+        "Verificar RTIQ e conformidade de agentes de cura por identidade",
+        "Demonstrar controle dos perigos relevantes antes, durante e após barreiras"
+      ],
+      "targetHazards": [
+        "STEC",
+        "Salmonella",
+        "Listeria",
+        "S. aureus / enterotoxina",
+        "C. botulinum"
+      ],
+      "sourceStatus": "live_catalog_legacy_research_only",
+      "qualification": "Há variantes com tratamento térmico e fumaça; verificar método e consumo antes de escolher fluxo.",
+      "sourceCitation": "data/catalog/meats.js — products",
+      "sourceEvidenceId": null
+    },
+    {
+      "id": "bovina-bresaola",
+      "sourceCollection": "products",
+      "sourceIndex": 11,
+      "sourceId": "bovina-bresaola",
+      "sourceName": "Bresaola",
+      "groupId": "bovina",
+      "familyHypotheses": [
+        "F02"
+      ],
+      "candidateStatus": "historical_product_documentary_only",
+      "identificationConfidence": "name_only_hypothesis_not_production_method",
+      "safetyValidated": false,
+      "legalApproved": false,
+      "operationalUse": false,
+      "approvedProcess": null,
+      "validatedParameters": null,
+      "validatedShelfLife": null,
+      "consumptionClass": null,
+      "specificLegalIdentity": null,
+      "validationGaps": [
+        "Identificar método e ingredientes reais da variante sem transplantar processo por nome",
+        "Reconhecer a finalidade de consumo e condições de armazenamento",
+        "Determinar geometria, anatomia e matéria-prima quando não documentadas",
+        "Verificar RTIQ e conformidade de agentes de cura por identidade",
+        "Demonstrar controle dos perigos relevantes antes, durante e após barreiras"
+      ],
+      "targetHazards": [
+        "STEC",
+        "Salmonella",
+        "Listeria",
+        "S. aureus / enterotoxina",
+        "C. botulinum"
+      ],
+      "sourceStatus": "live_catalog_legacy_research_only",
+      "qualification": "Vínculo por denominação, não equivalente a confirmação tecnológica.",
+      "sourceCitation": "data/catalog/meats.js — products",
+      "sourceEvidenceId": null
+    },
+    {
+      "id": "bovina-biltong",
+      "sourceCollection": "products",
+      "sourceIndex": 12,
+      "sourceId": "bovina-biltong",
+      "sourceName": "Biltong",
+      "groupId": "bovina",
+      "familyHypotheses": [
+        "F01"
+      ],
+      "candidateStatus": "historical_product_documentary_only",
+      "identificationConfidence": "name_only_hypothesis_not_production_method",
+      "safetyValidated": false,
+      "legalApproved": false,
+      "operationalUse": false,
+      "approvedProcess": null,
+      "validatedParameters": null,
+      "validatedShelfLife": null,
+      "consumptionClass": null,
+      "specificLegalIdentity": null,
+      "validationGaps": [
+        "Identificar método e ingredientes reais da variante sem transplantar processo por nome",
+        "Reconhecer a finalidade de consumo e condições de armazenamento",
+        "Determinar geometria, anatomia e matéria-prima quando não documentadas",
+        "Verificar RTIQ e conformidade de agentes de cura por identidade",
+        "Demonstrar controle dos perigos relevantes antes, durante e após barreiras"
+      ],
+      "targetHazards": [
+        "STEC",
+        "Salmonella",
+        "Listeria",
+        "S. aureus / enterotoxina",
+        "C. botulinum"
+      ],
+      "sourceStatus": "live_catalog_legacy_research_only",
+      "qualification": "Vínculo por denominação, não equivalente a confirmação tecnológica.",
+      "sourceCitation": "data/catalog/meats.js — products",
+      "sourceEvidenceId": null
+    },
+    {
+      "id": "bovina-jerky",
+      "sourceCollection": "products",
+      "sourceIndex": 13,
+      "sourceId": "bovina-jerky",
+      "sourceName": "Jerky",
+      "groupId": "bovina",
+      "familyHypotheses": [
+        "F01",
+        "F04"
+      ],
+      "candidateStatus": "historical_product_documentary_only",
+      "identificationConfidence": "name_only_hypothesis_not_production_method",
+      "safetyValidated": false,
+      "legalApproved": false,
+      "operationalUse": false,
+      "approvedProcess": null,
+      "validatedParameters": null,
+      "validatedShelfLife": null,
+      "consumptionClass": null,
+      "specificLegalIdentity": null,
+      "validationGaps": [
+        "Identificar método e ingredientes reais da variante sem transplantar processo por nome",
+        "Reconhecer a finalidade de consumo e condições de armazenamento",
+        "Determinar geometria, anatomia e matéria-prima quando não documentadas",
+        "Verificar RTIQ e conformidade de agentes de cura por identidade",
+        "Demonstrar controle dos perigos relevantes antes, durante e após barreiras"
+      ],
+      "targetHazards": [
+        "STEC",
+        "Salmonella",
+        "Listeria",
+        "S. aureus / enterotoxina",
+        "C. botulinum"
+      ],
+      "sourceStatus": "live_catalog_legacy_research_only",
+      "qualification": "A denominação jerky histórica pode diferir de carne salgada curada dessecada brasileira; confirmar identidade e processo real.",
+      "sourceCitation": "data/catalog/meats.js — products",
+      "sourceEvidenceId": null
+    },
+    {
+      "id": "bovina-charque",
+      "sourceCollection": "products",
+      "sourceIndex": 14,
+      "sourceId": "bovina-charque",
+      "sourceName": "Charque",
+      "groupId": "bovina",
+      "familyHypotheses": [
+        "F01"
+      ],
+      "candidateStatus": "historical_product_documentary_only",
+      "identificationConfidence": "name_only_hypothesis_not_production_method",
+      "safetyValidated": false,
+      "legalApproved": false,
+      "operationalUse": false,
+      "approvedProcess": null,
+      "validatedParameters": null,
+      "validatedShelfLife": null,
+      "consumptionClass": null,
+      "specificLegalIdentity": null,
+      "validationGaps": [
+        "Identificar método e ingredientes reais da variante sem transplantar processo por nome",
+        "Reconhecer a finalidade de consumo e condições de armazenamento",
+        "Determinar geometria, anatomia e matéria-prima quando não documentadas",
+        "Verificar RTIQ e conformidade de agentes de cura por identidade",
+        "Demonstrar controle dos perigos relevantes antes, durante e após barreiras"
+      ],
+      "targetHazards": [
+        "STEC",
+        "Salmonella",
+        "Listeria",
+        "S. aureus / enterotoxina",
+        "C. botulinum"
+      ],
+      "sourceStatus": "live_catalog_legacy_research_only",
+      "qualification": "Distinguir charque de carne salgada curada dessecada no RTIQ MAPA IN 92/2020.",
+      "sourceCitation": "data/catalog/meats.js — products",
+      "sourceEvidenceId": null
+    },
+    {
+      "id": "bovina-carne-de-sol",
+      "sourceCollection": "products",
+      "sourceIndex": 15,
+      "sourceId": "bovina-carne-de-sol",
+      "sourceName": "Carne-de-sol",
+      "groupId": "bovina",
+      "familyHypotheses": [
+        "F01",
+        "F08"
+      ],
+      "candidateStatus": "historical_product_documentary_only",
+      "identificationConfidence": "name_only_hypothesis_not_production_method",
+      "safetyValidated": false,
+      "legalApproved": false,
+      "operationalUse": false,
+      "approvedProcess": null,
+      "validatedParameters": null,
+      "validatedShelfLife": null,
+      "consumptionClass": null,
+      "specificLegalIdentity": null,
+      "validationGaps": [
+        "Identificar método e ingredientes reais da variante sem transplantar processo por nome",
+        "Reconhecer a finalidade de consumo e condições de armazenamento",
+        "Determinar geometria, anatomia e matéria-prima quando não documentadas",
+        "Verificar RTIQ e conformidade de agentes de cura por identidade",
+        "Demonstrar controle dos perigos relevantes antes, durante e após barreiras"
+      ],
+      "targetHazards": [
+        "STEC",
+        "Salmonella",
+        "Listeria",
+        "S. aureus / enterotoxina",
+        "C. botulinum"
+      ],
+      "sourceStatus": "live_catalog_legacy_research_only",
+      "qualification": "Processo/uso local podem exigir cocção e refrigeração; não presumir estabilidade ambiente.",
+      "sourceCitation": "data/catalog/meats.js — products",
+      "sourceEvidenceId": null
+    },
+    {
+      "id": "bovina-basturma",
+      "sourceCollection": "products",
+      "sourceIndex": 16,
+      "sourceId": "bovina-basturma",
+      "sourceName": "Basturma",
+      "groupId": "bovina",
+      "familyHypotheses": [
+        "F02"
+      ],
+      "candidateStatus": "historical_product_documentary_only",
+      "identificationConfidence": "name_only_hypothesis_not_production_method",
+      "safetyValidated": false,
+      "legalApproved": false,
+      "operationalUse": false,
+      "approvedProcess": null,
+      "validatedParameters": null,
+      "validatedShelfLife": null,
+      "consumptionClass": null,
+      "specificLegalIdentity": null,
+      "validationGaps": [
+        "Identificar método e ingredientes reais da variante sem transplantar processo por nome",
+        "Reconhecer a finalidade de consumo e condições de armazenamento",
+        "Determinar geometria, anatomia e matéria-prima quando não documentadas",
+        "Verificar RTIQ e conformidade de agentes de cura por identidade",
+        "Demonstrar controle dos perigos relevantes antes, durante e após barreiras"
+      ],
+      "targetHazards": [
+        "STEC",
+        "Salmonella",
+        "Listeria",
+        "S. aureus / enterotoxina",
+        "C. botulinum"
+      ],
+      "sourceStatus": "live_catalog_legacy_research_only",
+      "qualification": "Vínculo por denominação, não equivalente a confirmação tecnológica.",
+      "sourceCitation": "data/catalog/meats.js — products",
+      "sourceEvidenceId": null
+    },
+    {
+      "id": "bovina-cecina",
+      "sourceCollection": "products",
+      "sourceIndex": 17,
+      "sourceId": "bovina-cecina",
+      "sourceName": "Cecina",
+      "groupId": "bovina",
+      "familyHypotheses": [
+        "F02",
+        "F07"
+      ],
+      "candidateStatus": "historical_product_documentary_only",
+      "identificationConfidence": "name_only_hypothesis_not_production_method",
+      "safetyValidated": false,
+      "legalApproved": false,
+      "operationalUse": false,
+      "approvedProcess": null,
+      "validatedParameters": null,
+      "validatedShelfLife": null,
+      "consumptionClass": null,
+      "specificLegalIdentity": null,
+      "validationGaps": [
+        "Identificar método e ingredientes reais da variante sem transplantar processo por nome",
+        "Reconhecer a finalidade de consumo e condições de armazenamento",
+        "Determinar geometria, anatomia e matéria-prima quando não documentadas",
+        "Verificar RTIQ e conformidade de agentes de cura por identidade",
+        "Demonstrar controle dos perigos relevantes antes, durante e após barreiras"
+      ],
+      "targetHazards": [
+        "STEC",
+        "Salmonella",
+        "Listeria",
+        "S. aureus / enterotoxina",
+        "C. botulinum"
+      ],
+      "sourceStatus": "live_catalog_legacy_research_only",
+      "qualification": "Vínculo por denominação, não equivalente a confirmação tecnológica.",
+      "sourceCitation": "data/catalog/meats.js — products",
+      "sourceEvidenceId": null
+    },
+    {
+      "id": "bovina-corned-beef",
+      "sourceCollection": "products",
+      "sourceIndex": 18,
+      "sourceId": "bovina-corned-beef",
+      "sourceName": "Corned beef",
+      "groupId": "bovina",
+      "familyHypotheses": [
+        "F04"
+      ],
+      "candidateStatus": "historical_product_documentary_only",
+      "identificationConfidence": "name_only_hypothesis_not_production_method",
+      "safetyValidated": false,
+      "legalApproved": false,
+      "operationalUse": false,
+      "approvedProcess": null,
+      "validatedParameters": null,
+      "validatedShelfLife": null,
+      "consumptionClass": null,
+      "specificLegalIdentity": null,
+      "validationGaps": [
+        "Identificar método e ingredientes reais da variante sem transplantar processo por nome",
+        "Reconhecer a finalidade de consumo e condições de armazenamento",
+        "Determinar geometria, anatomia e matéria-prima quando não documentadas",
+        "Verificar RTIQ e conformidade de agentes de cura por identidade",
+        "Demonstrar controle dos perigos relevantes antes, durante e após barreiras"
+      ],
+      "targetHazards": [
+        "STEC",
+        "Salmonella",
+        "Listeria",
+        "S. aureus / enterotoxina",
+        "C. botulinum"
+      ],
+      "sourceStatus": "live_catalog_legacy_research_only",
+      "qualification": "Pode haver variante cozida e enlatada; fluxo F04 não cobre esterilização comercial sob embalagem hermética.",
+      "sourceCitation": "data/catalog/meats.js — products",
+      "sourceEvidenceId": null
+    },
+    {
+      "id": "ovina-fenalar",
+      "sourceCollection": "products",
+      "sourceIndex": 19,
+      "sourceId": "ovina-fenalar",
+      "sourceName": "Fenalår",
+      "groupId": "ovina",
+      "familyHypotheses": [
+        "F02"
+      ],
+      "candidateStatus": "historical_product_documentary_only",
+      "identificationConfidence": "name_only_hypothesis_not_production_method",
+      "safetyValidated": false,
+      "legalApproved": false,
+      "operationalUse": false,
+      "approvedProcess": null,
+      "validatedParameters": null,
+      "validatedShelfLife": null,
+      "consumptionClass": null,
+      "specificLegalIdentity": null,
+      "validationGaps": [
+        "Identificar método e ingredientes reais da variante sem transplantar processo por nome",
+        "Reconhecer a finalidade de consumo e condições de armazenamento",
+        "Determinar geometria, anatomia e matéria-prima quando não documentadas",
+        "Verificar RTIQ e conformidade de agentes de cura por identidade",
+        "Demonstrar controle dos perigos relevantes antes, durante e após barreiras"
+      ],
+      "targetHazards": [
+        "Salmonella",
+        "Listeria",
+        "S. aureus / enterotoxina",
+        "C. botulinum",
+        "Trichinella conforme origem e risco"
+      ],
+      "sourceStatus": "live_catalog_legacy_research_only",
+      "qualification": "Não presumir equivalência integral a Fenalår tradicional nem estabilidade sem medição.",
+      "sourceCitation": "data/catalog/meats.js — products",
+      "sourceEvidenceId": null
+    },
+    {
+      "id": "ovina-presunto-ovino",
+      "sourceCollection": "products",
+      "sourceIndex": 20,
+      "sourceId": "ovina-presunto-ovino",
+      "sourceName": "Presunto ovino",
+      "groupId": "ovina",
+      "familyHypotheses": [
+        "F02"
+      ],
+      "candidateStatus": "historical_product_documentary_only",
+      "identificationConfidence": "name_only_hypothesis_not_production_method",
+      "safetyValidated": false,
+      "legalApproved": false,
+      "operationalUse": false,
+      "approvedProcess": null,
+      "validatedParameters": null,
+      "validatedShelfLife": null,
+      "consumptionClass": null,
+      "specificLegalIdentity": null,
+      "validationGaps": [
+        "Identificar método e ingredientes reais da variante sem transplantar processo por nome",
+        "Reconhecer a finalidade de consumo e condições de armazenamento",
+        "Determinar geometria, anatomia e matéria-prima quando não documentadas",
+        "Verificar RTIQ e conformidade de agentes de cura por identidade",
+        "Demonstrar controle dos perigos relevantes antes, durante e após barreiras"
+      ],
+      "targetHazards": [
+        "Salmonella",
+        "Listeria",
+        "S. aureus / enterotoxina",
+        "C. botulinum",
+        "Trichinella conforme origem e risco"
+      ],
+      "sourceStatus": "live_catalog_legacy_research_only",
+      "qualification": "Categoria cultural ampla, sem RTIQ brasileiro identificado por esta denominação.",
+      "sourceCitation": "data/catalog/meats.js — products",
+      "sourceEvidenceId": null
+    },
+    {
+      "id": "ovina-paleta-defumada",
+      "sourceCollection": "products",
+      "sourceIndex": 21,
+      "sourceId": "ovina-paleta-defumada",
+      "sourceName": "Paleta defumada",
+      "groupId": "ovina",
+      "familyHypotheses": [
+        "F07"
+      ],
+      "candidateStatus": "historical_product_documentary_only",
+      "identificationConfidence": "name_only_hypothesis_not_production_method",
+      "safetyValidated": false,
+      "legalApproved": false,
+      "operationalUse": false,
+      "approvedProcess": null,
+      "validatedParameters": null,
+      "validatedShelfLife": null,
+      "consumptionClass": null,
+      "specificLegalIdentity": null,
+      "validationGaps": [
+        "Identificar método e ingredientes reais da variante sem transplantar processo por nome",
+        "Reconhecer a finalidade de consumo e condições de armazenamento",
+        "Determinar geometria, anatomia e matéria-prima quando não documentadas",
+        "Verificar RTIQ e conformidade de agentes de cura por identidade",
+        "Demonstrar controle dos perigos relevantes antes, durante e após barreiras"
+      ],
+      "targetHazards": [
+        "Salmonella",
+        "Listeria",
+        "S. aureus / enterotoxina",
+        "C. botulinum",
+        "Trichinella conforme origem e risco"
+      ],
+      "sourceStatus": "live_catalog_legacy_research_only",
+      "qualification": "Vínculo por denominação, não equivalente a confirmação tecnológica.",
+      "sourceCitation": "data/catalog/meats.js — products",
+      "sourceEvidenceId": null
+    },
+    {
+      "id": "ovina-charque-ovino",
+      "sourceCollection": "products",
+      "sourceIndex": 22,
+      "sourceId": "ovina-charque-ovino",
+      "sourceName": "Charque ovino",
+      "groupId": "ovina",
+      "familyHypotheses": [
+        "F01"
+      ],
+      "candidateStatus": "historical_product_documentary_only",
+      "identificationConfidence": "name_only_hypothesis_not_production_method",
+      "safetyValidated": false,
+      "legalApproved": false,
+      "operationalUse": false,
+      "approvedProcess": null,
+      "validatedParameters": null,
+      "validatedShelfLife": null,
+      "consumptionClass": null,
+      "specificLegalIdentity": null,
+      "validationGaps": [
+        "Identificar método e ingredientes reais da variante sem transplantar processo por nome",
+        "Reconhecer a finalidade de consumo e condições de armazenamento",
+        "Determinar geometria, anatomia e matéria-prima quando não documentadas",
+        "Verificar RTIQ e conformidade de agentes de cura por identidade",
+        "Demonstrar controle dos perigos relevantes antes, durante e após barreiras"
+      ],
+      "targetHazards": [
+        "Salmonella",
+        "Listeria",
+        "S. aureus / enterotoxina",
+        "C. botulinum",
+        "Trichinella conforme origem e risco"
+      ],
+      "sourceStatus": "live_catalog_legacy_research_only",
+      "qualification": "Vínculo por denominação, não equivalente a confirmação tecnológica.",
+      "sourceCitation": "data/catalog/meats.js — products",
+      "sourceEvidenceId": null
+    },
+    {
+      "id": "ovina-biltong-ovino",
+      "sourceCollection": "products",
+      "sourceIndex": 23,
+      "sourceId": "ovina-biltong-ovino",
+      "sourceName": "Biltong ovino",
+      "groupId": "ovina",
+      "familyHypotheses": [
+        "F01"
+      ],
+      "candidateStatus": "historical_product_documentary_only",
+      "identificationConfidence": "name_only_hypothesis_not_production_method",
+      "safetyValidated": false,
+      "legalApproved": false,
+      "operationalUse": false,
+      "approvedProcess": null,
+      "validatedParameters": null,
+      "validatedShelfLife": null,
+      "consumptionClass": null,
+      "specificLegalIdentity": null,
+      "validationGaps": [
+        "Identificar método e ingredientes reais da variante sem transplantar processo por nome",
+        "Reconhecer a finalidade de consumo e condições de armazenamento",
+        "Determinar geometria, anatomia e matéria-prima quando não documentadas",
+        "Verificar RTIQ e conformidade de agentes de cura por identidade",
+        "Demonstrar controle dos perigos relevantes antes, durante e após barreiras"
+      ],
+      "targetHazards": [
+        "Salmonella",
+        "Listeria",
+        "S. aureus / enterotoxina",
+        "C. botulinum",
+        "Trichinella conforme origem e risco"
+      ],
+      "sourceStatus": "live_catalog_legacy_research_only",
+      "qualification": "Vínculo por denominação, não equivalente a confirmação tecnológica.",
+      "sourceCitation": "data/catalog/meats.js — products",
+      "sourceEvidenceId": null
+    },
+    {
+      "id": "aves-magret-de-pato",
+      "sourceCollection": "products",
+      "sourceIndex": 24,
+      "sourceId": "aves-magret-de-pato",
+      "sourceName": "Magret de pato",
+      "groupId": "aves",
+      "familyHypotheses": [
+        "F05"
+      ],
+      "candidateStatus": "historical_product_documentary_only",
+      "identificationConfidence": "name_only_hypothesis_not_production_method",
+      "safetyValidated": false,
+      "legalApproved": false,
+      "operationalUse": false,
+      "approvedProcess": null,
+      "validatedParameters": null,
+      "validatedShelfLife": null,
+      "consumptionClass": null,
+      "specificLegalIdentity": null,
+      "validationGaps": [
+        "Identificar método e ingredientes reais da variante sem transplantar processo por nome",
+        "Reconhecer a finalidade de consumo e condições de armazenamento",
+        "Determinar geometria, anatomia e matéria-prima quando não documentadas",
+        "Verificar RTIQ e conformidade de agentes de cura por identidade",
+        "Demonstrar controle dos perigos relevantes antes, durante e após barreiras"
+      ],
+      "targetHazards": [
+        "Salmonella",
+        "Campylobacter",
+        "Listeria",
+        "C. botulinum"
+      ],
+      "sourceStatus": "live_catalog_legacy_research_only",
+      "qualification": "Registro legado refere-se a corte; não equivale a magret de canard séché.",
+      "sourceCitation": "data/catalog/meats.js — products",
+      "sourceEvidenceId": null
+    },
+    {
+      "id": "aves-peru-defumado",
+      "sourceCollection": "products",
+      "sourceIndex": 25,
+      "sourceId": "aves-peru-defumado",
+      "sourceName": "Peru defumado",
+      "groupId": "aves",
+      "familyHypotheses": [
+        "F07",
+        "F04"
+      ],
+      "candidateStatus": "historical_product_documentary_only",
+      "identificationConfidence": "name_only_hypothesis_not_production_method",
+      "safetyValidated": false,
+      "legalApproved": false,
+      "operationalUse": false,
+      "approvedProcess": null,
+      "validatedParameters": null,
+      "validatedShelfLife": null,
+      "consumptionClass": null,
+      "specificLegalIdentity": null,
+      "validationGaps": [
+        "Identificar método e ingredientes reais da variante sem transplantar processo por nome",
+        "Reconhecer a finalidade de consumo e condições de armazenamento",
+        "Determinar geometria, anatomia e matéria-prima quando não documentadas",
+        "Verificar RTIQ e conformidade de agentes de cura por identidade",
+        "Demonstrar controle dos perigos relevantes antes, durante e após barreiras"
+      ],
+      "targetHazards": [
+        "Salmonella",
+        "Campylobacter",
+        "Listeria",
+        "C. botulinum"
+      ],
+      "sourceStatus": "live_catalog_legacy_research_only",
+      "qualification": "Vínculo por denominação, não equivalente a confirmação tecnológica.",
+      "sourceCitation": "data/catalog/meats.js — products",
+      "sourceEvidenceId": null
+    },
+    {
+      "id": "aves-pastrami-de-peru",
+      "sourceCollection": "products",
+      "sourceIndex": 26,
+      "sourceId": "aves-pastrami-de-peru",
+      "sourceName": "Pastrami de peru",
+      "groupId": "aves",
+      "familyHypotheses": [
+        "F07",
+        "F04"
+      ],
+      "candidateStatus": "historical_product_documentary_only",
+      "identificationConfidence": "name_only_hypothesis_not_production_method",
+      "safetyValidated": false,
+      "legalApproved": false,
+      "operationalUse": false,
+      "approvedProcess": null,
+      "validatedParameters": null,
+      "validatedShelfLife": null,
+      "consumptionClass": null,
+      "specificLegalIdentity": null,
+      "validationGaps": [
+        "Identificar método e ingredientes reais da variante sem transplantar processo por nome",
+        "Reconhecer a finalidade de consumo e condições de armazenamento",
+        "Determinar geometria, anatomia e matéria-prima quando não documentadas",
+        "Verificar RTIQ e conformidade de agentes de cura por identidade",
+        "Demonstrar controle dos perigos relevantes antes, durante e após barreiras"
+      ],
+      "targetHazards": [
+        "Salmonella",
+        "Campylobacter",
+        "Listeria",
+        "C. botulinum"
+      ],
+      "sourceStatus": "live_catalog_legacy_research_only",
+      "qualification": "Vínculo por denominação, não equivalente a confirmação tecnológica.",
+      "sourceCitation": "data/catalog/meats.js — products",
+      "sourceEvidenceId": null
+    },
+    {
+      "id": "aves-frango-defumado",
+      "sourceCollection": "products",
+      "sourceIndex": 27,
+      "sourceId": "aves-frango-defumado",
+      "sourceName": "Frango defumado",
+      "groupId": "aves",
+      "familyHypotheses": [
+        "F07",
+        "F04"
+      ],
+      "candidateStatus": "historical_product_documentary_only",
+      "identificationConfidence": "name_only_hypothesis_not_production_method",
+      "safetyValidated": false,
+      "legalApproved": false,
+      "operationalUse": false,
+      "approvedProcess": null,
+      "validatedParameters": null,
+      "validatedShelfLife": null,
+      "consumptionClass": null,
+      "specificLegalIdentity": null,
+      "validationGaps": [
+        "Identificar método e ingredientes reais da variante sem transplantar processo por nome",
+        "Reconhecer a finalidade de consumo e condições de armazenamento",
+        "Determinar geometria, anatomia e matéria-prima quando não documentadas",
+        "Verificar RTIQ e conformidade de agentes de cura por identidade",
+        "Demonstrar controle dos perigos relevantes antes, durante e após barreiras"
+      ],
+      "targetHazards": [
+        "Salmonella",
+        "Campylobacter",
+        "Listeria",
+        "C. botulinum"
+      ],
+      "sourceStatus": "live_catalog_legacy_research_only",
+      "qualification": "Vínculo por denominação, não equivalente a confirmação tecnológica.",
+      "sourceCitation": "data/catalog/meats.js — products",
+      "sourceEvidenceId": null
+    },
+    {
+      "id": "aves-jerky-de-aves",
+      "sourceCollection": "products",
+      "sourceIndex": 28,
+      "sourceId": "aves-jerky-de-aves",
+      "sourceName": "Jerky de aves",
+      "groupId": "aves",
+      "familyHypotheses": [
+        "F05",
+        "F01"
+      ],
+      "candidateStatus": "historical_product_documentary_only",
+      "identificationConfidence": "name_only_hypothesis_not_production_method",
+      "safetyValidated": false,
+      "legalApproved": false,
+      "operationalUse": false,
+      "approvedProcess": null,
+      "validatedParameters": null,
+      "validatedShelfLife": null,
+      "consumptionClass": null,
+      "specificLegalIdentity": null,
+      "validationGaps": [
+        "Identificar método e ingredientes reais da variante sem transplantar processo por nome",
+        "Reconhecer a finalidade de consumo e condições de armazenamento",
+        "Determinar geometria, anatomia e matéria-prima quando não documentadas",
+        "Verificar RTIQ e conformidade de agentes de cura por identidade",
+        "Demonstrar controle dos perigos relevantes antes, durante e após barreiras"
+      ],
+      "targetHazards": [
+        "Salmonella",
+        "Campylobacter",
+        "Listeria",
+        "C. botulinum"
+      ],
+      "sourceStatus": "live_catalog_legacy_research_only",
+      "qualification": "Perigos em aves e letalidade não são equivalentes aos de bovinos, independentemente da denominação jerky.",
+      "sourceCitation": "data/catalog/meats.js — products",
+      "sourceEvidenceId": null
+    },
+    {
+      "id": "candidate-01",
+      "sourceCollection": "additionalProductCandidates",
+      "sourceIndex": 0,
+      "sourceId": null,
+      "sourceName": "Manta ovina salgada",
+      "groupId": "ovina",
+      "familyHypotheses": [
+        "F06"
+      ],
+      "candidateStatus": "candidate_not_selected",
+      "identificationConfidence": "name_only_hypothesis_not_production_method",
+      "safetyValidated": false,
+      "legalApproved": false,
+      "operationalUse": false,
+      "approvedProcess": null,
+      "validatedParameters": null,
+      "validatedShelfLife": null,
+      "consumptionClass": null,
+      "specificLegalIdentity": null,
+      "validationGaps": [
+        "Identificar método e ingredientes reais da variante sem transplantar processo por nome",
+        "Reconhecer a finalidade de consumo e condições de armazenamento",
+        "Determinar geometria, anatomia e matéria-prima quando não documentadas",
+        "Verificar RTIQ e conformidade de agentes de cura por identidade",
+        "Demonstrar controle dos perigos relevantes antes, durante e após barreiras"
+      ],
+      "targetHazards": [
+        "Salmonella",
+        "Listeria",
+        "S. aureus / enterotoxina",
+        "C. botulinum",
+        "Trichinella conforme origem e risco"
+      ],
+      "sourceStatus": "live_catalog_additionalProductCandidates_research_only",
+      "qualification": "scope_candidate_not_biltong_equivalent",
+      "sourceCitation": "data/catalog/meats.js — additionalProductCandidates",
+      "sourceEvidenceId": "LAMB-BLANKET"
+    },
+    {
+      "id": "candidate-02",
+      "sourceCollection": "additionalProductCandidates",
+      "sourceIndex": 1,
+      "sourceId": null,
+      "sourceName": "Pinnekjøtt",
+      "groupId": "ovina",
+      "familyHypotheses": [
+        "F06"
+      ],
+      "candidateStatus": "candidate_not_selected",
+      "identificationConfidence": "name_only_hypothesis_not_production_method",
+      "safetyValidated": false,
+      "legalApproved": false,
+      "operationalUse": false,
+      "approvedProcess": null,
+      "validatedParameters": null,
+      "validatedShelfLife": null,
+      "consumptionClass": null,
+      "specificLegalIdentity": null,
+      "validationGaps": [
+        "Identificar método e ingredientes reais da variante sem transplantar processo por nome",
+        "Reconhecer a finalidade de consumo e condições de armazenamento",
+        "Determinar geometria, anatomia e matéria-prima quando não documentadas",
+        "Verificar RTIQ e conformidade de agentes de cura por identidade",
+        "Demonstrar controle dos perigos relevantes antes, durante e após barreiras"
+      ],
+      "targetHazards": [
+        "Salmonella",
+        "Listeria",
+        "S. aureus / enterotoxina",
+        "C. botulinum",
+        "Trichinella conforme origem e risco"
+      ],
+      "sourceStatus": "live_catalog_additionalProductCandidates_research_only",
+      "qualification": "identity_candidate_not_selected; anatomia distinta de pernil; sem validação NaCl",
+      "sourceCitation": "data/catalog/meats.js — additionalProductCandidates",
+      "sourceEvidenceId": "OVINE-REVIEW2020"
+    },
+    {
+      "id": "candidate-03",
+      "sourceCollection": "additionalProductCandidates",
+      "sourceIndex": 2,
+      "sourceId": null,
+      "sourceName": "Kaddid ou Gueddid ovino",
+      "groupId": "ovina",
+      "familyHypotheses": [
+        "F06",
+        "F01"
+      ],
+      "candidateStatus": "candidate_not_selected",
+      "identificationConfidence": "name_only_hypothesis_not_production_method",
+      "safetyValidated": false,
+      "legalApproved": false,
+      "operationalUse": false,
+      "approvedProcess": null,
+      "validatedParameters": null,
+      "validatedShelfLife": null,
+      "consumptionClass": null,
+      "specificLegalIdentity": null,
+      "validationGaps": [
+        "Identificar método e ingredientes reais da variante sem transplantar processo por nome",
+        "Reconhecer a finalidade de consumo e condições de armazenamento",
+        "Determinar geometria, anatomia e matéria-prima quando não documentadas",
+        "Verificar RTIQ e conformidade de agentes de cura por identidade",
+        "Demonstrar controle dos perigos relevantes antes, durante e após barreiras"
+      ],
+      "targetHazards": [
+        "Salmonella",
+        "Listeria",
+        "S. aureus / enterotoxina",
+        "C. botulinum",
+        "Trichinella conforme origem e risco"
+      ],
+      "sourceStatus": "live_catalog_additionalProductCandidates_research_only",
+      "qualification": "identity_candidate_not_selected; necessita confirmação de formulação específica",
+      "sourceCitation": "data/catalog/meats.js — additionalProductCandidates",
+      "sourceEvidenceId": "OVINE-REVIEW2020"
+    },
+    {
+      "id": "candidate-04",
+      "sourceCollection": "additionalProductCandidates",
+      "sourceIndex": 3,
+      "sourceId": null,
+      "sourceName": "Skerpikjøt",
+      "groupId": "ovina",
+      "familyHypotheses": [
+        "F06",
+        "F02"
+      ],
+      "candidateStatus": "candidate_not_selected",
+      "identificationConfidence": "name_only_hypothesis_not_production_method",
+      "safetyValidated": false,
+      "legalApproved": false,
+      "operationalUse": false,
+      "approvedProcess": null,
+      "validatedParameters": null,
+      "validatedShelfLife": null,
+      "consumptionClass": null,
+      "specificLegalIdentity": null,
+      "validationGaps": [
+        "Identificar método e ingredientes reais da variante sem transplantar processo por nome",
+        "Reconhecer a finalidade de consumo e condições de armazenamento",
+        "Determinar geometria, anatomia e matéria-prima quando não documentadas",
+        "Verificar RTIQ e conformidade de agentes de cura por identidade",
+        "Demonstrar controle dos perigos relevantes antes, durante e após barreiras"
+      ],
+      "targetHazards": [
+        "Salmonella",
+        "Listeria",
+        "S. aureus / enterotoxina",
+        "C. botulinum",
+        "Trichinella conforme origem e risco"
+      ],
+      "sourceStatus": "live_catalog_additionalProductCandidates_research_only",
+      "qualification": "identity_candidate_not_selected; fermentação e secagem pelo vento; não presumir NaCl",
+      "sourceCitation": "data/catalog/meats.js — additionalProductCandidates",
+      "sourceEvidenceId": "OVINE-REVIEW2020"
+    },
+    {
+      "id": "candidate-05",
+      "sourceCollection": "additionalProductCandidates",
+      "sourceIndex": 4,
+      "sourceId": null,
+      "sourceName": "Ræstkjøt",
+      "groupId": "ovina",
+      "familyHypotheses": [
+        "F06",
+        "F02"
+      ],
+      "candidateStatus": "candidate_not_selected",
+      "identificationConfidence": "name_only_hypothesis_not_production_method",
+      "safetyValidated": false,
+      "legalApproved": false,
+      "operationalUse": false,
+      "approvedProcess": null,
+      "validatedParameters": null,
+      "validatedShelfLife": null,
+      "consumptionClass": null,
+      "specificLegalIdentity": null,
+      "validationGaps": [
+        "Identificar método e ingredientes reais da variante sem transplantar processo por nome",
+        "Reconhecer a finalidade de consumo e condições de armazenamento",
+        "Determinar geometria, anatomia e matéria-prima quando não documentadas",
+        "Verificar RTIQ e conformidade de agentes de cura por identidade",
+        "Demonstrar controle dos perigos relevantes antes, durante e após barreiras"
+      ],
+      "targetHazards": [
+        "Salmonella",
+        "Listeria",
+        "S. aureus / enterotoxina",
+        "C. botulinum",
+        "Trichinella conforme origem e risco"
+      ],
+      "sourceStatus": "live_catalog_additionalProductCandidates_research_only",
+      "qualification": "identity_candidate_not_selected; carne ovina semisseca; requer distinção da variante",
+      "sourceCitation": "data/catalog/meats.js — additionalProductCandidates",
+      "sourceEvidenceId": "OVINE-REVIEW2020"
+    },
+    {
+      "id": "candidate-06",
+      "sourceCollection": "additionalProductCandidates",
+      "sourceIndex": 5,
+      "sourceId": null,
+      "sourceName": "Pastırma ovina",
+      "groupId": "ovina",
+      "familyHypotheses": [
+        "F06",
+        "F02"
+      ],
+      "candidateStatus": "candidate_not_selected",
+      "identificationConfidence": "name_only_hypothesis_not_production_method",
+      "safetyValidated": false,
+      "legalApproved": false,
+      "operationalUse": false,
+      "approvedProcess": null,
+      "validatedParameters": null,
+      "validatedShelfLife": null,
+      "consumptionClass": null,
+      "specificLegalIdentity": null,
+      "validationGaps": [
+        "Identificar método e ingredientes reais da variante sem transplantar processo por nome",
+        "Reconhecer a finalidade de consumo e condições de armazenamento",
+        "Determinar geometria, anatomia e matéria-prima quando não documentadas",
+        "Verificar RTIQ e conformidade de agentes de cura por identidade",
+        "Demonstrar controle dos perigos relevantes antes, durante e após barreiras"
+      ],
+      "targetHazards": [
+        "Salmonella",
+        "Listeria",
+        "S. aureus / enterotoxina",
+        "C. botulinum",
+        "Trichinella conforme origem e risco"
+      ],
+      "sourceStatus": "live_catalog_additionalProductCandidates_research_only",
+      "qualification": "identity_candidate_not_selected; revisão descreve nitrito/nitrato em pastrami tradicional",
+      "sourceCitation": "data/catalog/meats.js — additionalProductCandidates",
+      "sourceEvidenceId": "OVINE-REVIEW2020"
+    },
+    {
+      "id": "candidate-07",
+      "sourceCollection": "additionalProductCandidates",
+      "sourceIndex": 6,
+      "sourceId": null,
+      "sourceName": "Sucuk ovino",
+      "groupId": "ovina",
+      "familyHypotheses": [
+        "F03"
+      ],
+      "candidateStatus": "candidate_not_selected",
+      "identificationConfidence": "name_only_hypothesis_not_production_method",
+      "safetyValidated": false,
+      "legalApproved": false,
+      "operationalUse": false,
+      "approvedProcess": null,
+      "validatedParameters": null,
+      "validatedShelfLife": null,
+      "consumptionClass": null,
+      "specificLegalIdentity": null,
+      "validationGaps": [
+        "Identificar método e ingredientes reais da variante sem transplantar processo por nome",
+        "Reconhecer a finalidade de consumo e condições de armazenamento",
+        "Determinar geometria, anatomia e matéria-prima quando não documentadas",
+        "Verificar RTIQ e conformidade de agentes de cura por identidade",
+        "Demonstrar controle dos perigos relevantes antes, durante e após barreiras"
+      ],
+      "targetHazards": [
+        "Salmonella",
+        "Listeria",
+        "S. aureus / enterotoxina",
+        "C. botulinum",
+        "Trichinella conforme origem e risco"
+      ],
+      "sourceStatus": "live_catalog_additionalProductCandidates_research_only",
+      "qualification": "identity_candidate_not_selected; revisão descreve formulações com possível nitrito/nitrato",
+      "sourceCitation": "data/catalog/meats.js — additionalProductCandidates",
+      "sourceEvidenceId": "OVINE-REVIEW2020"
+    },
+    {
+      "id": "candidate-08",
+      "sourceCollection": "additionalProductCandidates",
+      "sourceIndex": 7,
+      "sourceId": null,
+      "sourceName": "Jamón Serrano ETG",
+      "groupId": "suina",
+      "familyHypotheses": [
+        "F02"
+      ],
+      "candidateStatus": "candidate_not_selected",
+      "identificationConfidence": "name_only_hypothesis_not_production_method",
+      "safetyValidated": false,
+      "legalApproved": false,
+      "operationalUse": false,
+      "approvedProcess": null,
+      "validatedParameters": null,
+      "validatedShelfLife": null,
+      "consumptionClass": null,
+      "specificLegalIdentity": null,
+      "validationGaps": [
+        "Identificar método e ingredientes reais da variante sem transplantar processo por nome",
+        "Reconhecer a finalidade de consumo e condições de armazenamento",
+        "Determinar geometria, anatomia e matéria-prima quando não documentadas",
+        "Verificar RTIQ e conformidade de agentes de cura por identidade",
+        "Demonstrar controle dos perigos relevantes antes, durante e após barreiras"
+      ],
+      "targetHazards": [
+        "Salmonella",
+        "Listeria",
+        "S. aureus / enterotoxina",
+        "C. botulinum",
+        "Trichinella se pertinente"
+      ],
+      "sourceStatus": "live_catalog_additionalProductCandidates_research_only",
+      "qualification": "A especificação ETG exige sais nitrificantes; não afirmar que TODOS os presuntos serranos genéricos os contêm.",
+      "sourceCitation": "data/catalog/meats.js — additionalProductCandidates",
+      "sourceEvidenceId": "MAPA-ES-SERRANO-ETG"
+    },
+    {
+      "id": "candidate-09",
+      "sourceCollection": "additionalProductCandidates",
+      "sourceIndex": 8,
+      "sourceId": null,
+      "sourceName": "Bündnerfleisch IGP",
+      "groupId": "bovina",
+      "familyHypotheses": [
+        "F02"
+      ],
+      "candidateStatus": "candidate_not_selected",
+      "identificationConfidence": "name_only_hypothesis_not_production_method",
+      "safetyValidated": false,
+      "legalApproved": false,
+      "operationalUse": false,
+      "approvedProcess": null,
+      "validatedParameters": null,
+      "validatedShelfLife": null,
+      "consumptionClass": null,
+      "specificLegalIdentity": null,
+      "validationGaps": [
+        "Identificar método e ingredientes reais da variante sem transplantar processo por nome",
+        "Reconhecer a finalidade de consumo e condições de armazenamento",
+        "Determinar geometria, anatomia e matéria-prima quando não documentadas",
+        "Verificar RTIQ e conformidade de agentes de cura por identidade",
+        "Demonstrar controle dos perigos relevantes antes, durante e após barreiras"
+      ],
+      "targetHazards": [
+        "STEC",
+        "Salmonella",
+        "Listeria",
+        "S. aureus / enterotoxina",
+        "C. botulinum"
+      ],
+      "sourceStatus": "live_catalog_additionalProductCandidates_research_only",
+      "qualification": "INGREDIENT-ONLY COMPATIBLE CONDITIONAL; produção NaCl somente se segurança comprovada. Nenhum processo aprovado neste projeto.",
+      "sourceCitation": "data/catalog/meats.js — additionalProductCandidates",
+      "sourceEvidenceId": "CH-BLW-BUENDNERFLEISCH-SPEC2017"
+    },
+    {
+      "id": "candidate-10",
+      "sourceCollection": "additionalProductCandidates",
+      "sourceIndex": 9,
+      "sourceId": null,
+      "sourceName": "Magret de canard séché",
+      "groupId": "aves",
+      "familyHypotheses": [
+        "F05",
+        "F01"
+      ],
+      "candidateStatus": "candidate_not_selected",
+      "identificationConfidence": "name_only_hypothesis_not_production_method",
+      "safetyValidated": false,
+      "legalApproved": false,
+      "operationalUse": false,
+      "approvedProcess": null,
+      "validatedParameters": null,
+      "validatedShelfLife": null,
+      "consumptionClass": null,
+      "specificLegalIdentity": null,
+      "validationGaps": [
+        "Identificar método e ingredientes reais da variante sem transplantar processo por nome",
+        "Reconhecer a finalidade de consumo e condições de armazenamento",
+        "Determinar geometria, anatomia e matéria-prima quando não documentadas",
+        "Verificar RTIQ e conformidade de agentes de cura por identidade",
+        "Demonstrar controle dos perigos relevantes antes, durante e após barreiras"
+      ],
+      "targetHazards": [
+        "Salmonella",
+        "Campylobacter",
+        "Listeria",
+        "C. botulinum"
+      ],
+      "sourceStatus": "live_catalog_additionalProductCandidates_research_only",
+      "qualification": "Le Gaulois declara nitrito para SUA formulação, mas Label Rouge francês LA19/02 art. PM38 lista sal e sal nitritado como ingredientes permitidos; não prova obrigatoriedade universal de nitrito.",
+      "sourceCitation": "data/catalog/meats.js — additionalProductCandidates",
+      "sourceEvidenceId": "LE-GAULOIS-MAGRET-SECHE"
+    },
+    {
+      "id": "candidate-11",
+      "sourceCollection": "additionalProductCandidates",
+      "sourceIndex": 10,
+      "sourceId": null,
+      "sourceName": "Istarski pršut / Istrski pršut DOP",
+      "groupId": "suina",
+      "familyHypotheses": [
+        "F02"
+      ],
+      "candidateStatus": "candidate_not_selected",
+      "identificationConfidence": "name_only_hypothesis_not_production_method",
+      "safetyValidated": false,
+      "legalApproved": false,
+      "operationalUse": false,
+      "approvedProcess": null,
+      "validatedParameters": null,
+      "validatedShelfLife": null,
+      "consumptionClass": null,
+      "specificLegalIdentity": null,
+      "validationGaps": [
+        "Identificar método e ingredientes reais da variante sem transplantar processo por nome",
+        "Reconhecer a finalidade de consumo e condições de armazenamento",
+        "Determinar geometria, anatomia e matéria-prima quando não documentadas",
+        "Verificar RTIQ e conformidade de agentes de cura por identidade",
+        "Demonstrar controle dos perigos relevantes antes, durante e após barreiras"
+      ],
+      "targetHazards": [
+        "Salmonella",
+        "Listeria",
+        "S. aureus / enterotoxina",
+        "C. botulinum",
+        "Trichinella se pertinente"
+      ],
+      "sourceStatus": "live_catalog_additionalProductCandidates_research_only",
+      "qualification": "Não igualar a Parma, Serrano ou presunto suíno genérico; proteção geográfica da denominação; pesquisar texto integral da especificação",
+      "sourceCitation": "data/catalog/meats.js — additionalProductCandidates",
+      "sourceEvidenceId": "EU-ISTARSKI-PRST2015"
+    },
+    {
+      "id": "candidate-12",
+      "sourceCollection": "additionalProductCandidates",
+      "sourceIndex": 11,
+      "sourceId": null,
+      "sourceName": "Drniški pršut IGP",
+      "groupId": "suina",
+      "familyHypotheses": [
+        "F02",
+        "F07"
+      ],
+      "candidateStatus": "candidate_not_selected",
+      "identificationConfidence": "name_only_hypothesis_not_production_method",
+      "safetyValidated": false,
+      "legalApproved": false,
+      "operationalUse": false,
+      "approvedProcess": null,
+      "validatedParameters": null,
+      "validatedShelfLife": null,
+      "consumptionClass": null,
+      "specificLegalIdentity": null,
+      "validationGaps": [
+        "Identificar método e ingredientes reais da variante sem transplantar processo por nome",
+        "Reconhecer a finalidade de consumo e condições de armazenamento",
+        "Determinar geometria, anatomia e matéria-prima quando não documentadas",
+        "Verificar RTIQ e conformidade de agentes de cura por identidade",
+        "Demonstrar controle dos perigos relevantes antes, durante e após barreiras"
+      ],
+      "targetHazards": [
+        "Salmonella",
+        "Listeria",
+        "S. aureus / enterotoxina",
+        "C. botulinum",
+        "Trichinella se pertinente"
+      ],
+      "sourceStatus": "live_catalog_additionalProductCandidates_research_only",
+      "qualification": "Não assumir que publicação do pedido, isoladamente, prova registro definitivo; não estabelecer equivalência entre métodos nem segurança",
+      "sourceCitation": "data/catalog/meats.js — additionalProductCandidates",
+      "sourceEvidenceId": "EU-DRNISKI-PRSUT2015"
+    },
+    {
+      "id": "candidate-13",
+      "sourceCollection": "additionalProductCandidates",
+      "sourceIndex": 12,
+      "sourceId": null,
+      "sourceName": "Presunto histórico de peito de ganso",
+      "groupId": "aves",
+      "familyHypotheses": [
+        "F05",
+        "F02"
+      ],
+      "candidateStatus": "candidate_not_selected",
+      "identificationConfidence": "name_only_hypothesis_not_production_method",
+      "safetyValidated": false,
+      "legalApproved": false,
+      "operationalUse": false,
+      "approvedProcess": null,
+      "validatedParameters": null,
+      "validatedShelfLife": null,
+      "consumptionClass": null,
+      "specificLegalIdentity": null,
+      "validationGaps": [
+        "Identificar método e ingredientes reais da variante sem transplantar processo por nome",
+        "Reconhecer a finalidade de consumo e condições de armazenamento",
+        "Determinar geometria, anatomia e matéria-prima quando não documentadas",
+        "Verificar RTIQ e conformidade de agentes de cura por identidade",
+        "Demonstrar controle dos perigos relevantes antes, durante e após barreiras"
+      ],
+      "targetHazards": [
+        "Salmonella",
+        "Campylobacter",
+        "Listeria",
+        "C. botulinum"
+      ],
+      "sourceStatus": "live_catalog_additionalProductCandidates_research_only",
+      "qualification": "Separar espécie ganso e pato, distinguir corte, sem receita automatizada; técnica histórica não aprova maturação doméstica",
+      "sourceCitation": "data/catalog/meats.js — additionalProductCandidates",
+      "sourceEvidenceId": "UW-SEPHARDIC-GOOSE2014"
+    }
+  ],
+  "priorities": [
+    {
+      "id": "P1",
+      "priority": "critical",
+      "scope": "Todos os 42 vínculos",
+      "blockingQuestion": "Há especificação do produto concreto, sequência tecnológica, espécie, corte, geometria e consumo (RTE vs exige cocção)?",
+      "requiredEvidence": "Método primário do produto e registros com fonte, sem dedução por denominação"
+    },
+    {
+      "id": "P2",
+      "priority": "critical",
+      "scope": "Produtos com agente de cura por RTIQ",
+      "blockingQuestion": "A identidade exige ou autoriza nitrito/nitrato? Qual é o enquadramento legal exato?",
+      "requiredEvidence": "RTIQ MAPA vigente + IN 211 e RDC 778 por categoria e função"
+    },
+    {
+      "id": "P3",
+      "priority": "critical",
+      "scope": "Todos os processos de baixo teor de água",
+      "blockingQuestion": "aw e histórico de secagem controlam crescimento/toxinogênese inclusive no centro?",
+      "requiredEvidence": "Amostragem representativa e demonstração por perigo/matriz"
+    },
+    {
+      "id": "P4",
+      "priority": "critical",
+      "scope": "Embutidos fermentados",
+      "blockingQuestion": "O histórico de acidificação impede enterotoxina, e há letalidade/controle dos patógenos relevantes?",
+      "requiredEvidence": "pH/tempo/temperatura, evidência de cultura e validação específica"
+    },
+    {
+      "id": "P5",
+      "priority": "critical",
+      "scope": "Cozidos e defumados com calor",
+      "blockingQuestion": "Letalidade e resfriamento foram validados separadamente e evitada recontaminação?",
+      "requiredEvidence": "curvas de processo e evidência do desfecho microbiológico"
+    },
+    {
+      "id": "P6",
+      "priority": "high",
+      "scope": "Aves e ovinos",
+      "blockingQuestion": "Há evidência específica por espécie e destino, sem transposição de bovinos/suínos?",
+      "requiredEvidence": "caracterização anatômica, microbiológica e processo real"
+    },
+    {
+      "id": "P7",
+      "priority": "high",
+      "scope": "Defumados e maturados",
+      "blockingQuestion": "Fumaça, HAPs, mofo, gradientes de massa e composição foram avaliados?",
+      "requiredEvidence": "12A.05 e 12A.07, com referência botânica de madeira e amostragem"
+    },
+    {
+      "id": "P8",
+      "priority": "high",
+      "scope": "Candidatos internacionais e denominações protegidas",
+      "blockingQuestion": "A fonte prova o registro/variante, composição, RTIQ equivalente e direitos sobre o nome?",
+      "requiredEvidence": "norma específica, versão de documento e identidade legal brasileira"
+    }
+  ],
+  "guardrails": [
+    "family_links_are_hypotheses_not_methods",
+    "legacy_ingredients_not_safety_validated",
+    "all_candidates_remain_not_selected",
+    "no_mutation_to_catalog",
+    "all_consumption_status_unknown",
+    "RTE_not_assumed",
+    "local_name_not_proof_of_RTIQ_identity",
+    "no_automatic_nitrite_omission",
+    "no_recipe_or_dose_or_threshold",
+    "international_geographical_identity_not_Brazilian_approval"
+  ],
+  "scienceValidated": false,
+  "safetyValidation": false,
+  "legalApproval": false,
+  "operationalUse": false,
+  "approvedRecipe": null,
+  "approvedProcess": null,
+  "validatedAw": null,
+  "validatedPh": null,
+  "validatedTimeTemperature": null,
+  "validatedShelfLife": null,
+  "validatedCuringStrategy": null,
+  "validatedHazardControl": null,
+  "approvedProductPromotion": null,
+  "nextStage": "12A.05.01",
+  "remainingGaps": [
+    "Confirmar diretamente a variante e seu consumo antes de escolher família como método real.",
+    "Auditar madeiras e tecnologia da defumação em 12A.05 antes de informar processos defumados.",
+    "Auditar maturação e gradientes em 12A.07 antes de qualquer modelo de condição final.",
+    "Reconciliar RTIQ e autorização de agentes de cura por identidade em auditoria específica.",
+    "Não promover candidatos nem produtos à liberação sanitária sem dados."
+  ]
+}
