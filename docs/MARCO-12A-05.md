@@ -1,0 +1,14 @@
+# MARCO — 12A.05: madeiras, fumaça e perigos de defumação
+
+**Data:** 01/12/2026. **Baseline:** `3fc63547a43e849abbb95e11eb645fd5c5819f37`. Depois da rodada documental 12A.06.01–03. Preserva P33–P60, 29 produtos e 13 candidatos e a sequência 12A.07 maturação antes de 12A.03/04.
+
+## Etapas
+| ID | Entrega | Estado |
+|---|---|---|
+| [12A.05.01](AUDITORIA-12A-05-01.md) | Triagem de 22 candidatos, oito dimensões, 11 fontes e reconciliação dos seis arquivos anteriores | Primeira rodada registrada |
+| 12A.05.02 | Evidência primária da química da fumaça, PAH4/BaP e variação de equipamento/combustível | Pendente |
+| 12A.05.03 | Direito brasileiro, comparação de aromatizante versus fumaça direta, risco/medição | Pendente |
+| 12A.07 | Maturação e gradientes | Posterior |
+| 12A.03/04 | Harmonização/receitas | Bloqueadas até evidências e validação necessárias |
+
+A identificação botânica não comprova adequação ao alimento; espécie lenhosa “conhecida” não é garantia de baixos HAP. **Nenhuma madeira, temperatura, tempo, procedimento, limite de HAP ou receita é aprovada**. Guardas: `scienceValidated=false`, `safetyValidation=false`, `legalApproval=false`, `operationalUse=false`; qualquer campo de dose/processo permanece `null`. O PR #2 continua Draft e nenhuma modificação na `main` é autorizada.

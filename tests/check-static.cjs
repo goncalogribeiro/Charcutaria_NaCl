@@ -747,3 +747,19 @@ for(const g of ['family_links_are_hypotheses_not_methods','all_candidates_remain
 assert.ok(fs.readFileSync('docs/AUDITORIA-12A-06-03.md','utf8').includes('42 vínculos'));
 assert.ok(fs.readFileSync('docs/MARCO-12A-06.md','utf8').includes('AUDITORIA-12A-06-03.md'));
 console.log('12A.06.03 traceability: 29 original products, 13 non-selected candidates, 8 process families, no safety promotion');
+
+
+// 12A.05.01: smoke wood candidates are scientific inventory only, never endorsed fuel.
+const woods05=JSON.parse(fs.readFileSync('data/research/smoking-woods-pah-12a05.json','utf8'));
+assert.equal(woods05.stage,'12A.05.01');
+for(const k of ['scienceValidated','safetyValidation','legalApproval','operationalUse'])assert.equal(woods05[k],false);
+for(const k of ['approvedWood','validatedPah4','validatedBap','validatedTemperature','validatedSmokeTime','validatedLethality','validatedShelfLife','approvedSmokeProcedure','regulatoryComplianceConcluded'])assert.equal(woods05[k],null);
+assert.equal(woods05.woodCandidates.length,22);assert.equal(woods05.dimensions.length,8);assert.equal(woods05.sources.length,11);assert.equal(woods05.priorProjectArtifacts.length,6);
+const woodSources=new Set(woods05.sources.map(x=>x.id));assert.equal(woodSources.size,11);
+for(const s of woods05.sources)assert.ok(s.url.startsWith('https://')&&s.locator&&s.limit);
+const woodIds=new Set();for(const w of woods05.woodCandidates){assert.ok(!woodIds.has(w.id));woodIds.add(w.id);assert.ok(w.commonName&&w.botanicalIdentity&&w.evidenceClass&&w.limitation);assert.equal(w.candidateOnly,true);assert.equal(w.safetyValidation,false);assert.equal(w.legalApproval,false);assert.equal(w.operationalUse,false);assert.equal(w.approvedWood,null);assert.equal(w.measuredPah4InProject,null);assert.equal(w.validatedSmokeGeneration,null);for(const src of w.sourceIds)assert.ok(woodSources.has(src),'orphan smoking source '+src);}
+assert.ok(woods05.evidenceGuards.includes('direct_smoke_not_liquid_smoke_regulation'));
+assert.ok(woods05.evidenceGuards.includes('no_wood_promoted_before_all_screened'));
+assert.ok(fs.readFileSync('docs/AUDITORIA-12A-05-01.md','utf8').includes('Sem recomendação'));
+assert.ok(fs.readFileSync('docs/MARCO-12A-05.md','utf8').includes('12A.05.02'));
+console.log('12A.05.01: 22 wood candidates, 11 sources, 8 risk dimensions, no fuel approved');
