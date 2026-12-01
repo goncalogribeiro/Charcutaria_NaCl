@@ -343,7 +343,7 @@
       "hazard": "Listeria monocytogenes e recontaminação",
       "barriers": [
         "validated_cooking",
-        "postprocess_hygiene",
+        "hygiene",
         "packaging_control",
         "cold_chain"
       ],
