@@ -615,7 +615,7 @@ const curingRiskSources=new Set(curingRisk.sources.map(x=>x.id));assert.equal(cu
 for(const src of curingRisk.sources)assert.ok(src.url.startsWith('https://')&&src.locator&&src.access&&src.limit);
 const strategyIds=new Set(curingRisk.strategies.map(x=>x.id));assert.equal(strategyIds.size,5);
 for(const id of ['C0','C1','C2','C3','C4'])assert.ok(strategyIds.has(id));
-for(const strategy of curingRisk.strategies){assert.equal(strategy.isFormulation,false);assert.equal(strategy.safetyValidation,false);assert.equal(strategy.legalApproval,false);assert.equal(strategy.operationalUse,false);assert.ok(strategy.evidenceStatus.includes('unvalidated'));}
+for(const strategy of curingRisk.strategies){assert.equal(strategy.isFormulation,false);assert.equal(strategy.safetyValidation,false);assert.equal(strategy.legalApproval,false);assert.equal(strategy.operationalUse,false);assert.ok(['unvalidated','candidate_not_validated'].includes(strategy.evidenceStatus),'strategy must remain unvalidated: '+strategy.id);}
 const hazardIds=new Set(curingRisk.hazards.map(x=>x.id));assert.equal(hazardIds.size,curingRisk.hazards.length);
 for(const hazard of curingRisk.hazards){assert.ok(hazard.name&&hazard.events.length&&hazard.blockingQuestion&&hazard.limitation);for(const id of hazard.sources)assert.ok(curingRiskSources.has(id),'orphan hazard source '+id);}
 for(const v of curingRisk.variants){assert.ok(v.identity&&v.species&&v.structure&&v.consumerUse&&v.curingLegalPosition&&v.specificGates.length);for(const h of v.hazardIds)assert.ok(hazardIds.has(h),'unknown hazard '+h);for(const s of v.candidateStrategies)assert.ok(strategyIds.has(s),'unknown strategy '+s);for(const id of v.sources)assert.ok(curingRiskSources.has(id),'orphan variant source '+id);}
