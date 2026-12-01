@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "sourceCommit": "15f1f447c74857f50524084a3f3df5e8fbb43802",
+  "sourceCommit": "f22aba253223206cf6ae6d2b57aab31f0f95553e",
   "status": "field_selection_draft_not_operational",
   "sources": [
     {
@@ -65,7 +65,8 @@
       "locator": "Introduction; §2",
       "status": "scope_candidate_not_biltong_equivalent",
       "safetyValidation": false,
-      "operationalUse": false
+      "operationalUse": false,
+      "groupId": "ovina"
     },
     {
       "name": "Pinnekjøtt",
@@ -73,7 +74,8 @@
       "locator": "Foods 2020, PDF pp. 2–3 §2.1, costelas/lateral ovina",
       "status": "identity_candidate_not_selected; anatomia distinta de pernil; sem validação NaCl",
       "safetyValidation": false,
-      "operationalUse": false
+      "operationalUse": false,
+      "groupId": "ovina"
     },
     {
       "name": "Kaddid ou Gueddid ovino",
@@ -81,7 +83,8 @@
       "locator": "Foods 2020, PDF p. 3 §2.1, Magrebe",
       "status": "identity_candidate_not_selected; necessita confirmação de formulação específica",
       "safetyValidation": false,
-      "operationalUse": false
+      "operationalUse": false,
+      "groupId": "ovina"
     },
     {
       "name": "Skerpikjøt",
@@ -89,7 +92,8 @@
       "locator": "Foods 2020, PDF p. 3 §2.1, Ilhas Faroé",
       "status": "identity_candidate_not_selected; fermentação e secagem pelo vento; não presumir NaCl",
       "safetyValidation": false,
-      "operationalUse": false
+      "operationalUse": false,
+      "groupId": "ovina"
     },
     {
       "name": "Ræstkjøt",
@@ -97,7 +101,8 @@
       "locator": "Foods 2020, PDF p. 3 §2.1, Ilhas Faroé",
       "status": "identity_candidate_not_selected; carne ovina semisseca; requer distinção da variante",
       "safetyValidation": false,
-      "operationalUse": false
+      "operationalUse": false,
+      "groupId": "ovina"
     },
     {
       "name": "Pastırma ovina",
@@ -105,7 +110,8 @@
       "locator": "Foods 2020, PDF p. 3 §2.1, variantes de ovinos no Egito",
       "status": "identity_candidate_not_selected; revisão descreve nitrito/nitrato em pastrami tradicional",
       "safetyValidation": false,
-      "operationalUse": false
+      "operationalUse": false,
+      "groupId": "ovina"
     },
     {
       "name": "Sucuk ovino",
@@ -113,7 +119,8 @@
       "locator": "Foods 2020, PDF p. 4 §2.2, embutidos fermentados",
       "status": "identity_candidate_not_selected; revisão descreve formulações com possível nitrito/nitrato",
       "safetyValidation": false,
-      "operationalUse": false
+      "operationalUse": false,
+      "groupId": "ovina"
     },
     {
       "name": "Jamón Serrano ETG",
@@ -671,6 +678,7 @@
     "Candidatos ovinos da revisão Foods 2020 em quarentena documental; não expandir catálogo selecionável antes da auditoria 12A.02B.11-E.",
     "Peito de peru defumado qualificado por variante USDA 2025; frango defumado mantido como related_source_only por ausência de estudo específico da identidade do peito. Nenhuma substituição automática dos cortes legados.",
     "Auditoria 12A.02B.11-E: candidatos Jamón Serrano ETG, Bündnerfleisch IGP e Magret séché incorporados somente como identidades em quarentena; especificações/rotulagens não validam NaCl exclusivo nem autorização brasileira.",
-    "12A.02B.11-E incremento 2: BLW art. 8 admite sal e especiarias sem agentes de cura sob condição de segurança comprovada; corrigida interpretação anterior. Candidatos ainda em quarentena; Label Rouge magret permite sal e sal nitritado, não obriga nitrito para toda a identidade."
+    "12A.02B.11-E incremento 2: BLW art. 8 admite sal e especiarias sem agentes de cura sob condição de segurança comprovada; corrigida interpretação anterior. Candidatos ainda em quarentena; Label Rouge magret permite sal e sal nitritado, não obriga nitrito para toda a identidade.",
+    "Auditoria de abrangência: candidatos classificados explicitamente em quatro grupos; contagem 3 suínos, 1 bovino, 7 ovinos, 2 aves, 13 total. Categorias documentais não determinam elegibilidade operacional."
   ]
 }

@@ -2004,7 +2004,8 @@ const meatCatalog = {
       "locator": "Introduction; §2",
       "status": "scope_candidate_not_biltong_equivalent",
       "safetyValidation": false,
-      "operationalUse": false
+      "operationalUse": false,
+      "groupId": "ovina"
     },
     {
       "name": "Pinnekjøtt",
@@ -2012,7 +2013,8 @@ const meatCatalog = {
       "locator": "Foods 2020, PDF pp. 2–3 §2.1, costelas/lateral ovina",
       "status": "identity_candidate_not_selected; anatomia distinta de pernil; sem validação NaCl",
       "safetyValidation": false,
-      "operationalUse": false
+      "operationalUse": false,
+      "groupId": "ovina"
     },
     {
       "name": "Kaddid ou Gueddid ovino",
@@ -2020,7 +2022,8 @@ const meatCatalog = {
       "locator": "Foods 2020, PDF p. 3 §2.1, Magrebe",
       "status": "identity_candidate_not_selected; necessita confirmação de formulação específica",
       "safetyValidation": false,
-      "operationalUse": false
+      "operationalUse": false,
+      "groupId": "ovina"
     },
     {
       "name": "Skerpikjøt",
@@ -2028,7 +2031,8 @@ const meatCatalog = {
       "locator": "Foods 2020, PDF p. 3 §2.1, Ilhas Faroé",
       "status": "identity_candidate_not_selected; fermentação e secagem pelo vento; não presumir NaCl",
       "safetyValidation": false,
-      "operationalUse": false
+      "operationalUse": false,
+      "groupId": "ovina"
     },
     {
       "name": "Ræstkjøt",
@@ -2036,7 +2040,8 @@ const meatCatalog = {
       "locator": "Foods 2020, PDF p. 3 §2.1, Ilhas Faroé",
       "status": "identity_candidate_not_selected; carne ovina semisseca; requer distinção da variante",
       "safetyValidation": false,
-      "operationalUse": false
+      "operationalUse": false,
+      "groupId": "ovina"
     },
     {
       "name": "Pastırma ovina",
@@ -2044,7 +2049,8 @@ const meatCatalog = {
       "locator": "Foods 2020, PDF p. 3 §2.1, variantes de ovinos no Egito",
       "status": "identity_candidate_not_selected; revisão descreve nitrito/nitrato em pastrami tradicional",
       "safetyValidation": false,
-      "operationalUse": false
+      "operationalUse": false,
+      "groupId": "ovina"
     },
     {
       "name": "Sucuk ovino",
@@ -2052,7 +2058,8 @@ const meatCatalog = {
       "locator": "Foods 2020, PDF p. 4 §2.2, embutidos fermentados",
       "status": "identity_candidate_not_selected; revisão descreve formulações com possível nitrito/nitrato",
       "safetyValidation": false,
-      "operationalUse": false
+      "operationalUse": false,
+      "groupId": "ovina"
     },
     {
       "name": "Jamón Serrano ETG",

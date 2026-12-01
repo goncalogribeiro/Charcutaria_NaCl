@@ -308,6 +308,7 @@ assert.deepEqual(meat.additionalProductCandidates,selectionInventory.additionalP
 assert.equal(new Set(meat.additionalProductCandidates.map(x=>x.name.toLocaleLowerCase('pt-BR'))).size,meat.additionalProductCandidates.length,'candidate duplicate identity');
 for(const candidate of meat.additionalProductCandidates){
  assert.ok(candidate.name&&candidate.sourceId&&candidate.locator&&candidate.status,'candidate missing documentary fields');
+ assert.ok(meat.groups.some(g=>g.id===candidate.groupId),'candidate missing valid meat group');
  assert.equal(candidate.safetyValidation,false,'candidate has unsafe validation');
  assert.equal(candidate.operationalUse,false,'candidate became operational');
 }
