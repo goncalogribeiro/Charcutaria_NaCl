@@ -389,3 +389,24 @@ for(const phrase of ['29 produtos','16 matérias-primas','13 candidatos','12A.02
 for(const phrase of ['02E.01','02E.02','02E.03','02E.04','02E.05','02E.06','02E.07','aw','Clostridium botulinum','perdaMassaPct'])assert.ok(conservationKickoff.includes(phrase),'conservation task missing '+phrase);
 assert.ok(conservationKickoff.includes('sem protocolo ou fórmula aprovada'));
 console.log('Functional meat acceptance and conservation research opening verified');
+
+
+// Conservation metrology inventory: documentation cannot imply process safety.
+const metrics=JSON.parse(fs.readFileSync('data/research/conservation-metrology-12a02e.json','utf8'));
+assert.equal(metrics.stage,'12A.02E.01');
+assert.equal(metrics.safetyValidation,false);assert.equal(metrics.legalApproval,false);assert.equal(metrics.operationalUse,false);
+assert.equal(metrics.definitions.length,9);
+assert.equal(new Set(metrics.definitions.map(q=>q.key)).size,9);
+assert.ok(metrics.definitions.some(q=>q.key==='water_activity'&&q.prohibited.includes('infer_from_mass_loss')));
+assert.ok(metrics.definitions.some(q=>q.key==='relative_humidity'&&q.prohibited.includes('equate_chamber_ur_with_product_aw')));
+assert.ok(metrics.definitions.some(q=>q.key==='water_phase_salt'&&q.prohibited.includes('derive_from_added_salt_only')));
+assert.ok(metrics.definitions.some(q=>q.key==='mass_loss'&&q.prohibited.includes('declare_shelf_stable_from_weight_loss')));
+const metricIds=new Set(metrics.sourceRegistry.map(s=>s.id));
+assert.equal(metricIds.size,metrics.sourceRegistry.length);
+for(const q of metrics.definitions){assert.ok(q.pt&&q.symbol&&q.unit&&q.measurement&&q.use);for(const id of q.sourceIds)assert.ok(metricIds.has(id),'missing source '+id);}
+for(const s of metrics.sourceRegistry){assert.ok(s.url.startsWith('https://')&&s.claim&&s.limit&&s.locator);}
+assert.ok(metrics.sourceRegistry.some(s=>s.id==='ISO_18787_2017'&&s.type==='official_standard_abstract'&&s.limit.includes('texto integral')));
+const metrologyAudit=fs.readFileSync('docs/AUDITORIA-12A-02E-01.md','utf8');
+assert.ok(metrologyAudit.includes('02E.01')&&metrologyAudit.includes('atividade de água'));
+assert.ok(fs.readFileSync('docs/MARCO-12A-02E.md','utf8').includes('AUDITORIA-12A-02E-01.md'));
+console.log('Conservation metrology: 9 variables, source traceability and negative safety gates verified');

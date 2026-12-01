@@ -48,3 +48,7 @@ Construir matrizes de evidências para atividade de água (aw), teor de umidade,
 4. Vinculação a C0–C4 sem mudança de fórmula ou dose.
 
 **Status:** investigação aberta, sem protocolo ou fórmula aprovada; não há aprovação sanitária nem alterações do software operacional.
+
+
+### Incremento 12A.02E.01 — metrologia e terminologia (01/12/2026)
+Criada matriz rastreável **[AUDITORIA-12A-02E-01.md](AUDITORIA-12A-02E-01.md)** e inventário estruturado **`data/research/conservation-metrology-12a02e.json`** com nove grandezas, fontes (FDA, USDA, FAO, Manitoba e resumo público ISO 18787:2017), técnicas de medição, não equivalências, limites e lacunas. **O texto integral ISO e guia FSIS não foram presumidos lidos.** Nenhuma receita ou limite microbiológico foi incorporado. Gate documental 02E.01 inicial concluído; 02E.02–02E.07 pendentes.

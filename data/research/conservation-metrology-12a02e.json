@@ -1,0 +1,280 @@
+{
+  "schemaVersion": 1,
+  "stage": "12A.02E.01",
+  "asOf": "2026-12-01",
+  "baselineCommit": "fbe8cc198041946eb5d53118dd0f80edc0a8c0d9",
+  "classification": "documentary_terminology_not_process_validation",
+  "safetyValidation": false,
+  "legalApproval": false,
+  "operationalUse": false,
+  "definitions": [
+    {
+      "key": "water_activity",
+      "pt": "atividade de água",
+      "symbol": "aw",
+      "unit": "adimensional",
+      "measurement": "medição direta da atividade de água conforme método apropriado da ISO 18787:2017; registrar temperatura, preparação da amostra, calibração e posição de coleta",
+      "use": "propriedade da água para análise da disponibilidade microbiológica, com pH, temperatura, solutos, matriz e história do processo",
+      "prohibited": [
+        "infer_from_mass_loss",
+        "infer_from_total_moisture",
+        "single_value_certifies_safe"
+      ],
+      "sourceIds": [
+        "FDA_AW_1984",
+        "ISO_18787_2017",
+        "USDA_PMP_AW"
+      ]
+    },
+    {
+      "key": "moisture_content",
+      "pt": "teor de umidade",
+      "symbol": "Xw",
+      "unit": "% m/m ou g água/100 g de produto",
+      "measurement": "método gravimétrico ou laboratorial validado para a matriz; registrar base úmida versus base seca e incerteza",
+      "use": "composição do alimento e interpretação de rendimento e secagem; não mede diretamente a disponibilidade termodinâmica da água",
+      "prohibited": [
+        "equate_with_aw",
+        "equate_with_relative_humidity"
+      ],
+      "sourceIds": [
+        "CAN_MANITOBA_WATER",
+        "USDA_PMP_AW"
+      ]
+    },
+    {
+      "key": "relative_humidity",
+      "pt": "umidade relativa do ar",
+      "symbol": "UR",
+      "unit": "% UR",
+      "measurement": "termohigrômetro com rastreabilidade e posição definida na câmara e no tempo",
+      "use": "condição ambiental de secagem; UR de equilíbrio próxima a aw×100 somente no equilíbrio e temperatura pertinente",
+      "prohibited": [
+        "equate_chamber_ur_with_product_aw",
+        "ignore_equilibration"
+      ],
+      "sourceIds": [
+        "FDA_AW_1984",
+        "CAN_MANITOBA_WATER"
+      ]
+    },
+    {
+      "key": "mass_loss",
+      "pt": "perda de massa",
+      "symbol": "Δm%",
+      "unit": "%",
+      "measurement": "balança com medições inicial e atual, tara/procedimento e rastreabilidade temporal",
+      "use": "indicador indireto de secagem e rendimento, não da fração de água removida em todos os cenários",
+      "prohibited": [
+        "estimate_aw_without_validated_model",
+        "declare_shelf_stable_from_weight_loss",
+        "estimate_moisture_without_mass_balance"
+      ],
+      "sourceIds": [
+        "USDA_PMP_AW",
+        "FAO_MEAT_MANUAL"
+      ]
+    },
+    {
+      "key": "water_phase_salt",
+      "pt": "sal na fase aquosa",
+      "symbol": "WPS",
+      "unit": "% m/m da fase sal + água",
+      "measurement": "análise de cloreto/sal e umidade em base consistente; fórmula operacional somente com definição analítica e requisitos por matriz",
+      "use": "proxy composicional de concentração da fase aquosa, distinto do teor de sal global e de aw",
+      "prohibited": [
+        "derive_from_added_salt_only",
+        "replace_aw_measurement",
+        "apply_foreign_threshold_to_brazil"
+      ],
+      "sourceIds": [
+        "WISC_MEAT_PRESERVATION",
+        "USDA_FSIS_2023"
+      ]
+    },
+    {
+      "key": "ph",
+      "pt": "pH do produto",
+      "symbol": "pH",
+      "unit": "adimensional",
+      "measurement": "eletrodo/procedimento apropriado à matriz, calibração e temperatura registrados",
+      "use": "barreira de acidez em associação às demais; dependente de local e tempo da amostra",
+      "prohibited": [
+        "single_measurement_proves_lethality",
+        "ignore_spatial_heterogeneity"
+      ],
+      "sourceIds": [
+        "USDA_FSIS_2023",
+        "FAO_MEAT_MANUAL"
+      ]
+    },
+    {
+      "key": "temperature",
+      "pt": "temperatura do ar e da peça",
+      "symbol": "T",
+      "unit": "°C",
+      "measurement": "sensores com localização, tempo, calibração e, quando aplicável, sonda interna",
+      "use": "história térmica, transferência de massa e avaliação separada do tratamento de letalidade",
+      "prohibited": [
+        "single_spot_temperature_proves_process",
+        "assume_cold_smoking_lethality"
+      ],
+      "sourceIds": [
+        "USDA_FSIS_2023",
+        "FAO_MEAT_MANUAL"
+      ]
+    },
+    {
+      "key": "duration",
+      "pt": "tempo de etapa",
+      "symbol": "t",
+      "unit": "s, min, h ou dias",
+      "measurement": "registros de início/fim, condições e interrupções",
+      "use": "dose temporal em conjunto com barreiras, temperatura e geometria",
+      "prohibited": [
+        "time_alone_releases_product"
+      ],
+      "sourceIds": [
+        "USDA_FSIS_2023",
+        "FAO_MEAT_MANUAL"
+      ]
+    },
+    {
+      "key": "geometry",
+      "pt": "geometria e espessura da peça",
+      "symbol": "L",
+      "unit": "mm ou cm",
+      "measurement": "paquímetro/régua e descrição anatômica, orientação e localização de aferição",
+      "use": "contextualização de difusão, gradientes internos e cinética; sem previsão automática de secagem",
+      "prohibited": [
+        "infer_core_aw_from_surface",
+        "apply_nonmatched_geometry_model"
+      ],
+      "sourceIds": [
+        "FAO_MEAT_MANUAL",
+        "USDA_FSIS_2023"
+      ]
+    }
+  ],
+  "sourceRegistry": [
+    {
+      "id": "FDA_AW_1984",
+      "agency": "FDA",
+      "year": 1984,
+      "title": "Water Activity (aw) in Foods",
+      "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/inspection-technical-guides/water-activity-aw-foods",
+      "type": "official_technical_guide",
+      "locator": "Definitions and measurement, water activity paragraph",
+      "claim": "aw é razão de pressões de vapor no equilíbrio e à mesma temperatura; guia também trata métodos e relevância microbiológica",
+      "limit": "guia técnico histórico dos EUA; limiares regulatórios nele citados não são universais nem aplicáveis automaticamente a produtos no Brasil",
+      "scope": "definitions_measurement"
+    },
+    {
+      "id": "ISO_18787_2017",
+      "agency": "ISO",
+      "year": 2017,
+      "title": "ISO 18787:2017 Foodstuffs — Determination of water activity",
+      "url": "https://www.iso.org/standard/63379.html",
+      "type": "official_standard_abstract",
+      "locator": "Abstract (escopo 0 a 1)",
+      "claim": "norma estabelece princípios básicos e requisitos de métodos de determinação da aw de alimentos e rações",
+      "limit": "verificado resumo público da norma; texto integral e detalhes de método NÃO acessados nesta etapa",
+      "scope": "methods_scope_only"
+    },
+    {
+      "id": "USDA_PMP_AW",
+      "agency": "USDA ARS",
+      "year": null,
+      "title": "Pathogen Modeling Program: Water Activity in Food",
+      "url": "https://pmp.errc.ars.usda.gov/WaterActivity.aspx",
+      "type": "official_scientific_reference",
+      "locator": "Water Activity in Food (intro)",
+      "claim": "atividade de água difere do conteúdo de umidade; a água não ligada pode sustentar microrganismos",
+      "limit": "material de contextualização; não prescreve validadores por produto e processo",
+      "scope": "distinction"
+    },
+    {
+      "id": "CAN_MANITOBA_WATER",
+      "agency": "Manitoba Agriculture",
+      "year": null,
+      "title": "Water Content and Water Activity: Two Factors That Affect Food Safety",
+      "url": "https://www.gov.mb.ca/agriculture/food-safety/education-resources/water-content-water-activity.html",
+      "type": "government_extension",
+      "locator": "Water Content and Water Activity (definitions)",
+      "claim": "teor de umidade mede água total; atividade de água mede disponibilidade; métodos devem ser diferenciados",
+      "limit": "guia de extensão estrangeiro, não regulamentação brasileira",
+      "scope": "terminology"
+    },
+    {
+      "id": "USDA_FSIS_2023",
+      "agency": "USDA FSIS",
+      "year": 2023,
+      "title": "FSIS Ready-to-Eat Fermented, Salt-Cured, and Dried Products Guideline (FSIS-GD-2023-0002)",
+      "url": "https://fsistraining.fsis.usda.gov/pluginfile.php/34201/mod_resource/content/1/FSIS%20Ready-to-Eat%20Fermented%2C%20Salt-Cured%2C%20and%20Dried%20Products%20Guideline%20.pdf",
+      "type": "official_meat_guideline_pdf",
+      "locator": "Introduction; background on water activity, hazard analysis and Appendix 2",
+      "claim": "processos fermentados, salgados e secos RTE precisam análise de perigos e documentação de suporte; aw é parte do sistema, não substituto universal da letalidade",
+      "limit": "escopo RTE definido pela FSIS; PDF localizado via índice de busca, leitura integral e quadros específicos NÃO efetuados nesta rodada; não importar critérios numéricos ao Brasil",
+      "scope": "hazards_and_barriers"
+    },
+    {
+      "id": "FAO_MEAT_MANUAL",
+      "agency": "FAO",
+      "year": null,
+      "title": "Manual on simple methods of meat preservation",
+      "url": "https://www.fao.org/4/x6932e/X6932E05.htm",
+      "type": "intergovernmental_manual",
+      "locator": "Drying, water activity and combined factors paragraphs",
+      "claim": "secagem e estabilidade dependem de aw, da velocidade de secagem e de barreiras adicionais como sal, agentes de cura e acidez",
+      "limit": "manual geral, não protocolo validado por produto, espécie ou jurisdição",
+      "scope": "drying_and_hurdles"
+    },
+    {
+      "id": "WISC_MEAT_PRESERVATION",
+      "agency": "University of Wisconsin / Meat HACCP",
+      "year": null,
+      "title": "Principles of Preservation of Shelf-Stable Dried Meat Products",
+      "url": "https://www.meathaccp.wisc.edu/validation/assets/Principles%20for%20preservation.pdf",
+      "type": "university_extension_pdf",
+      "locator": "Water phase salt (brine strength) section; definitions",
+      "claim": "define porcentagem de sal na fase aquosa como teor de sal dividido pela soma sal+umidade na mesma base",
+      "limit": "documento técnico localizado por busca; leitura integral de condições e aplicação pendente; NÃO aplicar limites de sal/aw como fórmulas",
+      "scope": "water_phase_salt"
+    }
+  ],
+  "interpretationRules": [
+    "Definições e fontes são válidas em seu escopo declarado, não prova de segurança de uma receita.",
+    "Nenhuma grandeza estimada com base em massa perdida pode alimentar aw, prazo de validade ou classificação safe/shelf-stable.",
+    "A umidade relativa de equilíbrio pode se relacionar à aw em equilíbrio termodinâmico à mesma temperatura, não se confunde com UR instantânea de secador.",
+    "Medidas de superfície não comprovam aw do centro de peça espessa.",
+    "Não transportar limiares regulatórios ou padrões americanos/canadenses para o ordenamento jurídico brasileiro.",
+    "Apenas fontes com conteúdo efetivamente consultado podem justificar alegações específicas; resumo de norma não substitui íntegra."
+  ],
+  "researchGaps": [
+    {
+      "topic": "ISO 18787",
+      "need": "recuperar corpo integral da norma e aplicabilidade das metodologias à charcutaria",
+      "status": "pending"
+    },
+    {
+      "topic": "aw, pH e patógenos",
+      "need": "reabrir dados específicos de crescimento por microorganismo, temperatura e produtos",
+      "status": "pending"
+    },
+    {
+      "topic": "water phase salt",
+      "need": "confirmar método de medição, cálculos e aplicação por categoria e jurisdição",
+      "status": "pending"
+    },
+    {
+      "topic": "drying gradients",
+      "need": "pesquisar estudo de transferência de massa em cortes cárneos reais",
+      "status": "pending"
+    },
+    {
+      "topic": "Brazil food standards",
+      "need": "consultar MAPA/Anvisa em texto vigente por categoria",
+      "status": "pending"
+    }
+  ]
+}
