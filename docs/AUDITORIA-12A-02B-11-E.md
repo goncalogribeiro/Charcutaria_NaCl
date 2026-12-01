@@ -41,3 +41,7 @@ A declaração comercial da **Le Gaulois** contém nitrito de sódio e eritorbat
 **Cobertura parcial nesta etapa:** catálogo legado 29; candidatos documentais 13, distribuídos em 3 suínos, 1 bovino, 7 ovinos e 2 aves. Todos os candidatos agora têm groupId verificado pelo teste estático. O inventário de candidatos de campo permanece espelhado integralmente no SSOT. A auditoria de exaustividade ainda está **aberta**.
 
 **Regra de decisão adicional:** só usar `ingredient_basis_compatible_not_safety` quando o texto primário da *variante identificada* sustentar os ingredientes; não confundir compatibilidade condicional com certificação ou liberação do processo; nunca converter limites descritivos de produtos acabados em orientação sem validação.
+
+
+## Novo critério de inclusão aprovado em 01/12/2026
+A presença de nitrito ou nitrato na variante histórica deixa de ser **motivo suficiente para excluir a identidade de um produto**. Rótulos como “incompatível com NaCl exclusivo” permanecem **apenas descrições daquela formulação**, não veto ao cadastro ou ao estudo de alternativas. O conjunto atual de 13 candidatos é de pesquisa, **não é ranking de popularidade**; avaliações quantitativas precisam de fontes e indicadores de consumo. Nova matriz, premissas P34–P50, classes C0–C4 e gates em **[MARCO-ESCOPO-CURA-2026-12-01.md](MARCO-ESCOPO-CURA-2026-12-01.md)**. Nenhum dos 13 foi selecionado operacionalmente; preservar rastros de casos com nitrito/nitrato e variações NaCl, inclusive Bündnerfleisch e Magret séché.

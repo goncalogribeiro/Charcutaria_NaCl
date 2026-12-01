@@ -58,3 +58,7 @@ P33 aplicado; workflow 469 aprovado. Painel expansível da seleção de produto 
 
 ### 12A.02B.10 — consistência funcional
 P33 aplicado; workflow 471 aprovado, logs confirmam 36/36 browser e static. Corrigidos três pontos identificados por inspeção do código: corte manual não disparava atualização imediata da nota; classificação não considerava corte alterado ou modo livre; referência complementar herdava produto oculto no modo livre. Rótulo Espécie substituído por Grupo de carne, chave species preservada para compatibilidade. Teste adicional cobre edição e recuperação de snapshot, retorno ao corte legado e modo livre. Cache R45, CI pendente. Nenhuma nova auditoria de fontes externas ou alteração cadastral.
+
+
+## Aditivo de escopo 01/12/2026 — prioridade NaCl condicionada
+O filtro `ingredientCompatibility` antigo continua como **descrição histórica de compatibilidade com NaCl**, e **não** como elegibilidade da identidade no catálogo ou segurança. Produtos com aditivos de cura convencionais documentados **permanecem candidatos**, sujeitos a priorização por relevância cultural, consumo demonstrado, documentação, diversidade e disponibilidade. Estratégias C0–C4 estão definidas em **[MARCO-ESCOPO-CURA-2026-12-01.md](MARCO-ESCOPO-CURA-2026-12-01.md)**; nenhum registro histórico muda automaticamente de classe. Encerrar 12A.02B.11-E e obter aceite funcional 12A.02B.12 antes de harmonizações; estudar sais de cura em 12A.02C e fontes vegetais em 12A.02D. Sem promoção operacional, mudança de corte ou dose.

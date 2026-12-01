@@ -147,3 +147,7 @@ P33 aplicado; workflow 449 aprovado. Explorador apresenta nome científico de re
 
 ### 12A.02A.9 — aceite funcional
 Workflow 451 aprovado: static e 34/34 Playwright. Aceitação funcional com ressalvas registrada em docs/ACEITE-12A-02A.md. Transição para docs/MARCO-12A-02B.md, inventário inicial de 29 associações legadas. Sem alterações de código, cache R42 preservado. Sem merge ou publicação.
+
+
+## ADITIVO DE ESCOPO 01/12/2026 — ALTERAÇÃO APROVADA
+**Precedência prospectiva:** o mandato histórico de usar NaCl como único sal de conservação deixa de ser restrição absoluta a partir desta decisão. NaCl permanece preferencial se comprovadamente seguro e legal; nitrito, nitrato, sais de cura e cura vegetal indireta são admitidos para pesquisa e, eventualmente, variantes específicas **após validação e conformidade**. Preservar registros históricos sem reescrever etapas concluídas. Leia **[MARCO-ESCOPO-CURA-2026-12-01.md](MARCO-ESCOPO-CURA-2026-12-01.md)** antes de interpretar antigas exclusões de nitrito. Novas premissas **P34–P50** e cronograma revisado constam desse aditivo. P33, restrições de `main`, merge/publicação, separação ciência/operação e aceites permanecem em vigor.
