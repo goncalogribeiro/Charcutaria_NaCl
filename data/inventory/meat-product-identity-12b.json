@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "status": "partial_documentary_review",
-  "sourceCommit": "3dc59d422c84aa99a6e2a5bb7479ba45f4be8bd8",
+  "sourceCommit": "52b0e8a1f60c99f46900e58065af9dc950ad8cb7",
   "sources": [
     {
       "id": "BR748",
@@ -72,8 +72,8 @@
     },
     {
       "id": "CECINA2024",
-      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32024R0569",
-      "scope": "indexed PGI amendment approval"
+      "url": "https://eur-lex.europa.eu/eli/reg_impl/2024/569/oj/eng",
+      "scope": "texto oficial de aprovação, art. 1 verificado; publicação 14/02/2024; não contém íntegra da especificação"
     },
     {
       "id": "FENALAR2017",
@@ -203,6 +203,21 @@
       "id": "BILTONG-JONES2017",
       "url": "https://www.scielo.org.za/scielo.php?pid=S0375-15892017000600002&script=sci_arttext",
       "scope": "review excerpt; contextual evidence only"
+    },
+    {
+      "id": "USDA-IMPS600-DRAFT2020",
+      "url": "https://www.ams.usda.gov/sites/default/files/media/IMPS600SeriesDraft2020.pdf",
+      "scope": "rascunho institucional de 2020; p. 19 item 611, passagem primária revista; não é regulamento final nem validação sanitária"
+    },
+    {
+      "id": "CECINA2023-AMEND",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=oj%3AJOC_2023_322_R",
+      "scope": "excerto textual oficial publicado em 2023: §5.1.1 e documento único §3.2; PDF sem exame visual completo nesta revisão"
+    },
+    {
+      "id": "US-CFR319100",
+      "url": "https://www.ecfr.gov/current/title-9/chapter-III/subchapter-A/part-319/subpart-D/section-319.100",
+      "scope": "texto normativo consultado via reprodução Cornell LII: definição, lista de cortes, remissão a agentes de cura; revisão jurídica brasileira não realizada"
     }
   ],
   "records": [
@@ -473,12 +488,12 @@
       "legacyName": "Pastrami",
       "groupId": "bovina",
       "legacyCutId": "bovina-peito",
-      "reviewStatus": "indexed_partial",
+      "reviewStatus": "pdf_relevant_passages_reviewed",
       "sourceIds": [
-        "FSIS-POLICYBOOK"
+        "USDA-IMPS600-DRAFT2020"
       ],
-      "locator": "indexed pastrami definition",
-      "documentaryNote": "Carne bovina curada, condimentada e cozida; plate usual, outros cortes possíveis. Peito legado não exclusivo.",
+      "locator": "USDA AMS IMPS 600 Draft 2020, p. 19, item 611 (PDF p. 19/24)",
+      "documentaryNote": "USDA AMS IMPS 600 série, rascunho 2020, item 611: pastrami bovino usa porções musculares esqueléticas variadas, excluindo carne cutânea, canela e heel; exige cura, defumação ou aroma de fumaça e cocção completa. Peito é associação histórica, não exclusiva; plate não é equivalente anatômico brasileiro automático. Documento de compras em rascunho, não valida NaCl exclusivo.",
       "naclIdentityAssessment": "undetermined",
       "existingResearchLinks": [],
       "safetyValidation": false,
@@ -636,10 +651,11 @@
       "legacyCutId": "bovina-coxao-duro",
       "reviewStatus": "indexed_partial",
       "sourceIds": [
-        "CECINA2024"
+        "CECINA2024",
+        "CECINA2023-AMEND"
       ],
-      "locator": "approval of amendment",
-      "documentaryNote": "Variante Cecina de León IGP; matéria-prima detalhada pendente.",
+      "locator": "OJ C 322 de 12/09/2023, seção 5.1.1 e documento único §3.2; Regulamento (UE) 2024/569 art. 1",
+      "documentaryNote": "Cecina de León IGP: Regulamento de Execução (UE) 2024/569 aprovou alterações publicadas em 2023. Especificação relaciona cinco cortes bovinos do traseiro: tapa, contra, centro de contra, babilla e cadera. Redondo (semitendinoso) integra a contra, não é sexto corte independente. Foco em variante IGP; sem equivalência automática a cortes brasileiros ou validação NaCl.",
       "naclIdentityAssessment": "undetermined",
       "existingResearchLinks": [],
       "safetyValidation": false,
@@ -650,12 +666,12 @@
       "legacyName": "Corned beef",
       "groupId": "bovina",
       "legacyCutId": "bovina-peito",
-      "reviewStatus": "indexed_partial",
+      "reviewStatus": "html_relevant_passages_reviewed",
       "sourceIds": [
-        "FSIS-CORNED"
+        "US-CFR319100"
       ],
-      "locator": "indexed FAQ",
-      "documentaryNote": "Peito (brisket) documentado como exemplo; não inferir exclusividade ou formulação NaCl.",
+      "locator": "9 CFR §319.100, caput e requisitos de composição, consultado em 2026-12-01",
+      "documentaryNote": "9 CFR §319.100 admite briskets, navels, clods, middle ribs, rounds, rumps e cortes similares para Corned beef; não limita ao peito. A norma remete a ingredientes de cura permitidos conforme o enquadramento aplicável. Não implica compatibilidade, segurança ou autorização de formulação exclusivamente NaCl no Brasil.",
       "naclIdentityAssessment": "undetermined",
       "existingResearchLinks": [],
       "safetyValidation": false,
@@ -849,7 +865,8 @@
     "12 remaining products screened; three related-source-only records do not establish product identity. Indexed sources remain partial. Marche screenshot timeout. No full legal or safety review.",
     "Magret: identidade europeia de matéria-prima não configura aprovação de processo de charcutaria nem equivalência regulatória no Brasil.",
     "Pastırma de peru (Çavuş et al. 2026): sal no produto acabado não é dosagem inicial; valores e alegações divergentes entre texto e tabelas; ausência de nitritos/nitratos não confirmada por análise; sem validação sanitária.",
-    "Sincronização documental pós-R46: catálogo SSOT; revisão de escopos herdados não equivale a reabertura independente das fontes; registros com HTML/indexação mantêm seus níveis documentais existentes."
+    "Sincronização documental pós-R46: catálogo SSOT; revisão de escopos herdados não equivale a reabertura independente das fontes; registros com HTML/indexação mantêm seus níveis documentais existentes.",
+    "Lote bovino 2026-12-01: IMPS 600 versão rascunho 2020; Cecina 2023 excertos mais aprovação normativa 2024; Corned beef legislação EUA. Nenhuma dessas fontes valida processo exclusivamente NaCl ou permite equivalência automática de cortes brasileiros."
   ],
   "receivedDocuments": [
     {

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "sourceCommit": "3dc59d422c84aa99a6e2a5bb7479ba45f4be8bd8",
+  "sourceCommit": "52b0e8a1f60c99f46900e58065af9dc950ad8cb7",
   "status": "field_selection_draft_not_operational",
   "sources": [
     {
@@ -235,9 +235,9 @@
       "identityReference": {
         "path": "data/inventory/meat-product-identity-12b.json",
         "id": "bovina-pastrami",
-        "reviewStatus": "indexed_partial"
+        "reviewStatus": "pdf_relevant_passages_reviewed"
       },
-      "displayPolicy": "legacy_with_partial_documentary_note",
+      "displayPolicy": "documentary_note_subject_to_scope",
       "ingredientCompatibility": "undetermined",
       "legalApproval": false,
       "safetyValidation": false,
@@ -355,7 +355,7 @@
         "id": "bovina-cecina",
         "reviewStatus": "indexed_partial"
       },
-      "displayPolicy": "legacy_with_partial_documentary_note",
+      "displayPolicy": "documentary_note_subject_to_scope",
       "ingredientCompatibility": "undetermined",
       "legalApproval": false,
       "safetyValidation": false,
@@ -369,9 +369,9 @@
       "identityReference": {
         "path": "data/inventory/meat-product-identity-12b.json",
         "id": "bovina-corned-beef",
-        "reviewStatus": "indexed_partial"
+        "reviewStatus": "html_relevant_passages_reviewed"
       },
-      "displayPolicy": "legacy_with_partial_documentary_note",
+      "displayPolicy": "documentary_note_subject_to_scope",
       "ingredientCompatibility": "undetermined",
       "legalApproval": false,
       "safetyValidation": false,

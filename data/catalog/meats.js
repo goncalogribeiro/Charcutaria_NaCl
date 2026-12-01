@@ -1158,17 +1158,17 @@ const meatCatalog = {
       "safetyValidation": false,
       "operationalUse": false,
       "documentary": {
-        "reviewStatus": "indexed_partial",
-        "note": "Carne bovina curada, condimentada e cozida; plate usual, outros cortes possíveis. Peito legado não exclusivo.",
-        "locator": "indexed pastrami definition",
+        "reviewStatus": "pdf_relevant_passages_reviewed",
+        "note": "USDA AMS IMPS 600 série, rascunho 2020, item 611: pastrami bovino usa porções musculares esqueléticas variadas, excluindo carne cutânea, canela e heel; exige cura, defumação ou aroma de fumaça e cocção completa. Peito é associação histórica, não exclusiva; plate não é equivalente anatômico brasileiro automático. Documento de compras em rascunho, não valida NaCl exclusivo.",
+        "locator": "USDA AMS IMPS 600 Draft 2020, p. 19, item 611 (PDF p. 19/24)",
         "sources": [
           {
-            "id": "FSIS-POLICYBOOK",
-            "url": "https://downloads.regulations.gov/FSIS-2015-0039-0001/content.pdf",
-            "scope": "indexed pastrami excerpt; PDF not visually inspected"
+            "id": "USDA-IMPS600-DRAFT2020",
+            "url": "https://www.ams.usda.gov/sites/default/files/media/IMPS600SeriesDraft2020.pdf",
+            "scope": "rascunho institucional de 2020; p. 19 item 611, passagem primária revista; não é regulamento final nem validação sanitária"
           }
         ],
-        "displayPolicy": "legacy_with_partial_documentary_note",
+        "displayPolicy": "documentary_note_subject_to_scope",
         "ingredientCompatibility": "undetermined",
         "qualification": "Preserve historical association; no automatic substitution.",
         "legalApproval": false,
@@ -1467,16 +1467,21 @@ const meatCatalog = {
       "operationalUse": false,
       "documentary": {
         "reviewStatus": "indexed_partial",
-        "note": "Variante Cecina de León IGP; matéria-prima detalhada pendente.",
-        "locator": "approval of amendment",
+        "note": "Cecina de León IGP: Regulamento de Execução (UE) 2024/569 aprovou alterações publicadas em 2023. Especificação relaciona cinco cortes bovinos do traseiro: tapa, contra, centro de contra, babilla e cadera. Redondo (semitendinoso) integra a contra, não é sexto corte independente. Foco em variante IGP; sem equivalência automática a cortes brasileiros ou validação NaCl.",
+        "locator": "OJ C 322 de 12/09/2023, seção 5.1.1 e documento único §3.2; Regulamento (UE) 2024/569 art. 1",
         "sources": [
           {
             "id": "CECINA2024",
-            "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32024R0569",
-            "scope": "indexed PGI amendment approval"
+            "url": "https://eur-lex.europa.eu/eli/reg_impl/2024/569/oj/eng",
+            "scope": "texto oficial de aprovação, art. 1 verificado; publicação 14/02/2024; não contém íntegra da especificação"
+          },
+          {
+            "id": "CECINA2023-AMEND",
+            "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=oj%3AJOC_2023_322_R",
+            "scope": "excerto textual oficial publicado em 2023: §5.1.1 e documento único §3.2; PDF sem exame visual completo nesta revisão"
           }
         ],
-        "displayPolicy": "legacy_with_partial_documentary_note",
+        "displayPolicy": "documentary_note_subject_to_scope",
         "ingredientCompatibility": "undetermined",
         "qualification": "Preserve historical association; no automatic substitution.",
         "legalApproval": false,
@@ -1506,17 +1511,17 @@ const meatCatalog = {
       "safetyValidation": false,
       "operationalUse": false,
       "documentary": {
-        "reviewStatus": "indexed_partial",
-        "note": "Peito (brisket) documentado como exemplo; não inferir exclusividade ou formulação NaCl.",
-        "locator": "indexed FAQ",
+        "reviewStatus": "html_relevant_passages_reviewed",
+        "note": "9 CFR §319.100 admite briskets, navels, clods, middle ribs, rounds, rumps e cortes similares para Corned beef; não limita ao peito. A norma remete a ingredientes de cura permitidos conforme o enquadramento aplicável. Não implica compatibilidade, segurança ou autorização de formulação exclusivamente NaCl no Brasil.",
+        "locator": "9 CFR §319.100, caput e requisitos de composição, consultado em 2026-12-01",
         "sources": [
           {
-            "id": "FSIS-CORNED",
-            "url": "https://ask.fsis.usda.gov/article/How-long-can-you-store-corned-beef",
-            "scope": "indexed brisket example"
+            "id": "US-CFR319100",
+            "url": "https://www.ecfr.gov/current/title-9/chapter-III/subchapter-A/part-319/subpart-D/section-319.100",
+            "scope": "texto normativo consultado via reprodução Cornell LII: definição, lista de cortes, remissão a agentes de cura; revisão jurídica brasileira não realizada"
           }
         ],
-        "displayPolicy": "legacy_with_partial_documentary_note",
+        "displayPolicy": "documentary_note_subject_to_scope",
         "ingredientCompatibility": "undetermined",
         "qualification": "Preserve historical association; no automatic substitution.",
         "legalApproval": false,
