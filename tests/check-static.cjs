@@ -339,6 +339,21 @@ for(const e of focusReviews){
  for(const s of review.verifiedSources){assert.ok(s.url.startsWith('https://')&&s.locator&&s.kind&&s.scope,e.name+' deficient source scope');}
 }
 assert.equal(priorityInventory.entries.filter(x=>x.priority!=='focus_primary'&&x.primaryIdentityReview).length,0,'unreviewed candidates cannot be marked reviewed');
+const secondaryReviews=priorityInventory.entries.filter(x=>x.priority!=='focus_primary');
+assert.equal(secondaryReviews.length,9);
+assert.equal(secondaryReviews.filter(x=>x.secondaryIdentityReview).length,9,'secondary candidate missing documentary review');
+for(const entry of secondaryReviews){
+ const q=entry.secondaryIdentityReview;
+ assert.equal(q.curingClass,'C0');assert.equal(q.validatedProcess,false);
+ assert.equal(q.safetyValidation,false);assert.equal(q.legalApprovalBrazil,false);assert.equal(q.operationalUse,false);
+ assert.ok(Array.isArray(q.sources)&&q.sources.length>0,'missing source '+entry.name);
+ for(const s of q.sources){assert.ok(s.url.startsWith('https://')&&s.locator&&s.scope,entry.name+' source scope');}
+}
+assert.equal(priorityInventory.entries.filter(x=>x.primaryIdentityReview||x.secondaryIdentityReview).length,13);
+const lamb=secondaryReviews.find(x=>x.name==='Manta ovina salgada');
+assert.equal(lamb.secondaryIdentityReview.verdict,'identity_documented_perishability_alert');
+const drnis=secondaryReviews.find(x=>x.name==='Drniški pršut IGP');
+assert.equal(drnis.secondaryIdentityReview.verdict,'registered_pgi_2015_correction');
 assert.equal(new Set(priorityInventory.entries.filter(x=>x.priority==='focus_primary').map(x=>x.groupId)).size,4);
 console.log('Meat documentary candidate priorities: 13 traced, scores unset, 4 groups represented');
 console.log('Meat documentary SSOT consistency: 29 records reconciled');
