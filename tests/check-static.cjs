@@ -603,3 +603,25 @@ for(const g of ['charque_is_not_jerked_beef','rtiq_ingredient_mandate_is_not_all
 assert.ok(fs.readFileSync('docs/AUDITORIA-12A-02C-02.md','utf8').includes('prova da história sanitária do lote'));
 assert.ok(fs.readFileSync('docs/MARCO-12A-02C.md','utf8').includes('AUDITORIA-12A-02C-02.md'));
 console.log('Curing legal audit: 9 identity decisions, 4 additive classes, 2026 amendment corrections and negative gates verified');
+
+
+// 12A.02C.03: conditional curing strategy classes never authorize production or a dose.
+const curingRisk=JSON.parse(fs.readFileSync('data/research/curing-risk-decision-12a02c.json','utf8'));
+assert.equal(curingRisk.stage,'12A.02C.03');
+for(const key of ['safetyValidation','scienceValidated','legalApproval','operationalUse'])assert.equal(curingRisk[key],false);
+for(const key of ['approvedRecipe','validatedDose','validatedShelfLife','validatedCriticalLimits','validatedAw','validatedPh','legalProductMapping','approvedCuringStrategy','productSpecificHazardValidation'])assert.equal(curingRisk[key],null);
+assert.equal(curingRisk.strategies.length,5);assert.equal(curingRisk.hazards.length,7);assert.equal(curingRisk.variants.length,8);assert.equal(curingRisk.globalGates.length,7);assert.equal(curingRisk.sources.length,9);
+const curingRiskSources=new Set(curingRisk.sources.map(x=>x.id));assert.equal(curingRiskSources.size,curingRisk.sources.length);
+for(const src of curingRisk.sources)assert.ok(src.url.startsWith('https://')&&src.locator&&src.access&&src.limit);
+const strategyIds=new Set(curingRisk.strategies.map(x=>x.id));assert.equal(strategyIds.size,5);
+for(const id of ['C0','C1','C2','C3','C4'])assert.ok(strategyIds.has(id));
+for(const strategy of curingRisk.strategies){assert.equal(strategy.isFormulation,false);assert.equal(strategy.safetyValidation,false);assert.equal(strategy.legalApproval,false);assert.equal(strategy.operationalUse,false);assert.ok(strategy.evidenceStatus.includes('unvalidated'));}
+const hazardIds=new Set(curingRisk.hazards.map(x=>x.id));assert.equal(hazardIds.size,curingRisk.hazards.length);
+for(const hazard of curingRisk.hazards){assert.ok(hazard.name&&hazard.events.length&&hazard.blockingQuestion&&hazard.limitation);for(const id of hazard.sources)assert.ok(curingRiskSources.has(id),'orphan hazard source '+id);}
+for(const v of curingRisk.variants){assert.ok(v.identity&&v.species&&v.structure&&v.consumerUse&&v.curingLegalPosition&&v.specificGates.length);for(const h of v.hazardIds)assert.ok(hazardIds.has(h),'unknown hazard '+h);for(const s of v.candidateStrategies)assert.ok(strategyIds.has(s),'unknown strategy '+s);for(const id of v.sources)assert.ok(curingRiskSources.has(id),'orphan variant source '+id);}
+assert.ok(curingRisk.misinterpretationGuards.includes('C0_not_nitrite_free_authorization'));
+assert.ok(curingRisk.misinterpretationGuards.includes('C1_candidate_not_safe_NaCl_only'));
+assert.ok(curingRisk.variants.find(x=>x.id==='V-JERKED').candidateStrategies.every(x=>x!=='C1'));
+assert.ok(fs.readFileSync('docs/AUDITORIA-12A-02C-03.md','utf8').includes('nenhuma estratégia de cura validada'));
+assert.ok(fs.readFileSync('docs/MARCO-12A-02C.md','utf8').includes('AUDITORIA-12A-02C-03.md'));
+console.log('Conditional curing decision matrix: C0–C4, 7 hazards, 8 variants and no operational release');

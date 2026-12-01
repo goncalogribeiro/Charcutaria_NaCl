@@ -10,7 +10,7 @@ Pesquisa estratificada de nitritos INS 249/250 e nitratos INS 251/252, química,
 |---|---|---|
 | [12A.02C.01](AUDITORIA-12A-02C-01.md) | Quatro compostos, mecanismos, exposição, fonte e limitação por matriz | Primeira rodada documental concluída |
 | [12A.02C.02](AUDITORIA-12A-02C-02.md) | Matriz RTIQ×Anvisa por artigo, obrigatoriedade condicional e alterações de 2026 | Primeira rodada documental concluída; normas por produto pendentes |
-| 12A.02C.03 | Matriz de evidência por risco e modalidade C1–C4; perguntas por variante | Pendente |
+| [12A.02C.03](AUDITORIA-12A-02C-03.md) | Matriz por perigo, RTIQ, espécie e estratégias C0–C4 | Primeira rodada documental concluída; validação específica pendente |
 | 12A.02D | Fontes vegetais e cura indireta separadas | Posterior a 02C |
 
 **Restrições:** não alterar `data/catalog/meats.js`, `src/*`, formulações, dosagens, catálogo/índices nem `sw.js`; `safetyValidation=false`, `scienceValidated=false`, `legalApproval=false`, `operationalUse=false`. Estados sem prova permanecem `null`.
@@ -18,3 +18,7 @@ Pesquisa estratificada de nitritos INS 249/250 e nitratos INS 251/252, química,
 
 ### Incremento 12A.02C.02 — RTIQ e aditivos por identidade (01/12/2026)
 Adicionados [AUDITORIA-12A-02C-02.md](AUDITORIA-12A-02C-02.md) e `data/research/curing-rtiq-additives-12a02c.json`, com 11 fontes, 9 identidades, 4 subcategorias Anvisa e 3 atualizações de 2026. Comprovada obrigatoriedade localizada para carne salgada curada dessecada, copa e salame, ausência de obrigatoriedade listada para charque/presunto cru e opcionalidade para presunto tipo Parma, conforme RTIQ consultados. Mudanças 432 e 476/2026 atingem categorias cárneas em coadjuvantes, **não se inferindo mudança de limites INS 249–252**. Sem dosagem, limite operacional ou aprovação. Próximo gate: **12A.02C.03**.
+
+
+### Incremento 12A.02C.03 — decisão por perigo e estratégia (01/12/2026)
+Criados [AUDITORIA-12A-02C-03.md](AUDITORIA-12A-02C-03.md) e `data/research/curing-risk-decision-12a02c.json` com 5 estratégias C0–C4 (não receitas), 7 grupos de perigos, 8 variantes exemplares e 7 gates de evidência. Diferencia classe candidata de estado de validação; inclusive C0 **não** autoriza NaCl isolado. RTIQ e medidas físico-químicas são necessários mas não suficientes para segurança. Próxima frente: **12A.02D** fontes vegetais, pesquisa abrangente documental antes de incorporar ingredientes.
