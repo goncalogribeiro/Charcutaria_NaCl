@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "status": "partial_documentary_review",
-  "sourceCommit": "eac9da9d2f4a1d0f159a8bf1942c6fbdb0953826",
+  "sourceCommit": "4105ba0ad8a0e32f8ba7da309398403526940fda",
   "sources": [
     {
       "id": "BR748",
@@ -228,6 +228,21 @@
       "id": "OVINE-EMBRAPA2021",
       "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1138294/1/SLACA-2021-Sheep-dry-cured-legs-effect-of-spices-and-maturation.pdf",
       "scope": "resumo completo de 1 página recebido e examinado visualmente: controle SLC só sal e SLS condimentado; perfil de voláteis e fungos, sem letalidade ou processo completo"
+    },
+    {
+      "id": "USDA-FPPS-TURKEY2025",
+      "url": "https://www.ams.usda.gov/sites/default/files/media/Final%20FPPS%20-%20Deli%20Style%20Turkey%20Breast%20-%20March%202025.pdf",
+      "scope": "PDF de especificação de compras federal norte-americana, capa p. 1 e itens 120, 565–566 p. 10 conferidos visualmente; produto de peito reconstituído/coccionado, não demonstra NaCl exclusivo; legislação dos EUA não confere aprovação no Brasil"
+    },
+    {
+      "id": "USDA-FSIS-SMOKING",
+      "url": "https://www.govinfo.gov/content/pkg/GOVPUB-A110-PURL-gpo26768/pdf/GOVPUB-A110-PURL-gpo26768.pdf",
+      "scope": "PDF original p.1 examinado visualmente; orientação genérica para aves defumadas, sem comprovar produto específico de peito de frango"
+    },
+    {
+      "id": "US-CFR381117",
+      "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title9-vol2/xhtml/CFR-2026-title9-vol2-part381-subpartN.html",
+      "scope": "reprodução oficial 9 CFR §381.117(a–b), nomenclatura ave/corte/produto cozido; não valida formulação nem regulamentação brasileira"
     }
   ],
   "records": [
@@ -799,12 +814,13 @@
       "legacyName": "Peru defumado",
       "groupId": "aves",
       "legacyCutId": "aves-peito",
-      "reviewStatus": "related_source_only",
+      "reviewStatus": "pdf_relevant_passages_reviewed",
       "sourceIds": [
-        "FSIS-TURKEY"
+        "USDA-FPPS-TURKEY2025",
+        "USDA-FSIS-SMOKING"
       ],
-      "locator": "indexed FAQ",
-      "documentaryNote": "Peru defumado com cocção; referência a ave inteira não valida especificamente peito.",
+      "locator": "USDA AMS FPPS Deli-Style Turkey Breast (revisão fev. 2025), PDF pp. 1,10 itens 120,565–566; USDA FSIS Smoking Meat and Poultry PDF p. 1",
+      "documentaryNote": "USDA AMS (2025), Federal Purchase Program Specification Deli-Style Turkey Breast, itens 120 e 565–566: descreve peito de peru formado a partir de carne peitoral, defumado e completamente cozido, com possível fumaça líquida ou envoltório aromatizado. É uma variante comercial distinta do peru inteiro defumado. FSIS orienta ave inteira e peito de peru em contextos distintos. Formulação USDA admite outros ingredientes, portanto não fundamenta cura exclusiva com NaCl nem aprovação brasileira. Manter corte legado peito, sem transferir descrição de ave inteira e sem promover parâmetro térmico como receita.",
       "naclIdentityAssessment": "undetermined",
       "existingResearchLinks": [],
       "safetyValidation": false,
@@ -833,10 +849,11 @@
       "legacyCutId": "aves-peito",
       "reviewStatus": "related_source_only",
       "sourceIds": [
-        "FSIS-SMOKE"
+        "USDA-FSIS-SMOKING",
+        "US-CFR381117"
       ],
-      "locator": "indexed FAQ",
-      "documentaryNote": "Orientação genérica de defumação de carnes e aves; não comprova identidade específica de peito defumado.",
+      "locator": "USDA FSIS Smoking Meat and Poultry, PDF p. 1 (abrangência de aves, defumação com cocção); 9 CFR §381.117(a–b) nomenclatura de espécie e parte",
+      "documentaryNote": "USDA FSIS (Smoking Meat and Poultry) descreve defumação e cocção de aves e de cortes de carne de forma genérica; não especifica peito de frango como identidade particular de produto de charcutaria nem formulação exclusivamente NaCl. 9 CFR §381.117 distingue nomenclatura de ave inteira, cortes e produtos cozidos. A associação legada com aves-peito continua sem comprovação de variante específica; distinguir frango inteiro, peito e defumação a quente de defumação a frio. Sem aprovação brasileira ou segurança de processo.",
       "naclIdentityAssessment": "undetermined",
       "existingResearchLinks": [],
       "safetyValidation": false,
@@ -879,7 +896,8 @@
     "Sincronização documental pós-R46: catálogo SSOT; revisão de escopos herdados não equivale a reabertura independente das fontes; registros com HTML/indexação mantêm seus níveis documentais existentes.",
     "Lote bovino 2026-12-01: IMPS 600 versão rascunho 2020; Cecina 2023 excertos mais aprovação normativa 2024; Corned beef legislação EUA. Nenhuma dessas fontes valida processo exclusivamente NaCl ou permite equivalência automática de cortes brasileiros.",
     "Ovinos: Villalobos-Delgado et al. (2014) paywall, somente resumo; substituído por Teixeira et al. (2017), Almeida et al. (2021) e Tolentino et al. (2017) sem conversão de formulações ou inferência de segurança. O PDF completo IPB Teixeira não foi revisado visualmente.",
-    "Revisão de 3 PDFs enviados em 2026-12-01. Teixeira 2017: 4,7% NaCl é concentração final e ±0,24 erro-padrão (não sal por kg da carne fresca), aw 0,87 é observação, não validação de segurança. Almeida 2021 é apenas resumo; Teixeira 2020 é revisão secundária. Dados de temperatura/duração da experiência não são recomendações operacionais."
+    "Revisão de 3 PDFs enviados em 2026-12-01. Teixeira 2017: 4,7% NaCl é concentração final e ±0,24 erro-padrão (não sal por kg da carne fresca), aw 0,87 é observação, não validação de segurança. Almeida 2021 é apenas resumo; Teixeira 2020 é revisão secundária. Dados de temperatura/duração da experiência não são recomendações operacionais.",
+    "Aves 2026-12-01: USDA AMS FPPS 2025 descreve peito de peru reconstituído defumado e cozido; não constitui identidade universal de peru defumado, validação NaCl ou autorização brasileira. FSIS smoking é guia de cocção, não valida especificamente peito de frango ou defumação a frio."
   ],
   "receivedDocuments": [
     {

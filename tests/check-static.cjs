@@ -282,5 +282,29 @@ const actualR=JSON.parse(vm.runInNewContext(fs.readFileSync(registryPath,'utf8')
 assert.deepEqual(actualR,legacyR);assert.ok(!/const R=\{/.test(fs.readFileSync('src/catalog.js','utf8')));assert.ok(html.indexOf('./'+meatPath)<html.indexOf('./src/catalog.js')&&html.includes('./'+meatPath));assert.ok(sw.includes('./'+meatPath));
 for(const p of meat.products){assert.equal(p.documentary.safetyValidation,false);assert.equal(p.documentary.legalApproval,false);assert.equal(p.documentary.operationalUse,false);assert.ok(meat.materials.some(c=>c.id===p.legacyCutId&&c.groupId===p.groupId));for(const id of p.alternativeMaterialCandidates)assert.ok(meat.additionalMaterialCandidates.some(c=>c.id===id));}
 console.log('Meat registry: exact legacy projection verified');
+const identityInventory=JSON.parse(fs.readFileSync('data/inventory/meat-product-identity-12b.json','utf8'));
+const selectionInventory=JSON.parse(fs.readFileSync('data/inventory/meat-field-selection-12b.json','utf8'));
+assert.equal(identityInventory.records.length,meat.products.length);
+assert.equal(selectionInventory.records.length,meat.products.length);
+for(const p of meat.products){
+ const d=p.documentary;
+ const identity=identityInventory.records.find(x=>x.id===p.id);
+ const selection=selectionInventory.records.find(x=>x.id===p.id);
+ assert.ok(identity&&selection,'missing documentary inventory record: '+p.id);
+ assert.equal(identity.reviewStatus,d.reviewStatus,p.id+' identity reviewStatus');
+ assert.equal(identity.locator,d.locator,p.id+' identity locator');
+ assert.equal(identity.documentaryNote,d.note,p.id+' identity note');
+ assert.equal(identity.naclIdentityAssessment,d.ingredientCompatibility,p.id+' identity compatibility');
+ assert.deepEqual(identity.sourceIds,d.sources.map(s=>s.id),p.id+' sourceIDs');
+ assert.equal(selection.identityReference.reviewStatus,d.reviewStatus,p.id+' selection reviewStatus');
+ assert.equal(selection.displayPolicy,d.displayPolicy,p.id+' selection displayPolicy');
+ assert.equal(selection.ingredientCompatibility,d.ingredientCompatibility,p.id+' selection compatibility');
+ assert.equal(identity.safetyValidation,false,p.id+' identity safety');
+ assert.equal(selection.safetyValidation,false,p.id+' selection safety');
+ assert.equal(selection.legalApproval,false,p.id+' selection legal');
+ for(const source of d.sources){const registered=identityInventory.sources.find(x=>x.id===source.id);assert.ok(registered&&registered.url===source.url,p.id+' registered source '+source.id);}
+}
+console.log('Meat documentary SSOT consistency: 29 records reconciled');
+
 
 assert.ok(html.includes('id="meatDocumentationBody"'));assert.ok(fs.readFileSync('src/app.js','utf8').includes('function meatDocumentation()'));assert.ok(fs.readFileSync('src/app.js','utf8').includes('IDENTIDADE DOCUMENTAL — NÃO VALIDADA'));

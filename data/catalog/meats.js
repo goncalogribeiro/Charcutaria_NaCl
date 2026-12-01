@@ -1813,17 +1813,22 @@ const meatCatalog = {
       "safetyValidation": false,
       "operationalUse": false,
       "documentary": {
-        "reviewStatus": "related_source_only",
-        "note": "Peru defumado com cocção; referência a ave inteira não valida especificamente peito.",
-        "locator": "indexed FAQ",
+        "reviewStatus": "pdf_relevant_passages_reviewed",
+        "note": "USDA AMS (2025), Federal Purchase Program Specification Deli-Style Turkey Breast, itens 120 e 565–566: descreve peito de peru formado a partir de carne peitoral, defumado e completamente cozido, com possível fumaça líquida ou envoltório aromatizado. É uma variante comercial distinta do peru inteiro defumado. FSIS orienta ave inteira e peito de peru em contextos distintos. Formulação USDA admite outros ingredientes, portanto não fundamenta cura exclusiva com NaCl nem aprovação brasileira. Manter corte legado peito, sem transferir descrição de ave inteira e sem promover parâmetro térmico como receita.",
+        "locator": "USDA AMS FPPS Deli-Style Turkey Breast (revisão fev. 2025), PDF pp. 1,10 itens 120,565–566; USDA FSIS Smoking Meat and Poultry PDF p. 1",
         "sources": [
           {
-            "id": "FSIS-TURKEY",
-            "url": "https://ask.fsis.usda.gov/article/How-do-you-smoke-a-turkey",
-            "scope": "indexed cooked turkey guidance"
+            "id": "USDA-FPPS-TURKEY2025",
+            "url": "https://www.ams.usda.gov/sites/default/files/media/Final%20FPPS%20-%20Deli%20Style%20Turkey%20Breast%20-%20March%202025.pdf",
+            "scope": "PDF de especificação de compras federal norte-americana, capa p. 1 e itens 120, 565–566 p. 10 conferidos visualmente; produto de peito reconstituído/coccionado, não demonstra NaCl exclusivo; legislação dos EUA não confere aprovação no Brasil"
+          },
+          {
+            "id": "USDA-FSIS-SMOKING",
+            "url": "https://www.govinfo.gov/content/pkg/GOVPUB-A110-PURL-gpo26768/pdf/GOVPUB-A110-PURL-gpo26768.pdf",
+            "scope": "PDF original p.1 examinado visualmente; orientação genérica para aves defumadas, sem comprovar produto específico de peito de frango"
           }
         ],
-        "displayPolicy": "legacy_experimental_or_generic_with_gap",
+        "displayPolicy": "documentary_note_subject_to_scope",
         "ingredientCompatibility": "undetermined",
         "qualification": "Distinguish whole bird from breast, cooking from smoking; no process authorization.",
         "legalApproval": false,
@@ -1896,13 +1901,18 @@ const meatCatalog = {
       "operationalUse": false,
       "documentary": {
         "reviewStatus": "related_source_only",
-        "note": "Orientação genérica de defumação de carnes e aves; não comprova identidade específica de peito defumado.",
-        "locator": "indexed FAQ",
+        "note": "USDA FSIS (Smoking Meat and Poultry) descreve defumação e cocção de aves e de cortes de carne de forma genérica; não especifica peito de frango como identidade particular de produto de charcutaria nem formulação exclusivamente NaCl. 9 CFR §381.117 distingue nomenclatura de ave inteira, cortes e produtos cozidos. A associação legada com aves-peito continua sem comprovação de variante específica; distinguir frango inteiro, peito e defumação a quente de defumação a frio. Sem aprovação brasileira ou segurança de processo.",
+        "locator": "USDA FSIS Smoking Meat and Poultry, PDF p. 1 (abrangência de aves, defumação com cocção); 9 CFR §381.117(a–b) nomenclatura de espécie e parte",
         "sources": [
           {
-            "id": "FSIS-SMOKE",
-            "url": "https://ask.fsis.usda.gov/article/Do-you-need-a-thermometer-when-smoking-meat",
-            "scope": "indexed generic meat/poultry temperature monitoring guidance"
+            "id": "USDA-FSIS-SMOKING",
+            "url": "https://www.govinfo.gov/content/pkg/GOVPUB-A110-PURL-gpo26768/pdf/GOVPUB-A110-PURL-gpo26768.pdf",
+            "scope": "PDF original p.1 examinado visualmente; orientação genérica para aves defumadas, sem comprovar produto específico de peito de frango"
+          },
+          {
+            "id": "US-CFR381117",
+            "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title9-vol2/xhtml/CFR-2026-title9-vol2-part381-subpartN.html",
+            "scope": "reprodução oficial 9 CFR §381.117(a–b), nomenclatura ave/corte/produto cozido; não valida formulação nem regulamentação brasileira"
           }
         ],
         "displayPolicy": "legacy_experimental_or_generic_with_gap",
