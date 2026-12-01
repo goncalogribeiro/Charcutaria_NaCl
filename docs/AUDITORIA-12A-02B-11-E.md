@@ -45,3 +45,39 @@ A declaração comercial da **Le Gaulois** contém nitrito de sódio e eritorbat
 
 ## Novo critério de inclusão aprovado em 01/12/2026
 A presença de nitrito ou nitrato na variante histórica deixa de ser **motivo suficiente para excluir a identidade de um produto**. Rótulos como “incompatível com NaCl exclusivo” permanecem **apenas descrições daquela formulação**, não veto ao cadastro ou ao estudo de alternativas. O conjunto atual de 13 candidatos é de pesquisa, **não é ranking de popularidade**; avaliações quantitativas precisam de fontes e indicadores de consumo. Nova matriz, premissas P34–P50, classes C0–C4 e gates em **[MARCO-ESCOPO-CURA-2026-12-01.md](MARCO-ESCOPO-CURA-2026-12-01.md)**. Nenhum dos 13 foi selecionado operacionalmente; preservar rastros de casos com nitrito/nitrato e variações NaCl, inclusive Bündnerfleisch e Magret séché.
+
+
+## Incremento 3 — triagem multicritério não arbitrária (01/12/2026)
+Critérios da P35 registrados em `data/inventory/meat-candidate-priority-12b.json` com pesos 25/20/20/15/10/10. **Não se atribuiu qualquer nota numérica não sustentada**: notas e pontuações ponderadas continuam nulas para os 13 candidatos. A priorização abaixo é **fila de pesquisa qualitativa** e **não seleção operacional**. Critérios de qualidade de evidência/representatividade exigem fontes e denominadores individuais.
+
+### Dois indicadores efetivos de demanda / circulação
+- **Jamón Serrano ETG:** a associação ANICE (2026, citando dados MAPA) informa **22.005.991 peças certificadas produzidas na Espanha em 2024**, NÃO consumo mundial ou demanda brasileira. Fonte: https://www.anice.es/igp-jamon-serrano/noticias-destacadas/el-procedimiento-de-registro-de-la-igp-jamon-serrano-reanuda-su-tramitacion_50291_69_59611_0_1_in.html ; locador: parágrafo «Según los últimos datos...»; confirmar dados originais MAPA numa rodada posterior.
+- **Pinnekjøtt:** revista técnica **FJØRFE 7/2025**, p. 34, comunicando sondagem MatPrat: **37%** declararam consumo de Pinnekjøtt na ceia de Natal anterior (2024). Isto é **consumo sazonal declarativo, não volume anual comercializado**. Fonte: https://nfl.no/fagbladet/072558961/34/ ; metodologia/amostra original a recuperar antes de comparações.
+- **Não há métricas comparáveis** para os demais onze candidatos nesta rodada; valores preservados como `null`. Não comparar peças com proporção de entrevistados nem extrapolar população.
+
+### Priorização documental por quatro grupos
+| Grupo | Identidade | Fila de investigação | Demanda medida | Distinção ou risco de redundância |
+|---|---|---|---|---|
+| ovina | Manta ovina salgada | focus_secondary | ausente (null) | não equivalente a Biltong; anatomia de manta exige qualificação |
+| ovina | Pinnekjøtt | focus_primary | 37 % dos respondentes que relataram consumo na véspera de Natal (Natal de 2024; levantamento citado em publicação de 2025) | não equiparar pernil Fenalår ou presunto ovino |
+| ovina | Kaddid ou Gueddid ovino | hold_evidence | ausente (null) | comparar com manta salgada e biltong sem equivalência |
+| ovina | Skerpikjøt | hold_evidence | ausente (null) | comparar com Ræstkjøt, sem fundir identidades |
+| ovina | Ræstkjøt | hold_evidence | ausente (null) | revisar separação de Skerpikjøt para evitar falsa sinonímia |
+| ovina | Pastırma ovina | hold_evidence | ausente (null) | Basturma bovina no catálogo; não equivale mudança de espécie |
+| ovina | Sucuk ovino | hold_evidence | ausente (null) | salame/chouriço não comprovam equivalência para ovinos |
+| suina | Jamón Serrano ETG | focus_primary | 22005991 peças (2024) | mesma família anatômica geral de presunto suíno, diferenças de especificação/denominação |
+| bovina | Bündnerfleisch IGP | focus_primary | ausente (null) | comparar com Bresaola, Cecina e Basturma, sem equivalência automática |
+| aves | Magret de canard séché | focus_primary | ausente (null) | matéria-prima Magret de pato já selecionável, mas produto processado distinto |
+| suina | Istarski pršut / Istrski pršut DOP | focus_secondary | ausente (null) | família de presuntos suínos já representada, possível redundância de catálogo |
+| suina | Drniški pršut IGP | focus_secondary | ausente (null) | família de presuntos suínos, mas defumação distinta |
+| aves | Presunto histórico de peito de ganso | hold_evidence | ausente (null) | comparar com peito de pato, espécie distinta |
+
+**Foco inicial (4 identidades, uma por grupo):** Jamón Serrano ETG (suínos), Bündnerfleisch IGP (bovinos), Pinnekjøtt (ovinos), Magret de canard séché (aves). A seleção é para **reabrir fontes e estudar processos**, não para incluir automaticamente como receita ou declarar compatibilidade sanitária. **Istarski pršut, Drniški pršut e Manta ovina salgada** na segunda fila por diversidade tecnológica/regional. As outras seis identidades em espera por lacunas e redundância; nenhum candidato apagado.
+
+### Critérios de transição para 12A.02B.12
+- Evidenciar qualidade e escopo de fontes por produto, não transformar `focus_primary` em `operationalUse`.
+- Recuperar quando pertinente dados de produção/consumo do mesmo tipo, período e território antes de pontuar popularidade e calcular escore.
+- Resolver se a identidade vem de fonte regulatória, artigo científico, fonte de fabricante ou tradição histórica.
+- Validar paridade entre o catálogo SSOT e o inventário de candidatos. Manter 29 produtos/16 matérias-primas, testes e histórico.
+
+**Estado:** levantamento 11-E em andamento; revisão qualitativa concluída dos 13 candidatos, mas ranking numérico, evidência uniforme e aceite 12A.02B.12 continuam pendentes.

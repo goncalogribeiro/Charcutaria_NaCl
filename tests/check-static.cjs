@@ -313,6 +313,22 @@ for(const candidate of meat.additionalProductCandidates){
  assert.equal(candidate.operationalUse,false,'candidate became operational');
 }
 
+const priorityInventory=JSON.parse(fs.readFileSync('data/inventory/meat-candidate-priority-12b.json','utf8'));
+assert.equal(priorityInventory.stage,'12A.02B.11-E');
+assert.deepEqual(priorityInventory.weights,{consumption:25,regionalRepresentativeness:20,sourceQuality:20,technologicalDistinctness:15,brazilMaterialAvailability:10,researchRelevance:10});
+assert.equal(priorityInventory.entries.length,meat.additionalProductCandidates.length);
+const prioritySeen=new Set();
+for(const c of meat.additionalProductCandidates){
+ const p=priorityInventory.entries.find(x=>x.name===c.name&&x.groupId===c.groupId&&x.sourceId===c.sourceId);
+ assert.ok(p,'priority record mismatch '+c.name);
+ assert.ok(!prioritySeen.has(p.candidateId),'duplicate priority id');prioritySeen.add(p.candidateId);
+ assert.equal(p.weightedScore,null,'unverified popularity cannot produce score');
+ assert.ok(Object.values(p.criterionScores).every(x=>x===null),'unverified criterion score');
+ assert.equal(p.scienceValidated,false);assert.equal(p.legallyApproved,false);assert.equal(p.operationalUse,false);
+}
+assert.equal(priorityInventory.entries.filter(x=>x.priority==='focus_primary').length,4);
+assert.equal(new Set(priorityInventory.entries.filter(x=>x.priority==='focus_primary').map(x=>x.groupId)).size,4);
+console.log('Meat documentary candidate priorities: 13 traced, scores unset, 4 groups represented');
 console.log('Meat documentary SSOT consistency: 29 records reconciled');
 
 

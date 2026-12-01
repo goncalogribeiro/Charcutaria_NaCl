@@ -1,0 +1,528 @@
+{
+  "schemaVersion": 1,
+  "stage": "12A.02B.11-E",
+  "asOf": "2026-12-01",
+  "sourceCommit": "e97cfd7809781920acd826f7d7207dc45e061bd1",
+  "method": "P35: priorizar por representatividade e fontes, sem números de popularidade inventados; escalas entre pesquisas heterogêneas não comparáveis.",
+  "weights": {
+    "consumption": 25,
+    "regionalRepresentativeness": 20,
+    "sourceQuality": 20,
+    "technologicalDistinctness": 15,
+    "brazilMaterialAvailability": 10,
+    "researchRelevance": 10
+  },
+  "scoringRule": "Atribuir notas de 0 a 5 apenas quando cada critério tiver evidência e escala comparável. Caso contrário todos os escores permanecem null; grupos heurísticos são fila de pesquisa, não aprovação.",
+  "prioritySemantics": {
+    "focus_primary": "abrir investigação documental primeiro, um representante por grupo; não promoção",
+    "focus_secondary": "verificar após os focais para ampliar diversidade sem duplicar famílias",
+    "hold_evidence": "não promover até recuperar documentação que resolva identidade/mercado/processo"
+  },
+  "scopeCautions": [
+    "Estimativa de produção ETG espanhola para 2024 e percentual natalino norueguês de 2024 são denominadores distintos, não somar/comparar/normalizar.",
+    "Popularidade anual dos demais onze candidatos indisponível; null significa desconhecido, não baixo consumo.",
+    "Material de origem e indicação geográfica não transferem autorização da denominação ao produto brasileiro.",
+    "Variantes com nitrito e nitrato intencionais continuam elegíveis como identidade, mas não elegíveis para operação sem validação."
+  ],
+  "entries": [
+    {
+      "candidateId": "12A02B11E-01",
+      "name": "Manta ovina salgada",
+      "groupId": "ovina",
+      "sourceId": "LAMB-BLANKET",
+      "sourceLocator": "Introduction; §2",
+      "sourceType": "prior_reference_needs_direct_primary_source_review",
+      "geography": {
+        "countryOrRegion": "Brasil",
+        "subRegion": "Nordeste / Petrolina, referência da documentação prévia"
+      },
+      "identityFamily": "manta ovina desossada salgada/dessecada",
+      "marketEvidence": null,
+      "criterionScores": {
+        "consumption": null,
+        "regionalRepresentativeness": null,
+        "sourceQuality": null,
+        "technologicalDistinctness": null,
+        "brazilMaterialAvailability": null,
+        "researchRelevance": null
+      },
+      "weightedScore": null,
+      "priority": "focus_secondary",
+      "priorityIsHeuristic": true,
+      "priorityRationale": "matéria-prima regional brasileira e identidade distinta de Biltong ovino",
+      "overlapOrDistinction": "não equivalente a Biltong; anatomia de manta exige qualificação",
+      "curingStrategyNotes": "não há validação de NaCl para a variante registrada",
+      "scienceValidated": false,
+      "legallyApproved": false,
+      "operationalUse": false,
+      "publicationEligible": false,
+      "openQuestions": [
+        "Confirmar documentação primária específica e data de vigência",
+        "Confirmar demanda comparável, se disponível",
+        "Verificar identidade anatômica, formulação, barreiras e requisitos legais brasileiros"
+      ]
+    },
+    {
+      "candidateId": "12A02B11E-02",
+      "name": "Pinnekjøtt",
+      "groupId": "ovina",
+      "sourceId": "OVINE-REVIEW2020",
+      "sourceLocator": "Foods 2020, PDF pp. 2–3 §2.1, costelas/lateral ovina",
+      "sourceType": "prior_reference_needs_direct_primary_source_review",
+      "geography": {
+        "countryOrRegion": "Noruega",
+        "subRegion": "tradição nacional, destaque em refeições natalinas"
+      },
+      "identityFamily": "costelas ovinas salgadas/secas, consumo tipicamente após dessalga e cocção",
+      "marketEvidence": {
+        "indicator": "participação em refeições natalinas",
+        "value": 37,
+        "unit": "% dos respondentes que relataram consumo na véspera de Natal",
+        "period": "Natal de 2024; levantamento citado em publicação de 2025",
+        "geography": "Noruega",
+        "sourceName": "MatPrat / FJØRFE 7/2025, p. 34",
+        "sourceUrl": "https://nfl.no/fagbladet/072558961/34/",
+        "scope": "prática sazonal declarada, NÃO consumo anual, quota de mercado ou prevalência mundial; amostra e método não reconstituídos neste incremento"
+      },
+      "criterionScores": {
+        "consumption": null,
+        "regionalRepresentativeness": null,
+        "sourceQuality": null,
+        "technologicalDistinctness": null,
+        "brazilMaterialAvailability": null,
+        "researchRelevance": null
+      },
+      "weightedScore": null,
+      "priority": "focus_primary",
+      "priorityIsHeuristic": true,
+      "priorityRationale": "demanda sazonal com fonte e anatomia não redundante frente aos pernis ovinos",
+      "overlapOrDistinction": "não equiparar pernil Fenalår ou presunto ovino",
+      "curingStrategyNotes": "forma de preparo tradicional inclui dessalga e cocção; identidade não fornece validação para consumo cru",
+      "scienceValidated": false,
+      "legallyApproved": false,
+      "operationalUse": false,
+      "publicationEligible": false,
+      "openQuestions": [
+        "Confirmar documentação primária específica e data de vigência",
+        "Confirmar demanda comparável, se disponível",
+        "Verificar identidade anatômica, formulação, barreiras e requisitos legais brasileiros"
+      ]
+    },
+    {
+      "candidateId": "12A02B11E-03",
+      "name": "Kaddid ou Gueddid ovino",
+      "groupId": "ovina",
+      "sourceId": "OVINE-REVIEW2020",
+      "sourceLocator": "Foods 2020, PDF p. 3 §2.1, Magrebe",
+      "sourceType": "prior_reference_needs_direct_primary_source_review",
+      "geography": {
+        "countryOrRegion": "Magrebe",
+        "subRegion": "Norte da África, região/espécie específicas pendentes"
+      },
+      "identityFamily": "carne ovina salgada e dessecada",
+      "marketEvidence": null,
+      "criterionScores": {
+        "consumption": null,
+        "regionalRepresentativeness": null,
+        "sourceQuality": null,
+        "technologicalDistinctness": null,
+        "brazilMaterialAvailability": null,
+        "researchRelevance": null
+      },
+      "weightedScore": null,
+      "priority": "hold_evidence",
+      "priorityIsHeuristic": true,
+      "priorityRationale": "confirmar nomenclatura/variante e não transferir evidência de outras espécies",
+      "overlapOrDistinction": "comparar com manta salgada e biltong sem equivalência",
+      "curingStrategyNotes": "revisão secundária, sem composição e processo específicos",
+      "scienceValidated": false,
+      "legallyApproved": false,
+      "operationalUse": false,
+      "publicationEligible": false,
+      "openQuestions": [
+        "Confirmar documentação primária específica e data de vigência",
+        "Confirmar demanda comparável, se disponível",
+        "Verificar identidade anatômica, formulação, barreiras e requisitos legais brasileiros"
+      ]
+    },
+    {
+      "candidateId": "12A02B11E-04",
+      "name": "Skerpikjøt",
+      "groupId": "ovina",
+      "sourceId": "OVINE-REVIEW2020",
+      "sourceLocator": "Foods 2020, PDF p. 3 §2.1, Ilhas Faroé",
+      "sourceType": "prior_reference_needs_direct_primary_source_review",
+      "geography": {
+        "countryOrRegion": "Ilhas Faroé",
+        "subRegion": "Ilhas Faroé"
+      },
+      "identityFamily": "carne ovina fermentada/seca ao vento",
+      "marketEvidence": null,
+      "criterionScores": {
+        "consumption": null,
+        "regionalRepresentativeness": null,
+        "sourceQuality": null,
+        "technologicalDistinctness": null,
+        "brazilMaterialAvailability": null,
+        "researchRelevance": null
+      },
+      "weightedScore": null,
+      "priority": "hold_evidence",
+      "priorityIsHeuristic": true,
+      "priorityRationale": "demanda e condições microbiológicas não demonstradas; relevância geográfica alta, mas aplicabilidade condicionada",
+      "overlapOrDistinction": "comparar com Ræstkjøt, sem fundir identidades",
+      "curingStrategyNotes": "processo tradicional dependente de contexto ambiental sem validação operacional",
+      "scienceValidated": false,
+      "legallyApproved": false,
+      "operationalUse": false,
+      "publicationEligible": false,
+      "openQuestions": [
+        "Confirmar documentação primária específica e data de vigência",
+        "Confirmar demanda comparável, se disponível",
+        "Verificar identidade anatômica, formulação, barreiras e requisitos legais brasileiros"
+      ]
+    },
+    {
+      "candidateId": "12A02B11E-05",
+      "name": "Ræstkjøt",
+      "groupId": "ovina",
+      "sourceId": "OVINE-REVIEW2020",
+      "sourceLocator": "Foods 2020, PDF p. 3 §2.1, Ilhas Faroé",
+      "sourceType": "prior_reference_needs_direct_primary_source_review",
+      "geography": {
+        "countryOrRegion": "Ilhas Faroé",
+        "subRegion": "Ilhas Faroé"
+      },
+      "identityFamily": "carne ovina semisseca/fermentada",
+      "marketEvidence": null,
+      "criterionScores": {
+        "consumption": null,
+        "regionalRepresentativeness": null,
+        "sourceQuality": null,
+        "technologicalDistinctness": null,
+        "brazilMaterialAvailability": null,
+        "researchRelevance": null
+      },
+      "weightedScore": null,
+      "priority": "hold_evidence",
+      "priorityIsHeuristic": true,
+      "priorityRationale": "requer esclarecer distinção tecnológica de Skerpikjøt e possível duplicidade",
+      "overlapOrDistinction": "revisar separação de Skerpikjøt para evitar falsa sinonímia",
+      "curingStrategyNotes": "sem extrapolar redução da aw ou segurança",
+      "scienceValidated": false,
+      "legallyApproved": false,
+      "operationalUse": false,
+      "publicationEligible": false,
+      "openQuestions": [
+        "Confirmar documentação primária específica e data de vigência",
+        "Confirmar demanda comparável, se disponível",
+        "Verificar identidade anatômica, formulação, barreiras e requisitos legais brasileiros"
+      ]
+    },
+    {
+      "candidateId": "12A02B11E-06",
+      "name": "Pastırma ovina",
+      "groupId": "ovina",
+      "sourceId": "OVINE-REVIEW2020",
+      "sourceLocator": "Foods 2020, PDF p. 3 §2.1, variantes de ovinos no Egito",
+      "sourceType": "prior_reference_needs_direct_primary_source_review",
+      "geography": {
+        "countryOrRegion": "Egito / variantes regionais",
+        "subRegion": "contexto de revisão Teixeira et al. 2020"
+      },
+      "identityFamily": "carne ovina curada e condimentada",
+      "marketEvidence": null,
+      "criterionScores": {
+        "consumption": null,
+        "regionalRepresentativeness": null,
+        "sourceQuality": null,
+        "technologicalDistinctness": null,
+        "brazilMaterialAvailability": null,
+        "researchRelevance": null
+      },
+      "weightedScore": null,
+      "priority": "hold_evidence",
+      "priorityIsHeuristic": true,
+      "priorityRationale": "espécie ovina precisa de fonte primária; evitar extrapolar pastırma bovina/turca",
+      "overlapOrDistinction": "Basturma bovina no catálogo; não equivale mudança de espécie",
+      "curingStrategyNotes": "composição de agentes de cura da variante específica não demonstrada",
+      "scienceValidated": false,
+      "legallyApproved": false,
+      "operationalUse": false,
+      "publicationEligible": false,
+      "openQuestions": [
+        "Confirmar documentação primária específica e data de vigência",
+        "Confirmar demanda comparável, se disponível",
+        "Verificar identidade anatômica, formulação, barreiras e requisitos legais brasileiros"
+      ]
+    },
+    {
+      "candidateId": "12A02B11E-07",
+      "name": "Sucuk ovino",
+      "groupId": "ovina",
+      "sourceId": "OVINE-REVIEW2020",
+      "sourceLocator": "Foods 2020, PDF p. 4 §2.2, embutidos fermentados",
+      "sourceType": "prior_reference_needs_direct_primary_source_review",
+      "geography": {
+        "countryOrRegion": "Turquia / variantes regionais",
+        "subRegion": "tradicional, delimitação de variante pendente"
+      },
+      "identityFamily": "embutido ovino fermentado",
+      "marketEvidence": null,
+      "criterionScores": {
+        "consumption": null,
+        "regionalRepresentativeness": null,
+        "sourceQuality": null,
+        "technologicalDistinctness": null,
+        "brazilMaterialAvailability": null,
+        "researchRelevance": null
+      },
+      "weightedScore": null,
+      "priority": "hold_evidence",
+      "priorityIsHeuristic": true,
+      "priorityRationale": "fontes de formulação, microbiologia e espécie ainda insuficientes",
+      "overlapOrDistinction": "salame/chouriço não comprovam equivalência para ovinos",
+      "curingStrategyNotes": "eventual nitrito/nitrato é tema de estudo, não critério de exclusão",
+      "scienceValidated": false,
+      "legallyApproved": false,
+      "operationalUse": false,
+      "publicationEligible": false,
+      "openQuestions": [
+        "Confirmar documentação primária específica e data de vigência",
+        "Confirmar demanda comparável, se disponível",
+        "Verificar identidade anatômica, formulação, barreiras e requisitos legais brasileiros"
+      ]
+    },
+    {
+      "candidateId": "12A02B11E-08",
+      "name": "Jamón Serrano ETG",
+      "groupId": "suina",
+      "sourceId": "MAPA-ES-SERRANO-ETG",
+      "sourceLocator": "Ministerio de Agricultura de España, ETG Jamón Serrano: Método de elaboración, salazón y tratamiento con sales nitrificantes",
+      "sourceType": "official_spanish_specification_html",
+      "geography": {
+        "countryOrRegion": "Espanha",
+        "subRegion": "território espanhol / ETG não é IGP"
+      },
+      "identityFamily": "pernil suíno maturado sem defumação",
+      "marketEvidence": {
+        "indicator": "peças certificadas produzidas",
+        "value": 22005991,
+        "unit": "peças",
+        "period": "2024",
+        "geography": "Espanha",
+        "sourceName": "ANICE (reprodução de números atribuídos ao MAPA), 2026",
+        "sourceUrl": "https://www.anice.es/igp-jamon-serrano/noticias-destacadas/el-procedimiento-de-registro-de-la-igp-jamon-serrano-reanuda-su-tramitacion_50291_69_59611_0_1_in.html",
+        "scope": "produção certificada ETG, não consumo per capita nem demanda global; conferir planilha MAPA quando acessível"
+      },
+      "criterionScores": {
+        "consumption": null,
+        "regionalRepresentativeness": null,
+        "sourceQuality": null,
+        "technologicalDistinctness": null,
+        "brazilMaterialAvailability": null,
+        "researchRelevance": null
+      },
+      "weightedScore": null,
+      "priority": "focus_primary",
+      "priorityIsHeuristic": true,
+      "priorityRationale": "escala comercial documentada e denominação distinta do Prosciutto di Parma",
+      "overlapOrDistinction": "mesma família anatômica geral de presunto suíno, diferenças de especificação/denominação",
+      "curingStrategyNotes": "ETG conforme texto MAPA: aplicação de sais nitrificantes; não extrapolar a qualquer presunto genérico",
+      "scienceValidated": false,
+      "legallyApproved": false,
+      "operationalUse": false,
+      "publicationEligible": false,
+      "openQuestions": [
+        "Confirmar documentação primária específica e data de vigência",
+        "Confirmar demanda comparável, se disponível",
+        "Verificar identidade anatômica, formulação, barreiras e requisitos legais brasileiros"
+      ]
+    },
+    {
+      "candidateId": "12A02B11E-09",
+      "name": "Bündnerfleisch IGP",
+      "groupId": "bovina",
+      "sourceId": "CH-BLW-BUENDNERFLEISCH-SPEC2017",
+      "sourceLocator": "BLW Suíça, Pflichtenheft Bündnerfleisch GGA (alterado 25/10/2017), PDF p. 2, arts. 7–8: Salz-Pökelstoff-Mischung habitual; frase 'bloss Salz und Gewürze' permite alternativa com condição de segurança; art. 8 sem fumaça",
+      "sourceType": "official_protected_specification_pdf_visual_reviewed",
+      "geography": {
+        "countryOrRegion": "Suíça",
+        "subRegion": "Graubünden / Grisons"
+      },
+      "identityFamily": "músculos bovinos do traseiro salgados e secos",
+      "marketEvidence": null,
+      "criterionScores": {
+        "consumption": null,
+        "regionalRepresentativeness": null,
+        "sourceQuality": null,
+        "technologicalDistinctness": null,
+        "brazilMaterialAvailability": null,
+        "researchRelevance": null
+      },
+      "weightedScore": null,
+      "priority": "focus_primary",
+      "priorityIsHeuristic": true,
+      "priorityRationale": "denominação protegida e alternativa sob condição de sal com especiarias, contraste com variantes bovinas preexistentes",
+      "overlapOrDistinction": "comparar com Bresaola, Cecina e Basturma, sem equivalência automática",
+      "curingStrategyNotes": "BLW 2017 art. 8 autoriza sal/especiarias sem outros agentes de cura sob condição de segurança demonstrada",
+      "scienceValidated": false,
+      "legallyApproved": false,
+      "operationalUse": false,
+      "publicationEligible": false,
+      "openQuestions": [
+        "Confirmar documentação primária específica e data de vigência",
+        "Confirmar demanda comparável, se disponível",
+        "Verificar identidade anatômica, formulação, barreiras e requisitos legais brasileiros"
+      ]
+    },
+    {
+      "candidateId": "12A02B11E-10",
+      "name": "Magret de canard séché",
+      "groupId": "aves",
+      "sourceId": "LE-GAULOIS-MAGRET-SECHE",
+      "sourceLocator": "Le Gaulois, Fiche produit Magret de Canard Séché, seção ingrédients; nitrite de sodium e érythorbate de sodium",
+      "sourceType": "manufacturer_ingredient_declaration",
+      "geography": {
+        "countryOrRegion": "França",
+        "subRegion": "tradição comercial de pato francês"
+      },
+      "identityFamily": "peito de pato dessecado / curado",
+      "marketEvidence": null,
+      "criterionScores": {
+        "consumption": null,
+        "regionalRepresentativeness": null,
+        "sourceQuality": null,
+        "technologicalDistinctness": null,
+        "brazilMaterialAvailability": null,
+        "researchRelevance": null
+      },
+      "weightedScore": null,
+      "priority": "focus_primary",
+      "priorityIsHeuristic": true,
+      "priorityRationale": "separar corte magret já cadastrado de derivado cárneo maturado; cobertura do grupo aves",
+      "overlapOrDistinction": "matéria-prima Magret de pato já selecionável, mas produto processado distinto",
+      "curingStrategyNotes": "marca Le Gaulois declara nitrito; cahier Label Rouge admite alternativas, sem prova de segurança de NaCl",
+      "scienceValidated": false,
+      "legallyApproved": false,
+      "operationalUse": false,
+      "publicationEligible": false,
+      "openQuestions": [
+        "Confirmar documentação primária específica e data de vigência",
+        "Confirmar demanda comparável, se disponível",
+        "Verificar identidade anatômica, formulação, barreiras e requisitos legais brasileiros"
+      ]
+    },
+    {
+      "candidateId": "12A02B11E-11",
+      "name": "Istarski pršut / Istrski pršut DOP",
+      "groupId": "suina",
+      "sourceId": "EU-ISTARSKI-PRST2015",
+      "sourceLocator": "Regulamento de Execução (UE) 2015/1840 art. 1: registo DOP; publicação OJ C 186/2015 documento único §3.2, pernil suíno sem pele e gordura subcutânea, sal marinho e especiarias, secagem sem defumação",
+      "sourceType": "official_eu_registration_plus_published_specification_excerpt",
+      "geography": {
+        "countryOrRegion": "Croácia/Eslovênia",
+        "subRegion": "Ístria"
+      },
+      "identityFamily": "pernil suíno seco sem fumaça",
+      "marketEvidence": null,
+      "criterionScores": {
+        "consumption": null,
+        "regionalRepresentativeness": null,
+        "sourceQuality": null,
+        "technologicalDistinctness": null,
+        "brazilMaterialAvailability": null,
+        "researchRelevance": null
+      },
+      "weightedScore": null,
+      "priority": "focus_secondary",
+      "priorityIsHeuristic": true,
+      "priorityRationale": "documentação oficial de pernil salgado com sal marinho/especiarias; avaliar distinção de outros presuntos",
+      "overlapOrDistinction": "família de presuntos suínos já representada, possível redundância de catálogo",
+      "curingStrategyNotes": "investigar especificação DOP integral e condições de processo antes de qualquer aplicação",
+      "scienceValidated": false,
+      "legallyApproved": false,
+      "operationalUse": false,
+      "publicationEligible": false,
+      "openQuestions": [
+        "Confirmar documentação primária específica e data de vigência",
+        "Confirmar demanda comparável, se disponível",
+        "Verificar identidade anatômica, formulação, barreiras e requisitos legais brasileiros"
+      ]
+    },
+    {
+      "candidateId": "12A02B11E-12",
+      "name": "Drniški pršut IGP",
+      "groupId": "suina",
+      "sourceId": "EU-DRNISKI-PRSUT2015",
+      "sourceLocator": "OJ C 241 de 23/07/2015, publicação do pedido de IGP, §3.2: pernil suíno, salga marinha grossa, prensagem, defumação fria e secagem",
+      "sourceType": "official_eu_application_excerpt_not_full_spec",
+      "geography": {
+        "countryOrRegion": "Croácia",
+        "subRegion": "Drniš"
+      },
+      "identityFamily": "pernil suíno com defumação",
+      "marketEvidence": null,
+      "criterionScores": {
+        "consumption": null,
+        "regionalRepresentativeness": null,
+        "sourceQuality": null,
+        "technologicalDistinctness": null,
+        "brazilMaterialAvailability": null,
+        "researchRelevance": null
+      },
+      "weightedScore": null,
+      "priority": "focus_secondary",
+      "priorityIsHeuristic": true,
+      "priorityRationale": "contraste tecnológico com pernil maturado não defumado; versão atual a conferir",
+      "overlapOrDistinction": "família de presuntos suínos, mas defumação distinta",
+      "curingStrategyNotes": "documento de pedido histórico não deve ser tratado como norma consolidada vigente",
+      "scienceValidated": false,
+      "legallyApproved": false,
+      "operationalUse": false,
+      "publicationEligible": false,
+      "openQuestions": [
+        "Confirmar documentação primária específica e data de vigência",
+        "Confirmar demanda comparável, se disponível",
+        "Verificar identidade anatômica, formulação, barreiras e requisitos legais brasileiros"
+      ]
+    },
+    {
+      "candidateId": "12A02B11E-13",
+      "name": "Presunto histórico de peito de ganso",
+      "groupId": "aves",
+      "sourceId": "UW-SEPHARDIC-GOOSE2014",
+      "sourceLocator": "Ana Gómez-Bravo, The Converso Cookbook (2014), histórico de presunto de pato ou ganso e cura de peito, artigo integral; não estudo microbiológico",
+      "sourceType": "university_culinary_history_not_safety_study",
+      "geography": {
+        "countryOrRegion": "tradição ibérica e diáspora judaica",
+        "subRegion": "documentação histórica"
+      },
+      "identityFamily": "peito de ganso salgado/curado",
+      "marketEvidence": null,
+      "criterionScores": {
+        "consumption": null,
+        "regionalRepresentativeness": null,
+        "sourceQuality": null,
+        "technologicalDistinctness": null,
+        "brazilMaterialAvailability": null,
+        "researchRelevance": null
+      },
+      "weightedScore": null,
+      "priority": "hold_evidence",
+      "priorityIsHeuristic": true,
+      "priorityRationale": "fonte cultural, sem prevalência atual nem método sanitário validado",
+      "overlapOrDistinction": "comparar com peito de pato, espécie distinta",
+      "curingStrategyNotes": "não transformar tradição histórica em procedimento validado",
+      "scienceValidated": false,
+      "legallyApproved": false,
+      "operationalUse": false,
+      "publicationEligible": false,
+      "openQuestions": [
+        "Confirmar documentação primária específica e data de vigência",
+        "Confirmar demanda comparável, se disponível",
+        "Verificar identidade anatômica, formulação, barreiras e requisitos legais brasileiros"
+      ]
+    }
+  ]
+}
