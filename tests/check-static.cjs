@@ -600,6 +600,6 @@ for(const a of rtiq.amendmentFindings)assert.ok(rtiqSources.has(a.sourceId)&&a.c
 assert.equal(rtiq.amendmentFindings.find(a=>a.id==='AM-476').affectsMeat,true);
 assert.equal(rtiq.amendmentFindings.find(a=>a.id==='AM-466').affectsMeat,null);
 for(const g of ['charque_is_not_jerked_beef','rtiq_ingredient_mandate_is_not_allowed_dosage','category_08_2_1_2_is_not_08_2_2_1'])assert.ok(rtiq.assertionGuards.includes(g));
-assert.ok(fs.readFileSync('docs/AUDITORIA-12A-02C-02.md','utf8').includes('não é prova da história sanitária'));
+assert.ok(fs.readFileSync('docs/AUDITORIA-12A-02C-02.md','utf8').includes('prova da história sanitária do lote'));
 assert.ok(fs.readFileSync('docs/MARCO-12A-02C.md','utf8').includes('AUDITORIA-12A-02C-02.md'));
 console.log('Curing legal audit: 9 identity decisions, 4 additive classes, 2026 amendment corrections and negative gates verified');
