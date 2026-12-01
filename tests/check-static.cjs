@@ -521,3 +521,24 @@ assert.ok(hurdleResearch.scenarios.some(s=>s.hazard.includes('Clostridium botuli
 assert.ok(fs.readFileSync('docs/AUDITORIA-12A-02E-05.md','utf8').includes('não processo validado'));
 assert.ok(fs.readFileSync('docs/MARCO-12A-02E.md','utf8').includes('AUDITORIA-12A-02E-05.md'));
 console.log('Hurdle science documentary matrix: source links, barriers, hazards, stages and non-release gates verified');
+
+
+// 12A.02E.06: observation equipment is not scientific validation or a derived aw reading.
+const instrumentResearch=JSON.parse(fs.readFileSync('data/research/conservation-instrumentation-12a02e.json','utf8'));
+assert.equal(instrumentResearch.stage,'12A.02E.06');
+for(const key of ['safetyValidation','legalApproval','operationalUse'])assert.equal(instrumentResearch[key],false,'instrument nonrelease '+key);
+for(const key of ['validatedCriticalLimits','validatedShelfLifeDays','validatedTimeTemperature','validatedAw','validatedPh','estimatedAwFromWeightLoss','approvedEquipmentList','calibrationIntervalDays','requiredSamplingFrequency'])assert.equal(instrumentResearch[key],null,'unverified instrument parameter '+key);
+assert.equal(instrumentResearch.sources.length,6);assert.equal(instrumentResearch.instruments.length,9);assert.equal(instrumentResearch.decisionRules.length,6);
+const instrumentSourceIds=new Set(instrumentResearch.sources.map(s=>s.id));
+assert.equal(instrumentSourceIds.size,instrumentResearch.sources.length);
+for(const s of instrumentResearch.sources)assert.ok(s.url.startsWith('https://')&&s.locator&&s.accessLevel&&s.limitation);
+const instrumentIds=new Set(instrumentResearch.instruments.map(q=>q.id));
+assert.equal(instrumentIds.size,instrumentResearch.instruments.length);
+for(const q of instrumentResearch.instruments){assert.ok(q.variable&&q.unit&&q.tier&&q.instrument&&q.uncertainty&&q.record.length&&q.noInference.length&&q.sourceIds.length);for(const id of q.sourceIds)assert.ok(instrumentSourceIds.has(id),'instrument orphan source '+id);}
+for(const rule of instrumentResearch.decisionRules){assert.ok(rule.id&&rule.condition&&rule.limitation&&rule.requiredKeys.length);for(const id of rule.requiredKeys)assert.ok(instrumentIds.has(id),'unknown instrument '+id);}
+assert.ok(instrumentResearch.decisionRules.some(q=>q.condition==='alegacao_baseada_em_aw'&&q.decision==='block_claim_if_missing'));
+for(const guard of ['mass_loss_is_not_water_activity','air_RH_is_not_product_aw','single_endpoint_is_not_process_history','negative_test_is_not_proof_of_absence'])assert.ok(instrumentResearch.semanticGuards.includes(guard));
+assert.ok(instrumentResearch.sources.some(s=>s.id==='ISO_18787_2017'&&s.accessLevel==='official_abstract_only'));
+assert.ok(fs.readFileSync('docs/AUDITORIA-12A-02E-06.md','utf8').includes('não é protocolo de produção'));
+assert.ok(fs.readFileSync('docs/MARCO-12A-02E.md','utf8').includes('AUDITORIA-12A-02E-06.md'));
+console.log('Instrumentation: 9 methods, 6 claim-blocking rules, evidence links and negative safety gates verified');

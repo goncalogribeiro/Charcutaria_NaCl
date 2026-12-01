@@ -68,3 +68,7 @@ Adicionados [AUDITORIA-12A-02E-04.md](AUDITORIA-12A-02E-04.md) e `data/research/
 
 ### Incremento 12A.02E.05 — tecnologia de barreiras (01/12/2026)
 Criados [AUDITORIA-12A-02E-05.md](AUDITORIA-12A-02E-05.md) e `data/research/conservation-hurdles-12a02e.json`: 6 fontes com níveis de acesso declarados, 12 barreiras mecanísticas e 10 cenários por matriz/perigo/etapa/finalidade de consumo. Distingue inibição, sobrevivência, toxinogênese, letalidade e recontaminação; FDA Food Code e USDA-FSIS consultados com inspeção visual de páginas selecionadas. **Nenhuma formulação, dosagem, limite, vida útil ou aprovação.** Próxima investigação: **02E.06** monitoramento pragmático, seguida de **02E.07** normas brasileiras.
+
+
+### Incremento 12A.02E.06 — instrumentação pragmática (01/12/2026)
+Criados [AUDITORIA-12A-02E-06.md](AUDITORIA-12A-02E-06.md) e `data/research/conservation-instrumentation-12a02e.json` com 9 instrumentos/métodos, 6 regras documentais para bloquear inferências indevidas e 6 fontes (FAO, FDA, escopo público ISO e 9 CFR como analogia). Distingue acompanhamento acessível e exames condicionais necessários às alegações. **Não simula aw, pH, letalidade nem aprova lote.** Próxima etapa: **02E.07 — legislação brasileira aplicável por produto**.
