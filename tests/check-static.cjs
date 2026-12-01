@@ -763,3 +763,10 @@ assert.ok(woods05.evidenceGuards.includes('no_wood_promoted_before_all_screened'
 assert.ok(fs.readFileSync('docs/AUDITORIA-12A-05-01.md','utf8').includes('Sem recomendação'));
 assert.ok(fs.readFileSync('docs/MARCO-12A-05.md','utf8').includes('12A.05.02'));
 console.log('12A.05.01: 22 wood candidates, 11 sources, 8 risk dimensions, no fuel approved');
+
+// 12A.05.02A experimental comparisons only
+const smokeComp=JSON.parse(fs.readFileSync('data/research/smoking-experimental-comparison-12a05.json','utf8'));
+assert.equal(smokeComp.experiment.rows.length,7);
+for(const k of ['scienceValidated','safetyValidation','legalApproval','operationalUse'])assert.equal(smokeComp[k],false);
+for(const k of ['approvedWood','approvedProcess','validatedPah4'])assert.equal(smokeComp[k],null);
+for(const x of smokeComp.experiment.rows){assert.ok(woods05.woodCandidates.some(w=>w.id===x.woodId));assert.equal(x.operationalUse,false);assert.equal(x.n,3);assert.ok(x.pah4Mean>=x.bapMean&&x.pah4SD>=0);}

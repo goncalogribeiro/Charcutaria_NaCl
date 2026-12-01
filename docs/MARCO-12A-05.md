@@ -12,3 +12,6 @@
 | 12A.03/04 | Harmonização/receitas | Bloqueadas até evidências e validação necessárias |
 
 A identificação botânica não comprova adequação ao alimento; espécie lenhosa “conhecida” não é garantia de baixos HAP. **Nenhuma madeira, temperatura, tempo, procedimento, limite de HAP ou receita é aprovada**. Guardas: `scienceValidated=false`, `safetyValidation=false`, `legalApproval=false`, `operationalUse=false`; qualquer campo de dose/processo permanece `null`. O PR #2 continua Draft e nenhuma modificação na `main` é autorizada.
+
+
+12A.05.02A: comparação inicial S1 registrada em [AUDITORIA-12A-05-02A.md](AUDITORIA-12A-05-02A.md). Próxima: 12A.05.02B; comparação completa ainda pendente.
