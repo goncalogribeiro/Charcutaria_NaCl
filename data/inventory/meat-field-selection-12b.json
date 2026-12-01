@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "sourceCommit": "f5f8256f32e281259bed8eed6177d66a910cfbef",
+  "sourceCommit": "3dc59d422c84aa99a6e2a5bb7479ba45f4be8bd8",
   "status": "field_selection_draft_not_operational",
   "sources": [
     {
@@ -123,9 +123,9 @@
       "identityReference": {
         "path": "data/inventory/meat-product-identity-12b.json",
         "id": "suina-guanciale",
-        "reviewStatus": "indexed_partial"
+        "reviewStatus": "html_relevant_passages_reviewed"
       },
-      "displayPolicy": "legacy_with_partial_documentary_note",
+      "displayPolicy": "documentary_note_subject_to_scope",
       "ingredientCompatibility": "undetermined",
       "legalApproval": false,
       "safetyValidation": false,
@@ -173,7 +173,7 @@
         "id": "suina-lardo",
         "reviewStatus": "indexed_partial"
       },
-      "displayPolicy": "legacy_with_partial_documentary_note",
+      "displayPolicy": "documentary_note_subject_to_scope",
       "ingredientCompatibility": "undetermined",
       "legalApproval": false,
       "safetyValidation": false,
@@ -219,9 +219,9 @@
       "identityReference": {
         "path": "data/inventory/meat-product-identity-12b.json",
         "id": "suina-speck",
-        "reviewStatus": "indexed_partial"
+        "reviewStatus": "html_relevant_passages_reviewed"
       },
-      "displayPolicy": "legacy_with_partial_documentary_note",
+      "displayPolicy": "documentary_note_subject_to_scope",
       "ingredientCompatibility": "undetermined",
       "legalApproval": false,
       "safetyValidation": false,
@@ -303,9 +303,9 @@
       "identityReference": {
         "path": "data/inventory/meat-product-identity-12b.json",
         "id": "bovina-charque",
-        "reviewStatus": "indexed_partial"
+        "reviewStatus": "html_relevant_passages_reviewed"
       },
-      "displayPolicy": "legacy_with_partial_documentary_note",
+      "displayPolicy": "documentary_note_subject_to_scope",
       "ingredientCompatibility": "ingredient_basis_compatible_not_safety",
       "legalApproval": false,
       "safetyValidation": false,
@@ -433,10 +433,10 @@
       "identityReference": {
         "path": "data/inventory/meat-product-identity-12b.json",
         "id": "ovina-charque-ovino",
-        "reviewStatus": "indexed_partial"
+        "reviewStatus": "html_relevant_passages_reviewed"
       },
-      "displayPolicy": "legacy_with_partial_documentary_note",
-      "ingredientCompatibility": "denomination_conflict",
+      "displayPolicy": "documentary_note_subject_to_scope",
+      "ingredientCompatibility": "ingredient_basis_compatible_not_safety",
       "legalApproval": false,
       "safetyValidation": false,
       "operationalUse": false,
@@ -465,9 +465,9 @@
       "identityReference": {
         "path": "data/inventory/meat-product-identity-12b.json",
         "id": "aves-magret-de-pato",
-        "reviewStatus": "indexed_partial"
+        "reviewStatus": "pdf_relevant_passages_reviewed"
       },
-      "displayPolicy": "legacy_with_partial_documentary_note",
+      "displayPolicy": "documentary_note_subject_to_scope",
       "ingredientCompatibility": "undetermined",
       "legalApproval": false,
       "safetyValidation": false,
@@ -497,9 +497,9 @@
       "identityReference": {
         "path": "data/inventory/meat-product-identity-12b.json",
         "id": "aves-pastrami-de-peru",
-        "reviewStatus": "indexed_partial"
+        "reviewStatus": "pdf_relevant_passages_reviewed"
       },
-      "displayPolicy": "legacy_with_partial_documentary_note",
+      "displayPolicy": "documentary_note_subject_to_scope",
       "ingredientCompatibility": "undetermined",
       "legalApproval": false,
       "safetyValidation": false,
@@ -543,6 +543,7 @@
   "limitations": [
     "Prior product source-review statuses carried forward, not independently reverified here.",
     "Alternative materials remain candidates; historical product evidence and protected designation conditions must be reviewed before promotion.",
-    "No numerical safety thresholds or recipes selected."
+    "No numerical safety thresholds or recipes selected.",
+    "Classificações de identidade e compatibilidade reconciliadas do catálogo SSOT; cortes legados e seleção automática não alterados."
   ]
 }

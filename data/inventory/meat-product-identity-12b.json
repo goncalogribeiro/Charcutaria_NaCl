@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "status": "partial_documentary_review",
-  "sourceCommit": "adbe25a3b3f234f01b7d67fe8811dd3ea15acea9",
+  "sourceCommit": "3dc59d422c84aa99a6e2a5bb7479ba45f4be8bd8",
   "sources": [
     {
       "id": "BR748",
@@ -29,12 +29,12 @@
     {
       "id": "BR92",
       "url": "https://legislacao.regoola.io/instrucao-normativa-no-92-de-18-de-setembro-de-2020-sda-mapa",
-      "scope": "indexed reproduction art 4"
+      "scope": "art. 2 paragraph 3"
     },
     {
       "id": "RIISPOA",
       "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/decreto/d9013.htm",
-      "scope": "indexed charque definition"
+      "scope": "art. 311 including sole paragraph"
     },
     {
       "id": "PARMA2025",
@@ -68,7 +68,7 @@
     {
       "id": "SPECK2026",
       "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A52026XC02789",
-      "scope": "indexed PGI amendment"
+      "scope": "official HTML approved amendment; relevant passages 1–2 and 5–14 reviewed"
     },
     {
       "id": "CECINA2024",
@@ -86,7 +86,7 @@
     {
       "id": "LARDO2004",
       "url": "https://eur-lex.europa.eu/eli/reg/2004/1856/oj/eng",
-      "scope": "indexed protected variant only"
+      "scope": "Annex II section 4.2 indexed passage; protected variant only"
     },
     {
       "id": "FSIS2023",
@@ -107,17 +107,17 @@
     {
       "id": "GUANC-PARK",
       "url": "https://gransassolagapark.it/dettaglio_prodotto.php?id_prodotti=2485",
-      "scope": "indexed regional description"
+      "scope": "previous indexed description; reopening timed out"
     },
     {
       "id": "GUANC-WOLF",
       "url": "https://shop-en.wolfsauris.com/prodotto/chef-selection/guanciale-2/",
-      "scope": "indexed commercial ingredient declaration"
+      "scope": "HTML Ingredients; potassium nitrate declared"
     },
     {
       "id": "GUANC-GECA",
       "url": "https://www.salumigeca.it/en/prodotti/tradizionale/guanciale-artigianale-calabrese/",
-      "scope": "indexed commercial ingredient declaration includes curing salts"
+      "scope": "HTML Description and Ingredients; E252 and E250 declared"
     },
     {
       "id": "LONZA-FVG",
@@ -152,7 +152,7 @@
     {
       "id": "BILTONG-FAO",
       "url": "https://www.fao.org/4/x6932e/x6932e02.htm",
-      "scope": "indexed excerpt beef/antelope; no ovine confirmation"
+      "scope": "biltong section; beef/antelope; mentions nitrite/nitrate"
     },
     {
       "id": "MAGRET-EU2026",
@@ -183,6 +183,26 @@
       "id": "TURKEY-PASTRAMI2026",
       "url": "https://doi.org/10.3389/fnut.2026.1943445",
       "scope": "PDF integral recebido e passagens relevantes conferidas: materiais, fluxograma, tabelas 1–4; inconsistências internas documentadas; sem evidência de validação NaCl exclusivo"
+    },
+    {
+      "id": "LARDO2003-SPEC",
+      "url": "https://gazzettaufficiale.biz/atti/2003/20030279/03A12794.htm",
+      "scope": "indexed art. 3.1 reproduction; ingredients and anatomical scope"
+    },
+    {
+      "id": "LARDO-RINA",
+      "url": "https://www.rina.org/it/agroqualita/prodotti-tipici/prodotti-tipici-igp",
+      "scope": "indexed Lardo di Colonnata section; certification context"
+    },
+    {
+      "id": "BILTONG-PETIT2014",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24334054/",
+      "scope": "abstract; beef, kudu and springbok only"
+    },
+    {
+      "id": "BILTONG-JONES2017",
+      "url": "https://www.scielo.org.za/scielo.php?pid=S0375-15892017000600002&script=sci_arttext",
+      "scope": "review excerpt; contextual evidence only"
     }
   ],
   "records": [
@@ -266,14 +286,14 @@
       "legacyName": "Guanciale",
       "groupId": "suina",
       "legacyCutId": "suina-papada",
-      "reviewStatus": "indexed_partial",
+      "reviewStatus": "html_relevant_passages_reviewed",
       "sourceIds": [
         "GUANC-PARK",
         "GUANC-WOLF",
         "GUANC-GECA"
       ],
-      "locator": "regional description; ingredient declarations",
-      "documentaryNote": "Bochecha suína; produtos comerciais com e sem agentes de cura declarados. Não equiparar toda papada nem validar ausência de nitrito.",
+      "locator": "Wolf Ingredients; Geca Description and Ingredients",
+      "documentaryNote": "Bochecha suína; Wolf declara nitrato de potássio e Geca E252/E250. Ambas as variantes são incompatíveis com NaCl exclusivo; descrição regional indisponível nesta revisão. Não generalizar para toda papada ou Guanciale.",
       "naclIdentityAssessment": "undetermined",
       "existingResearchLinks": [],
       "safetyValidation": false,
@@ -360,8 +380,8 @@
       "sourceIds": [
         "LARDO2004"
       ],
-      "locator": "indexed specification",
-      "documentaryNote": "Variante Lardo di Colonnata protegida; não definir lardo genérico por extrapolação.",
+      "locator": "Reg. 1856/2004 Annex II §4.2; disciplinare 2003 art. 3.1; RINA Lardo di Colonnata",
+      "documentaryNote": "Lardo di Colonnata IGP: tecido adiposo dorsal da região occipital até nádegas e lateralmente até barriga; sal marinho, pimenta-preta, alecrim fresco e alho; conservantes e aditivos excluídos na especificação de 2003. Compatibilidade de ingredientes restrita à variante, não ao lardo genérico.",
       "naclIdentityAssessment": "undetermined",
       "existingResearchLinks": [],
       "safetyValidation": false,
@@ -437,12 +457,12 @@
       "legacyName": "Speck",
       "groupId": "suina",
       "legacyCutId": "suina-pernil",
-      "reviewStatus": "indexed_partial",
+      "reviewStatus": "html_relevant_passages_reviewed",
       "sourceIds": [
         "SPECK2026"
       ],
-      "locator": "indexed amendment",
-      "documentaryNote": "Variante Speck Alto Adige IGP; definição genérica pendente.",
+      "locator": "C/2026/2789 section 7, amendments 1–2, 5–14",
+      "documentaryNote": "Speck Alto Adige IGP: alteração aprovada C/2026/2789 distingue defumação e maturação, apresentações do pernil suíno e categoria Riserva. Requisitos de perda de massa são de identidade, não validação sanitária. Compatibilidade NaCl e identidade genérica não estabelecidas.",
       "naclIdentityAssessment": "undetermined",
       "existingResearchLinks": [],
       "safetyValidation": false,
@@ -549,13 +569,13 @@
       "legacyName": "Charque",
       "groupId": "bovina",
       "legacyCutId": "bovina-manta",
-      "reviewStatus": "indexed_partial",
+      "reviewStatus": "html_relevant_passages_reviewed",
       "sourceIds": [
         "BR92",
         "RIISPOA"
       ],
-      "locator": "IN92 art. 4; definição RIISPOA",
-      "documentaryNote": "Carne bovina e NaCl obrigatórios; demais requisitos pendentes.",
+      "locator": "IN92 art. 2 e § 3; RIISPOA art. 311 e parágrafo único",
+      "documentaryNote": "Identidade bovina com sal e dessecação; requisitos do produto acabado não constituem dosagem de formulação.",
       "naclIdentityAssessment": "ingredient_basis_compatible_not_safety",
       "existingResearchLinks": [],
       "safetyValidation": false,
@@ -704,13 +724,13 @@
       "legacyName": "Charque ovino",
       "groupId": "ovina",
       "legacyCutId": "ovina-pernil",
-      "reviewStatus": "indexed_partial",
+      "reviewStatus": "html_relevant_passages_reviewed",
       "sourceIds": [
         "RIISPOA"
       ],
-      "locator": "definição de charque",
-      "documentaryNote": "Definição brasileira de charque é bovina; avaliar denominação alternativa, sem inferir proibição geral.",
-      "naclIdentityAssessment": "denomination_conflict",
+      "locator": "IN92 art. 2 e § 3; RIISPOA art. 311 e parágrafo único",
+      "documentaryNote": "Charque ovino admitido mediante declaração da espécie na denominação de venda; interpretação anterior de conflito superada. Não implica aprovação legal ou sanitária.",
+      "naclIdentityAssessment": "ingredient_basis_compatible_not_safety",
       "existingResearchLinks": [],
       "safetyValidation": false,
       "operationalUse": false
@@ -724,8 +744,8 @@
       "sourceIds": [
         "BILTONG-FAO"
       ],
-      "locator": "indexed biltong paragraph",
-      "documentaryNote": "Fonte descreve bovino e antílope, não ovino. Variante legada sem evidência específica recuperada.",
+      "locator": "FAO Biltong section; Petit et al. (2014) abstract; Jones et al. (2017) review excerpt",
+      "documentaryNote": "FAO e Petit et al. (2014) documentam bovinos e antílopes; revisão de Jones et al. (2017) fornece contexto. Evidência específica ovina não recuperada; FAO também descreve nitrito/nitrato em variantes.",
       "naclIdentityAssessment": "undetermined",
       "existingResearchLinks": [],
       "safetyValidation": false,
@@ -828,7 +848,8 @@
     "Jerky distinct from Brazilian Jerked Beef; protected names not authorized by ingredient compatibility.",
     "12 remaining products screened; three related-source-only records do not establish product identity. Indexed sources remain partial. Marche screenshot timeout. No full legal or safety review.",
     "Magret: identidade europeia de matéria-prima não configura aprovação de processo de charcutaria nem equivalência regulatória no Brasil.",
-    "Pastırma de peru (Çavuş et al. 2026): sal no produto acabado não é dosagem inicial; valores e alegações divergentes entre texto e tabelas; ausência de nitritos/nitratos não confirmada por análise; sem validação sanitária."
+    "Pastırma de peru (Çavuş et al. 2026): sal no produto acabado não é dosagem inicial; valores e alegações divergentes entre texto e tabelas; ausência de nitritos/nitratos não confirmada por análise; sem validação sanitária.",
+    "Sincronização documental pós-R46: catálogo SSOT; revisão de escopos herdados não equivale a reabertura independente das fontes; registros com HTML/indexação mantêm seus níveis documentais existentes."
   ],
   "receivedDocuments": [
     {
