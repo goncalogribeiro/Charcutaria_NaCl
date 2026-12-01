@@ -327,6 +327,18 @@ for(const c of meat.additionalProductCandidates){
  assert.equal(p.scienceValidated,false);assert.equal(p.legallyApproved,false);assert.equal(p.operationalUse,false);
 }
 assert.equal(priorityInventory.entries.filter(x=>x.priority==='focus_primary').length,4);
+const focusReviews=priorityInventory.entries.filter(x=>x.priority==='focus_primary');
+assert.equal(focusReviews.filter(x=>x.primaryIdentityReview&&x.primaryIdentityReview.status==='documentary_confirmed_scope_limited').length,4);
+for(const e of focusReviews){
+ const review=e.primaryIdentityReview;
+ assert.equal(review.curingClass,'C0',e.name+' safety strategy not validated');
+ assert.equal(review.validatedProcess,false);
+ assert.equal(review.safetyValidation,false);
+ assert.equal(review.legalApprovalBrazil,false);
+ assert.ok(Array.isArray(review.verifiedSources)&&review.verifiedSources.length>=1);
+ for(const s of review.verifiedSources){assert.ok(s.url.startsWith('https://')&&s.locator&&s.kind&&s.scope,e.name+' deficient source scope');}
+}
+assert.equal(priorityInventory.entries.filter(x=>x.priority!=='focus_primary'&&x.primaryIdentityReview).length,0,'unreviewed candidates cannot be marked reviewed');
 assert.equal(new Set(priorityInventory.entries.filter(x=>x.priority==='focus_primary').map(x=>x.groupId)).size,4);
 console.log('Meat documentary candidate priorities: 13 traced, scores unset, 4 groups represented');
 console.log('Meat documentary SSOT consistency: 29 records reconciled');

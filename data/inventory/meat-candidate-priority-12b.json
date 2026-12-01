@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "stage": "12A.02B.11-E",
   "asOf": "2026-12-01",
-  "sourceCommit": "e97cfd7809781920acd826f7d7207dc45e061bd1",
+  "sourceCommit": "db083bb891427294aee1a42d62e892cc0af9e9a7",
   "method": "P35: priorizar por representatividade e fontes, sem números de popularidade inventados; escalas entre pesquisas heterogêneas não comparáveis.",
   "weights": {
     "consumption": 25,
@@ -105,8 +105,38 @@
       "openQuestions": [
         "Confirmar documentação primária específica e data de vigência",
         "Confirmar demanda comparável, se disponível",
-        "Verificar identidade anatômica, formulação, barreiras e requisitos legais brasileiros"
-      ]
+        "Verificar identidade anatômica, formulação, barreiras e requisitos legais brasileiros",
+        "Verificar alteração normativa posterior à fonte primária e normas brasileiras atuais"
+      ],
+      "primaryIdentityReview": {
+        "verifiedSources": [
+          {
+            "kind": "trade_education_preparation_guidance",
+            "url": "https://www.matprat.no/artikler/tilberedning/utvanning-og-damping-av-pinnekjott/",
+            "locator": "MatPrat, Utvanning og damping av pinnekjøtt, seção introdutória e método tradicional; consultado 01/12/2026",
+            "scope": "Pinnekjøtt é lateral/costela ovina salgada e seca, por vezes defumada; a tradição citada envolve reidratação/dessalga e cocção a vapor. Orientação culinária não substitui estudo de letalidade."
+          },
+          {
+            "kind": "trade_material_identity",
+            "url": "https://www.matprat.no/oppdelingsguiden/lam/lammeside/pinnekjottrastoff/",
+            "locator": "MatPrat Oppdelingsguiden, Pinnekjøttråstoff, descrição da lammeside / costela ovina",
+            "scope": "Confirma matéria-prima lateral/costelas, distinta do pernil Fenalår; não especifica validação sanitária ou prazo de conservação."
+          }
+        ],
+        "identityDecision": "Identidade e matéria-prima ovinas distintas de Fenalår; classificar como produto tradicional destinado à preparação culinária, não charcutaria pronta para consumo cru.",
+        "formulationEvidence": "Fonte culinária descreve salga/secagem e eventual fumaça; ausência de declaração completa de aditivos não demonstra NaCl exclusivo nem segurança para consumo cru.",
+        "curingClass": "C0",
+        "risks": [
+          "Não transformar instrução doméstica de dessalga/cocção em validação de produção e armazenamento.",
+          "A dessalga altera barreiras de conservação; avaliar separadamente o alimento preparado."
+        ],
+        "scopeReview": "trade_identity_and_cooking_guidance_directly_read",
+        "status": "documentary_confirmed_scope_limited",
+        "validatedProcess": false,
+        "safetyValidation": false,
+        "legalApprovalBrazil": false,
+        "reviewDate": "2026-12-01"
+      }
     },
     {
       "candidateId": "12A02B11E-03",
@@ -336,8 +366,32 @@
       "openQuestions": [
         "Confirmar documentação primária específica e data de vigência",
         "Confirmar demanda comparável, se disponível",
-        "Verificar identidade anatômica, formulação, barreiras e requisitos legais brasileiros"
-      ]
+        "Verificar identidade anatômica, formulação, barreiras e requisitos legais brasileiros",
+        "Verificar alteração normativa posterior à fonte primária e normas brasileiras atuais"
+      ],
+      "primaryIdentityReview": {
+        "verifiedSources": [
+          {
+            "kind": "official_national_administrative_resolution",
+            "url": "https://boe.es/diario_boe/txt.php?id=BOE-A-2026-15653",
+            "locator": "BOE 173, 17/07/2026, Resolução 10/07/2026, dispositivos Primeiro e Segundo; anulação administrativa de atos de 2021 e retroação do expediente",
+            "scope": "O ato anula decisões favoráveis nacionais de 2021 de cancelamento ETG e tramitação IGP; NÃO prova que IGP esteja concedida nem desconstitui automaticamente o registro ETG da UE."
+          }
+        ],
+        "identityDecision": "Manter identidade ETG; procedimento de eventual transição para IGP não confirmado como concluído em 01/12/2026.",
+        "formulationEvidence": "A fonte BOE 2026 trata de processo administrativo, não de formulação. A alegação de sais nitrificantes vinculada à especificação ETG anterior NÃO foi reconferida em documento integral nesta rodada.",
+        "curingClass": "C0",
+        "risks": [
+          "Não transferir requisitos de sal/nitrito entre ETG, pedido IGP e outras denominações espanholas.",
+          "Não inferir obrigatoriedade sanitária de nitrito apenas da identidade do presunto."
+        ],
+        "scopeReview": "official_national_resolution_read",
+        "status": "documentary_confirmed_scope_limited",
+        "validatedProcess": false,
+        "safetyValidation": false,
+        "legalApprovalBrazil": false,
+        "reviewDate": "2026-12-01"
+      }
     },
     {
       "candidateId": "12A02B11E-09",
@@ -373,8 +427,32 @@
       "openQuestions": [
         "Confirmar documentação primária específica e data de vigência",
         "Confirmar demanda comparável, se disponível",
-        "Verificar identidade anatômica, formulação, barreiras e requisitos legais brasileiros"
-      ]
+        "Verificar identidade anatômica, formulação, barreiras e requisitos legais brasileiros",
+        "Verificar alteração normativa posterior à fonte primária e normas brasileiras atuais"
+      ],
+      "primaryIdentityReview": {
+        "verifiedSources": [
+          {
+            "kind": "official_protected_specification",
+            "url": "https://www.blw.admin.ch/dam/de/sd-web/bQV8MdCpOgk8/B%C3%BCndnerfleisch%20Pflichtenheft.pdf",
+            "locator": "BLW Pflichtenheft GGA 2017, PDF pp. 1–3, art. 3 (matéria-prima), art. 4 (aw produto acabado), arts. 7–8 (músculos e processo); p. 2 visualmente conferida",
+            "scope": "Identidade: músculo bovino traseiro; padrão de salga permite mistura com agentes de cura ou somente sal e especiarias sob condição expressa de segurança e conformidade de produto."
+          }
+        ],
+        "identityDecision": "Identidade suficientemente distinguível de Bresaola/Cecina, mas equivalências de cortes e autorização brasileira permanecem condicionadas.",
+        "formulationEvidence": "Art. 8 aceita sal + especiarias condicionalmente; não se conclui que formulação com NaCl exclusivo esteja segura, mesmo com aw de especificação.",
+        "curingClass": "C0",
+        "risks": [
+          "Art. 4 define atributo de produto acabado, não substitui validação microbiológica.",
+          "A menção a Pökelstoff mistura não revela por si concentração ou espécie química específica."
+        ],
+        "scopeReview": "official_primary_specification_pdf_page_visually_reviewed",
+        "status": "documentary_confirmed_scope_limited",
+        "validatedProcess": false,
+        "safetyValidation": false,
+        "legalApprovalBrazil": false,
+        "reviewDate": "2026-12-01"
+      }
     },
     {
       "candidateId": "12A02B11E-10",
@@ -410,8 +488,33 @@
       "openQuestions": [
         "Confirmar documentação primária específica e data de vigência",
         "Confirmar demanda comparável, se disponível",
-        "Verificar identidade anatômica, formulação, barreiras e requisitos legais brasileiros"
-      ]
+        "Verificar identidade anatômica, formulação, barreiras e requisitos legais brasileiros",
+        "Verificar alteração normativa posterior à fonte primária e normas brasileiras atuais"
+      ],
+      "primaryIdentityReview": {
+        "verifiedSources": [
+          {
+            "kind": "official_label_rouge_specification",
+            "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-9504cf3c-6af6-42ae-9bd5-8c9dcfd4cee2/telechargement",
+            "locator": "Cahier des charges Label Rouge LA 19/02, homologação 21/07/2023, PDF pp. 5–6 e 18/22 (PM38–PM42); página 18 conferida visualmente 01/12/2026",
+            "scope": "Especificação francesa 2023 é posterior à LA 19/02 de 2019 citada anteriormente; diferencia magret seco e seco-defumado, magret com pele/gordura, ingredientes permitidos incluem sal e sal nitritado; não afirma que todo produto usa nitrito."
+          }
+        ],
+        "identityDecision": "Diferenciar peito de pato (corte magret legado) do magret seco/defumado, produto processado; denominação de origem e condições Label Rouge não transferíveis ao Brasil.",
+        "formulationEvidence": "PM38 (2023) lista sal e sal nitritado como ingredientes permitidos. A variante comercial Le Gaulois declara nitrito. Não confundir lista de permissões com ingredientes simultaneamente obrigatórios.",
+        "curingClass": "C0",
+        "risks": [
+          "PM41 registra aw de produto acabado na especificação; não usar como validação de segurança isolada.",
+          "A especificação Label Rouge francesa não equivale a registro sanitário brasileiro.",
+          "Conservar a versão 2019 como histórica; referência da revisão vigente é 2023, sem garantia de inexistência de alteração posterior."
+        ],
+        "scopeReview": "official_2023_pdf_relevant_page_visually_reviewed",
+        "status": "documentary_confirmed_scope_limited",
+        "validatedProcess": false,
+        "safetyValidation": false,
+        "legalApprovalBrazil": false,
+        "reviewDate": "2026-12-01"
+      }
     },
     {
       "candidateId": "12A02B11E-11",
@@ -523,6 +626,17 @@
         "Confirmar demanda comparável, se disponível",
         "Verificar identidade anatômica, formulação, barreiras e requisitos legais brasileiros"
       ]
+    }
+  ],
+  "reviewIncrements": [
+    {
+      "id": "12A.02B.11-E/4",
+      "date": "2026-12-01",
+      "headBefore": "db083bb891427294aee1a42d62e892cc0af9e9a7",
+      "covered": 4,
+      "primaryVerified": 3,
+      "tradeVerified": 1,
+      "summary": "Direcionamento dos quatro candidatos primários, retificação do status regulatório de Jamón Serrano e versão 2023 do Label Rouge Magret; nenhuma validação de processo."
     }
   ]
 }
