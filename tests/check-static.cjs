@@ -494,3 +494,30 @@ for(const term of ['12A.02E.05','expected_sha','operationalUse=false','safetyVal
 assert.ok(handoff.includes('sem parâmetro de processo')||handoff.includes('sem validação'));
 assert.ok(fs.readFileSync('README.md','utf8').includes('MARCO-TRANSICAO-12A-02E-2026-12-01.md'));
 console.log('Scientific handoff checkpoint and continuation prompt verified');
+
+
+// 12A.02E.05: no documentary hurdle may masquerade as validated food safety.
+const hurdleResearch=JSON.parse(fs.readFileSync('data/research/conservation-hurdles-12a02e.json','utf8'));
+assert.equal(hurdleResearch.stage,'12A.02E.05');
+for(const key of ['safetyValidation','legalApproval','operationalUse'])assert.equal(hurdleResearch[key],false,'hurdle safety gate: '+key);
+for(const key of ['validatedCriticalLimits','validatedDose','validatedShelfLifeDays','validatedAwLimit','validatedPhLimit','validatedRelativeHumidity','validatedTimeTemperature'])assert.equal(hurdleResearch[key],null,'unvalidated hurdle parameter: '+key);
+assert.ok(hurdleResearch.sources.length>=5&&hurdleResearch.barriers.length>=10&&hurdleResearch.scenarios.length>=8);
+const hurdleSources=new Set(hurdleResearch.sources.map(s=>s.id));
+assert.equal(hurdleSources.size,hurdleResearch.sources.length);
+for(const source of hurdleResearch.sources){assert.ok(source.url.startsWith('https://')&&source.locator&&source.accessLevel&&source.limitation,'untraceable hurdle source');}
+const hurdleIds=new Set(hurdleResearch.barriers.map(b=>b.id));
+assert.equal(hurdleIds.size,hurdleResearch.barriers.length);
+const caseIds=new Set();
+for(const scenario of hurdleResearch.scenarios){
+ assert.ok(!caseIds.has(scenario.id),'duplicate hurdle case');caseIds.add(scenario.id);
+ assert.ok(scenario.matrix&&scenario.structure&&scenario.consumerUse&&scenario.stage&&scenario.hazard&&scenario.mechanism&&scenario.extrapolation);
+ assert.ok(scenario.species.length&&scenario.barriers.length&&scenario.sourceIds.length);
+ for(const id of scenario.sourceIds)assert.ok(hurdleSources.has(id),'orphaned hurdle citation '+id);
+ for(const id of scenario.barriers)assert.ok(hurdleIds.has(id),'unknown hurdle '+id);
+}
+for(const required of ['whole_muscle','comminuted','requires_desalting_and_cooking'])assert.ok(hurdleResearch.scenarios.some(s=>s.structure===required||s.consumerUse===required));
+for(const distinction of ['growth_vs_survival','toxinogenesis_vs_lethality','final_aw_vs_full_process_history','RTE_vs_requires_cooking'])assert.ok(hurdleResearch.distinctions.includes(distinction));
+assert.ok(hurdleResearch.scenarios.some(s=>s.hazard.includes('Clostridium botulinum')&&s.stage==='embalagem_armazenamento'));
+assert.ok(fs.readFileSync('docs/AUDITORIA-12A-02E-05.md','utf8').includes('não processo validado'));
+assert.ok(fs.readFileSync('docs/MARCO-12A-02E.md','utf8').includes('AUDITORIA-12A-02E-05.md'));
+console.log('Hurdle science documentary matrix: source links, barriers, hazards, stages and non-release gates verified');

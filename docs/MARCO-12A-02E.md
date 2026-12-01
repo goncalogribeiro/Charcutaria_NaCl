@@ -64,3 +64,7 @@ Criados **[AUDITORIA-12A-02E-03.md](AUDITORIA-12A-02E-03.md)** e **`data/researc
 
 ### Incremento 12A.02E.04 — cinética de secagem e gradientes internos (01/12/2026)
 Adicionados [AUDITORIA-12A-02E-04.md](AUDITORIA-12A-02E-04.md) e `data/research/conservation-drying-12a02e.json`. Foram discriminadas oito relações envolvendo gradientes centro-superfície, crosta por secagem rápida, geometria, resistência externa, encolhimento, parâmetros ambientais, hipóteses de Fick e não equivalência entre espécies. FAO consultada diretamente; estudos experimentais de bovinos/suínos/caprinos em resumos indexados com limites documentados. **Sem coeficientes de difusão ou limiares de segurança transferidos.** Próxima subetapa 12A.02E.05 (barreiras); leitura integral e adaptação quantitativa de 02E.04 permanecem pendentes.
+
+
+### Incremento 12A.02E.05 — tecnologia de barreiras (01/12/2026)
+Criados [AUDITORIA-12A-02E-05.md](AUDITORIA-12A-02E-05.md) e `data/research/conservation-hurdles-12a02e.json`: 6 fontes com níveis de acesso declarados, 12 barreiras mecanísticas e 10 cenários por matriz/perigo/etapa/finalidade de consumo. Distingue inibição, sobrevivência, toxinogênese, letalidade e recontaminação; FDA Food Code e USDA-FSIS consultados com inspeção visual de páginas selecionadas. **Nenhuma formulação, dosagem, limite, vida útil ou aprovação.** Próxima investigação: **02E.06** monitoramento pragmático, seguida de **02E.07** normas brasileiras.
