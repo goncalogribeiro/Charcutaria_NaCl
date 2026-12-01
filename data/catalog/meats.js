@@ -1588,22 +1588,27 @@ const meatCatalog = {
       "safetyValidation": false,
       "operationalUse": false,
       "documentary": {
-        "reviewStatus": "indexed_partial",
-        "note": "Pernil ovino maturado documentado; sem extrapolação de processo.",
-        "locator": "indexed review and abstract",
+        "reviewStatus": "html_relevant_passages_reviewed",
+        "note": "Presunto de pernil ovino documentado por Teixeira et al. (2017), em ovinos adultos, com salga seca em sal marinho, lavagem, revestimento de azeite/alho/pimenta e maturação; publicação acessível em repositório IPB (texto extraído, PDF sem inspeção visual integral). Almeida et al. (2021, Embrapa/UFSM, resumo integral de uma página) compararam pernas ovinas com sal apenas (controle) e sal/especiarias, sem declaração de nitrito ou nitrato no resumo. Já Tolentino et al. (2017, SciELO) adicionaram NaNO2 e KNO3; resultados não transferíveis a NaCl exclusivo. Nenhum estudo constitui validação operacional ou sanitária de presunto ovino exclusivamente NaCl.",
+        "locator": "Teixeira et al. 2017, Meat Science 134:163–169, §2.1 pp. 164–165, extração textual de PDF; Almeida et al. 2021, SLACA resumo PDF p. 1; Tolentino et al. 2017 BJFT §2 nitrificação",
         "sources": [
           {
-            "id": "OVINE-REVIEW2020",
-            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7404805/",
-            "scope": "indexed review excerpt"
+            "id": "OVINE-TEIXEIRA2017",
+            "url": "https://doi.org/10.1016/j.meatsci.2017.08.002",
+            "scope": "artigo completo recuperado via repositório institucional IPB, §§2.1 e resultados em texto; captura visual do PDF falhou; composição relatada para aquela variante, sem validação NaCl exclusivo"
+          },
+          {
+            "id": "OVINE-EMBRAPA2021",
+            "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1138294/1/SLACA-2021-Sheep-dry-cured-legs-effect-of-spices-and-maturation.pdf",
+            "scope": "resumo de congresso de uma página; PDF completo visualizado; controle apenas sal, sem declaração de agentes de cura adicionais no resumo; sem protocolo completo nem segurança"
           },
           {
             "id": "OVINE-HAM2017",
             "url": "https://www.scielo.br/j/bjft/a/Mh5gtkWGZSbTB6VzVvvk7MB/?lang=en",
-            "scope": "indexed abstract"
+            "scope": "texto integral HTML seção 2: nitrito de sódio e nitrato de potássio adicionados; não valida NaCl exclusivo"
           }
         ],
-        "displayPolicy": "legacy_with_partial_documentary_note",
+        "displayPolicy": "documentary_note_subject_to_scope",
         "ingredientCompatibility": "undetermined",
         "qualification": "Preserve historical association; no automatic substitution.",
         "legalApproval": false,
@@ -1632,17 +1637,17 @@ const meatCatalog = {
       "safetyValidation": false,
       "operationalUse": false,
       "documentary": {
-        "reviewStatus": "indexed_partial",
-        "note": "Paleta ou pernil defumado em variante islandesa; não equiparar produto genérico.",
-        "locator": "indexed Hangikjø description",
+        "reviewStatus": "html_relevant_passages_reviewed",
+        "note": "Revisão científica Teixeira et al. (2020, Foods) descreve Hangikjöt islandês como produto ovino tradicional de paleta ou pernil, salgado e defumado; é uma identidade regional específica, não equivalência para qualquer paleta defumada. A fonte descreve defumação tradicional com esterco ovino seco e madeira de bétula, prática histórica não convertida em recomendação operacional; não há protocolo NaCl exclusivo ou validação sanitária desta variante.",
+        "locator": "Teixeira et al. 2020, Foods, §2.1 Dry-Cured and Fermented Products, parágrafos Hangikjöt e Fenalår",
         "sources": [
           {
             "id": "OVINE-REVIEW2020",
             "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7404805/",
-            "scope": "indexed review excerpt"
+            "scope": "revisão completa HTML §2.1, identificação regional de Hangikjöt como paleta ou pernil ovino defumado; não é estudo de validação do processo"
           }
         ],
-        "displayPolicy": "legacy_with_partial_documentary_note",
+        "displayPolicy": "documentary_note_subject_to_scope",
         "ingredientCompatibility": "undetermined",
         "qualification": "Preserve historical association; no automatic substitution.",
         "legalApproval": false,

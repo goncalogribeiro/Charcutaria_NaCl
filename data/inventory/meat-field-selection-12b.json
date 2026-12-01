@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "sourceCommit": "52b0e8a1f60c99f46900e58065af9dc950ad8cb7",
+  "sourceCommit": "0d21d41104d793cdd1d96601247f8e5aea8f4f51",
   "status": "field_selection_draft_not_operational",
   "sources": [
     {
@@ -401,9 +401,9 @@
       "identityReference": {
         "path": "data/inventory/meat-product-identity-12b.json",
         "id": "ovina-presunto-ovino",
-        "reviewStatus": "indexed_partial"
+        "reviewStatus": "html_relevant_passages_reviewed"
       },
-      "displayPolicy": "legacy_with_partial_documentary_note",
+      "displayPolicy": "documentary_note_subject_to_scope",
       "ingredientCompatibility": "undetermined",
       "legalApproval": false,
       "safetyValidation": false,
@@ -417,9 +417,9 @@
       "identityReference": {
         "path": "data/inventory/meat-product-identity-12b.json",
         "id": "ovina-paleta-defumada",
-        "reviewStatus": "indexed_partial"
+        "reviewStatus": "html_relevant_passages_reviewed"
       },
-      "displayPolicy": "legacy_with_partial_documentary_note",
+      "displayPolicy": "documentary_note_subject_to_scope",
       "ingredientCompatibility": "undetermined",
       "legalApproval": false,
       "safetyValidation": false,

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "status": "partial_documentary_review",
-  "sourceCommit": "52b0e8a1f60c99f46900e58065af9dc950ad8cb7",
+  "sourceCommit": "0d21d41104d793cdd1d96601247f8e5aea8f4f51",
   "sources": [
     {
       "id": "BR748",
@@ -142,12 +142,12 @@
     {
       "id": "OVINE-REVIEW2020",
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7404805/",
-      "scope": "indexed review excerpt"
+      "scope": "revisão completa HTML §2.1, identificação regional de Hangikjöt como paleta ou pernil ovino defumado; não é estudo de validação do processo"
     },
     {
       "id": "OVINE-HAM2017",
       "url": "https://www.scielo.br/j/bjft/a/Mh5gtkWGZSbTB6VzVvvk7MB/?lang=en",
-      "scope": "indexed abstract"
+      "scope": "texto integral HTML seção 2: nitrito de sódio e nitrato de potássio adicionados; não valida NaCl exclusivo"
     },
     {
       "id": "BILTONG-FAO",
@@ -218,6 +218,16 @@
       "id": "US-CFR319100",
       "url": "https://www.ecfr.gov/current/title-9/chapter-III/subchapter-A/part-319/subpart-D/section-319.100",
       "scope": "texto normativo consultado via reprodução Cornell LII: definição, lista de cortes, remissão a agentes de cura; revisão jurídica brasileira não realizada"
+    },
+    {
+      "id": "OVINE-TEIXEIRA2017",
+      "url": "https://doi.org/10.1016/j.meatsci.2017.08.002",
+      "scope": "artigo completo recuperado via repositório institucional IPB, §§2.1 e resultados em texto; captura visual do PDF falhou; composição relatada para aquela variante, sem validação NaCl exclusivo"
+    },
+    {
+      "id": "OVINE-EMBRAPA2021",
+      "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1138294/1/SLACA-2021-Sheep-dry-cured-legs-effect-of-spices-and-maturation.pdf",
+      "scope": "resumo de congresso de uma página; PDF completo visualizado; controle apenas sal, sem declaração de agentes de cura adicionais no resumo; sem protocolo completo nem segurança"
     }
   ],
   "records": [
@@ -707,13 +717,14 @@
       "legacyName": "Presunto ovino",
       "groupId": "ovina",
       "legacyCutId": "ovina-pernil",
-      "reviewStatus": "indexed_partial",
+      "reviewStatus": "html_relevant_passages_reviewed",
       "sourceIds": [
-        "OVINE-REVIEW2020",
+        "OVINE-TEIXEIRA2017",
+        "OVINE-EMBRAPA2021",
         "OVINE-HAM2017"
       ],
-      "locator": "indexed review and abstract",
-      "documentaryNote": "Pernil ovino maturado documentado; sem extrapolação de processo.",
+      "locator": "Teixeira et al. 2017, Meat Science 134:163–169, §2.1 pp. 164–165, extração textual de PDF; Almeida et al. 2021, SLACA resumo PDF p. 1; Tolentino et al. 2017 BJFT §2 nitrificação",
+      "documentaryNote": "Presunto de pernil ovino documentado por Teixeira et al. (2017), em ovinos adultos, com salga seca em sal marinho, lavagem, revestimento de azeite/alho/pimenta e maturação; publicação acessível em repositório IPB (texto extraído, PDF sem inspeção visual integral). Almeida et al. (2021, Embrapa/UFSM, resumo integral de uma página) compararam pernas ovinas com sal apenas (controle) e sal/especiarias, sem declaração de nitrito ou nitrato no resumo. Já Tolentino et al. (2017, SciELO) adicionaram NaNO2 e KNO3; resultados não transferíveis a NaCl exclusivo. Nenhum estudo constitui validação operacional ou sanitária de presunto ovino exclusivamente NaCl.",
       "naclIdentityAssessment": "undetermined",
       "existingResearchLinks": [],
       "safetyValidation": false,
@@ -724,12 +735,12 @@
       "legacyName": "Paleta defumada",
       "groupId": "ovina",
       "legacyCutId": "ovina-paleta",
-      "reviewStatus": "indexed_partial",
+      "reviewStatus": "html_relevant_passages_reviewed",
       "sourceIds": [
         "OVINE-REVIEW2020"
       ],
-      "locator": "indexed Hangikjø description",
-      "documentaryNote": "Paleta ou pernil defumado em variante islandesa; não equiparar produto genérico.",
+      "locator": "Teixeira et al. 2020, Foods, §2.1 Dry-Cured and Fermented Products, parágrafos Hangikjöt e Fenalår",
+      "documentaryNote": "Revisão científica Teixeira et al. (2020, Foods) descreve Hangikjöt islandês como produto ovino tradicional de paleta ou pernil, salgado e defumado; é uma identidade regional específica, não equivalência para qualquer paleta defumada. A fonte descreve defumação tradicional com esterco ovino seco e madeira de bétula, prática histórica não convertida em recomendação operacional; não há protocolo NaCl exclusivo ou validação sanitária desta variante.",
       "naclIdentityAssessment": "undetermined",
       "existingResearchLinks": [],
       "safetyValidation": false,
@@ -866,7 +877,8 @@
     "Magret: identidade europeia de matéria-prima não configura aprovação de processo de charcutaria nem equivalência regulatória no Brasil.",
     "Pastırma de peru (Çavuş et al. 2026): sal no produto acabado não é dosagem inicial; valores e alegações divergentes entre texto e tabelas; ausência de nitritos/nitratos não confirmada por análise; sem validação sanitária.",
     "Sincronização documental pós-R46: catálogo SSOT; revisão de escopos herdados não equivale a reabertura independente das fontes; registros com HTML/indexação mantêm seus níveis documentais existentes.",
-    "Lote bovino 2026-12-01: IMPS 600 versão rascunho 2020; Cecina 2023 excertos mais aprovação normativa 2024; Corned beef legislação EUA. Nenhuma dessas fontes valida processo exclusivamente NaCl ou permite equivalência automática de cortes brasileiros."
+    "Lote bovino 2026-12-01: IMPS 600 versão rascunho 2020; Cecina 2023 excertos mais aprovação normativa 2024; Corned beef legislação EUA. Nenhuma dessas fontes valida processo exclusivamente NaCl ou permite equivalência automática de cortes brasileiros.",
+    "Ovinos: Villalobos-Delgado et al. (2014) paywall, somente resumo; substituído por Teixeira et al. (2017), Almeida et al. (2021) e Tolentino et al. (2017) sem conversão de formulações ou inferência de segurança. O PDF completo IPB Teixeira não foi revisado visualmente."
   ],
   "receivedDocuments": [
     {
@@ -922,6 +934,12 @@
       "filename": "fnut-13-1943445.pdf",
       "pages": 14,
       "scope": "pp. 1–5: materiais, Figura 1, Tabela 1; pp. 6–8: microbiologia, sensorial, Tabelas 2–4; inconsistências texto/tabelas"
+    },
+    {
+      "sourceId": "OVINE-EMBRAPA2021",
+      "filename": "SLACA-2021-Sheep-dry-cured-legs-effect-of-spices-and-maturation.pdf",
+      "pages": 1,
+      "scope": "resumo de congresso p. 1 visualmente examinado; não documento completo de método"
     }
   ],
   "unavailableDocument": {
