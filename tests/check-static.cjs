@@ -671,3 +671,21 @@ for(const rule of plantEvidence.comparability)assert.ok(rule.dimension&&rule.ris
 assert.ok(fs.readFileSync('docs/AUDITORIA-12A-02D-02.md','utf8').includes('Não calcular formulações'));
 assert.ok(fs.readFileSync('docs/MARCO-12A-02D.md','utf8').includes('AUDITORIA-12A-02D-02.md'));
 console.log('Vegetal experimental audit: 12 traced sources, 7 context studies, 8 comparability gates, no release');
+
+
+// 12A.02D.03: preliminary Anvisa vegetal extract guidance is not legally binding.
+const indirectRisk=JSON.parse(fs.readFileSync('data/research/vegetable-curing-regulatory-risk-12a02d.json','utf8'));
+assert.equal(indirectRisk.stage,'12A.02D.03');assert.equal(indirectRisk.curingStrategy,'C3');
+for(const k of ['scienceValidated','safetyValidation','legalApproval','operationalUse','legalGuideFinalPublicationVerified','officialGuideDraftIsBinding','productSpecificVegetalAuthorizationVerified','claimsOfAbsoluteProhibitionSupported'])assert.equal(indirectRisk[k],false,'inadvertent legal or safety claim '+k);
+for(const k of ['approvedVegetalIngredient','approvedCuringDose','confirmedNitriteEquivalence','validatedBotulinumInhibition','validatedNnitrosamineExposure','validatedShelfLife','confirmedRTIQSubstitution','fullRegulatoryConsolidation','validationLaboratoryPlan'])assert.equal(indirectRisk[k],null,'invented decision '+k);
+assert.equal(indirectRisk.sources.length,14);assert.equal(indirectRisk.legalClaims.length,7);assert.equal(indirectRisk.hazards.length,7);assert.equal(indirectRisk.scenarios.length,7);assert.equal(indirectRisk.approvalGates.length,8);
+const indirectSources=new Set(indirectRisk.sources.map(x=>x.id));assert.equal(indirectSources.size,indirectRisk.sources.length);
+for(const s of indirectRisk.sources)assert.ok(s.url.startsWith('https://')&&s.locator&&s.access&&s.caveat);
+for(const group of ['legalClaims','hazards','scenarios'])for(const q of indirectRisk[group]){assert.ok(q.id&&q.sourceIds.length,'untraced claim');for(const id of q.sourceIds)assert.ok(indirectSources.has(id),'orphan source '+id);}
+for(const gate of indirectRisk.approvalGates){assert.ok(gate.id&&gate.requirement&&gate.sources.length);for(const id of gate.sources)assert.ok(indirectSources.has(id),'orphan gate source '+id);}
+assert.equal(indirectRisk.sources.find(x=>x.id==='ANVISA_GUIDE_DRAFT_2025').kind,'nonbinding_draft_guidance');
+assert.ok(indirectRisk.legalClaims.find(x=>x.id==='L06').state.includes('not_rule'));
+assert.ok(indirectRisk.scenarios.find(x=>x.id==='V05').disposition.includes('blocked'));
+assert.ok(fs.readFileSync('docs/AUDITORIA-12A-02D-03.md','utf8').includes('não vinculante'));
+assert.ok(fs.readFileSync('docs/MARCO-12A-02D.md','utf8').includes('AUDITORIA-12A-02D-03.md'));
+console.log('Vegetal indirect curing legal synthesis: 14 sources, 7 claims, 7 hazards, 8 gates, no regulatory approval');

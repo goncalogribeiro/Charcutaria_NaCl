@@ -1,0 +1,547 @@
+{
+  "schemaVersion": 1,
+  "stage": "12A.02D.03",
+  "asOf": "2026-12-01",
+  "baselineCommit": "1d725a14b5ab6c34b7a2c41980b9031184efaa7c",
+  "status": "initial_regulatory_microbiological_toxicological_synthesis_not_authorization",
+  "curingStrategy": "C3",
+  "sourceBasis": "12A.02D.01–02, 12A.02C.01–03, P34–P60",
+  "sources": [
+    {
+      "id": "ANVISA_GUIDE_DRAFT_2025",
+      "kind": "nonbinding_draft_guidance",
+      "issuer": "Anvisa",
+      "year": 2025,
+      "title": "Minuta: Guia de enquadramento e regularização de extratos e concentrados vegetais usados em alimentos",
+      "url": "https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2025/participe-do-dialogo-setorial-virtual-sobre-o-guia-de-enquadramento-e-regularizacao-de-extratos-e-concentrados-vegetais/guiaconcentradosvegetaispreliminar.pdf",
+      "locator": "páginas impressas 2, 5–6, 9–11, 13–17 e anexo 19; texto extraído da versão preliminar",
+      "access": "official_draft_pdf_text_extracted_screenshots_unavailable",
+      "caveat": "Guia em consulta, número/data XX/2025: não normativo, não vinculante, publicação final não comprovada. Não concede autorização."
+    },
+    {
+      "id": "ANVISA_DIALOG_2025",
+      "kind": "official_public_consultation_news",
+      "issuer": "Anvisa",
+      "year": 2025,
+      "title": "Diálogo setorial de 09/12/2025 sobre enquadramento de extratos vegetais",
+      "url": "https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2025/participe-do-dialogo-setorial-virtual-sobre-o-guia-de-enquadramento-e-regularizacao-de-extratos-e-concentrados-vegetais",
+      "locator": "Comunicado de 26/11/2025 anunciando proposta e diálogo de 09/12/2025",
+      "access": "official_html",
+      "caveat": "Divulgação de proposta não prova publicação de guia final."
+    },
+    {
+      "id": "ANVISA_ADDITIVES_2026",
+      "kind": "official_regulatory_portal",
+      "issuer": "Anvisa",
+      "year": 2026,
+      "title": "Aditivos alimentares e coadjuvantes de tecnologia — lista positiva e condições",
+      "url": "https://www.gov.br/anvisa/pt-br/setorregulado/regularizacao/alimentos/aditivos-alimentares",
+      "locator": "Portal oficial: legislação positiva, RDC 778/2023 e IN 211/2023 com atualizações",
+      "access": "official_html",
+      "caveat": "Página geral não lista automaticamente autorização de extrato específico de aipo/beterraba para cura cárnea."
+    },
+    {
+      "id": "ANVISA_INGREDIENTS_2026",
+      "kind": "official_regulatory_portal",
+      "issuer": "Anvisa",
+      "year": 2026,
+      "title": "Regularização de matérias-primas, ingredientes e embalagens",
+      "url": "https://www.gov.br/anvisa/pt-br/setorregulado/regularizacao/alimentos/regularizacao-de-materias-primas-ingredientes-e-embalagens",
+      "locator": "Página oficial atualizada 05/05/2026: avaliação de aditivos e novos ingredientes",
+      "access": "official_html",
+      "caveat": "Tipo de processo e competência devem ser definidos caso a caso."
+    },
+    {
+      "id": "ANVISA_IN211_2023",
+      "kind": "official_regulation",
+      "issuer": "Anvisa",
+      "year": 2023,
+      "title": "IN 211/2023, listas positivas, categorias e funções",
+      "url": "https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&numeroAto=00000211&orgao=DC%2FANVISA%2FMS&tipo=INM&valorAno=2023",
+      "locator": "Categorias 08.2.1.2, 08.2.2.1 e respectivas tabelas INS 249–252, triagem anterior 02C.02",
+      "access": "official_html_selected_sections_prior_audit",
+      "caveat": "Autorizar sais isolados não autoriza automaticamente extrato complexo ou residual equivalente."
+    },
+    {
+      "id": "ANVISA_RDC778_2023",
+      "kind": "official_regulation",
+      "issuer": "Anvisa",
+      "year": 2023,
+      "title": "RDC 778/2023 — aditivos e especificações de identidade/pureza",
+      "url": "https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&numeroAto=00000778&orgao=RDC%2FDC%2FANVISA%2FMS&tipo=RDC&valorAno=2023",
+      "locator": "Regras gerais citadas pelo portal Anvisa e minuta (art. 7º)",
+      "access": "official_html_relevant_sections_prior_and_draft",
+      "caveat": "Ato deve ser aplicado na versão vigente; minuta não altera seu conteúdo."
+    },
+    {
+      "id": "ANVISA_RDC839_2023",
+      "kind": "official_regulation_referenced",
+      "issuer": "Anvisa",
+      "year": 2023,
+      "title": "RDC 839/2023 — novos alimentos e novos ingredientes",
+      "url": "https://www.gov.br/anvisa/pt-br/setorregulado/regularizacao/alimentos/regularizacao-de-materias-primas-ingredientes-e-embalagens",
+      "locator": "Portal oficial e minuta: avaliação prévia de novos ingredientes e comparação com consumo tradicional",
+      "access": "official_portal_and_draft_references_not_article_review",
+      "caveat": "Enquadramento concreto da preparação vegetal não homologado."
+    },
+    {
+      "id": "MAPA_IN92_2020",
+      "kind": "official_rtiq",
+      "issuer": "MAPA",
+      "year": 2020,
+      "title": "IN 92/2020, charque e carne salgada curada dessecada",
+      "url": "https://www.gov.br/agricultura/pt-br/assuntos/inspecao/produtos-animal/legislacao/IN922020RTCharqueCarneSalgadaMidoSalgado.pdf",
+      "locator": "Arts. 4º e 16, identificados na revisão 02C.02",
+      "access": "official_selected_pages_prior_review",
+      "caveat": "Agente de cura obrigatório em identidade específica não é substituído automaticamente por ingrediente vegetal."
+    },
+    {
+      "id": "MAPA_IN22_2000",
+      "kind": "official_rtiq",
+      "issuer": "MAPA",
+      "year": 2000,
+      "title": "IN 22/2000, copa, salame, presuntos crus",
+      "url": "https://www.gov.br/agricultura/pt-br/assuntos/inspecao/produtos-animal/legislacao/IN222000RTsalamesalaminhocopaprescrupresparmalingcolpepperoni.pdf/@@download/file",
+      "locator": "Anexos I, III, IV e V, revisão 02C.02",
+      "access": "official_selected_pages_prior_review",
+      "caveat": "Regra por produto; não generalizar para uma categoria de carne."
+    },
+    {
+      "id": "USDA_FSIS_2023",
+      "kind": "foreign_official_guideline",
+      "issuer": "USDA FSIS",
+      "year": 2023,
+      "title": "Ready-to-Eat Fermented, Salt-Cured, and Dried Products Guideline",
+      "url": "https://fsistraining.fsis.usda.gov/pluginfile.php/34201/mod_resource/content/1/FSIS%20Ready-to-Eat%20Fermented%2C%20Salt-Cured%2C%20and%20Dried%20Products%20Guideline%20.pdf",
+      "locator": "Guia 2023 com validação de processos secos e fermentados, tratado em 02E.03 e 02C.01",
+      "access": "selected_pages_prior_review",
+      "caveat": "Não corresponde à lei brasileira, nem prova um conjunto de barreiras determinado."
+    },
+    {
+      "id": "EFSA_2017",
+      "kind": "scientific_regulatory_opinion",
+      "issuer": "EFSA",
+      "year": 2017,
+      "title": "Re-evaluation of potassium nitrite (E249) and sodium nitrite (E250) as food additives",
+      "url": "https://doi.org/10.2903/j.efsa.2017.4786",
+      "locator": "Resumo e avaliação de risco de nitrosaminas, NOCs, exposição e incertezas",
+      "access": "official_fulltext_relevant_sections",
+      "caveat": "Avaliação europeia de perigo/exposição; sem aprovação brasileira ou atribuição causal por lote."
+    },
+    {
+      "id": "IARC_2010",
+      "kind": "scientific_monograph",
+      "issuer": "IARC",
+      "year": 2010,
+      "title": "IARC Monographs Volume 94: Ingested nitrate and nitrite under endogenous nitrosation",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK326535/",
+      "locator": "Evaluation and Rationale: ingestão em condições que resultem em nitrosação endógena Grupo 2A",
+      "access": "public_fulltext_relevant_section",
+      "caveat": "Não equivale à classificação universal da molécula em todas as condições."
+    },
+    {
+      "id": "WHO_2026",
+      "kind": "official_public_health_explanation",
+      "issuer": "WHO/IARC",
+      "year": 2026,
+      "title": "Carcinogenicity of the consumption of red meat and processed meat",
+      "url": "https://www.who.int/news-room/questions-and-answers/item/cancer-carcinogenicity-of-the-consumption-of-red-meat-and-processed-meat",
+      "locator": "FAQ: carne processada Grupo 1; interpretação de classificação de perigo",
+      "access": "official_html",
+      "caveat": "Classificação do consumo de carne processada não isola efeito causal de um único agente de cura."
+    },
+    {
+      "id": "REVIEW_2021",
+      "kind": "peer_reviewed_review",
+      "issuer": "Ferysiuk e Wójciak",
+      "year": 2021,
+      "title": "Nitrate Is Nitrate: The Status Quo of Using Nitrate through Vegetable Extracts in Meat Products",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8702177/",
+      "locator": "Revisão: cura indireta, diferenças entre material vegetal e nitrito formado",
+      "access": "open_fulltext_prior_research",
+      "caveat": "Não contém validação de todas as matrizes brasileiras."
+    }
+  ],
+  "legalClaims": [
+    {
+      "id": "L01",
+      "category": "ingredient_purpose",
+      "finding": "Quando uma preparação vegetal é utilizada intencionalmente para fornecer nitrato/nitrito e conservar a carne, sua finalidade é tecnológica; a designação comercial vegetal não a torna automaticamente ingrediente convencional.",
+      "state": "supported_principle",
+      "sourceIds": [
+        "ANVISA_GUIDE_DRAFT_2025",
+        "ANVISA_ADDITIVES_2026",
+        "REVIEW_2021"
+      ],
+      "limitation": "Minuta de 2025 orienta raciocínio, mas não substitui análise jurídica do caso."
+    },
+    {
+      "id": "L02",
+      "category": "positive_list",
+      "finding": "Aditivos somente podem ser usados quando houver autorização positiva por categoria, função, especificações e condições; INS de nitrito isolado não aprova automaticamente um extrato vegetal complexo.",
+      "state": "supported_principle_not_exhaustive_authorization_review",
+      "sourceIds": [
+        "ANVISA_ADDITIVES_2026",
+        "ANVISA_IN211_2023",
+        "ANVISA_RDC778_2023"
+      ],
+      "limitation": "Não foi comprovada autorização específica de extrato pré-convertido para função conservante em nenhum produto do catálogo."
+    },
+    {
+      "id": "L03",
+      "category": "classification",
+      "finding": "A minuta de guia propõe separar ingrediente convencional, novo ingrediente tecnológico e aditivo segundo finalidade, extração seletiva, fermentação, histórico de uso e composição.",
+      "state": "draft_guidance_not_binding",
+      "sourceIds": [
+        "ANVISA_GUIDE_DRAFT_2025",
+        "ANVISA_RDC839_2023"
+      ],
+      "limitation": "Guia é explicitamente preliminar e não vinculante; versão final não localizada nesta pesquisa."
+    },
+    {
+      "id": "L04",
+      "category": "fermentation",
+      "finding": "A proposta orientativa destaca avaliação das cepas, formação de subprodutos e segurança de compostos concentrados ou produzidos na fermentação.",
+      "state": "draft_guidance_not_binding",
+      "sourceIds": [
+        "ANVISA_GUIDE_DRAFT_2025",
+        "ANVISA_INGREDIENTS_2026"
+      ],
+      "limitation": "Não classificar automaticamente toda fermentação artesanal como permitida."
+    },
+    {
+      "id": "L05",
+      "category": "rtiq",
+      "finding": "Copa, salame e carne salgada curada dessecada possuem exigências específicas de agentes de cura em seus RTIQ; preparações vegetais não constituem substitutos legais comprovados desses ingredientes.",
+      "state": "official_rtiq_mandates_known_vegetable_equivalence_unproven",
+      "sourceIds": [
+        "MAPA_IN22_2000",
+        "MAPA_IN92_2020",
+        "ANVISA_IN211_2023"
+      ],
+      "limitation": "Enquadramento concreto depende de texto consolidado, denominação, jurisdição e espécie."
+    },
+    {
+      "id": "L06",
+      "category": "guidance_status",
+      "finding": "Anvisa anunciou em novembro de 2025 diálogo para proposta de guia de extratos e concentrados vegetais; a minuta disponível traz placeholders XX e natureza não vinculante.",
+      "state": "public_consultation_document_not_rule",
+      "sourceIds": [
+        "ANVISA_DIALOG_2025",
+        "ANVISA_GUIDE_DRAFT_2025"
+      ],
+      "limitation": "Não foi comprovado ato posterior definitivo neste levantamento; não afirmar inexistência absoluta."
+    },
+    {
+      "id": "L07",
+      "category": "registration_and_approval",
+      "finding": "Dispensa de registro sanitário para uma categoria de aditivo não substitui sua autorização de uso e não equivale à regularidade do produto cárneo final.",
+      "state": "supported_principle",
+      "sourceIds": [
+        "ANVISA_ADDITIVES_2026",
+        "ANVISA_GUIDE_DRAFT_2025",
+        "ANVISA_INGREDIENTS_2026"
+      ],
+      "limitation": "Aplicação depende de produto, serviço de inspeção e obrigações do fabricante."
+    }
+  ],
+  "hazards": [
+    {
+      "id": "R01",
+      "domain": "microbiology",
+      "hazard": "C. botulinum: esporos, crescimento e toxina",
+      "requiredEvidence": "Validação de controle da toxinogênese em toda a trajetória do alimento e sua embalagem, com barreiras verificadas no processo.",
+      "sourceIds": [
+        "USDA_FSIS_2023",
+        "REVIEW_2021"
+      ],
+      "notSufficient": [
+        "cor de cura",
+        "nitrito inicial do extrato",
+        "aw final isolada"
+      ]
+    },
+    {
+      "id": "R02",
+      "domain": "microbiology",
+      "hazard": "S. aureus: enterotoxina antes de secagem/fermentação completa",
+      "requiredEvidence": "Trajetória de contaminação, crescimento e formação potencial de toxina antes de a barreira se estabelecer.",
+      "sourceIds": [
+        "USDA_FSIS_2023"
+      ],
+      "notSufficient": [
+        "pH final",
+        "perda de peso",
+        "contagem microbiana final isolada"
+      ]
+    },
+    {
+      "id": "R03",
+      "domain": "microbiology",
+      "hazard": "Salmonella, STEC e Listeria: sobrevivência e recontaminação",
+      "requiredEvidence": "Dados de letalidade, controle de matéria-prima e prevenção de recontaminação específicos da espécie e da estrutura da carne.",
+      "sourceIds": [
+        "USDA_FSIS_2023"
+      ],
+      "notSufficient": [
+        "TBARS",
+        "DPPH",
+        "aceitação sensorial"
+      ]
+    },
+    {
+      "id": "R04",
+      "domain": "chemical",
+      "hazard": "N-nitrosaminas e outros N-nitrosos",
+      "requiredEvidence": "Dados de exposição e formação por matriz, presença de aminas, calor, nitrito residual, agentes redutores e armazenamento.",
+      "sourceIds": [
+        "EFSA_2017",
+        "IARC_2010",
+        "REVIEW_2021"
+      ],
+      "notSufficient": [
+        "rótulo natural",
+        "quantidade de nitrato no vegetal cru",
+        "ausência de nitrito adicionado de origem sintética"
+      ]
+    },
+    {
+      "id": "R05",
+      "domain": "chemical",
+      "hazard": "Variabilidade de extratos e contaminantes",
+      "requiredEvidence": "Identidade botânica e cultura, concentração analítica por lote, pureza, composição e contaminantes do extrato/processamento.",
+      "sourceIds": [
+        "ANVISA_GUIDE_DRAFT_2025",
+        "ANVISA_RDC778_2023"
+      ],
+      "notSufficient": [
+        "nome popular da planta",
+        "certificado genérico sem lote",
+        "estudo experimental com outro extrato"
+      ]
+    },
+    {
+      "id": "R06",
+      "domain": "regulatory",
+      "hazard": "Classificação e identidade legal",
+      "requiredEvidence": "Rastrear RTIQ, positivo de aditivos por categoria e função, denominação e eventual avaliação pré-mercado conforme produto.",
+      "sourceIds": [
+        "ANVISA_ADDITIVES_2026",
+        "MAPA_IN22_2000",
+        "MAPA_IN92_2020"
+      ],
+      "notSufficient": [
+        "produto vendido no exterior",
+        "minuta de guia",
+        "sais nitrito autorizados na tabela"
+      ]
+    },
+    {
+      "id": "R07",
+      "domain": "exposure",
+      "hazard": "Risco epidemiológico e interpretação equivocada da IARC",
+      "requiredEvidence": "Distinguir classificação de carne processada Grupo 1 da classificação condicional de nitrato/nitrito ingeridos com nitrosação endógena Grupo 2A; quantificar exposição quando alegação de saúde for pretendida.",
+      "sourceIds": [
+        "WHO_2026",
+        "IARC_2010",
+        "EFSA_2017"
+      ],
+      "notSufficient": [
+        "classificação de perigo como dose individual",
+        "equivalência de risco sem ensaio"
+      ]
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "V01",
+      "scenario": "aipo fresco usado como especiaria culinária para aroma",
+      "role": "flavour",
+      "classification": "potential_conventional_ingredient_subject_to_rtiq",
+      "verification": "Identificar dose culinária, função predominante, características do material, regra do produto e histórico de uso.",
+      "disposition": "not_approved_for_curing",
+      "sourceIds": [
+        "ANVISA_GUIDE_DRAFT_2025",
+        "ANVISA_INGREDIENTS_2026"
+      ]
+    },
+    {
+      "id": "V02",
+      "scenario": "aipo fermentado, pré-convertido e concentrado para fornecer nitrito",
+      "role": "intended_curing",
+      "classification": "additive_or_technological_novel_ingredient_to_be_verified",
+      "verification": "Identificar cepa, composição, nitrito efetivo, rotulagem, categoria e autorização específica.",
+      "disposition": "not_approved_for_curing",
+      "sourceIds": [
+        "ANVISA_GUIDE_DRAFT_2025",
+        "ANVISA_IN211_2023"
+      ]
+    },
+    {
+      "id": "V03",
+      "scenario": "beterraba em pó culinário para sabor/cor, sem função de cura alegada",
+      "role": "colour_and_flavour",
+      "classification": "conventional_or_novel_depending_process_and_history",
+      "verification": "Distinguir objetivo organoléptico de substituição intencional de aditivo; verificar preparo e RTIQ.",
+      "disposition": "not_approved_for_curing",
+      "sourceIds": [
+        "ANVISA_GUIDE_DRAFT_2025",
+        "ANVISA_RDC839_2023"
+      ]
+    },
+    {
+      "id": "V04",
+      "scenario": "beterraba fermentada visando elevar nitrito ou substituir conservante",
+      "role": "intended_curing",
+      "classification": "additive_or_technological_novel_ingredient_to_be_verified",
+      "verification": "Fermentação, pureza, teores, função tecnológica, aprovação e segurança precisam de avaliação dedicada.",
+      "disposition": "not_approved_for_curing",
+      "sourceIds": [
+        "ANVISA_GUIDE_DRAFT_2025",
+        "ANVISA_ADDITIVES_2026"
+      ]
+    },
+    {
+      "id": "V05",
+      "scenario": "extrato vegetal utilizado em salame ou copa no lugar de agente de cura obrigatório",
+      "role": "substitution_of_mandatory_agent",
+      "classification": "no_documented_equivalence_to_mandatory_RTIQ_curing_agent",
+      "verification": "Confrontar autorização da preparação vegetal, obrigatoriedade do RTIQ e eficácia por matriz; não assumir substituição.",
+      "disposition": "blocked_without_product_specific_approval",
+      "sourceIds": [
+        "MAPA_IN22_2000",
+        "ANVISA_IN211_2023"
+      ]
+    },
+    {
+      "id": "V06",
+      "scenario": "vegetal concentrado usado em presunto cru ou Parma sem agente convencional",
+      "role": "candidate_curing_or_organoleptic",
+      "classification": "conditional_identity_and_function_review",
+      "verification": "Opcionalidade jurídica do agente convencional não comprova que ingrediente vegetal seja legal ou suficiente.",
+      "disposition": "not_approved_for_curing",
+      "sourceIds": [
+        "MAPA_IN22_2000",
+        "ANVISA_GUIDE_DRAFT_2025"
+      ]
+    },
+    {
+      "id": "V07",
+      "scenario": "extrato vegetal como barreira junto a refrigeração/aw/pH",
+      "role": "combined_hurdles",
+      "classification": "C3_with_C4_hypothesis_only",
+      "verification": "Interação, segurança, processo, redução de nitrito e toxicologia por espécie/categoria.",
+      "disposition": "no_validated_operational_strategy",
+      "sourceIds": [
+        "USDA_FSIS_2023",
+        "REVIEW_2021"
+      ]
+    }
+  ],
+  "approvalGates": [
+    {
+      "id": "G01",
+      "name": "função tecnológica",
+      "requirement": "Separar tempero/aroma/cor de intenção de conservar com nitrato/nitrito",
+      "sources": [
+        "ANVISA_GUIDE_DRAFT_2025",
+        "ANVISA_RDC778_2023"
+      ]
+    },
+    {
+      "id": "G02",
+      "name": "produção e extração",
+      "requirement": "Documentar concentração seletiva/não seletiva, fermentação e cepas",
+      "sources": [
+        "ANVISA_GUIDE_DRAFT_2025",
+        "ANVISA_RDC839_2023"
+      ]
+    },
+    {
+      "id": "G03",
+      "name": "identidade vegetal",
+      "requirement": "Composição, botânica, pureza e transformação por lote",
+      "sources": [
+        "ANVISA_GUIDE_DRAFT_2025"
+      ]
+    },
+    {
+      "id": "G04",
+      "name": "lista positiva",
+      "requirement": "Confirmar autorização expressa do ingrediente/formulação específica por categoria, função e condições",
+      "sources": [
+        "ANVISA_ADDITIVES_2026",
+        "ANVISA_IN211_2023"
+      ]
+    },
+    {
+      "id": "G05",
+      "name": "identidade de produto cárneo",
+      "requirement": "RTIQ correspondente e agentes obrigatórios, competência fiscalizatória",
+      "sources": [
+        "MAPA_IN22_2000",
+        "MAPA_IN92_2020"
+      ]
+    },
+    {
+      "id": "G06",
+      "name": "microbiologia",
+      "requirement": "Toxinogênese, letalidade e pós-contaminação para matriz e processo",
+      "sources": [
+        "USDA_FSIS_2023"
+      ]
+    },
+    {
+      "id": "G07",
+      "name": "química e exposição",
+      "requirement": "Nitrito/nitrato, residual, N-nitrosos e incerteza de exposição",
+      "sources": [
+        "EFSA_2017",
+        "IARC_2010"
+      ]
+    },
+    {
+      "id": "G08",
+      "name": "rotulagem e regularização",
+      "requirement": "Verificar nomenclatura verdadeira e eventual avaliação pré-mercado, sem usar minuta como licença",
+      "sources": [
+        "ANVISA_GUIDE_DRAFT_2025",
+        "ANVISA_INGREDIENTS_2026"
+      ]
+    }
+  ],
+  "legalGuideFinalPublicationVerified": false,
+  "officialGuideDraftIsBinding": false,
+  "productSpecificVegetalAuthorizationVerified": false,
+  "claimsOfAbsoluteProhibitionSupported": false,
+  "scienceValidated": false,
+  "safetyValidation": false,
+  "legalApproval": false,
+  "operationalUse": false,
+  "approvedVegetalIngredient": null,
+  "approvedCuringDose": null,
+  "confirmedNitriteEquivalence": null,
+  "validatedBotulinumInhibition": null,
+  "validatedNnitrosamineExposure": null,
+  "validatedShelfLife": null,
+  "confirmedRTIQSubstitution": null,
+  "fullRegulatoryConsolidation": null,
+  "validationLaboratoryPlan": null,
+  "limitations": [
+    "A minuta de 2025 (XX) não é norma, permissão ou ato consolidado; inspeção visual por screenshots da ferramenta não foi disponibilizada, somente texto extraído.",
+    "Não se comprovou publicação de guia final; conclusão é lacuna de comprovação, não afirmação absoluta de inexistência.",
+    "Anvisa tem sistema positivo de aditivos e RTIQ do MAPA por identidade; autorizações por produto extrato ainda devem ser verificadas na lista consolidada.",
+    "Dados de cor, TBARS, aceitação sensorial ou residual não validam neurotoxina botulínica.",
+    "Ausência de necessidade de laboratório generalizado não dispensa validação específica quando uma alegação sanitária exigir.",
+    "Classificação carcinogênica da carne processada não prova causalidade isolada do nitrito adicionado.",
+    "Mecanismos químicos entre nitrito vegetal e convencional não permitem extrapolação de exposição, bioacessibilidade ou eficácia de extrato complexo."
+  ],
+  "nextStage": "12A.06",
+  "openQuestions": [
+    "Rever publicação definitiva de Guia Anvisa para extratos de vegetais e qualquer decisão posterior aplicável.",
+    "Auditar IN 211/2023 consolidada e alterações por nome/INS/extrato, categoria e função.",
+    "Verificar cenários concretos junto a MAPA/Anvisa com denominação do produto, fiscalização competente e caracterização do ingrediente.",
+    "Priorizar projetos pragmáticos de processo sem impor análise laboratorial ampla, mas sem liberar segurança não validada.",
+    "Manter 31 botânicos em pesquisa e impedir promoção de extrato antes do gate G01–G08."
+  ]
+}
