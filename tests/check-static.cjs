@@ -466,3 +466,21 @@ for(const d of ['growth_vs_survival','toxin_formation_vs_cell_viability','lethal
 assert.ok(fs.readFileSync('docs/AUDITORIA-12A-02E-03.md','utf8').includes('Não foram prescritos limiares numéricos nem dosagens de cura.'));
 assert.ok(fs.readFileSync('docs/MARCO-12A-02E.md','utf8').includes('AUDITORIA-12A-02E-03.md'));
 console.log('Conservation hazard screening: 7 hazards, 7 process stages and negative safety gates');
+
+
+// Drying kinetics research is documentary: whole-piece mass cannot certify core water activity.
+const drying=JSON.parse(fs.readFileSync('data/research/conservation-drying-12a02e.json','utf8'));
+assert.equal(drying.stage,'12A.02E.04');
+for(const k of ['safetyValidation','legalApproval','operationalUse'])assert.equal(drying[k],false);
+for(const k of ['validatedDryingEndpoint','validatedTimeTemperature','modeledWaterActivity','validatedShelfLife'])assert.equal(drying[k],null);
+assert.equal(drying.relations.length,8);
+assert.equal(drying.monitoring.length,8);
+const dryingSources=new Set(drying.sources.map(x=>x.id));
+assert.equal(dryingSources.size,drying.sources.length);
+for(const s of drying.sources)assert.ok(s.url.startsWith('https://')&&s.locator&&s.reviewStatus&&s.limitation);
+for(const q of drying.relations){assert.ok(q.id&&q.statement&&q.extrapolation);for(const s of q.sourceIds)assert.ok(dryingSources.has(s),'orphan source '+s);}
+for(const m of drying.monitoring)assert.equal(m.safetyProxy,false,'unsafe inferred measurement '+m.key);
+for(const k of ['internal_moisture_gradient','case_hardening','external_resistance','geometry','shrinkage','fick_assumptions'])assert.ok(drying.relations.some(q=>q.mechanism===k));
+assert.ok(fs.readFileSync('docs/MARCO-12A-02E.md','utf8').includes('AUDITORIA-12A-02E-04.md'));
+assert.ok(fs.readFileSync('docs/AUDITORIA-12A-02E-04.md','utf8').includes('não estudo experimental'));
+console.log('Drying dynamics: 8 scoped relations, 8 measurements and no safety inference');

@@ -60,3 +60,7 @@ Criados **[AUDITORIA-12A-02E-02.md](AUDITORIA-12A-02E-02.md)** e **`data/researc
 
 ### Incremento 12A.02E.03 — perigos microbiológicos e barreiras (01/12/2026)
 Criados **[AUDITORIA-12A-02E-03.md](AUDITORIA-12A-02E-03.md)** e **`data/research/conservation-hazards-12a02e.json`**, com sete grupos de perigos, sete etapas de processo e distinções entre sobrevivência, crescimento, toxinogênese e letalidade. Fonte principal: **USDA-FSIS 2023** (pp. impressas 15, 19 e 21; páginas 19 e 21 inspecionadas visualmente); FDA 2012 (*Bad Bug Book*, *S. aureus*) e FDA Listeria. A pesquisa não valida HACCP, dose, vida útil ou critério brasileiro. A próxima investigação é **12A.02E.04**, gradientes de água/cinética de secagem; manter 02E.03 aberto para detalhamento microbiológico e normativo.
+
+
+### Incremento 12A.02E.04 — cinética de secagem e gradientes internos (01/12/2026)
+Adicionados [AUDITORIA-12A-02E-04.md](AUDITORIA-12A-02E-04.md) e `data/research/conservation-drying-12a02e.json`. Foram discriminadas oito relações envolvendo gradientes centro-superfície, crosta por secagem rápida, geometria, resistência externa, encolhimento, parâmetros ambientais, hipóteses de Fick e não equivalência entre espécies. FAO consultada diretamente; estudos experimentais de bovinos/suínos/caprinos em resumos indexados com limites documentados. **Sem coeficientes de difusão ou limiares de segurança transferidos.** Próxima subetapa 12A.02E.05 (barreiras); leitura integral e adaptação quantitativa de 02E.04 permanecem pendentes.
