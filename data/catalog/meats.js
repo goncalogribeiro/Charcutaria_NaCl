@@ -1697,13 +1697,23 @@ const meatCatalog = {
       "operationalUse": false,
       "documentary": {
         "reviewStatus": "related_source_only",
-        "note": "Fonte descreve bovino e antílope, não ovino. Variante legada sem evidência específica recuperada.",
-        "locator": "indexed biltong paragraph",
+        "note": "FAO e Petit et al. (2014) documentam bovinos e antílopes; revisão de Jones et al. (2017) fornece contexto. Evidência específica ovina não recuperada; FAO também descreve nitrito/nitrato em variantes.",
+        "locator": "FAO Biltong section; Petit et al. (2014) abstract; Jones et al. (2017) review excerpt",
         "sources": [
           {
             "id": "BILTONG-FAO",
             "url": "https://www.fao.org/4/x6932e/x6932e02.htm",
-            "scope": "indexed excerpt beef/antelope; no ovine confirmation"
+            "scope": "biltong section; beef/antelope; mentions nitrite/nitrate"
+          },
+          {
+            "id": "BILTONG-PETIT2014",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/24334054/",
+            "scope": "abstract; beef, kudu and springbok only"
+          },
+          {
+            "id": "BILTONG-JONES2017",
+            "url": "https://www.scielo.org.za/scielo.php?pid=S0375-15892017000600002&script=sci_arttext",
+            "scope": "review excerpt; contextual evidence only"
           }
         ],
         "displayPolicy": "legacy_experimental_or_generic_with_gap",
