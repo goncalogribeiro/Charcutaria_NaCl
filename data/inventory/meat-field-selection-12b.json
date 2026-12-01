@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "sourceCommit": "0d21d41104d793cdd1d96601247f8e5aea8f4f51",
+  "sourceCommit": "eac9da9d2f4a1d0f159a8bf1942c6fbdb0953826",
   "status": "field_selection_draft_not_operational",
   "sources": [
     {
@@ -64,6 +64,54 @@
       "sourceId": "LAMB-BLANKET",
       "locator": "Introduction; §2",
       "status": "scope_candidate_not_biltong_equivalent",
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "name": "Pinnekjøtt",
+      "sourceId": "OVINE-REVIEW2020",
+      "locator": "Foods 2020, PDF pp. 2–3 §2.1, costelas/lateral ovina",
+      "status": "identity_candidate_not_selected; anatomia distinta de pernil; sem validação NaCl",
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "name": "Kaddid ou Gueddid ovino",
+      "sourceId": "OVINE-REVIEW2020",
+      "locator": "Foods 2020, PDF p. 3 §2.1, Magrebe",
+      "status": "identity_candidate_not_selected; necessita confirmação de formulação específica",
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "name": "Skerpikjøt",
+      "sourceId": "OVINE-REVIEW2020",
+      "locator": "Foods 2020, PDF p. 3 §2.1, Ilhas Faroé",
+      "status": "identity_candidate_not_selected; fermentação e secagem pelo vento; não presumir NaCl",
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "name": "Ræstkjøt",
+      "sourceId": "OVINE-REVIEW2020",
+      "locator": "Foods 2020, PDF p. 3 §2.1, Ilhas Faroé",
+      "status": "identity_candidate_not_selected; carne ovina semisseca; requer distinção da variante",
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "name": "Pastırma ovina",
+      "sourceId": "OVINE-REVIEW2020",
+      "locator": "Foods 2020, PDF p. 3 §2.1, variantes de ovinos no Egito",
+      "status": "identity_candidate_not_selected; revisão descreve nitrito/nitrato em pastrami tradicional",
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "name": "Sucuk ovino",
+      "sourceId": "OVINE-REVIEW2020",
+      "locator": "Foods 2020, PDF p. 4 §2.2, embutidos fermentados",
+      "status": "identity_candidate_not_selected; revisão descreve formulações com possível nitrito/nitrato",
       "safetyValidation": false,
       "operationalUse": false
     }
@@ -401,7 +449,7 @@
       "identityReference": {
         "path": "data/inventory/meat-product-identity-12b.json",
         "id": "ovina-presunto-ovino",
-        "reviewStatus": "html_relevant_passages_reviewed"
+        "reviewStatus": "pdf_relevant_passages_reviewed"
       },
       "displayPolicy": "documentary_note_subject_to_scope",
       "ingredientCompatibility": "undetermined",
@@ -417,7 +465,7 @@
       "identityReference": {
         "path": "data/inventory/meat-product-identity-12b.json",
         "id": "ovina-paleta-defumada",
-        "reviewStatus": "html_relevant_passages_reviewed"
+        "reviewStatus": "pdf_relevant_passages_reviewed"
       },
       "displayPolicy": "documentary_note_subject_to_scope",
       "ingredientCompatibility": "undetermined",
@@ -544,6 +592,7 @@
     "Prior product source-review statuses carried forward, not independently reverified here.",
     "Alternative materials remain candidates; historical product evidence and protected designation conditions must be reviewed before promotion.",
     "No numerical safety thresholds or recipes selected.",
-    "Classificações de identidade e compatibilidade reconciliadas do catálogo SSOT; cortes legados e seleção automática não alterados."
+    "Classificações de identidade e compatibilidade reconciliadas do catálogo SSOT; cortes legados e seleção automática não alterados.",
+    "Candidatos ovinos da revisão Foods 2020 em quarentena documental; não expandir catálogo selecionável antes da auditoria 12A.02B.11-E."
   ]
 }

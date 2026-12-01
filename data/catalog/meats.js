@@ -1588,19 +1588,25 @@ const meatCatalog = {
       "safetyValidation": false,
       "operationalUse": false,
       "documentary": {
-        "reviewStatus": "html_relevant_passages_reviewed",
-        "note": "Presunto de pernil ovino documentado por Teixeira et al. (2017), em ovinos adultos, com salga seca em sal marinho, lavagem, revestimento de azeite/alho/pimenta e maturação; publicação acessível em repositório IPB (texto extraído, PDF sem inspeção visual integral). Almeida et al. (2021, Embrapa/UFSM, resumo integral de uma página) compararam pernas ovinas com sal apenas (controle) e sal/especiarias, sem declaração de nitrito ou nitrato no resumo. Já Tolentino et al. (2017, SciELO) adicionaram NaNO2 e KNO3; resultados não transferíveis a NaCl exclusivo. Nenhum estudo constitui validação operacional ou sanitária de presunto ovino exclusivamente NaCl.",
-        "locator": "Teixeira et al. 2017, Meat Science 134:163–169, §2.1 pp. 164–165, extração textual de PDF; Almeida et al. 2021, SLACA resumo PDF p. 1; Tolentino et al. 2017 BJFT §2 nitrificação",
+        "reviewStatus": "pdf_relevant_passages_reviewed",
+        "note": "Teixeira et al. (2017), Meat Science 134:163–169: 27 ovelhas adultas e 24 cabras, pernas com osso, salga seca com sal marinho grosso; lavagem; revestimento de azeite, alho e pasta de pimenta vermelha; secagem e maturação. Na variante descrita, nitrito e nitrato não foram declarados na formulação, sem prova analítica de ausência. Para ovinos, Tabela 1: aw final 0,87±0,01, NaCl final 4,7±0,24%, umidade 36,9±0,57%, pH 5,7±0,03 (média estimada±erro-padrão). Resultados finais não equivalem à dosagem inicial, letalidade ou processo seguro validado. Almeida et al. (2021) registram controle SLC somente com sal e variante SLS com especiarias: resumo de congresso, pesquisa de voláteis/fungos, não validação microbiológica. Tolentino et al. (2017) incluíram NaNO2/KNO3 e não se aplicam a NaCl exclusivo.",
+        "locator": "Teixeira et al. (2017) PDF pp. 2–3 [Meat Science pp. 164–165] §2.1 e Tabela 1; Almeida et al. (2021) resumo SLACA p.1; Tolentino et al. (2017) seção Métodos",
         "sources": [
           {
             "id": "OVINE-TEIXEIRA2017",
             "url": "https://doi.org/10.1016/j.meatsci.2017.08.002",
-            "scope": "artigo completo recuperado via repositório institucional IPB, §§2.1 e resultados em texto; captura visual do PDF falhou; composição relatada para aquela variante, sem validação NaCl exclusivo"
+            "scope": "PDF original recebido e conferido visualmente: pp. 2–3, §2.1, Tabela 1; características descritivas da variante experimental, sem validação NaCl exclusivo",
+            "attachment": "content-1.pdf",
+            "pageCount": 7,
+            "access": "user_supplied_pdf_relevant_passages_read"
           },
           {
             "id": "OVINE-EMBRAPA2021",
             "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1138294/1/SLACA-2021-Sheep-dry-cured-legs-effect-of-spices-and-maturation.pdf",
-            "scope": "resumo de congresso de uma página; PDF completo visualizado; controle apenas sal, sem declaração de agentes de cura adicionais no resumo; sem protocolo completo nem segurança"
+            "scope": "resumo completo de 1 página recebido e examinado visualmente: controle SLC só sal e SLS condimentado; perfil de voláteis e fungos, sem letalidade ou processo completo",
+            "attachment": "SLACA-2021-Sheep-dry-cured-legs-effect-of-spices-and-maturation.pdf",
+            "pageCount": 1,
+            "access": "user_supplied_abstract_pdf_reviewed"
           },
           {
             "id": "OVINE-HAM2017",
@@ -1637,14 +1643,17 @@ const meatCatalog = {
       "safetyValidation": false,
       "operationalUse": false,
       "documentary": {
-        "reviewStatus": "html_relevant_passages_reviewed",
-        "note": "Revisão científica Teixeira et al. (2020, Foods) descreve Hangikjöt islandês como produto ovino tradicional de paleta ou pernil, salgado e defumado; é uma identidade regional específica, não equivalência para qualquer paleta defumada. A fonte descreve defumação tradicional com esterco ovino seco e madeira de bétula, prática histórica não convertida em recomendação operacional; não há protocolo NaCl exclusivo ou validação sanitária desta variante.",
-        "locator": "Teixeira et al. 2020, Foods, §2.1 Dry-Cured and Fermented Products, parágrafos Hangikjöt e Fenalår",
+        "reviewStatus": "pdf_relevant_passages_reviewed",
+        "note": "Teixeira et al. (2020, Foods 9:960), revisão PDF p. 3, §2.1: Hangikjöt islandês é paleta ou pernil ovino salgado e defumado; origem, tradição e ingredientes não extrapoláveis para paleta genérica. A revisão relata esterco ovino seco e bétula como combustíveis históricos; não são recomendação de defumação. A revisão p. 8 associa redução de sal sem nitrito a maior potencial de crescimento de Listeria em Fenalår. Não é estudo de validação sanitária, nem libera processo exclusivamente NaCl.",
+        "locator": "Teixeira et al. (2020), Foods 9:960, PDF p. 3 §2.1 [Hangikjöt]; p. 8 §3.2 [Fenalår, Listeria]",
         "sources": [
           {
             "id": "OVINE-REVIEW2020",
             "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7404805/",
-            "scope": "revisão completa HTML §2.1, identificação regional de Hangikjöt como paleta ou pernil ovino defumado; não é estudo de validação do processo"
+            "scope": "PDF integral do artigo de revisão recebido e conferido, pp. 2–3 §2.1 e p. 8 §3.2; identidade Hangikjöt, não validação do processo",
+            "attachment": "foods-09-00960.pdf",
+            "pageCount": 21,
+            "access": "user_supplied_review_pdf_read"
           }
         ],
         "displayPolicy": "documentary_note_subject_to_scope",
@@ -1984,6 +1993,54 @@ const meatCatalog = {
       "sourceId": "LAMB-BLANKET",
       "locator": "Introduction; §2",
       "status": "scope_candidate_not_biltong_equivalent",
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "name": "Pinnekjøtt",
+      "sourceId": "OVINE-REVIEW2020",
+      "locator": "Foods 2020, PDF pp. 2–3 §2.1, costelas/lateral ovina",
+      "status": "identity_candidate_not_selected; anatomia distinta de pernil; sem validação NaCl",
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "name": "Kaddid ou Gueddid ovino",
+      "sourceId": "OVINE-REVIEW2020",
+      "locator": "Foods 2020, PDF p. 3 §2.1, Magrebe",
+      "status": "identity_candidate_not_selected; necessita confirmação de formulação específica",
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "name": "Skerpikjøt",
+      "sourceId": "OVINE-REVIEW2020",
+      "locator": "Foods 2020, PDF p. 3 §2.1, Ilhas Faroé",
+      "status": "identity_candidate_not_selected; fermentação e secagem pelo vento; não presumir NaCl",
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "name": "Ræstkjøt",
+      "sourceId": "OVINE-REVIEW2020",
+      "locator": "Foods 2020, PDF p. 3 §2.1, Ilhas Faroé",
+      "status": "identity_candidate_not_selected; carne ovina semisseca; requer distinção da variante",
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "name": "Pastırma ovina",
+      "sourceId": "OVINE-REVIEW2020",
+      "locator": "Foods 2020, PDF p. 3 §2.1, variantes de ovinos no Egito",
+      "status": "identity_candidate_not_selected; revisão descreve nitrito/nitrato em pastrami tradicional",
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "name": "Sucuk ovino",
+      "sourceId": "OVINE-REVIEW2020",
+      "locator": "Foods 2020, PDF p. 4 §2.2, embutidos fermentados",
+      "status": "identity_candidate_not_selected; revisão descreve formulações com possível nitrito/nitrato",
       "safetyValidation": false,
       "operationalUse": false
     }
