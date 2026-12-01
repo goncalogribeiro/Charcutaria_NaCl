@@ -305,6 +305,13 @@ for(const p of meat.products){
  for(const source of d.sources){const registered=identityInventory.sources.find(x=>x.id===source.id);assert.ok(registered&&registered.url===source.url,p.id+' registered source '+source.id);}
 }
 assert.deepEqual(meat.additionalProductCandidates,selectionInventory.additionalProductCandidates,'candidate documentary inventory parity');
+assert.equal(new Set(meat.additionalProductCandidates.map(x=>x.name.toLocaleLowerCase('pt-BR'))).size,meat.additionalProductCandidates.length,'candidate duplicate identity');
+for(const candidate of meat.additionalProductCandidates){
+ assert.ok(candidate.name&&candidate.sourceId&&candidate.locator&&candidate.status,'candidate missing documentary fields');
+ assert.equal(candidate.safetyValidation,false,'candidate has unsafe validation');
+ assert.equal(candidate.operationalUse,false,'candidate became operational');
+}
+
 console.log('Meat documentary SSOT consistency: 29 records reconciled');
 
 
