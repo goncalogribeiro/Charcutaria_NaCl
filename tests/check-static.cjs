@@ -559,3 +559,20 @@ assert.ok(legalResearch.gates.some(g=>g.domain==='curing_agents'&&g.verdict==='u
 assert.ok(fs.readFileSync('docs/AUDITORIA-12A-02E-07.md','utf8').includes('Não foi estabelecido que todo produto registrado no MAPA necessite de nitrito/nitrato'));
 assert.ok(fs.readFileSync('docs/MARCO-12A-02E.md','utf8').includes('AUDITORIA-12A-02E-07.md'));
 console.log('Brazilian regulation research: 12 sources, 7 conditional gates, 5 product families, no legal release');
+
+
+// Conventional curing salts 12A.02C.01: evidence only, no implied safe dose or process.
+const curing=JSON.parse(fs.readFileSync('data/research/curing-salts-conventional-12a02c.json','utf8'));
+assert.equal(curing.stage,'12A.02C.01');assert.equal(curing.curingClass,'C0');
+for(const k of ['safetyValidation','scienceValidated','legalApproval','operationalUse'])assert.equal(curing[k],false);
+for(const k of ['validatedDosage','validatedShelfLife','validatedCriticalLimits','validatedNitriteResidual','validatedNitrosamineExposure','validatedSaltsSubstitution','legalCategoryApproval','universalNitriteRequirement'])assert.equal(curing[k],null);
+assert.equal(curing.compounds.length,4);assert.equal(curing.mechanisms.length,6);assert.equal(curing.cases.length,5);
+const curingSources=new Set(curing.sources.map(x=>x.id));assert.equal(curingSources.size,curing.sources.length);
+for(const s of curing.sources)assert.ok(s.url.startsWith('https://')&&s.locator&&s.reviewStatus&&s.limits);
+for(const q of curing.compounds){assert.ok(q.chemical&&q.INS&&q.role&&q.provenance.length);for(const id of q.provenance)assert.ok(curingSources.has(id),'orphan compound source '+id);}
+for(const q of curing.mechanisms){assert.ok(q.claim&&q.caution&&q.outcome&&q.sources.length);for(const id of q.sources)assert.ok(curingSources.has(id),'orphan mechanism source '+id);}
+for(const q of curing.cases)assert.equal(q.status,'C0_no_validated_process');
+for(const key of ['ANVISA_IN432','ANVISA_IN466','ANVISA_IN476'])assert.ok(curingSources.has(key),'unrecorded 2026 act '+key);
+assert.ok(fs.readFileSync('docs/MARCO-12A-02C.md','utf8').includes('12A.02C.02'));
+assert.ok(fs.readFileSync('docs/AUDITORIA-12A-02C-01.md','utf8').includes('Não é receita'));
+console.log('Conventional curing chemistry: 4 INS, 6 mechanisms, 5 C0 contexts, negative gates verified');
