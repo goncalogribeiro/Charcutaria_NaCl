@@ -149,7 +149,7 @@
       "barriers": [
         "water_phase_salt",
         "water_activity",
-        "time_temperature",
+        "temperature",
         "hygiene"
       ],
       "mechanism": "growth_inhibition_and_possible_survival",
@@ -174,7 +174,7 @@
         "starter_cultures",
         "acidification_ph",
         "water_activity",
-        "time_temperature",
+        "temperature",
         "hygiene"
       ],
       "mechanism": "competitive_inhibition_and_growth_control_not_automatic_lethality",
@@ -317,7 +317,7 @@
       "hazard": "Staphylococcus aureus e enterotoxina pré-formada",
       "barriers": [
         "hygiene",
-        "time_temperature",
+        "temperature",
         "acidification_ph",
         "water_activity"
       ],
