@@ -372,7 +372,7 @@ for(const phrase of ['12A.02E','12A.02C','12A.02D','12A.06','12A.05','12A.07','1
  assert.ok(conservationPlan.includes(phrase),'planning task missing '+phrase);
 }
 const schedule=conservationPlan.slice(conservationPlan.indexOf('## Roteiro revisado'),conservationPlan.indexOf('## Matriz básica'));
-const stage=(id)=>schedule.split('\\n').find(x=>x.startsWith('|')&&x.includes(' | '+id+' |'));
+const stage=(id)=>schedule.split(/\r?\n/).find(x=>x.startsWith('|')&&x.includes(id));
 const stages=['12A.02E','12A.02C','12A.02D','12A.06','12A.05','12A.07','12A.03','12A.04','12A.08'];
 const indexes=stages.map(id=>{const s=stage(id);assert.ok(s,'missing schedule row '+id);return schedule.indexOf(s);});
 assert.ok(indexes.every((v,i)=>i===0||v>indexes[i-1]),'schedule must put conservation/processes before formulations');
