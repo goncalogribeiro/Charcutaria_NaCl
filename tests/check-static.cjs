@@ -654,3 +654,20 @@ assert.ok(plantIds.has('rocket')&&plantIds.has('wild_rocket')&&plantIds.has('gar
 assert.ok(fs.readFileSync('docs/AUDITORIA-12A-02D-01.md','utf8').includes('Não transferir qualquer teor numérico'));
 assert.ok(fs.readFileSync('docs/MARCO-12A-02D.md','utf8').includes('12A.02D.02'));
 console.log('Vegetal nitrate first pass: 31 taxonomic candidates, 7 variable groups, 11 sources, no dosing or approval');
+
+
+// 12A.02D.02: published quantities must have an analyte, original matrix and no operational route.
+const plantEvidence=JSON.parse(fs.readFileSync('data/research/vegetable-nitrate-evidence-12a02d.json','utf8'));
+assert.equal(plantEvidence.stage,'12A.02D.02');assert.equal(plantEvidence.noAutoPromotion,true);
+for(const k of ['scienceValidated','safetyValidation','legalApproval','operationalUse'])assert.equal(plantEvidence[k],false);
+for(const k of ['approvedIngredient','validatedDose','validatedNitriteResidual','validatedShelfLife','validatedNitrateConversion','validatedMicrobiologicalControl','approvedFormulation','legallyApprovedIndirectCure'])assert.equal(plantEvidence[k],null);
+assert.equal(plantEvidence.sources.length,12);assert.equal(plantEvidence.studies.length,7);assert.equal(plantEvidence.comparability.length,8);
+const plantEvidenceSources=new Set(plantEvidence.sources.map(s=>s.id));assert.equal(plantEvidenceSources.size,plantEvidence.sources.length);
+for(const s of plantEvidence.sources)assert.ok(s.url.startsWith('https://')&&s.locator&&s.access&&s.caution);
+const studyIds=new Set();for(const s of plantEvidence.studies){assert.ok(!studyIds.has(s.id));studyIds.add(s.id);assert.ok(plantEvidenceSources.has(s.sourceId)&&s.matrix&&s.form&&s.measuredAnalytes.length&&s.observationBasis&&s.outcomes);assert.equal(s.productSafetyDemonstrated,false);assert.equal(s.transferableToCharcuterieRecipe,false);for(const obs of s.quantitativeObservations){assert.ok(obs.analyte&&obs.matrix&&obs.unit);assert.ok((typeof obs.value==='number')||(typeof obs.lower==='number'&&typeof obs.upper==='number'),'unstructured experimental datum');}}
+const raw=plantEvidence.studies.find(s=>s.id==='E01');assert.equal(raw.quantitativeObservations.length,4);assert.ok(raw.observationBasis.includes('EXTRATOS')||raw.observationBasis.includes('extratos'));
+const pow=plantEvidence.studies.find(s=>s.id==='E02');assert.equal(pow.quantitativeObservations.length,2);assert.ok(pow.measuredAnalytes.some(s=>s.includes('sódio')));
+for(const rule of plantEvidence.comparability)assert.ok(rule.dimension&&rule.risk&&rule.required);
+assert.ok(fs.readFileSync('docs/AUDITORIA-12A-02D-02.md','utf8').includes('Não calcular formulações'));
+assert.ok(fs.readFileSync('docs/MARCO-12A-02D.md','utf8').includes('AUDITORIA-12A-02D-02.md'));
+console.log('Vegetal experimental audit: 12 traced sources, 7 context studies, 8 comparability gates, no release');

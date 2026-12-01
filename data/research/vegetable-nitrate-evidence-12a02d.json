@@ -1,0 +1,424 @@
+{
+  "schemaVersion": 1,
+  "stage": "12A.02D.02",
+  "asOf": "2026-12-01",
+  "baselineCommit": "31fb6410ce457885b8d242fbc255894ba423c481",
+  "status": "primary_studies_comparability_documented_without_operational_dose",
+  "sources": [
+    {
+      "id": "S2018",
+      "type": "original_experiment",
+      "year": 2018,
+      "title": "Effect of natural pre-converted nitrite sources on color development in raw and cooked pork sausage",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6043443/",
+      "access": "full_html_read_methods_results",
+      "locator": "Materials and Methods, Preparation of pre-converted nitrite; Table 1; color results",
+      "caution": "Processamento em linguiça suína com controle de cor e físico-química; não equivale a validação de segurança, inoculação de C. botulinum ou extrapolação para salames secos."
+    },
+    {
+      "id": "S2025POW",
+      "type": "original_ingredient_chemistry",
+      "year": 2025,
+      "title": "Characterization of Volatilized Compounds in Conventional and Organic Vegetable-Source Alternative Meat-Curing Ingredients",
+      "url": "https://www.mdpi.com/1420-3049/30/4/835",
+      "access": "full_html_read_selected_methods_and_table",
+      "locator": "Section 2.1 Table 1, certificados de análise e HPLC; voláteis GC-MS/MS",
+      "caution": "Concentração em pó pré-convertido de fornecedores comerciais, não em hortaliça fresca nem em carne preparada; sem desafio microbiológico."
+    },
+    {
+      "id": "S2025FRA",
+      "type": "original_meat_sensory",
+      "year": 2025,
+      "title": "Impact of Organic and Conventional Vegetable-Based Curing Ingredients on Frankfurter Quality and Sensory Attributes",
+      "url": "https://onlinelibrary.wiley.com/doi/abs/10.1002/fsn3.70148",
+      "access": "abstract_and_selected_html_sections",
+      "locator": "Resumo, cinco tratamentos: aipo e acelga convencionais/orgânicos e nitrito convencional; atributos sensoriais",
+      "caution": "Resultado sensorial e voláteis não validam ação antibotulínica; mistura industrial/preconvertida não equivale a cultivar fresco."
+    },
+    {
+      "id": "S2025TUR",
+      "type": "original_poultry_sensory",
+      "year": 2025,
+      "title": "Organic and conventional alternative curing ingredients effects on quality and sensory attributes of deli-style Turkey",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12163148/",
+      "access": "search_excerpt_only_full_html_recaptcha",
+      "locator": "Resumo indexado, delineamento de fontes vegetais e nitrito convencional",
+      "caution": "Não afirmar leitura integral de métodos ou efeito microbiológico; reCAPTCHA no texto integral."
+    },
+    {
+      "id": "S2026BEEF",
+      "type": "original_meat_storage_experiment",
+      "year": 2026,
+      "title": "Residual nitrite dynamics, bioactive responses, and lipid oxidation in beef sausages formulated with fermented radish and beetroot powders during refrigerated storage",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42729720/",
+      "access": "pubmed_abstract_plus_indexed_article_excerpt_full_html_recaptcha",
+      "locator": "Resumo indexado: rabanete/beterraba, estabilidade refrigerada, residual nitrito, DPPH, TBARS e físico-química",
+      "caution": "Sem challenge-test de C. botulinum indicado no resumo; estudo de armazenamento não define prazo legal/segurança para outra matriz."
+    },
+    {
+      "id": "S2020COOK",
+      "type": "original_meat_experiment",
+      "year": 2020,
+      "title": "Effect of Using Vegetable Powders as Nitrite/Nitrate Sources on the Physicochemical Characteristics of Cooked Pork Products",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7492172/",
+      "access": "indexed_abstract_only_full_html_blocked",
+      "locator": "Resumo indexado e descrição das espécies e matriz suína cozida",
+      "caution": "Estudo não foi lido integralmente; detalhes de preparo/amostragem/quantificação devem permanecer desconhecidos."
+    },
+    {
+      "id": "S2021RED",
+      "type": "original_in_vitro_microbiology",
+      "year": 2021,
+      "title": "Isolation and Characterization of Nitrate Reducing Bacteria for Conversion of Vegetable-Derived Nitrate to Natural Nitrite",
+      "url": "https://www.mdpi.com/2673-8007/1/1/2",
+      "access": "full_or_selected_html_prior_phase",
+      "locator": "Seleção de bactérias redutoras de nitrato e observação de formação de nitrito em ensaios",
+      "caution": "Conversão em sistema experimental não demonstra segurança, constância ou desempenho na carne."
+    },
+    {
+      "id": "S2021REV",
+      "type": "peer_reviewed_review",
+      "year": 2021,
+      "title": "Nitrate Is Nitrate: The Status Quo of Using Nitrate through Vegetable Extracts in Meat Products",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8702177/",
+      "access": "open_review_sections",
+      "locator": "Revisão de espécies, extratos, funções e limites de analogia",
+      "caution": "Dados agregados podem combinar métodos e bases distintas; não utilizar como observações diretas por lote."
+    },
+    {
+      "id": "S2020REVIEW",
+      "type": "peer_reviewed_review",
+      "year": 2021,
+      "title": "Clean Label Meat Technology: Pre-Converted Nitrite as a Natural Curing",
+      "url": "https://link.springer.com/article/10.5851/kosfa.2020.e96",
+      "access": "full_html_selected_sections",
+      "locator": "Tabela 1 nitrato vegetal fresco e seção formas de conversão",
+      "caution": "Níveis gerais de hortaliças não se aplicam a concentrados, espécies e lotes individuais."
+    },
+    {
+      "id": "S2025DB",
+      "type": "composition_database_research",
+      "year": 2025,
+      "title": "Nitrate and nitrite food composition database: an update and extensive deep dive",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40318878/",
+      "access": "abstract_only",
+      "locator": "Resumo: estratificação por sazonalidade, região e processamento",
+      "caution": "Base de composição não é medição dos lotes de pesquisa nem autorização legal."
+    },
+    {
+      "id": "S2024BR",
+      "type": "peer_reviewed_brazilian_review",
+      "year": 2024,
+      "title": "Emerging ingredients for clean label products and food safety",
+      "url": "https://www.scielo.br/j/bjft/a/RdDGzdF3GJPPspC5LXvvGsC/?format=html&ilang=pt_BR&lang=en",
+      "access": "full_html_section_2_8",
+      "locator": "Parágrafos sobre agentes vegetais de cura e afirmação de ausência de regulação brasileira no período do artigo",
+      "caution": "Afirmação de 2024 sobre ausência de regulação não demonstra inexistência de atos novos até 01/12/2026; confirmar em Anvisa/MAPA na etapa 02D.03."
+    },
+    {
+      "id": "S2026REVIEW",
+      "type": "peer_reviewed_review",
+      "year": 2026,
+      "title": "Strategies to substitute/reduce conventional nitrites and nitrates in processed meats, with particular focus on microbial safety: A review",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0168160526004447",
+      "access": "search_excerpt_only_article_403",
+      "locator": "Resumo indexado: diferenças entre similaridade tecnológica e riscos de N-nitrosaminas",
+      "caution": "Artigo integral inacessível nesta rodada; não inferir conclusão quantitativa ou normas brasileiras."
+    }
+  ],
+  "studies": [
+    {
+      "id": "E01",
+      "sourceId": "S2018",
+      "matrix": "linguiça suína crua e submetida ao calor no estudo",
+      "material": [
+        "espinafre/Spinacia oleracea",
+        "alface/Lactuca sativa",
+        "aipo/Apium graveolens",
+        "beterraba/Beta vulgaris"
+      ],
+      "part": "matéria-prima vegetal comercial, tecido individual não padronizado por cultivar",
+      "form": "extratos pré-convertidos, fermentados e concentrados",
+      "measuredAnalytes": [
+        "nitrito no extrato",
+        "pH do extrato",
+        "pH na linguiça",
+        "cor L*a*b*"
+      ],
+      "analyticalMethod": "Nitrito medido, método analítico detalhado a conferir; pH medido com eletrodo; cor por colorimetria",
+      "quantitativeObservations": [
+        {
+          "analyte": "nitrito",
+          "matrix": "extrato fermentado de espinafre",
+          "value": 5012.18,
+          "unit": "mg/kg_aproximado_ppm_reportado"
+        },
+        {
+          "analyte": "nitrito",
+          "matrix": "extrato fermentado de alface",
+          "value": 2200.93,
+          "unit": "mg/kg_aproximado_ppm_reportado"
+        },
+        {
+          "analyte": "nitrito",
+          "matrix": "extrato fermentado de aipo",
+          "value": 201.35,
+          "unit": "mg/kg_aproximado_ppm_reportado"
+        },
+        {
+          "analyte": "nitrito",
+          "matrix": "extrato fermentado de beterraba",
+          "value": 729.28,
+          "unit": "mg/kg_aproximado_ppm_reportado"
+        }
+      ],
+      "observationBasis": "Concentração em extratos FERMENTADOS, não material fresco e não residual no produto final",
+      "experimentalReplication": "Três repetições independentes relatadas",
+      "outcomes": "Desenvolvimento de cor e avaliação físico-química com controles; não certifica antibotulinismo",
+      "microbialChallengeTest": false,
+      "productSafetyDemonstrated": false,
+      "transferableToCharcuterieRecipe": false
+    },
+    {
+      "id": "E02",
+      "sourceId": "S2025POW",
+      "matrix": "pós comerciais de ingredientes, não alimento cárneo inoculado",
+      "material": [
+        "aipo/Apium graveolens",
+        "acelga/Beta vulgaris grupo Cicla"
+      ],
+      "part": "pós pré-convertidos de origem comercial, sem lote/cultivar agrícola rastreado no projeto",
+      "form": "pó comercial pré-convertido",
+      "measuredAnalytes": [
+        "equivalente de nitrito de sódio declarado",
+        "equivalente de nitrito de sódio medido",
+        "pH de pó",
+        "compostos voláteis"
+      ],
+      "analyticalMethod": "HPLC ENO-20 para analito descrito em equivalente NaNO2; GC-MS/MS para voláteis",
+      "quantitativeObservations": [
+        {
+          "analyte": "equivalente NaNO2 declarado",
+          "matrix": "faixa de certificados dos pós",
+          "lower": 20250,
+          "upper": 24750,
+          "unit": "mg/kg_pó_equivalente_NaNO2"
+        },
+        {
+          "analyte": "equivalente NaNO2 medido",
+          "matrix": "faixa HPLC em pós",
+          "lower": 17262,
+          "upper": 22487,
+          "unit": "mg/kg_pó_equivalente_NaNO2"
+        }
+      ],
+      "observationBasis": "Comparação especificação fornecedor versus valor analítico em pó, sem pressupor que as amplitudes sejam de amostras pareadas; base NaNO2 equivalente não é NO2- sem conversão química",
+      "experimentalReplication": "Quatro pós comerciais (convencional/orgânico, aipo/acelga)",
+      "outcomes": "Diferenças entre certificado e medição exigem metrologia e rastreabilidade",
+      "microbialChallengeTest": false,
+      "productSafetyDemonstrated": false,
+      "transferableToCharcuterieRecipe": false
+    },
+    {
+      "id": "E03",
+      "sourceId": "S2025FRA",
+      "matrix": "frankfurter industrializado",
+      "material": [
+        "aipo convencional e orgânico",
+        "acelga convencional e orgânica"
+      ],
+      "part": "concentrados comerciais, órgão vegetal não rastreado neste levantamento",
+      "form": "ingredientes vegetais pré-convertidos",
+      "measuredAnalytes": [
+        "qualidade sensorial",
+        "compostos voláteis",
+        "resposta de consumidores"
+      ],
+      "analyticalMethod": "Painel sensorial e análise de voláteis, critérios detalhados na íntegra",
+      "quantitativeObservations": [],
+      "observationBasis": "Sensório de frankfurter, não resultado de challenge-test",
+      "experimentalReplication": null,
+      "outcomes": "O resumo reporta sem diferença significativa em intenção de compra/preferência global",
+      "microbialChallengeTest": false,
+      "productSafetyDemonstrated": false,
+      "transferableToCharcuterieRecipe": false
+    },
+    {
+      "id": "E04",
+      "sourceId": "S2025TUR",
+      "matrix": "peito de peru tipo deli",
+      "material": [
+        "aipo convencional/orgânico",
+        "acelga convencional/orgânica"
+      ],
+      "part": "fonte de ingrediente comercial, parte não verificada",
+      "form": "pó vegetal pré-convertido",
+      "measuredAnalytes": [
+        "qualidade",
+        "sensorial"
+      ],
+      "analyticalMethod": null,
+      "quantitativeObservations": [],
+      "observationBasis": "Somente resumo indexado, íntegra bloqueada por reCAPTCHA",
+      "experimentalReplication": null,
+      "outcomes": "Comparação tecnológica e sensorial; sem generalização para risco de toxina",
+      "microbialChallengeTest": null,
+      "productSafetyDemonstrated": false,
+      "transferableToCharcuterieRecipe": false
+    },
+    {
+      "id": "E05",
+      "sourceId": "S2026BEEF",
+      "matrix": "linguiça bovina refrigerada",
+      "material": [
+        "rabanete/Raphanus sativus",
+        "beterraba/Beta vulgaris"
+      ],
+      "part": "pós fermentados, parte botânica não revalidada",
+      "form": "pó vegetal fermentado",
+      "measuredAnalytes": [
+        "nitrito residual na carne",
+        "TBARS",
+        "DPPH",
+        "cor",
+        "qualidade sensorial",
+        "contagem viável total"
+      ],
+      "analyticalMethod": null,
+      "quantitativeObservations": [],
+      "observationBasis": "Resumo PubMed e excertos; teores por ponto temporal não extraídos da íntegra",
+      "experimentalReplication": null,
+      "outcomes": "No resumo, comportamento do residual, lipoperoxidação e antioxidantes varia com fonte vegetal",
+      "microbialChallengeTest": false,
+      "productSafetyDemonstrated": false,
+      "transferableToCharcuterieRecipe": false
+    },
+    {
+      "id": "E06",
+      "sourceId": "S2020COOK",
+      "matrix": "produto suíno cozido",
+      "material": [
+        "aipo",
+        "beterraba",
+        "espinafre",
+        "acelga"
+      ],
+      "part": "pós de material vegetal, tecido e cultivar não confirmados",
+      "form": "pó vegetal",
+      "measuredAnalytes": [
+        "características físico-químicas"
+      ],
+      "analyticalMethod": null,
+      "quantitativeObservations": [],
+      "observationBasis": "Resumo indexado, sem acesso ao texto experimental integral",
+      "experimentalReplication": null,
+      "outcomes": "Estudo preliminar de qualidade sem validação de segurança para outros produtos",
+      "microbialChallengeTest": null,
+      "productSafetyDemonstrated": false,
+      "transferableToCharcuterieRecipe": false
+    },
+    {
+      "id": "E07",
+      "sourceId": "S2021RED",
+      "matrix": "cultivo/ensaios de conversão bacteriana, não carne inoculada",
+      "material": [
+        "nitrato de origem vegetal em substratos avaliados"
+      ],
+      "part": "não aplicável",
+      "form": "meio de ensaio com culturas redutoras",
+      "measuredAnalytes": [
+        "redução de nitrato",
+        "formação de nitrito"
+      ],
+      "analyticalMethod": "ensaios microbiológicos de nitrato-redutase; técnica detalhada não revalidada",
+      "quantitativeObservations": [],
+      "observationBasis": "Experimento bioquímico isolado",
+      "experimentalReplication": null,
+      "outcomes": "Demonstra capacidade redutora sob condições do ensaio, não atividade antibotulínica em carne",
+      "microbialChallengeTest": false,
+      "productSafetyDemonstrated": false,
+      "transferableToCharcuterieRecipe": false
+    }
+  ],
+  "comparability": [
+    {
+      "id": "CMP01",
+      "dimension": "analito e forma química",
+      "risk": "NO3- vegetal, NO2- no extrato e NaNO2 equivalente não são valores numericamente intercambiáveis sem massa molar/base/relação estequiométrica confirmada.",
+      "required": "Relatar espécie química, unidade, método e base de equivalência."
+    },
+    {
+      "id": "CMP02",
+      "dimension": "denominador e umidade",
+      "risk": "mg/kg matéria fresca, mg/kg matéria seca, mg/kg extrato/pó e mg/kg carne final representam matrizes distintas.",
+      "required": "Reportar teor de água e matriz analítica; não converter sem dados."
+    },
+    {
+      "id": "CMP03",
+      "dimension": "origem agrícola",
+      "risk": "Cultivar, tecido, adubação N, luminosidade, época, água, colheita e armazenamento afetam conteúdo de nitrato.",
+      "required": "Lote botânico, local, cultura, órgão, estágio e método de amostragem."
+    },
+    {
+      "id": "CMP04",
+      "dimension": "etapa e conversão",
+      "risk": "Nitrato no tecido ≠ nitrito após conversão bacteriana; nitrito em pó pré-convertido ≠ residual na carne.",
+      "required": "Amostra de entrada, etapa de conversão e residual com datas e método."
+    },
+    {
+      "id": "CMP05",
+      "dimension": "tipo de carne",
+      "risk": "Resultados em linguiça suína cozida, peru deli, frankfurter e carne bovina refrigerada não validam peça inteira seca, aves curadas ou manta ovina.",
+      "required": "Espécie cárnea, moído/inteiro, geometria, tratamento e finalidade de consumo."
+    },
+    {
+      "id": "CMP06",
+      "dimension": "desfecho microbiológico",
+      "risk": "Cor, pH, TBARS, DPPH, residual ou contagem total não provam controle de patógeno nem ausência de neurotoxina.",
+      "required": "Evidência de challenge-test e APPCC por agente, etapa e produto."
+    },
+    {
+      "id": "CMP07",
+      "dimension": "qualidade analítica",
+      "risk": "Certificado de fornecedor e HPLC podem divergir; limite de quantificação, recuperação e incerteza não são dispensáveis.",
+      "required": "Calibração, LOQ/LOD, precisão, recuperação, controle da amostra e laboratório."
+    },
+    {
+      "id": "CMP08",
+      "dimension": "legalidade brasileira",
+      "risk": "Uso internacional de concentrado vegetal como cura não demonstra permissão no Brasil sob RTIQ e Anvisa em 2026.",
+      "required": "Classificação regulatória por função, categoria, fabricante, rotulagem e versão de norma."
+    }
+  ],
+  "botanicalCoverage": "Follow-up experimental subset of 31 botanicals inventoried at 12A.02D.01; remaining candidates retain unknown measured composition and no validation",
+  "noAutoPromotion": true,
+  "criticalEvidence": [
+    "nitrate_and_nitrite_in_raw_plant",
+    "nitrate_and_nitrite_in_processed_extract",
+    "nitrite_in_final_meat",
+    "process_history",
+    "microbiological_challenge",
+    "toxicological_profile",
+    "Brazilian_regulatory_fit"
+  ],
+  "safetyValidation": false,
+  "scienceValidated": false,
+  "legalApproval": false,
+  "operationalUse": false,
+  "approvedIngredient": null,
+  "validatedDose": null,
+  "validatedNitriteResidual": null,
+  "validatedShelfLife": null,
+  "validatedNitrateConversion": null,
+  "validatedMicrobiologicalControl": null,
+  "approvedFormulation": null,
+  "legallyApprovedIndirectCure": null,
+  "remainingGaps": [
+    "Extrair dados completos de métodos experimentais dos estudos com acesso indexado/limitado e diferenciar publicações revisadas.",
+    "Validar espécie/órgão/cultivar dos materiais empregados nas experiências.",
+    "Confirmar métodos analíticos, recuperações e incertezas em matrizes cárneas.",
+    "Exigir estudo microbiológico por patógeno e processo antes de qualquer alegação de equivalência.",
+    "Analisar normas brasileiras atuais e posicionamento de extratos vegetais de cura na etapa 12A.02D.03.",
+    "Preservar no inventário os 31 candidatos e não inferir teores para plantas sem ensaios."
+  ]
+}
