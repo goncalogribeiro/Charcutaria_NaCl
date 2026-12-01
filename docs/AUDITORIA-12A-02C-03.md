@@ -10,11 +10,11 @@
 
 | Classe | Hipótese de estudo (não liberada) | Principal condição de avaliação |
 |---|---|---|
-| **C0** | Estratégia não validada | Preservar desconhecidos e bloquear liberação |
-| **C1** | NaCl, sem nitrito/nitrato adicionados intencionalmente | RTIQ compatível + demonstração independente de barreiras, letalidade e segurança |
-| **C2** | Nitrito convencional, de composição confirmada | Identidade/autorizações INS e controle específico do processo |
-| **C3** | Nitrato convencional e conversão a nitrito, se pertinente | Identidade/autorizações, cultura e conversão verificadas |
-| **C4** | Nitrito+nitrato combinados ou possível cura indireta vegetal | Verificar composição, aplicação, química, toxinas e conformidade; fontes vegetais **somente** após estudo abrangente 02D |
+| **C0** | Estratégia não validada | Desconhecidos preservados; sem liberação |
+| **C1** | NaCl como único agente de cura intencional | Identidade permissível + evidência de segurança específica |
+| **C2** | Cura convencional com nitrito e/ou nitrato, inclusive misturas | RTIQ, INS, composição e processo validados para cada variante |
+| **C3** | Cura indireta via fonte vegetal de nitrato/nitrito | Equivalência não presumida; aprofundamento em 12A.02D e enquadramento legal |
+| **C4** | Outras barreiras de conservação, isoladas ou combinadas | Conjunto de barreiras validado; não substitui exigência obrigatória do RTIQ |
 
 A FAO informa que efeitos de nitrito sobre crescimento microbiano são dependentes de baixa temperatura e/ou atividade de água, e sua revisão de produtos salgados salienta a interação de fatores. O FSIS (2023) adverte que salgados, fermentados e secos RTE requerem suporte científico de letalidade; não extrapolar da condição final de aw. A orientação da CFIA canadense ajuda a identificar mecanismos e variáveis, mas seus valores numéricos não foram importados (FAO, manual técnico; USDA-FSIS, 2023; CFIA, 2020).
 
@@ -32,20 +32,22 @@ A FAO informa que efeitos de nitrito sobre crescimento microbiano são dependent
 
 **Não equivalências:** ausência de crescimento ≠ inativação; controle de *Salmonella* ≠ garantia de redução de STEC/Listeria; aw final ≠ histórico seguro; cor curada ≠ eliminação de toxina; vácuo ≠ esterilidade. O aviso publicado do USDA-FSIS (2023) identifica diferentes tolerâncias de patógenos durante fermentação e secagem; a FAO descreve inibição multifatorial, sem validação específica do produto.
 
-## 4. Identidade legal × estratégia candidata
+## 4. Identidade legal × estratégia candidata — taxonomia reconciliada
 
-| Variante | Situação do RTIQ examinada em 02C.02 | Hipóteses de comparação sem liberação |
+**Correção de governança:** a versão inicial desta auditoria divergia do marco P34–P50 ao atribuir C3 a nitrato convencional e C4 à mistura/vegetal. A taxonomia **oficial permanece inalterada**, e os exemplos abaixo foram corrigidos: C2 = cura convencional com nitrito e/ou nitrato; C3 = cura indireta vegetal; C4 = outras barreiras. O histórico da correção consta do JSON, e nenhuma classe foi promovida.
+
+| Variante | RTIQ consultado | Classes de comparação documental, não autorizadas |
 |---|---|---|
-| Charque | Carne + sal obrigatórios; cura não listada como obrigatória | C1/C2, **C2 depende de autorização e categoria; não é indicação de uso** |
-| Carne salgada curada dessecada / *jerked beef* | Agentes de cura obrigatórios no art. 16 da IN 92/2020 | C2/C3/C4 sob revisão; C1 não atende automaticamente à identidade |
-| Copa | Nitrito e/ou nitrato obrigatórios no Anexo I da IN 22/2000 | C2/C3/C4 sob revisão |
-| Salame | Nitrito e/ou nitrato obrigatórios no Anexo V da IN 22/2000 | C2/C3/C4 sob revisão; diferenciar moído/fermentado |
-| Presunto tipo Parma | Nitrito/nitrato opcionais no Anexo III da IN 22/2000 | C1/C2/C3, sem inferir segurança NaCl |
-| Presunto cru | Cura não obrigatória pela lista de ingredientes examinada | C1/C2/C3 com requisitos e eficácia próprios |
-| Manta ovina e Pinnekjøtt | Sem equivalência brasileira direta validada | C1/C2 **somente hipóteses**; Pinnekjøtt requer dessalga e cocção |
-| Magret / peito de ave | Sem equivalência RTIQ específica confirmada | C1/C2, sem importar cinética suí­na ou classificar como RTE |
+| Charque | IN 92/2020, sal obrigatório, agentes de cura não listados como obrigatórios | C1, C4; C2/C3 são questões legais e de pesquisa separadas |
+| Carne salgada curada dessecada (*jerked beef*) | IN 92/2020: agentes de cura obrigatórios | C2; C3 não é equivalência legal automaticamente; C4 não dispensa ingrediente obrigatório |
+| Copa | IN 22/2000: nitrito e/ou nitrato obrigatórios | C2; C3 e C4 apenas investigação de alternativas/complementos |
+| Salame | IN 22/2000: nitrito e/ou nitrato obrigatórios | C2; C3 e C4 apenas investigação condicionada |
+| Presunto tipo Parma | IN 22/2000: nitrito/nitrato opcionais | C1, C2 e C4; C3 condicionado a estudo e legislação |
+| Presunto cru | IN 22/2000: agente não listado como obrigatório | C1, C2 e C4; C3 condicionado a estudo e legislação |
+| Manta ovina / Pinnekjøtt | Sem correspondência RTIQ comprovada | C1 e C4 como pesquisa; C2/C3 apenas triagem separada |
+| Magret/peito de ave | Sem correspondência RTIQ comprovada | C1 e C4 como pesquisa; C2/C3 apenas triagem separada |
 
-A obrigatoriedade jurídica de ingrediente não demonstra eficácia antimicrobiana por si, e uma dispensa/possibilidade de NaCl exclusivo na identidade não remove perigos. A matriz registra **8 variantes exemplares** sem associar formulações aos 29 produtos históricos ou 13 candidatos.
+A obrigatoriedade jurídica de ingrediente não demonstra eficácia antimicrobiana por si, e a ausência de obrigatoriedade não remove perigos. A matriz registra oito variantes exemplares, sem associar formulações aos 29 produtos históricos ou aos 13 candidatos (MAPA, 2000/2020; Anvisa, 2023).
 
 ## 5. Fontes e força da evidência
 

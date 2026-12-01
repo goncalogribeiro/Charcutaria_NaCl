@@ -625,3 +625,32 @@ assert.ok(curingRisk.variants.find(x=>x.id==='V-JERKED').candidateStrategies.eve
 assert.ok(fs.readFileSync('docs/AUDITORIA-12A-02C-03.md','utf8').includes('nenhuma estratégia de cura validada'));
 assert.ok(fs.readFileSync('docs/MARCO-12A-02C.md','utf8').includes('AUDITORIA-12A-02C-03.md'));
 console.log('Conditional curing decision matrix: C0–C4, 7 hazards, 8 variants and no operational release');
+
+
+// Prevent regression to incompatible C0–C4 meanings from initial 12A.02C.03 revision.
+assert.equal(curingRisk.strategies.find(x=>x.id==='C2').containsIntentionallyAddedNitriteOrNitrate,true);
+assert.ok(curingRisk.strategies.find(x=>x.id==='C2').description.includes('convencional'));
+assert.ok(curingRisk.strategies.find(x=>x.id==='C3').description.includes('vegetal'));
+assert.ok(curingRisk.strategies.find(x=>x.id==='C4').description.includes('outras barreiras'));
+assert.equal(curingRisk.strategies.find(x=>x.id==='C4').containsIntentionallyAddedNitriteOrNitrate,null);
+assert.ok(curingRisk.taxonomySource.includes('MARCO-ESCOPO-CURA'));
+for(const v of curingRisk.variants){for(const s of v.separatelyInvestigatedAlternatives||[])assert.ok(strategyIds.has(s),'unknown alternative strategy '+s);}
+for(const id of ['V-JERKED','V-COPA','V-SALAME'])assert.deepEqual(curingRisk.variants.find(x=>x.id===id).candidateStrategies,['C2']);
+assert.ok(fs.readFileSync('docs/AUDITORIA-12A-02C-03.md','utf8').includes('Correção de governança'));
+console.log('12A.02C taxonomy reconciled with original P34–P50: C2 conventional, C3 vegetable, C4 other barriers');
+
+// 12A.02D.01: botanical screening must not become untested cure recipes.
+const plantStudy=JSON.parse(fs.readFileSync('data/research/vegetable-nitrate-curing-12a02d.json','utf8'));
+assert.equal(plantStudy.stage,'12A.02D.01');
+for(const key of ['safetyValidation','scienceValidated','legalApproval','operationalUse'])assert.equal(plantStudy[key],false);
+for(const key of ['productApplication','sampleAnalyses','validatedProcess','validatedVegetableDose','validatedResidualNitrite','validatedShelfLife','validatedNitrateConversion','legalClassificationOfExtract'])assert.equal(plantStudy[key],null,'unproven vegetal use '+key);
+assert.equal(plantStudy.plantCandidates.length,31);assert.equal(plantStudy.screeningVariables.length,7);assert.equal(plantStudy.sources.length,11);
+const plantSources=new Set(plantStudy.sources.map(x=>x.id));assert.equal(plantSources.size,plantStudy.sources.length);
+for(const src of plantStudy.sources)assert.ok(src.url.startsWith('https://')&&src.locator&&src.access&&src.limitation);
+const plantIds=new Set();for(const p of plantStudy.plantCandidates){assert.ok(p.id&&!plantIds.has(p.id));plantIds.add(p.id);assert.ok(p.commonName&&p.botanicalTaxon&&p.plantParts&&p.evidenceTier&&p.sourceIds.length);for(const s of p.sourceIds)assert.ok(plantSources.has(s),'orphan plant source '+s);for(const k of ['nitrateContentMgKg','nitriteContentMgKg','nitrateConversionFraction','validatedDose','observedBatch'])assert.equal(p[k],null,'invented plant measurement '+p.id);assert.equal(p.candidateOnly,true);assert.equal(p.legalApproved,false);assert.equal(p.microbiologicalValidation,false);}
+for(const v of plantStudy.screeningVariables){assert.ok(v.id&&v.factors.length&&v.question&&v.sourceIds.length);for(const id of v.sourceIds)assert.ok(plantSources.has(id),'orphan research source '+id);}
+for(const key of ['intentional_vegetable_nitrate_is_indirect_curing','nitrate_is_nitrate_regardless_origin','conversion_in_broth_not_meat_validation','plant_ingredient_not_automatically_legal_additive'])assert.ok(plantStudy.evidenceGuards.includes(key));
+assert.ok(plantIds.has('rocket')&&plantIds.has('wild_rocket')&&plantIds.has('garden_cress')&&plantIds.has('watercress'));
+assert.ok(fs.readFileSync('docs/AUDITORIA-12A-02D-01.md','utf8').includes('Não transferir qualquer teor numérico'));
+assert.ok(fs.readFileSync('docs/MARCO-12A-02D.md','utf8').includes('12A.02D.02'));
+console.log('Vegetal nitrate first pass: 31 taxonomic candidates, 7 variable groups, 11 sources, no dosing or approval');

@@ -1,0 +1,16 @@
+# MARCO — 12A.02D: fontes vegetais e cura indireta
+
+**Data:** 01/12/2026. **Predecessor:** 12A.02C.01–03 (primeira rodada documental). **Baseline inicial:** `64ba3c9cdbce207bb8284be4f71789da1f16900a`. A taxonomia original P34–P50 é preservada: **C0 indeterminado, C1 NaCl exclusivo, C2 cura convencional, C3 vegetal indireta, C4 outras barreiras**. A divergência anterior em 02C.03 foi corrigida.
+
+## Critério de investigação
+Pesquisar **todas as fontes candidatas relevantes antes de recomendar ou implantar qualquer uma**. Diferenciar espécie, variedade, órgão, genótipo, fertilização nitrogenada, luminosidade, estação, pós-colheita, secagem/concentração, pré-conversão microbiana e composição do lote. Cor, sabor e residual não bastam para provar controle de *C. botulinum*, de outros patógenos nem toxicologia. Não há equivalência automática de vegetal ao aditivo autorizado na legislação brasileira.
+
+## Cronograma documental
+| Etapa | Entrega | Estado |
+|---|---|---|
+| [12A.02D.01](AUDITORIA-12A-02D-01.md) | Triagem de 31 espécies/táxons, 7 variáveis e proveniência | Primeira rodada registrada |
+| 12A.02D.02 | Estudos primários por matriz, órgão, secagem e conversão; comparabilidade | Pendente |
+| 12A.02D.03 | Enquadramento brasileiro da função de cura indireta, riscos químicos/microbianos e síntese | Pendente |
+| 12A.06 | Processos tecnológicos por perigo, peça e finalidade de consumo | Posterior, sem formulação prévia |
+
+**Regras negativas:** `safetyValidation=false`, `scienceValidated=false`, `legalApproval=false`, `operationalUse=false`; nenhuma dosagem, aw, pH, tempo, temperatura, concentração de nitrito ou prazo de validade foi criado. Não tocar receitas, catálogos, `src/*`, `sw.js`, `main` ou PR #2 (mantido Draft).

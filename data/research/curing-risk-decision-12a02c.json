@@ -120,7 +120,7 @@
     },
     {
       "id": "C2",
-      "description": "Candidato com nitrito de grau alimentar e composição verificada, condicionado a RTIQ e Anvisa",
+      "description": "Candidato de cura convencional com nitrito e/ou nitrato, isolados ou em combinação, condicionado ao RTIQ, Anvisa e comprovação de segurança.",
       "containsIntentionallyAddedNitriteOrNitrate": true,
       "isFormulation": false,
       "evidenceStatus": "candidate_not_validated",
@@ -130,7 +130,7 @@
     },
     {
       "id": "C3",
-      "description": "Candidato com nitrato e via de conversão pertinente à matriz, condicionado a RTIQ e Anvisa",
+      "description": "Candidato de cura indireta via fonte vegetal de nitrato/nitrito; não é ausência de agentes de cura, exige conversão, análise e conformidade própria.",
       "containsIntentionallyAddedNitriteOrNitrate": true,
       "isFormulation": false,
       "evidenceStatus": "candidate_not_validated",
@@ -140,8 +140,8 @@
     },
     {
       "id": "C4",
-      "description": "Candidato misto nitrito+nitrato ou cura indireta vegetal; exigir rastreamento da origem e conversão, com aprofundamento vegetal na 02D",
-      "containsIntentionallyAddedNitriteOrNitrate": true,
+      "description": "Candidato baseado em outras barreiras de conservação (isoladas ou combinadas com cura), com evidência específica por processo/perigo; não dispensa agente obrigatório em RTIQ.",
+      "containsIntentionallyAddedNitriteOrNitrate": null,
       "isFormulation": false,
       "evidenceStatus": "candidate_not_validated",
       "safetyValidation": false,
@@ -301,7 +301,7 @@
       "curingLegalPosition": "not_mandatory_in_ingredient_list",
       "candidateStrategies": [
         "C1",
-        "C2"
+        "C4"
       ],
       "hazardIds": [
         "H-SAL",
@@ -320,7 +320,11 @@
         "FAO_PRESERVATION",
         "US_FSIS_GUIDE"
       ],
-      "notes": "C2 é apenas hipótese a verificar legalmente; a presença em lista de aditivos não autoriza uso em charque automaticamente."
+      "notes": "C2 é apenas hipótese a verificar legalmente; a presença em lista de aditivos não autoriza uso em charque automaticamente. C2/C3 são cenários separados de pesquisa, sem autorização presumida pelo RTIQ.",
+      "separatelyInvestigatedAlternatives": [
+        "C2",
+        "C3"
+      ]
     },
     {
       "id": "V-JERKED",
@@ -331,9 +335,7 @@
       "rtiq": "IN 92/2020 arts. 14 e 16",
       "curingLegalPosition": "curing_agents_mandatory_for_identity",
       "candidateStrategies": [
-        "C2",
-        "C3",
-        "C4"
+        "C2"
       ],
       "hazardIds": [
         "H-BOT",
@@ -352,7 +354,11 @@
         "BR_ANVISA_IN211",
         "US_FSIS_GUIDE"
       ],
-      "notes": "C1 não é alternativa automaticamente conforme para a identidade legal; C4 envolvendo vegetal permanece condicionada a classificação regulatória própria."
+      "notes": "C1 não é alternativa automaticamente conforme para a identidade legal; C4 envolvendo vegetal permanece condicionada a classificação regulatória própria. C3 não supre automaticamente exigência legal de agente de cura; C4 é complementar ou depende de autorização expressa.",
+      "separatelyInvestigatedAlternatives": [
+        "C3",
+        "C4"
+      ]
     },
     {
       "id": "V-COPA",
@@ -363,9 +369,7 @@
       "rtiq": "IN 22/2000 anexo I 4.1.1",
       "curingLegalPosition": "nitrite_or_nitrate_mandatory_for_identity",
       "candidateStrategies": [
-        "C2",
-        "C3",
-        "C4"
+        "C2"
       ],
       "hazardIds": [
         "H-BOT",
@@ -383,7 +387,11 @@
         "BR_ANVISA_IN211",
         "US_FSIS_GUIDE"
       ],
-      "notes": "C1 sem nitrito/nitrato intencional não é automaticamente compatível com denominação copa."
+      "notes": "C1 sem nitrito/nitrato intencional não é automaticamente compatível com denominação copa. C3 não supre automaticamente exigência legal de agente de cura; C4 é complementar ou depende de autorização expressa.",
+      "separatelyInvestigatedAlternatives": [
+        "C3",
+        "C4"
+      ]
     },
     {
       "id": "V-SALAME",
@@ -394,9 +402,7 @@
       "rtiq": "IN 22/2000 anexo V 4.1.1 e alterações",
       "curingLegalPosition": "nitrite_or_nitrate_mandatory_for_identity",
       "candidateStrategies": [
-        "C2",
-        "C3",
-        "C4"
+        "C2"
       ],
       "hazardIds": [
         "H-BOT",
@@ -418,7 +424,11 @@
         "CFIA_2020",
         "US_FSIS_GUIDE"
       ],
-      "notes": "Nitrato requer mecanismo de redução pertinente; não atribuir letalidade ao pH final isoladamente."
+      "notes": "Nitrato requer mecanismo de redução pertinente; não atribuir letalidade ao pH final isoladamente. C3 não supre automaticamente exigência legal de agente de cura; C4 é complementar ou depende de autorização expressa.",
+      "separatelyInvestigatedAlternatives": [
+        "C3",
+        "C4"
+      ]
     },
     {
       "id": "V-PARMA",
@@ -431,7 +441,7 @@
       "candidateStrategies": [
         "C1",
         "C2",
-        "C3"
+        "C4"
       ],
       "hazardIds": [
         "H-BOT",
@@ -449,7 +459,10 @@
         "FAO_PRESERVATION",
         "US_FSIS_GUIDE"
       ],
-      "notes": "A opcionalidade no RTIQ não equivale a comprovação de segurança com NaCl exclusivo."
+      "notes": "A opcionalidade no RTIQ não equivale a comprovação de segurança com NaCl exclusivo. C3 exige revisão específica de cura indireta, não é autorização.",
+      "separatelyInvestigatedAlternatives": [
+        "C3"
+      ]
     },
     {
       "id": "V-PRESUNTO-CRU",
@@ -462,7 +475,7 @@
       "candidateStrategies": [
         "C1",
         "C2",
-        "C3"
+        "C4"
       ],
       "hazardIds": [
         "H-BOT",
@@ -480,7 +493,10 @@
         "BR_ANVISA_IN211",
         "US_FSIS_GUIDE"
       ],
-      "notes": "Não importar obrigatoriedade de salame ou copa; avaliar RTIQ integral."
+      "notes": "Não importar obrigatoriedade de salame ou copa; avaliar RTIQ integral. C3 exige revisão específica de cura indireta, não é autorização.",
+      "separatelyInvestigatedAlternatives": [
+        "C3"
+      ]
     },
     {
       "id": "V-OVINOS",
@@ -492,7 +508,7 @@
       "curingLegalPosition": "no_specific_brazilian_identity_equivalence_verified",
       "candidateStrategies": [
         "C1",
-        "C2"
+        "C4"
       ],
       "hazardIds": [
         "H-STA",
@@ -511,7 +527,11 @@
         "FAO_QUALITY",
         "US_FSIS_GUIDE"
       ],
-      "notes": "Candidatos de comparação; não atribuir identidade RTIQ, segurança ambiente ou cura dispensável."
+      "notes": "Candidatos de comparação; não atribuir identidade RTIQ, segurança ambiente ou cura dispensável. Classes C2/C3 ficam em triagem de adequação tecnológica/legal, sem proposta de formulação.",
+      "separatelyInvestigatedAlternatives": [
+        "C2",
+        "C3"
+      ]
     },
     {
       "id": "V-AVES",
@@ -523,7 +543,7 @@
       "curingLegalPosition": "no_specific_brazilian_identity_equivalence_verified",
       "candidateStrategies": [
         "C1",
-        "C2"
+        "C4"
       ],
       "hazardIds": [
         "H-SAL",
@@ -540,7 +560,11 @@
         "BR_ANVISA_RDC778",
         "US_FSIS_GUIDE"
       ],
-      "notes": "Não transplantar dados de presunto suíno ou presumir RTE."
+      "notes": "Não transplantar dados de presunto suíno ou presumir RTE. Classes C2/C3 ficam em triagem de adequação tecnológica/legal, sem proposta de formulação.",
+      "separatelyInvestigatedAlternatives": [
+        "C2",
+        "C3"
+      ]
     }
   ],
   "globalGates": [
@@ -597,7 +621,10 @@
     "aw_final_not_whole_process_history",
     "US_or_Canada_limit_not_Brazilian_legal_rule",
     "vegetable_nitrate_not_nitrite_free_cure",
-    "RTE_different_from_requires_cooking"
+    "RTE_different_from_requires_cooking",
+    "C2_conventional_nitrite_or_nitrate_including_combinations",
+    "C3_vegetable_indirect_not_nitrite_free",
+    "C4_other_hurdles_not_permit_omission_of_mandatory_agent"
   ],
   "safetyValidation": false,
   "scienceValidated": false,
@@ -619,5 +646,8 @@
     "Avaliar critérios necessários à caracterização RTE/necessita cocção e riscos de recontaminação por embalagem.",
     "Abrir 12A.02D com revisão ampla de fontes vegetais, não implantar isoladamente espécies sem análise comparativa.",
     "Não elaborar orientação operacional até que sejam sanadas as lacunas de equipamento, registro e validação."
-  ]
+  ],
+  "taxonomySource": "docs/MARCO-ESCOPO-CURA-2026-12-01.md — P34–P50, taxonomia C0–C4",
+  "taxonomyReconciledAt": "2026-12-01",
+  "taxonomyCorrection": "C2 cobre nitrito/nitrato convencional; C3 é cura vegetal indireta; C4 outras barreiras, conforme marco aprovado. Revisão 02C.03 inicial continha divergência de classificação."
 }

@@ -22,3 +22,7 @@ Adicionados [AUDITORIA-12A-02C-02.md](AUDITORIA-12A-02C-02.md) e `data/research/
 
 ### Incremento 12A.02C.03 — decisão por perigo e estratégia (01/12/2026)
 Criados [AUDITORIA-12A-02C-03.md](AUDITORIA-12A-02C-03.md) e `data/research/curing-risk-decision-12a02c.json` com 5 estratégias C0–C4 (não receitas), 7 grupos de perigos, 8 variantes exemplares e 7 gates de evidência. Diferencia classe candidata de estado de validação; inclusive C0 **não** autoriza NaCl isolado. RTIQ e medidas físico-químicas são necessários mas não suficientes para segurança. Próxima frente: **12A.02D** fontes vegetais, pesquisa abrangente documental antes de incorporar ingredientes.
+
+
+### Correção transversal de taxonomia — 12A.02C.03 → 12A.02D (01/12/2026)
+A auditoria 02C.03 tinha divergência semântica com o marco P34–P50. **Taxonomia prevalente e preservada: C0 indeterminado; C1 NaCl exclusivo; C2 cura convencional nitrito/nitrato; C3 cura indireta vegetal; C4 outras barreiras**. JSON, tabela, variantes e testes foram reconciliados; nenhum cenário de C3 foi promovido a substituição legal de agente obrigatório. O registro original e as premissas de segurança permanecem intactos.
