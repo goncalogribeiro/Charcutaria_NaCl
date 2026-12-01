@@ -434,3 +434,35 @@ assert.ok(soluteResearch.nonEquivalences.includes('KCl_sorption_similarity_is_no
 assert.ok(fs.readFileSync('docs/MARCO-12A-02E.md','utf8').includes('AUDITORIA-12A-02E-02.md'));
 assert.ok(fs.readFileSync('docs/AUDITORIA-12A-02E-02.md','utf8').includes('NÃO demonstra'));
 console.log('Conservation solute/matrix sources and safety non-equivalences verified');
+
+
+// Documented hazard screen is not a validated HACCP plan or safety assurance.
+const hazardResearch=JSON.parse(fs.readFileSync('data/research/conservation-hazards-12a02e.json','utf8'));
+assert.equal(hazardResearch.stage,'12A.02E.03');
+assert.equal(hazardResearch.safetyValidation,false);
+assert.equal(hazardResearch.legalApproval,false);
+assert.equal(hazardResearch.operationalUse,false);
+assert.equal(hazardResearch.validatedCriticalLimits,null);
+assert.equal(hazardResearch.shelfLifeDays,null);
+assert.equal(hazardResearch.curingDose,null);
+assert.equal(hazardResearch.hazards.length,7);
+assert.equal(hazardResearch.steps.length,7);
+assert.equal(new Set(hazardResearch.hazards.map(x=>x.id)).size,7);
+assert.equal(new Set(hazardResearch.steps.map(x=>x.id)).size,7);
+const hazardSources=new Set(hazardResearch.sources.map(x=>x.id));
+const hazardKeys=new Set(hazardResearch.hazards.map(x=>x.id));
+assert.ok(hazardResearch.sources.some(s=>s.id==='FSIS_2023'&&s.reviewStatus.includes('visually_reviewed')));
+for(const source of hazardResearch.sources)assert.ok(source.url.startsWith('https://')&&source.locator&&source.limitation&&source.reviewStatus);
+for(const hazard of hazardResearch.hazards){
+ assert.equal(hazard.validation,false);
+ assert.ok(hazard.scientificName&&hazard.phenomena.length&&hazard.possibleBarriers.length);
+ for(const id of hazard.sourceIds)assert.ok(hazardSources.has(id),'hazard source missing '+id);
+}
+for(const step of hazardResearch.steps){
+ assert.ok(step.step&&step.controls.length&&step.limit);
+ for(const id of step.hazardIds)assert.ok(hazardKeys.has(id),'step orphaned hazard '+id);
+}
+for(const d of ['growth_vs_survival','toxin_formation_vs_cell_viability','lethality_vs_shelf_stability','aw_final_vs_whole_process_history'])assert.ok(hazardResearch.distinctions.includes(d));
+assert.ok(fs.readFileSync('docs/AUDITORIA-12A-02E-03.md','utf8').includes('NÃO foram prescritos limiares'));
+assert.ok(fs.readFileSync('docs/MARCO-12A-02E.md','utf8').includes('AUDITORIA-12A-02E-03.md'));
+console.log('Conservation hazard screening: 7 hazards, 7 process stages and negative safety gates');

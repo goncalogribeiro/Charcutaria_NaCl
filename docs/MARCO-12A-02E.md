@@ -56,3 +56,7 @@ Criada matriz rastreável **[AUDITORIA-12A-02E-01.md](AUDITORIA-12A-02E-01.md)**
 
 ### Incremento 12A.02E.02 — interações solutos/matriz (01/12/2026)
 Criados **[AUDITORIA-12A-02E-02.md](AUDITORIA-12A-02E-02.md)** e **`data/research/conservation-solutes-12a02e.json`**, com sete relações explicitamente limitadas por fonte, nove incertezas/variáveis de amostragem e sete fontes rastreáveis. Base: FAO, Manitoba Agriculture e resumo de Betiol et al. (2020, UNESP), além de resumos indexados sobre isotermas de NaCl/KCl. **Não foram derivadas aw, doses ou critérios de segurança de massa perdida ou de teor nominal de sal.** A etapa 02E.03 passa a ser a próxima investigação; 02E.02 permanece aberta para dados quantitativos e integrais.
+
+
+### Incremento 12A.02E.03 — perigos microbiológicos e barreiras (01/12/2026)
+Criados **[AUDITORIA-12A-02E-03.md](AUDITORIA-12A-02E-03.md)** e **`data/research/conservation-hazards-12a02e.json`**, com sete grupos de perigos, sete etapas de processo e distinções entre sobrevivência, crescimento, toxinogênese e letalidade. Fonte principal: **USDA-FSIS 2023** (pp. impressas 15, 19 e 21; páginas 19 e 21 inspecionadas visualmente); FDA 2012 (*Bad Bug Book*, *S. aureus*) e FDA Listeria. A pesquisa não valida HACCP, dose, vida útil ou critério brasileiro. A próxima investigação é **12A.02E.04**, gradientes de água/cinética de secagem; manter 02E.03 aberto para detalhamento microbiológico e normativo.
