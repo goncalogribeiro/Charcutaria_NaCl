@@ -65,3 +65,6 @@
 - Pedrosa e colaboradores (2009; estudo de manta ovina), fontes e ressalvas no [AUDITORIA-12A-02B-11-E.md](AUDITORIA-12A-02B-11-E.md). Valores de amostras não autorizam protocolo.
 
 **Estado:** cronograma reformulado e aprovado conceitualmente. Pesquisa técnica, implementação do acompanhamento e validação continuam **pendentes**; o primeiro gate em aberto é 12A.02B.12.
+
+## Transição 12A.02B.12 → 12A.02E em 01/12/2026
+Após os workflows 514 e 515 (ambos sucesso, static e 37/37 testes de navegador), o cadastro de carnes recebeu **aceite exclusivamente funcional com ressalvas** em [ACEITE-12A-02B-12.md](ACEITE-12A-02B-12.md). Aberta a [pesquisa 12A.02E](MARCO-12A-02E.md) para fundamentos de conservação, variáveis de secagem, perigos e barreiras, SEM receita, validação sanitária ou promoção automática de candidatos.

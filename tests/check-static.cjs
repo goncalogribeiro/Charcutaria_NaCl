@@ -379,3 +379,13 @@ assert.ok(indexes.every((v,i)=>i===0||v>indexes[i-1]),'schedule must put conserv
 assert.ok(scopePlan.includes('MARCO-12A-CONSERVACAO-BARREIRAS-2026-12-01.md'));
 assert.ok(readmePlan.includes('MARCO-12A-CONSERVACAO-BARREIRAS-2026-12-01.md'));
 console.log('Conservation governance: P51-P60 and revised schedule verified');
+
+// Functional acceptance is distinct from scientific/sanitary release.
+const meatAcceptance=fs.readFileSync('docs/ACEITE-12A-02B-12.md','utf8');
+const conservationKickoff=fs.readFileSync('docs/MARCO-12A-02E.md','utf8');
+assert.ok(meatAcceptance.includes('APROVADO COM RESSALVAS PARA FINALIDADE ESTRITAMENTE FUNCIONAL/CADASTRAL'));
+assert.ok(meatAcceptance.includes('NÃO APROVADO')&&meatAcceptance.includes('514')&&meatAcceptance.includes('515'));
+for(const phrase of ['29 produtos','16 matérias-primas','13 candidatos','12A.02E'])assert.ok(meatAcceptance.includes(phrase),'missing functional-gate guard '+phrase);
+for(const phrase of ['02E.01','02E.02','02E.03','02E.04','02E.05','02E.06','02E.07','aw','Clostridium botulinum','perdaMassaPct'])assert.ok(conservationKickoff.includes(phrase),'conservation task missing '+phrase);
+assert.ok(conservationKickoff.includes('sem protocolo ou fórmula aprovada'));
+console.log('Functional meat acceptance and conservation research opening verified');

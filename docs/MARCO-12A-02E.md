@@ -1,0 +1,50 @@
+# 12A.02E — Abertura da pesquisa sobre conservação e tecnologia de barreiras
+
+**Data:** 01/12/2026. **Predecessor:** [Aceite funcional restrito 12A.02B.12](ACEITE-12A-02B-12.md). A etapa é documental, sem receita ou liberação sanitária.
+
+## Objetivo
+Construir matrizes de evidências para atividade de água (aw), teor de umidade, umidade relativa (UR), perda de massa, concentração de sal na fase aquosa, temperatura, tempo, pH, transporte de massa e tratamentos de conservação por tipo de produto e finalidade de consumo.
+
+## Programa de pesquisa
+| Subetapa | Questão científica e evidência exigida | Gate documental |
+|---|---|---|
+| 02E.01 — Terminologia/metrologia | Definições distintas de aw, teor de umidade, UR, sal na fase aquosa e perda de massa, métodos, unidades e temperatura | Sem confundir grandezas |
+| 02E.02 — Solutos e matriz | Interações de NaCl, outros solutos, composição, temperatura e pH com aw e crescimento microbiano | Relações condicionais, nunca substituição direta por massa perdida |
+| 02E.03 — Perigos microbiológicos | Microrganismos relevantes por matriz e processo: Clostridium botulinum, Listeria monocytogenes, Salmonella, Staphylococcus aureus e outros | Matriz perigo × etapa × barreira × evidência |
+| 02E.04 — Cinética de secagem | Gradientes internos, geometria, UR, temperatura, ventilação, transferência de massa e endurecimento superficial | Distinguir superfície de interior da peça |
+| 02E.05 — Tecnologia de barreiras | Análise conjunta de sal, pH, aw, temperatura, tratamento térmico, culturas e agentes de cura | Não retirar barreira sem substituição comprovada por variante |
+| 02E.06 — Monitoramento pragmático | Balança, termohigrômetro, tempo, dimensões, termômetro de sonda; necessidade condicional de pH/aw/laboratório | Instrumento adequado à alegação; não simular análise ausente |
+| 02E.07 — Normas aplicáveis | MAPA, Anvisa e versões específicas por produto, aditivos e requisitos de inspeção | Fonte legal versionada e jurisdição explícita |
+
+## Regras técnicas não negociáveis
+- aw é propriedade termodinâmica adimensional; umidade do alimento é massa/percentual de água; UR caracteriza o ar; perda de massa não equivale a teor de água remanescente.
+- O cálculo `perdaMassaPct = 100 * (massaInicial - massaAtual)/massaInicial` descreve rendimento físico quando as medidas são válidas; não gera `ready`, `safe`, `shelfStable`, `shelfLifeDays` ou `awEstimated`.
+- Atividade de água isolada não comprova ausência de patógenos, toxinas pré-formadas, letalidade ou segurança ao longo de toda a produção.
+- Distinguir produtos prontos para consumo de produtos que requerem dessalga e cocção (ex.: Pinnekjøtt).
+- A Manta ovina de Petrolina é caso documental de alerta de perecibilidade (Pedrosa et al., 2009): não presumir estabilidade ambiente só por salga e secagem.
+- A ausência de um aparelho de aw não impede o registro de produção, mas impede conclusões que dependam da medida; análises específicas entram somente quando indispensáveis à validação.
+- Diferenciar resultados descritivos, relações experimentais, processo validado e informação desconhecida (null). Segurança, legislação e operacionalidade continuam com flags negativas até liberação específica.
+
+## Tipos de evidência
+| Nível | Utilização inicial |
+|---|---|
+| `documentary_identity` | Consulta, rastreabilidade e escopo da fonte |
+| `measured_observation` | Registro de medição efetivamente realizada, com método e incerteza |
+| `experimental_relation` | Relação dependente de matriz, condições e estudo identificado |
+| `validated_process` | Exige avaliação independente de segurança e legalidade por processo |
+| `unknown` | Informação não verificada, registrar null e não liberar |
+
+## Fontes-semente, não validadas para parâmetros
+- Leistner, L. (2000). *Basic aspects of food preservation by hurdle technology*, International Journal of Food Microbiology 55:181–186, https://doi.org/10.1016/S0168-1605(00)00161-6.
+- Barbosa-Cánovas et al. (eds., 2007). *Water Activity in Foods: Fundamentals and Applications*. Wiley-Blackwell.
+- Toldrá (ed., 2010). *Handbook of Meat Processing*. Wiley-Blackwell.
+- FDA (2012). *Bad Bug Book*, 2ª edição: conferir microrganismo, espécie, temperatura e condições antes de citar valores.
+- [Auditoria de candidatos cárneos](AUDITORIA-12A-02B-11-E.md), incluindo Pedrosa e colaboradores e suas limitações.
+
+## Próximas entregas
+1. Fontes completas e definições de aw, umidade, UR, sal na fase aquosa e métodos de medição.
+2. Matriz perigo × barreira × produto × etapa × evidência, com lacunas explicitadas.
+3. Plano de monitoramento metrológico prático separado da validação sanitária.
+4. Vinculação a C0–C4 sem mudança de fórmula ou dose.
+
+**Status:** investigação aberta, sem protocolo ou fórmula aprovada; não há aprovação sanitária nem alterações do software operacional.
