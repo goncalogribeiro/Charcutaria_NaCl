@@ -27,7 +27,10 @@ assert.equal(data.counts.withRelatedBrazilianScreening,data.entries.filter(r=>r.
 assert.equal(data.counts.withDirectRelatedExperimentalStudy,data.entries.filter(r=>r.directSensoryStudyIds.length).length);
 assert.equal(data.counts.withPhytochemicalRecord,data.entries.filter(r=>r.phytochemicalRecordIds.length).length);
 const conflict=sources.evidenceRecords.find(r=>r.id==='BR-MARANGONI-MOURA-2011');
-assert.ok(conflict);assert.equal(conflict.sourceConflict.status,'quarantined_treatment_mapping');assert.equal(conflict.sourceConflict.resolved,false);
+assert.ok(conflict);assert.equal(conflict.sourceConflict.status,'abstract_typographical_inconsistency_with_primary_methods_resolution');
+assert.equal(conflict.sourceConflict.resolved,true);
+assert.equal(conflict.sourceConflict.abstractStillIncorrect,true);
+assert.equal(conflict.sourceConflict.methods,'coentro=T2; BHT=T3');
 assert.ok(sources.evidenceRecords.some(r=>r.id==='BR-BUSATTA-2007'));
 for(const k of ['scienceValidated','safetyValidation','legalApproval','operationalUse'])assert.equal(data[k],false);
 assert.deepEqual(data.promotedAssociations,[]);assert.deepEqual(data.approvedDosages,[]);
