@@ -31,13 +31,15 @@
     "coverageNote": "Presença de ao menos um estudo contextual por grupo; não é cobertura exaustiva de condimentos, espécies, processos ou produtos.",
     "directProductMatrixStudiesFound": true,
     "directProductMatrixStudiesSafeToPromote": 0,
-    "quarantinedTreatmentConflicts": 1,
+    "quarantinedTreatmentConflicts": 0,
     "vegetableCureNotNaClOnly": true,
     "fullTextCheckedForNewStudies": [
       "BR-KAWSKI-2017",
       "BR-MATOS-2015"
     ],
-    "indirectPlantNitriteObserved": true
+    "indirectPlantNitriteObserved": true,
+    "resolvedAbstractLabelConflicts": 1,
+    "independentScientificReplicationsAddedByCompanion": 0
   },
   "evidenceRecords": [
     {
@@ -396,26 +398,35 @@
       "additionalPlants": [],
       "evidenceType": "experimental_sensory_comparison",
       "sensoryMethod": "análise descritiva quantitativa (ADQ); 12 julgadores treinados; 12 descritores; escala não estruturada de 10 cm; ANOVA/Tukey/PCA",
-      "findings": "O estudo relata menor odor/sabor rançoso no tratamento com óleo de coentro; descrição e contraste em salame específico.",
+      "findings": "Nas condições da análise descritiva dos autores, tratamento T2 (óleo essencial de coentro) teve menor percepção de notas rançosas; o resumo confunde T2 e T3, mas método e resultados são consistentes. Ausência de sinergia antioxidante é reportada no estudo complementar e não estabelece sinergia sensorial.",
       "locator": "Resumo; 2.1; 2.4–2.8; 3.3–3.4; Tabela 1",
-      "limits": "INCONSISTÊNCIA INTRADOCUMENTAL: resumo identifica como T3 o salame com óleo de coentro, enquanto seção 2.1 define T2=coentro e T3=BHT e 3.3 descreve T2=coentro. Não transcrever valores numéricos de tratamento nem dose como operacionais sem resolver o conflito. Óleo essencial não equivale a fruto moído ou fresco; não prova sinergia ou inocuidade.",
+      "limits": "Resumo incorretamente identifica coentro como T3; metodologia e resultados associam óleo de coentro a T2 e BHT a T3, corroborados pelo estudo acompanhante Marangoni & Moura (2011, DOI 10.1590/S0101-20612011000100017). Os valores ficam limitados a essa matriz e não são doses operacionais nem validação de segurança; óleo essencial ≠ fruto inteiro.",
       "productIds": [
         "suina-salame"
       ],
       "directCatalogProductEvidence": false,
-      "verificationStatus": "primary_full_text_reviewed_with_treatment_conflict",
+      "verificationStatus": "primary_full_text_methods_results_and_companion_crosschecked_abstract_error",
       "sourceConflict": {
-        "status": "quarantined_treatment_mapping",
+        "status": "abstract_typographical_inconsistency_with_primary_methods_resolution",
         "abstract": "coentro=T3",
         "methods": "coentro=T2; BHT=T3",
         "results": "coentro=T2",
-        "resolved": false
+        "resolved": true,
+        "resolutionBasis": [
+          "Methods article T1=control,T2=coriander essential oil,T3=BHT,T4=coriander+BHT",
+          "Results Table 1 and section 3.3 T2=coriander",
+          "Companion paper same authors 2011 DOI 10.1590/S0101-20612011000100017 confirms same coding",
+          "Abstract original erroneously labels coriander T3"
+        ],
+        "abstractStillIncorrect": true,
+        "qualityNote": "Interpretação por metodologia e resultados, preservando íntegro o conflito do resumo."
       },
       "scienceValidated": false,
       "safetyValidation": false,
       "legalApproval": false,
       "operationalUse": false,
-      "synergyValidated": false
+      "synergyValidated": false,
+      "companionSourceId": "BR-MARANGONI-MOURA-2011-ANTIOX"
     },
     {
       "id": "BR-BUSATTA-2007",
@@ -677,6 +688,39 @@
       "legalApproval": false,
       "operationalUse": false,
       "synergyValidated": false
+    },
+    {
+      "id": "BR-MARANGONI-MOURA-2011-ANTIOX",
+      "author": "Marangoni, C.; Moura, N. F.",
+      "year": 2011,
+      "title": "Antioxidant activity of essential oil from Coriandrum sativum L. in Italian salami",
+      "doi": "10.1590/S0101-20612011000100017",
+      "url": "https://www.scielo.br/j/cta/a/sv7sCCqHWjvTbYx9XTkmHsm/?lang=en",
+      "country": "Brazil",
+      "matrix": "salame tipo italiano; mesmo grupo de pesquisa e série de tratamentos do estudo ADQ",
+      "form": "óleo essencial de Coriandrum sativum, controle e BHT",
+      "ingredients": [
+        "Coentro"
+      ],
+      "additionalPlants": [],
+      "evidenceType": "experimental_sensory_comparison",
+      "sensoryMethod": "ensaios oxidativos (peróxidos/TBARS) e comparação sensorial limitada; resultado principal é físico-químico",
+      "findings": "O artigo confirma identificação T2=óleo essencial de coentro e T3=BHT, observando menor oxidação no contexto; afirma ausência de sinergismo antioxidante coentro+BHT. Não implica atividade antibotulínica nem vida útil microbiologicamente validada.",
+      "locator": "Abstract; 2 Materials and Methods; 2.5; 3 Results, Figura 2/Tabela 2; Conclusions",
+      "limits": "Esta é publicação complementar dos mesmos autores e provável conjunto experimental relacionado: NÃO contar como replicação independente de evidência de coentro. Métricas TBARS/peróxidos não substituem inocuidade, desafio microbiológico, legislação ou vida útil segura. Dados de dose experimental não são autorizados para receitas.",
+      "productIds": [
+        "suina-salame"
+      ],
+      "directCatalogProductEvidence": false,
+      "sourceType": "peer_reviewed_experimental_companion",
+      "independentReplication": false,
+      "linkedCompanionSourceId": "BR-MARANGONI-MOURA-2011",
+      "verificationStatus": "publisher_full_text_methods_and_results_checked",
+      "scienceValidated": false,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false,
+      "synergyValidated": false
     }
   ],
   "excludedExtrapolations": [
@@ -693,7 +737,7 @@
   "legalApproval": false,
   "operationalUse": false,
   "scienceValidated": false,
-  "nextAction": "Revisar por texto integral as 37 especiarias; atribuir evidência estrangeira por espécie e forma, completar metadados dos seis registros internacionais prévios; não inferir sinergia ou segurança por presença de voláteis.",
+  "nextAction": "Conferir estudos brasileiros e internacionais em matrizes diretas, separando publicações complementares sem dupla contagem; confrontar pesquisadores da Universidade de Vigo e estudo galego com a versão integral, quando disponível.",
   "searchRounds": [
     {
       "id": "BR-ROUND-01",
@@ -718,6 +762,10 @@
     {
       "id": "BR-ROUND-06",
       "description": "Almeida et al. (2024), salame e voláteis, com método e origem brasileira confirmados; estudo de matriz/sais, não de especiaria isolada."
+    },
+    {
+      "id": "BR-ROUND-07",
+      "description": "Conferido artigo acompanhante DOI 10.1590/S0101-20612011000100017: código T2 coentro/T3 BHT é confirmado por metodologia, resultados e trabalho pareado, mantendo erro no resumo do estudo ADQ."
     }
   ]
 }

@@ -354,14 +354,14 @@
     },
     {
       "id": "INT-GALICIAN-CHORIZO-2025",
-      "author": null,
+      "author": "Rodríguez-González, M.; Purriños, L.; Martínez, S.; Carballo, J.",
       "year": 2025,
       "title": "Spices affect the biochemical events taking place during the manufacture of Galician chorizo sausage",
-      "doi": null,
+      "doi": "10.1016/j.lwt.2025.117322",
       "url": "https://www.sciencedirect.com/science/article/pii/S0023643825000064",
-      "country": null,
+      "country": "Spain",
       "publicationVenue": "LWT - Food Science and Technology",
-      "researchInstitution": null,
+      "researchInstitution": "Universidade de Vigo, Espanha; Universidade da Extremadura (repositório conectado), confirmação de outras afiliações individuais pendente",
       "matrix": "chouriço galego fermentado/maturado",
       "ingredientIdentities": [
         {
@@ -389,14 +389,23 @@
       "evidenceType": "experimental_sensory_comparison",
       "sensoryMethod": "cinco grupos de formulação em triplicata (resumo indexado); métodos e resultados completos não acessados",
       "findings": "Resumo indexado relata comparações de páprica doce isolada, páprica doce + picante, + alho, + orégano e combinação com os três; sem diferenças nos indicadores de oxidação referidos no resumo.",
-      "locator": "Publisher abstract/search indexing only; full text blocked by 403",
-      "limits": "Desenho de formulações não é automaticamente fatorial completo; não calcular sinergia; resultados sensoriais quantitativos, identidade e país de pesquisa não verificados. Sem inferência de segurança.",
-      "countryValidatedAgainstAffiliation": false,
-      "verificationStatus": "publisher_abstract_only_full_text_blocked",
+      "locator": "Universidade de Vigo portal: quatro autores, LWT v216, DOI; resumo indexado editor com cinco tratamentos em triplicata",
+      "limits": "Origem espanhola/autoria/DOI corroborados por registro institucional, MAS texto integral metodológico ainda não conferido; não há validação de efeitos sensoriais ou sinergia quantitativa, nem segurança de cura.",
+      "countryValidatedAgainstAffiliation": true,
+      "verificationStatus": "university_bibliography_and_publisher_abstract_checked_full_text_not_reviewed",
       "scienceValidated": false,
       "safetyValidation": false,
       "legalApproval": false,
-      "operationalUse": false
+      "operationalUse": false,
+      "evidenceProvenance": {
+        "level": "institutional_bibliography_and_publisher_abstract",
+        "sources": [
+          "https://portalcientifico.uvigo.gal/documentos/6796b41fc8fe9e4224769227",
+          "https://www.sciencedirect.com/science/article/pii/S0023643825000064"
+        ],
+        "publisherFullTextRead": false,
+        "universityDOI": "10.1016/j.lwt.2025.117322"
+      }
     }
   ],
   "sourceCount": 9,
@@ -408,7 +417,7 @@
   "legalApproval": false,
   "operationalUse": false,
   "metadataAudit": {
-    "stage": "12A.03.02-H",
+    "stage": "12A.03.02-I",
     "date": "2026-12-02",
     "fullyVerifiableDOIs": [
       "INT-MUSTARD-DEODORIZED-2013",
@@ -427,8 +436,11 @@
       "INT-FENUGREEK-EMULSION-2022"
     ],
     "verifiedByPubMed": true,
-    "remainingUnverifiedOriginIds": [
-      "INT-GALICIAN-CHORIZO-2025"
+    "remainingUnverifiedOriginIds": [],
+    "resolvedInstitutionalRecord": "INT-GALICIAN-CHORIZO-2025",
+    "articleFullTextsRemaining": [
+      "INT-GALICIAN-CHORIZO-2025",
+      "INT-MUSTARD-DEODORIZED-2013"
     ]
   }
 }

@@ -1026,3 +1026,6 @@ execFileSync(process.execPath,['tests/check-harmonization-bibliography-12a03.cjs
 
 // 12A.03.02-H: bibliography and nonoperational guards for mustard and fenugreek.
 execFileSync(process.execPath,['tests/check-harmonization-mustard-fenugreek-12a03.cjs'],{stdio:'inherit'});
+
+// 12A.03.02-I: paired studies, abstract correction, and institutional bibliographic provenance.
+execFileSync(process.execPath,['tests/check-harmonization-study-dependency-12a03.cjs'],{stdio:'inherit'});

@@ -668,11 +668,13 @@
       "brazilianScreeningIds": [
         "BR-PREPARACOES-2015",
         "BR-CARRARO-2012",
-        "BR-MARANGONI-MOURA-2011"
+        "BR-MARANGONI-MOURA-2011",
+        "BR-MARANGONI-MOURA-2011-ANTIOX"
       ],
       "directSensoryStudyIds": [
         "BR-CARRARO-2012",
-        "BR-MARANGONI-MOURA-2011"
+        "BR-MARANGONI-MOURA-2011",
+        "BR-MARANGONI-MOURA-2011-ANTIOX"
       ],
       "relevantMatrixAndFormConfirmed": false,
       "sourceSpecificSensoryReviewComplete": false,
@@ -1043,7 +1045,8 @@
     "Todos os 37 condimentos estão representados na matriz, mas cobertura bibliográfica permanece incompleta",
     "Kawski et al. (2017): produto comercial à base de aipo como fonte de nitrato/nitrito NÃO corresponde à semente de aipo do cadastro nem ao NaCl isolado.",
     "Bortolotto et al. (2018): sinergia antibacteriana in vitro não demonstra sinergia hedônica.",
-    "Três fontes brasileiras foram acrescentadas: os cruzamentos pela mesma espécie, mas forma/parte diferente, permanecem no ledger, não são promovidos à correspondência por nome exato."
+    "Três fontes brasileiras foram acrescentadas: os cruzamentos pela mesma espécie, mas forma/parte diferente, permanecem no ledger, não são promovidos à correspondência por nome exato.",
+    "Marangoni & Moura (2011) artigos ADQ e TBARS são vinculados, sem replicação independente; divergência T2/T3 do resumo resolvida por método, resultados e artigo pareado, mas erro do resumo documentado."
   ],
   "promotedAssociations": [],
   "approvedDosages": [],

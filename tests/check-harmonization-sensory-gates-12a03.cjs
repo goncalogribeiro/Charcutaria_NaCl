@@ -11,8 +11,8 @@ for(const id of g.sourceIds)assert.ok(b.evidenceRecords.some(x=>x.id===id)||i.so
 for(const id of ['INT-SUSTAINABLE-SALAMI-2023','INT-KOREAN-SEASONINGS-2016','INT-GALICIAN-CHORIZO-2025'])assert.ok(i.sources.some(x=>x.id===id));
 assert.equal(i.sourceCount,i.sources.length);
 assert.ok(i.sources.length>=9);
-assert.equal(i.sources.find(x=>x.id==='INT-GALICIAN-CHORIZO-2025').country,null);
-assert.equal(i.sources.find(x=>x.id==='INT-GALICIAN-CHORIZO-2025').verificationStatus,'publisher_abstract_only_full_text_blocked');
+assert.equal(i.sources.find(x=>x.id==='INT-GALICIAN-CHORIZO-2025').country,'Spain');
+assert.equal(i.sources.find(x=>x.id==='INT-GALICIAN-CHORIZO-2025').verificationStatus,'university_bibliography_and_publisher_abstract_checked_full_text_not_reviewed');
 for(const s of i.sources)for(const part of s.ingredientIdentities)assert.ok(ids.has(part.catalogName),'unknown spice '+part.catalogName);
 const al=b.evidenceRecords.find(x=>x.id==='BR-ALMEIDA-2024-VOLATILES');assert.ok(al);assert.deepEqual(al.ingredients,[]);assert.equal(al.directCatalogProductEvidence,false);
 for(const x of [g,i]){for(const k of ['scienceValidated','safetyValidation','legalApproval','operationalUse'])assert.equal(x[k],false);assert.deepEqual(x.promotedAssociations,[]);assert.deepEqual(x.approvedDosages,[]);}
