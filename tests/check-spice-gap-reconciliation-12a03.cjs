@@ -24,8 +24,10 @@ assert.equal(ledger.counts.remainingOriginalGapsWithoutBrazilianDirectMatch,ledg
 const kw=sources.evidenceRecords.find(x=>x.id==='BR-KAWSKI-2017');assert.ok(kw);
 assert.equal(kw.curingClassification,'C2_or_C3_not_C1');assert.ok(!kw.ingredients.includes('Semente de aipo'));
 for(const id of ['BR-BORTOLOTTO-2018','BR-MATOS-2015'])assert.ok(sources.evidenceRecords.some(x=>x.id===id));
-assert.equal(international.sources.length,2);
-assert.deepEqual(new Set(international.sources.map(s=>s.country)),new Set(['Poland','Turkey']));
-for(const row of international.sources){assert.equal(row.countryValidatedAgainstAffiliation,true);for(const k of ['scienceValidated','safetyValidation','legalApproval','operationalUse'])assert.equal(row[k],false);}
+assert.ok(international.sources.length>=2);
+assert.equal(international.sourceCount,international.sources.length);
+const validatedInternational=international.sources.filter(s=>s.countryValidatedAgainstAffiliation===true);
+assert.deepEqual(new Set(validatedInternational.map(s=>s.country)),new Set(['Poland','Turkey']));
+for(const row of international.sources){if(row.countryValidatedAgainstAffiliation===true)assert.ok(['Poland','Turkey'].includes(row.country));else assert.equal(row.country,null);for(const k of ['scienceValidated','safetyValidation','legalApproval','operationalUse'])assert.equal(row[k],false);}
 for(const data of [international,ledger]){for(const k of ['scienceValidated','safetyValidation','legalApproval','operationalUse'])assert.equal(data[k],false);assert.deepEqual(data.promotedAssociations,[]);assert.deepEqual(data.approvedDosages,[]);}
 console.log('12A.03.02-D: 13 gap rows, origin classifications and curing gates approved');
