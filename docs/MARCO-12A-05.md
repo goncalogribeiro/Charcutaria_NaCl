@@ -21,3 +21,6 @@ Registrado [AUDITORIA-12A-05-02B.md](AUDITORIA-12A-05-02B.md) e `data/research/s
 
 ### Adendo Brasil — 12A.05.02C (01/12/2026)
 Registrados [AUDITORIA-12A-05-02C.md](AUDITORIA-12A-05-02C.md) e `data/research/smoking-brazil-evidence-12a05.json` com 15 fontes brasileiras (primárias, revisões, manual), Tabela 4 de Merlo/USP 2020 conferida no PDF do projeto e dois novos candidatos de madeira (W23 *Acacia mangium*, W24 *Mimosa scabrella*); inventário total **24**. Reconciliação documenta que artigo Racovita de sete páginas não contém SI S1–S6; dados S1 existentes ficam em quarentena até acesso ao SI autêntico. Próxima 12A.05.02D e depois 12A.05.03. Pesquisa sem uso operacional.
+
+### Adendo 12A.05.02D — diversidade brasileira e triagem de duplicações (01/12/2026)
+[Auditoria](AUDITORIA-12A-05-02D.md) concluída como **rodada documental**: cinco fontes adicionais (Noll/Unicamp 1993; Mörschbächer/UNISC 2014; Silva et al. salame 2022; Silva et al. IAL 2024; Antonio/USP 2020), elevando o total rastreado para 20. Estudo publicado em revista brasileira, mas experimentalmente realizado no Irã, permanece referência internacional. Não somar amostras potencialmente duplicadas de Silva/USP/IAL; mantida quarentena S1–S6 e 24 madeiras. **Próxima etapa 12A.05.03**: auditoria regulatória por tipo de contaminante e produto.

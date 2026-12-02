@@ -795,7 +795,7 @@ console.log('12A.05.02B: corrected author, 7 distinct studies, 22 audited woods,
 
 // 12A.05.02C: audited Brazilian theses and independent-study guards.
 const smokeBR=JSON.parse(fs.readFileSync('data/research/smoking-brazil-evidence-12a05.json','utf8'));
-assert.equal(smokeBR.stage,'12A.05.02C');assert.equal(smokeBR.sources.length,15);
+assert.equal(smokeBR.stage,'12A.05.02C');assert.equal(smokeBR.sources.length,20);
 assert.equal(smokeBR.thesisTable4.rows.length,5);assert.equal(smokeBR.conferenceTable1.rows.length,3);
 assert.equal(woods05.woodCandidates.length,24);
 for(const id of ['W23','W24'])assert.ok(woods05.woodCandidates.some(x=>x.id===id&&x.approvedWood===null));
@@ -806,9 +806,19 @@ for(const k of ['scienceValidated','safetyValidation','legalApproval','operation
 for(const k of ['approvedWood','approvedProcess','validatedShelfLife','validatedBaP','validatedPah4','validatedLethality'])assert.equal(smokeBR[k],null);
 assert.equal(smokeComp.experiment.verificationStatus,'quarantined_unconfirmed_against_supplied_original_supporting_information');
 for(const x of smokeComp.experiment.rows)assert.equal(x.verificationStatus,'original_S1_table_not_located_in_supplied_main_article');
-const brSources=new Set(smokeBR.sources.map(x=>x.id));assert.equal(brSources.size,15);
+const brSources=new Set(smokeBR.sources.map(x=>x.id));assert.equal(brSources.size,20);
 for(const s of smokeBR.sources)assert.ok(s.url.startsWith('https://')&&s.type&&s.access&&s.evidenceGroup&&s.limits);
 assert.ok(smokeBR.negativeGuards.includes('not_exhaustive_all_Brazilian_science'));
 assert.ok(fs.readFileSync('docs/AUDITORIA-12A-05-02C.md','utf8').includes('Tabela 4'));
 assert.ok(fs.readFileSync('docs/MARCO-12A-05.md','utf8').includes('12A.05.02C'));
-console.log('12A.05.02C Brazilian evidence: 15 studies, 5 thesis treatments, 24 wood candidates, S1 quarantined');
+console.log('12A.05.02C Brazilian evidence: 20 sources, 5 thesis treatments, 24 wood candidates, S1 quarantined');
+
+// 12A.05.02D: Brazilian peer-reviewed, thesis and conference source provenance.
+assert.equal(smokeBR.additionalBrazilianFindings.length,4);
+for(const k of ['BR_NOLL_UNICAMP_1993','BR_MORSCH_UNISC_2014','BR_SILVA_IAL_2024','BR_SILVA_SALAMI_2022','BR_ANTONIO_USP_2020'])assert.ok(brSources.has(k));
+assert.equal(smokeBR.additionalBrazilianFindings.find(x=>x.id==='IAL2024').n,49);
+assert.equal(smokeBR.additionalBrazilianFindings.find(x=>x.id==='SILVA2022').n,22);
+assert.equal(smokeBR.nonBrazilianStudyPublishedInBrazil.BrazilianPrimaryEvidence,false);
+assert.ok(smokeBR.deduplicationRules.some(x=>x.includes('overlapping')));
+assert.ok(fs.readFileSync('docs/AUDITORIA-12A-05-02D.md','utf8').includes('Não somar 22+205+49'));
+console.log('12A.05.02D: 20 Brazilian references, four observational summaries, no sample double-counting');
