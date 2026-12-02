@@ -824,6 +824,7 @@ assert.ok(fs.readFileSync('docs/AUDITORIA-12A-05-02D.md','utf8').includes('Não 
 console.log('12A.05.02D: 20 Brazilian references, four observational summaries, no sample double-counting');
 
 
+{
 // 12A.05.03: strict difference between direct-smoke wood and flavouring additive limits.
 const reg05=JSON.parse(fs.readFileSync('data/research/smoking-regulatory-brazil-12a05.json','utf8'));
 assert.equal(reg05.stage,'12A.05.03');assert.equal(reg05.sources.length,9);assert.equal(reg05.decisions.length,7);
@@ -842,3 +843,5 @@ assert.ok(reg05.guardrails.includes('RDC725_flavouring_rule_not_direct_smoking_r
 assert.ok(fs.readFileSync('docs/AUDITORIA-12A-05-03.md','utf8').includes('IN 463/2026'));
 assert.ok(fs.readFileSync('docs/MARCO-12A-05.md','utf8').includes('12A.07.01'));
 console.log('12A.05.03: 9 legal sources, 7 gates, direct smoke versus flavouring distinguished');
+
+}
