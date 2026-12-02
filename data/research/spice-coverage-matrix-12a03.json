@@ -11,7 +11,7 @@
   ],
   "counts": {
     "spiceEntries": 37,
-    "withRelatedBrazilianScreening": 15,
+    "withRelatedBrazilianScreening": 17,
     "withDirectRelatedExperimentalStudy": 14,
     "withPhytochemicalRecord": 17,
     "verifiedProductSpecificSensoryAssociations": 0,
@@ -603,11 +603,13 @@
       "phytochemicalRecordIds": [
         "SP21-13"
       ],
-      "brazilianScreeningIds": [],
+      "brazilianScreeningIds": [
+        "BR-SILVEIRA-2012-EO"
+      ],
       "directSensoryStudyIds": [],
       "relevantMatrixAndFormConfirmed": false,
       "sourceSpecificSensoryReviewComplete": false,
-      "coverageState": "chemical_characterization_only",
+      "coverageState": "contextual_screening_only",
       "sensoryCompatibilityScore": null,
       "synergyValidated": false,
       "scienceValidated": false,
@@ -815,11 +817,13 @@
         "SP21-9",
         "SP21-10"
       ],
-      "brazilianScreeningIds": [],
+      "brazilianScreeningIds": [
+        "BR-SILVEIRA-2012-EO"
+      ],
       "directSensoryStudyIds": [],
       "relevantMatrixAndFormConfirmed": false,
       "sourceSpecificSensoryReviewComplete": false,
-      "coverageState": "chemical_characterization_only",
+      "coverageState": "contextual_screening_only",
       "sensoryCompatibilityScore": null,
       "synergyValidated": false,
       "scienceValidated": false,
@@ -1046,7 +1050,8 @@
     "Kawski et al. (2017): produto comercial à base de aipo como fonte de nitrato/nitrito NÃO corresponde à semente de aipo do cadastro nem ao NaCl isolado.",
     "Bortolotto et al. (2018): sinergia antibacteriana in vitro não demonstra sinergia hedônica.",
     "Três fontes brasileiras foram acrescentadas: os cruzamentos pela mesma espécie, mas forma/parte diferente, permanecem no ledger, não são promovidos à correspondência por nome exato.",
-    "Marangoni & Moura (2011) artigos ADQ e TBARS são vinculados, sem replicação independente; divergência T2/T3 do resumo resolvida por método, resultados e artigo pareado, mas erro do resumo documentado."
+    "Marangoni & Moura (2011) artigos ADQ e TBARS são vinculados, sem replicação independente; divergência T2/T3 do resumo resolvida por método, resultados e artigo pareado, mas erro do resumo documentado.",
+    "BR-SILVEIRA-2012-EO: louro e canela são vínculo de triagem in vitro, sem evidência sensorial, sem equivalência de forma ou validação de segurança."
   ],
   "promotedAssociations": [],
   "approvedDosages": [],
