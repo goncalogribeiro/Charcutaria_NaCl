@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "stage": "12A.03.03-A",
-  "status": "methodology_draft_only",
+  "stage": "12A.03.03-B",
+  "status": "individual_outcome_separation_partial_review_not_approved",
   "baselineCommit": "763a7c5f6269b0bee575de805fee620bb42cdfad",
   "scope": "37-spice catalog; 38 research records (not independent experiment count)",
   "evidenceSources": {
@@ -24,6 +24,11 @@
     {
       "article": "Review on characteristics of trained sensory panels in food science",
       "url": "https://pubmed.ncbi.nlm.nih.gov/34085719/"
+    },
+    {
+      "standard": "ISO 8586:2023",
+      "purpose": "seleção e treinamento de provadores para painéis sensoriais",
+      "url": "https://www.iso.org/standard/76667.html"
     }
   ],
   "screeningFields": [
@@ -76,7 +81,24 @@
       "promotedToHarmonyPairing": false,
       "safetyValidation": false,
       "legalApproval": false,
-      "operationalUse": false
+      "operationalUse": false,
+      "methodSeparation": {
+        "status": "manual_source_record_review_with_explicit_outcome_split",
+        "methods": [
+          {
+            "kind": "hedonic_scale_with_trained_panel",
+            "panelists": 10,
+            "endpoint": "liking_of_cooked_chicken_broth",
+            "outcomeVerifiedInCatalog": true
+          }
+        ],
+        "description": "Escala hedônica com dez avaliadores treinados não representa amostragem de consumidores; matriz frango cozido em caldo e 'anis verde' Ocimum selloi não equivalem a anis Pimpinella anisum.",
+        "reviewBasis": "recorded_methods_requires_full_text_crosscheck",
+        "studyContext": "caldo com frango cozido",
+        "hedonicConsumerInference": false,
+        "descriptiveNotHedonic": false,
+        "synergyConfirmed": false
+      }
     },
     {
       "sourceId": "BR-BORBA-2012",
@@ -102,7 +124,16 @@
       "promotedToHarmonyPairing": false,
       "safetyValidation": false,
       "legalApproval": false,
-      "operationalUse": false
+      "operationalUse": false,
+      "methodSeparation": {
+        "status": "requires_article_specific_method_extraction",
+        "methods": [],
+        "description": "O método resumido não estabelece classe e independência de desfechos; texto integral e tabelas devem ser conferidos.",
+        "reviewBasis": "existing_registry_only",
+        "hedonicConsumerInference": false,
+        "descriptiveNotHedonic": false,
+        "synergyConfirmed": false
+      }
     },
     {
       "sourceId": "BR-AMARAL-2025",
@@ -126,7 +157,16 @@
       "promotedToHarmonyPairing": false,
       "safetyValidation": false,
       "legalApproval": false,
-      "operationalUse": false
+      "operationalUse": false,
+      "methodSeparation": {
+        "status": "requires_article_specific_method_extraction",
+        "methods": [],
+        "description": "O método resumido não estabelece classe e independência de desfechos; texto integral e tabelas devem ser conferidos.",
+        "reviewBasis": "existing_registry_only",
+        "hedonicConsumerInference": false,
+        "descriptiveNotHedonic": false,
+        "synergyConfirmed": false
+      }
     },
     {
       "sourceId": "BR-BONACINA-2020",
@@ -148,7 +188,24 @@
       "promotedToHarmonyPairing": false,
       "safetyValidation": false,
       "legalApproval": false,
-      "operationalUse": false
+      "operationalUse": false,
+      "methodSeparation": {
+        "status": "manual_source_record_review_with_explicit_outcome_split",
+        "methods": [
+          {
+            "kind": "cata",
+            "panelists": null,
+            "endpoint": "check_all_that_apply_characterization",
+            "outcomeVerifiedInCatalog": true
+          }
+        ],
+        "description": "CATA descreve atributos assinalados; não comprova aceitação hedônica, salvo módulo separado identificado.",
+        "reviewBasis": "recorded_methods_only",
+        "studyContext": "contexto de consumidores e processamento",
+        "hedonicConsumerInference": false,
+        "descriptiveNotHedonic": false,
+        "synergyConfirmed": false
+      }
     },
     {
       "sourceId": "BR-THESIS-2024",
@@ -173,7 +230,16 @@
       "promotedToHarmonyPairing": false,
       "safetyValidation": false,
       "legalApproval": false,
-      "operationalUse": false
+      "operationalUse": false,
+      "methodSeparation": {
+        "status": "requires_article_specific_method_extraction",
+        "methods": [],
+        "description": "O método resumido não estabelece classe e independência de desfechos; texto integral e tabelas devem ser conferidos.",
+        "reviewBasis": "existing_registry_only",
+        "hedonicConsumerInference": false,
+        "descriptiveNotHedonic": false,
+        "synergyConfirmed": false
+      }
     },
     {
       "sourceId": "BR-PREPARACOES-2015",
@@ -201,7 +267,16 @@
       "promotedToHarmonyPairing": false,
       "safetyValidation": false,
       "legalApproval": false,
-      "operationalUse": false
+      "operationalUse": false,
+      "methodSeparation": {
+        "status": "requires_article_specific_method_extraction",
+        "methods": [],
+        "description": "O método resumido não estabelece classe e independência de desfechos; texto integral e tabelas devem ser conferidos.",
+        "reviewBasis": "existing_registry_only",
+        "hedonicConsumerInference": false,
+        "descriptiveNotHedonic": false,
+        "synergyConfirmed": false
+      }
     },
     {
       "sourceId": "BR-EMBRAPA-2002",
@@ -223,7 +298,16 @@
       "promotedToHarmonyPairing": false,
       "safetyValidation": false,
       "legalApproval": false,
-      "operationalUse": false
+      "operationalUse": false,
+      "methodSeparation": {
+        "status": "requires_article_specific_method_extraction",
+        "methods": [],
+        "description": "O método resumido não estabelece classe e independência de desfechos; texto integral e tabelas devem ser conferidos.",
+        "reviewBasis": "existing_registry_only",
+        "hedonicConsumerInference": false,
+        "descriptiveNotHedonic": false,
+        "synergyConfirmed": false
+      }
     },
     {
       "sourceId": "BR-PONSANO-BURGER-2020",
@@ -247,7 +331,16 @@
       "promotedToHarmonyPairing": false,
       "safetyValidation": false,
       "legalApproval": false,
-      "operationalUse": false
+      "operationalUse": false,
+      "methodSeparation": {
+        "status": "requires_article_specific_method_extraction",
+        "methods": [],
+        "description": "O método resumido não estabelece classe e independência de desfechos; texto integral e tabelas devem ser conferidos.",
+        "reviewBasis": "existing_registry_only",
+        "hedonicConsumerInference": false,
+        "descriptiveNotHedonic": false,
+        "synergyConfirmed": false
+      }
     },
     {
       "sourceId": "BR-CARVALHO-2013",
@@ -269,7 +362,16 @@
       "promotedToHarmonyPairing": false,
       "safetyValidation": false,
       "legalApproval": false,
-      "operationalUse": false
+      "operationalUse": false,
+      "methodSeparation": {
+        "status": "requires_article_specific_method_extraction",
+        "methods": [],
+        "description": "O método resumido não estabelece classe e independência de desfechos; texto integral e tabelas devem ser conferidos.",
+        "reviewBasis": "existing_registry_only",
+        "hedonicConsumerInference": false,
+        "descriptiveNotHedonic": false,
+        "synergyConfirmed": false
+      }
     },
     {
       "sourceId": "BR-CARRARO-2012",
@@ -297,7 +399,16 @@
       "promotedToHarmonyPairing": false,
       "safetyValidation": false,
       "legalApproval": false,
-      "operationalUse": false
+      "operationalUse": false,
+      "methodSeparation": {
+        "status": "requires_article_specific_method_extraction",
+        "methods": [],
+        "description": "O método resumido não estabelece classe e independência de desfechos; texto integral e tabelas devem ser conferidos.",
+        "reviewBasis": "existing_registry_only",
+        "hedonicConsumerInference": false,
+        "descriptiveNotHedonic": false,
+        "synergyConfirmed": false
+      }
     },
     {
       "sourceId": "BR-FRANCOIS-2009",
@@ -319,7 +430,16 @@
       "promotedToHarmonyPairing": false,
       "safetyValidation": false,
       "legalApproval": false,
-      "operationalUse": false
+      "operationalUse": false,
+      "methodSeparation": {
+        "status": "requires_article_specific_method_extraction",
+        "methods": [],
+        "description": "O método resumido não estabelece classe e independência de desfechos; texto integral e tabelas devem ser conferidos.",
+        "reviewBasis": "existing_registry_only",
+        "hedonicConsumerInference": false,
+        "descriptiveNotHedonic": false,
+        "synergyConfirmed": false
+      }
     },
     {
       "sourceId": "BR-PELEGRINI-2008",
@@ -341,7 +461,16 @@
       "promotedToHarmonyPairing": false,
       "safetyValidation": false,
       "legalApproval": false,
-      "operationalUse": false
+      "operationalUse": false,
+      "methodSeparation": {
+        "status": "requires_article_specific_method_extraction",
+        "methods": [],
+        "description": "O método resumido não estabelece classe e independência de desfechos; texto integral e tabelas devem ser conferidos.",
+        "reviewBasis": "existing_registry_only",
+        "hedonicConsumerInference": false,
+        "descriptiveNotHedonic": false,
+        "synergyConfirmed": false
+      }
     },
     {
       "sourceId": "BR-MARANGONI-MOURA-2011",
@@ -365,7 +494,24 @@
       "promotedToHarmonyPairing": false,
       "safetyValidation": false,
       "legalApproval": false,
-      "operationalUse": false
+      "operationalUse": false,
+      "methodSeparation": {
+        "status": "manual_source_record_review_with_explicit_outcome_split",
+        "methods": [
+          {
+            "kind": "trained_descriptive",
+            "panelists": 12,
+            "endpoint": "quantitative_descriptive_analysis",
+            "outcomeVerifiedInCatalog": true
+          }
+        ],
+        "description": "ADQ com 12 julgadores e descritores; tratamento de coentro é T2 segundo método/resultados, resumo identifica incorretamente T3; estudo acompanhante não constitui replicação.",
+        "reviewBasis": "primary_full_text_methods_results",
+        "studyContext": "salame italiano com óleo essencial de coentro; ausência de transferência para sementes",
+        "hedonicConsumerInference": false,
+        "descriptiveNotHedonic": true,
+        "synergyConfirmed": false
+      }
     },
     {
       "sourceId": "BR-BUSATTA-2007",
@@ -389,7 +535,16 @@
       "promotedToHarmonyPairing": false,
       "safetyValidation": false,
       "legalApproval": false,
-      "operationalUse": false
+      "operationalUse": false,
+      "methodSeparation": {
+        "status": "requires_article_specific_method_extraction",
+        "methods": [],
+        "description": "O método resumido não estabelece classe e independência de desfechos; texto integral e tabelas devem ser conferidos.",
+        "reviewBasis": "existing_registry_only",
+        "hedonicConsumerInference": false,
+        "descriptiveNotHedonic": false,
+        "synergyConfirmed": false
+      }
     },
     {
       "sourceId": "BR-KAWSKI-2017",
@@ -413,7 +568,16 @@
       "promotedToHarmonyPairing": false,
       "safetyValidation": false,
       "legalApproval": false,
-      "operationalUse": false
+      "operationalUse": false,
+      "methodSeparation": {
+        "status": "requires_article_specific_method_extraction",
+        "methods": [],
+        "description": "O método resumido não estabelece classe e independência de desfechos; texto integral e tabelas devem ser conferidos.",
+        "reviewBasis": "existing_registry_only",
+        "hedonicConsumerInference": false,
+        "descriptiveNotHedonic": false,
+        "synergyConfirmed": false
+      }
     },
     {
       "sourceId": "BR-BORTOLOTTO-2018",
@@ -437,7 +601,16 @@
       "promotedToHarmonyPairing": false,
       "safetyValidation": false,
       "legalApproval": false,
-      "operationalUse": false
+      "operationalUse": false,
+      "methodSeparation": {
+        "status": "requires_article_specific_method_extraction",
+        "methods": [],
+        "description": "O método resumido não estabelece classe e independência de desfechos; texto integral e tabelas devem ser conferidos.",
+        "reviewBasis": "existing_registry_only",
+        "hedonicConsumerInference": false,
+        "descriptiveNotHedonic": false,
+        "synergyConfirmed": false
+      }
     },
     {
       "sourceId": "BR-MATOS-2015",
@@ -462,7 +635,16 @@
       "promotedToHarmonyPairing": false,
       "safetyValidation": false,
       "legalApproval": false,
-      "operationalUse": false
+      "operationalUse": false,
+      "methodSeparation": {
+        "status": "requires_article_specific_method_extraction",
+        "methods": [],
+        "description": "O método resumido não estabelece classe e independência de desfechos; texto integral e tabelas devem ser conferidos.",
+        "reviewBasis": "existing_registry_only",
+        "hedonicConsumerInference": false,
+        "descriptiveNotHedonic": false,
+        "synergyConfirmed": false
+      }
     },
     {
       "sourceId": "BR-CAPSICUM-BACCATUM-2022",
@@ -484,7 +666,24 @@
       "promotedToHarmonyPairing": false,
       "safetyValidation": false,
       "legalApproval": false,
-      "operationalUse": false
+      "operationalUse": false,
+      "methodSeparation": {
+        "status": "manual_source_record_review_with_explicit_outcome_split",
+        "methods": [
+          {
+            "kind": "consumer_hedonic",
+            "panelists": 51,
+            "endpoint": "consumer_hedonic_acceptance",
+            "outcomeVerifiedInCatalog": true
+          }
+        ],
+        "description": "51 consumidores não treinados recrutados na UENF; não generalizar às populações brasileiras e não confundir Capsicum baccatum var. pendulum com pimenta-calabresa comercial em flocos.",
+        "reviewBasis": "recorded_methods_only",
+        "studyContext": "linguiça suína fresca e defumada",
+        "hedonicConsumerInference": true,
+        "descriptiveNotHedonic": false,
+        "synergyConfirmed": false
+      }
     },
     {
       "sourceId": "BR-CLEAN-LABEL-LINGUICA-2024",
@@ -510,7 +709,16 @@
       "promotedToHarmonyPairing": false,
       "safetyValidation": false,
       "legalApproval": false,
-      "operationalUse": false
+      "operationalUse": false,
+      "methodSeparation": {
+        "status": "requires_article_specific_method_extraction",
+        "methods": [],
+        "description": "O método resumido não estabelece classe e independência de desfechos; texto integral e tabelas devem ser conferidos.",
+        "reviewBasis": "existing_registry_only",
+        "hedonicConsumerInference": false,
+        "descriptiveNotHedonic": false,
+        "synergyConfirmed": false
+      }
     },
     {
       "sourceId": "BR-NATURAL-COLORANTS-2021",
@@ -534,7 +742,24 @@
       "promotedToHarmonyPairing": false,
       "safetyValidation": false,
       "legalApproval": false,
-      "operationalUse": false
+      "operationalUse": false,
+      "methodSeparation": {
+        "status": "manual_source_record_review_with_explicit_outcome_split",
+        "methods": [
+          {
+            "kind": "consumer_hedonic",
+            "panelists": 80,
+            "endpoint": "consumer_hedonic_acceptance",
+            "outcomeVerifiedInCatalog": true
+          }
+        ],
+        "description": "80 consumidores avaliaram aceitação de tratamentos de coloração/extração; não isolam efeito de pimenta-branca nem autorizam retirar agentes de cura.",
+        "reviewBasis": "recorded_methods_only",
+        "studyContext": "embutido suíno com corantes naturais",
+        "hedonicConsumerInference": true,
+        "descriptiveNotHedonic": false,
+        "synergyConfirmed": false
+      }
     },
     {
       "sourceId": "BR-ALMEIDA-2024-VOLATILES",
@@ -556,7 +781,16 @@
       "promotedToHarmonyPairing": false,
       "safetyValidation": false,
       "legalApproval": false,
-      "operationalUse": false
+      "operationalUse": false,
+      "methodSeparation": {
+        "status": "requires_article_specific_method_extraction",
+        "methods": [],
+        "description": "O método resumido não estabelece classe e independência de desfechos; texto integral e tabelas devem ser conferidos.",
+        "reviewBasis": "existing_registry_only",
+        "hedonicConsumerInference": false,
+        "descriptiveNotHedonic": false,
+        "synergyConfirmed": false
+      }
     },
     {
       "sourceId": "BR-MARANGONI-MOURA-2011-ANTIOX",
@@ -580,7 +814,24 @@
       "promotedToHarmonyPairing": false,
       "safetyValidation": false,
       "legalApproval": false,
-      "operationalUse": false
+      "operationalUse": false,
+      "methodSeparation": {
+        "status": "manual_source_record_review_with_explicit_outcome_split",
+        "methods": [
+          {
+            "kind": "instrumental_oxidation_with_limited_sensory",
+            "panelists": null,
+            "endpoint": "peroxide_and_TBARS_primary",
+            "outcomeVerifiedInCatalog": true
+          }
+        ],
+        "description": "Publicação relacionada aos mesmos tratamentos da ADQ, sem replicação independente; oxidação lipídica não é avaliação hedônica ou segurança.",
+        "reviewBasis": "primary_full_text_methods_results",
+        "studyContext": "salame tipo italiano; coentro T2, BHT T3",
+        "hedonicConsumerInference": false,
+        "descriptiveNotHedonic": false,
+        "synergyConfirmed": false
+      }
     },
     {
       "sourceId": "BR-SILVEIRA-2012-EO",
@@ -605,7 +856,16 @@
       "promotedToHarmonyPairing": false,
       "safetyValidation": false,
       "legalApproval": false,
-      "operationalUse": false
+      "operationalUse": false,
+      "methodSeparation": {
+        "status": "requires_article_specific_method_extraction",
+        "methods": [],
+        "description": "O método resumido não estabelece classe e independência de desfechos; texto integral e tabelas devem ser conferidos.",
+        "reviewBasis": "existing_registry_only",
+        "hedonicConsumerInference": false,
+        "descriptiveNotHedonic": false,
+        "synergyConfirmed": false
+      }
     },
     {
       "sourceId": "INT-WOJCIAK-DOLATOWSKI-2016",
@@ -647,7 +907,16 @@
       "promotedToHarmonyPairing": false,
       "safetyValidation": false,
       "legalApproval": false,
-      "operationalUse": false
+      "operationalUse": false,
+      "methodSeparation": {
+        "status": "requires_article_specific_method_extraction",
+        "methods": [],
+        "description": "O método resumido não estabelece classe e independência de desfechos; texto integral e tabelas devem ser conferidos.",
+        "reviewBasis": "existing_registry_only",
+        "hedonicConsumerInference": false,
+        "descriptiveNotHedonic": false,
+        "synergyConfirmed": false
+      }
     },
     {
       "sourceId": "INT-GOK-CAGLAR-TOMAR-2021",
@@ -677,7 +946,16 @@
       "promotedToHarmonyPairing": false,
       "safetyValidation": false,
       "legalApproval": false,
-      "operationalUse": false
+      "operationalUse": false,
+      "methodSeparation": {
+        "status": "requires_article_specific_method_extraction",
+        "methods": [],
+        "description": "O método resumido não estabelece classe e independência de desfechos; texto integral e tabelas devem ser conferidos.",
+        "reviewBasis": "existing_registry_only",
+        "hedonicConsumerInference": false,
+        "descriptiveNotHedonic": false,
+        "synergyConfirmed": false
+      }
     },
     {
       "sourceId": "INT-MUSTARD-DEODORIZED-2013",
@@ -707,7 +985,16 @@
       "promotedToHarmonyPairing": false,
       "safetyValidation": false,
       "legalApproval": false,
-      "operationalUse": false
+      "operationalUse": false,
+      "methodSeparation": {
+        "status": "requires_article_specific_method_extraction",
+        "methods": [],
+        "description": "O método resumido não estabelece classe e independência de desfechos; texto integral e tabelas devem ser conferidos.",
+        "reviewBasis": "existing_registry_only",
+        "hedonicConsumerInference": false,
+        "descriptiveNotHedonic": false,
+        "synergyConfirmed": false
+      }
     },
     {
       "sourceId": "INT-FENUGREEK-EMULSION-2022",
@@ -737,7 +1024,24 @@
       "promotedToHarmonyPairing": false,
       "safetyValidation": false,
       "legalApproval": false,
-      "operationalUse": false
+      "operationalUse": false,
+      "methodSeparation": {
+        "status": "manual_source_record_review_with_explicit_outcome_split",
+        "methods": [
+          {
+            "kind": "physicochemical_instrumental",
+            "panelists": null,
+            "endpoint": "emulsion_physicochemical_texture_color",
+            "outcomeVerifiedInCatalog": true
+          }
+        ],
+        "description": "Sem teste hedônico registrado; não descrever como aceitação de basturma.",
+        "reviewBasis": "abstract_bibliographic",
+        "studyContext": "emulsão cárnea com azeite e pó de feno-grego",
+        "hedonicConsumerInference": false,
+        "descriptiveNotHedonic": false,
+        "synergyConfirmed": false
+      }
     },
     {
       "sourceId": "INT-PAPRIKA-CHORIZO-2019",
@@ -773,7 +1077,16 @@
       "promotedToHarmonyPairing": false,
       "safetyValidation": false,
       "legalApproval": false,
-      "operationalUse": false
+      "operationalUse": false,
+      "methodSeparation": {
+        "status": "requires_article_specific_method_extraction",
+        "methods": [],
+        "description": "O método resumido não estabelece classe e independência de desfechos; texto integral e tabelas devem ser conferidos.",
+        "reviewBasis": "existing_registry_only",
+        "hedonicConsumerInference": false,
+        "descriptiveNotHedonic": false,
+        "synergyConfirmed": false
+      }
     },
     {
       "sourceId": "INT-ORANGE-REDUCING-2025",
@@ -803,7 +1116,16 @@
       "promotedToHarmonyPairing": false,
       "safetyValidation": false,
       "legalApproval": false,
-      "operationalUse": false
+      "operationalUse": false,
+      "methodSeparation": {
+        "status": "requires_article_specific_method_extraction",
+        "methods": [],
+        "description": "O método resumido não estabelece classe e independência de desfechos; texto integral e tabelas devem ser conferidos.",
+        "reviewBasis": "existing_registry_only",
+        "hedonicConsumerInference": false,
+        "descriptiveNotHedonic": false,
+        "synergyConfirmed": false
+      }
     },
     {
       "sourceId": "INT-SUSTAINABLE-SALAMI-2023",
@@ -845,7 +1167,30 @@
       "promotedToHarmonyPairing": false,
       "safetyValidation": false,
       "legalApproval": false,
-      "operationalUse": false
+      "operationalUse": false,
+      "methodSeparation": {
+        "status": "manual_source_record_review_with_explicit_outcome_split",
+        "methods": [
+          {
+            "kind": "trained_descriptive",
+            "panelists": 10,
+            "endpoint": "descriptive_attribute_intensity",
+            "outcomeVerifiedInCatalog": true
+          },
+          {
+            "kind": "consumer_hedonic",
+            "panelists": 78,
+            "endpoint": "consumer_acceptance",
+            "outcomeVerifiedInCatalog": true
+          }
+        ],
+        "description": "O mesmo artigo contém métodos distintos; hedônica não é equivalente a painel descritivo; nitrito adicionado nas formulações.",
+        "reviewBasis": "publisher_full_text",
+        "studyContext": "salame com javali/suíno, dez formulações e três repetições",
+        "hedonicConsumerInference": true,
+        "descriptiveNotHedonic": true,
+        "synergyConfirmed": false
+      }
     },
     {
       "sourceId": "INT-KOREAN-SEASONINGS-2016",
@@ -881,7 +1226,16 @@
       "promotedToHarmonyPairing": false,
       "safetyValidation": false,
       "legalApproval": false,
-      "operationalUse": false
+      "operationalUse": false,
+      "methodSeparation": {
+        "status": "requires_article_specific_method_extraction",
+        "methods": [],
+        "description": "O método resumido não estabelece classe e independência de desfechos; texto integral e tabelas devem ser conferidos.",
+        "reviewBasis": "existing_registry_only",
+        "hedonicConsumerInference": false,
+        "descriptiveNotHedonic": false,
+        "synergyConfirmed": false
+      }
     },
     {
       "sourceId": "INT-GALICIAN-CHORIZO-2025",
@@ -935,7 +1289,24 @@
       "promotedToHarmonyPairing": false,
       "safetyValidation": false,
       "legalApproval": false,
-      "operationalUse": false
+      "operationalUse": false,
+      "methodSeparation": {
+        "status": "manual_source_record_review_with_explicit_outcome_split",
+        "methods": [
+          {
+            "kind": "trained_sensory",
+            "panelists": 15,
+            "endpoint": "attribute_intensity_and_quality",
+            "outcomeVerifiedInCatalog": true
+          }
+        ],
+        "description": "Julgadores treinados, escala 0–9 e 8 atributos; pontuações de qualidade não são aceitação populacional. Cinco células de oito no fatorial impedem estimar todas as interações.",
+        "reviewBasis": "user_uploaded_primary_pdf",
+        "studyContext": "chouriço suíno maturado; alho fresco vs páprica picante em pó vs orégano seco",
+        "hedonicConsumerInference": false,
+        "descriptiveNotHedonic": false,
+        "synergyConfirmed": false
+      }
     },
     {
       "sourceId": "INT-TURKISH-BAY-SUCUK-2024",
@@ -965,7 +1336,16 @@
       "promotedToHarmonyPairing": false,
       "safetyValidation": false,
       "legalApproval": false,
-      "operationalUse": false
+      "operationalUse": false,
+      "methodSeparation": {
+        "status": "requires_article_specific_method_extraction",
+        "methods": [],
+        "description": "O método resumido não estabelece classe e independência de desfechos; texto integral e tabelas devem ser conferidos.",
+        "reviewBasis": "existing_registry_only",
+        "hedonicConsumerInference": false,
+        "descriptiveNotHedonic": false,
+        "synergyConfirmed": false
+      }
     },
     {
       "sourceId": "INT-GERMAN-COOKED-SPICES-2020",
@@ -1013,7 +1393,16 @@
       "promotedToHarmonyPairing": false,
       "safetyValidation": false,
       "legalApproval": false,
-      "operationalUse": false
+      "operationalUse": false,
+      "methodSeparation": {
+        "status": "requires_article_specific_method_extraction",
+        "methods": [],
+        "description": "O método resumido não estabelece classe e independência de desfechos; texto integral e tabelas devem ser conferidos.",
+        "reviewBasis": "existing_registry_only",
+        "hedonicConsumerInference": false,
+        "descriptiveNotHedonic": false,
+        "synergyConfirmed": false
+      }
     },
     {
       "sourceId": "INT-NUTMEG-COOKED-2015",
@@ -1043,7 +1432,16 @@
       "promotedToHarmonyPairing": false,
       "safetyValidation": false,
       "legalApproval": false,
-      "operationalUse": false
+      "operationalUse": false,
+      "methodSeparation": {
+        "status": "requires_article_specific_method_extraction",
+        "methods": [],
+        "description": "O método resumido não estabelece classe e independência de desfechos; texto integral e tabelas devem ser conferidos.",
+        "reviewBasis": "existing_registry_only",
+        "hedonicConsumerInference": false,
+        "descriptiveNotHedonic": false,
+        "synergyConfirmed": false
+      }
     },
     {
       "sourceId": "INT-IRAN-ANISE-CHICKEN-2021",
@@ -1073,7 +1471,16 @@
       "promotedToHarmonyPairing": false,
       "safetyValidation": false,
       "legalApproval": false,
-      "operationalUse": false
+      "operationalUse": false,
+      "methodSeparation": {
+        "status": "requires_article_specific_method_extraction",
+        "methods": [],
+        "description": "O método resumido não estabelece classe e independência de desfechos; texto integral e tabelas devem ser conferidos.",
+        "reviewBasis": "existing_registry_only",
+        "hedonicConsumerInference": false,
+        "descriptiveNotHedonic": false,
+        "synergyConfirmed": false
+      }
     },
     {
       "sourceId": "INT-SERBIA-CARAWAY-2022",
@@ -1103,7 +1510,16 @@
       "promotedToHarmonyPairing": false,
       "safetyValidation": false,
       "legalApproval": false,
-      "operationalUse": false
+      "operationalUse": false,
+      "methodSeparation": {
+        "status": "requires_article_specific_method_extraction",
+        "methods": [],
+        "description": "O método resumido não estabelece classe e independência de desfechos; texto integral e tabelas devem ser conferidos.",
+        "reviewBasis": "existing_registry_only",
+        "hedonicConsumerInference": false,
+        "descriptiveNotHedonic": false,
+        "synergyConfirmed": false
+      }
     },
     {
       "sourceId": "INT-TURKEY-TARRAGON-2019",
@@ -1133,7 +1549,16 @@
       "promotedToHarmonyPairing": false,
       "safetyValidation": false,
       "legalApproval": false,
-      "operationalUse": false
+      "operationalUse": false,
+      "methodSeparation": {
+        "status": "requires_article_specific_method_extraction",
+        "methods": [],
+        "description": "O método resumido não estabelece classe e independência de desfechos; texto integral e tabelas devem ser conferidos.",
+        "reviewBasis": "existing_registry_only",
+        "hedonicConsumerInference": false,
+        "descriptiveNotHedonic": false,
+        "synergyConfirmed": false
+      }
     }
   ],
   "counts": {
@@ -1155,7 +1580,11 @@
       "not_reported": 4
     },
     "approvedComparisons": 0,
-    "independentSourceReplicationsDemonstrated": 0
+    "independentSourceReplicationsDemonstrated": 0,
+    "recordedOutcomeSplits": 9,
+    "pendingIndividualMethodReview": 29,
+    "consumerHedonicSourceProfiles": 3,
+    "trainedDescriptiveSourceProfiles": 2
   },
   "analysisNotes": [
     "Os níveis não constituem ranking numérico ou pesos arbitrários para harmonização.",
@@ -1164,7 +1593,8 @@
     "No estudo galego cinco células experimentais não identificam todas as interações fatoriais entre três ingredientes.",
     "Dois artigos de Marangoni e Moura (2011) vinculados não são replicações independentes.",
     "Composição química de um óleo, OAV ou atividade in vitro não demonstra preferência nem segurança de carne curada.",
-    "Nenhum campo do catálogo operacional é alterado."
+    "Nenhum campo do catálogo operacional é alterado.",
+    "12A.03.03-B: nove fontes tiveram seus desfechos declarados separados; os demais 29 permanecem exigindo extração individual de artigos/tabelas. O status é triagem metodológica, não auditoria experimental exaustiva."
   ],
   "scienceValidated": false,
   "safetyValidation": false,

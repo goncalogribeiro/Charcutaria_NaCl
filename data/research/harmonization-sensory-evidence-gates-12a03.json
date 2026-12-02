@@ -86,7 +86,7 @@
   "legalApproval": false,
   "operationalUse": false,
   "reviewStatus": {
-    "stage": "12A.03.03-methodology-A",
+    "stage": "12A.03.03-methodology-B",
     "sourceIntegrityRule": "A DOI/affiliation can be promoted only with a directly accessible bibliographic record; abstracts remain abstracts.",
     "confirmedPrimarySources": [
       "INT-ORANGE-REDUCING-2025",
@@ -107,6 +107,8 @@
     "inferredSynergyApproved": false,
     "rubric": "data/research/harmonization-evidence-rubric-12a03.json",
     "quantitativeHarmonyScoringApproved": false,
-    "sourceSpecificReviewComplete": false
+    "sourceSpecificReviewComplete": false,
+    "reviewedOutcomeProfiles": 9,
+    "pendingOutcomeProfiles": 29
   }
 }
