@@ -1,5 +1,5 @@
 const assert=require('node:assert/strict');const p=require('../src/maturation-prototype-12a07.js');
-const row=(parameter,value,at='2026-12-01T10:00:00-03:00',extra={})=>({parameter,value,unit:parameter==='mass_g'?'g':parameter==='aw'?'adimensional':'%',recordSource:'manual',samplingPosition:'whole_sample',instrumentId:'BAL-01',method:'pesagem observada',detectionQualifier:'numeric',measuredAt:at,...extra});
+const row=(parameter,value,at='2026-12-01T10:00:00-03:00',extra={})=>({parameter,value,unit:parameter==='mass_g'?'g':['aw','pH'].includes(parameter)?'adimensional':'%',recordSource:'manual',samplingPosition:'whole_sample',instrumentId:'BAL-01',method:'pesagem observada',detectionQualifier:'numeric',measuredAt:at,...extra});
 const report=(measurements,extra={})=>p.buildReport({batchId:'EXEMPLO-001',productFamilyId:'F03',initialMassG:1000,measurements,...extra});
 assert.equal(p.stage,'12A.07.05');
 assert.equal(p.percentLoss(1000,700),30);assert.equal(p.percentLoss(1000,1000),0);
@@ -18,6 +18,8 @@ assert.equal(p.validateRow(row('aw',1.01,undefined,{recordSource:'instrument',sa
 assert.equal(p.validateRow(row('air_RH_percent',101)),false);
 assert.equal(p.validateRow(row('pH',7)),false);
 assert.equal(p.validateRow(row('pH',7,undefined,{recordSource:'instrument'})),true);
+assert.equal(p.validateRow(row('pH',7,undefined,{recordSource:'instrument',unit:'%'})),false);
+assert.equal(p.validateRow(row('pH',15,undefined,{recordSource:'instrument'})),false);
 const x=report([row('mass_g',700)]);assert.equal(x.lossPercent,30);assert.equal(x.measurementGaps.length,4);
 assert.equal(x.reviewState,'não verificado — uso operacional bloqueado');
 for(const key of ['scienceValidated','safetyValidation','legalApproval','operationalUse','recipeApproved'])assert.equal(x.statuses[key],false);

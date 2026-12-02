@@ -35,3 +35,6 @@ A suíte estática verifica a não integração com o aplicativo principal, aus�
 ## Conclusão
 
 A 12A.07.05 corrige defeitos de rastreabilidade, ordenação cronológica, verificação de entrada e semântica da interface, sem alterar a aplicação principal. **O protótipo permanece não operacional**, e seu próximo gate exigirá prova real de acessibilidade e especificação de vínculo por peça antes de qualquer eventual integração.
+
+### Retificação da CI #588
+O fixture de pH utilizava incorretamente a unidade `%`. O validador rejeitou corretamente a leitura. Corrigida a unidade para `adimensional` no gerador de fixtures, com regressões para pH em `%` e fora da faixa. Nenhuma regra de validação foi relaxada.
