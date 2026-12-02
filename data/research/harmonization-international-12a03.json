@@ -3,7 +3,7 @@
   "stage": "12A.03.02",
   "status": "research_only",
   "searchDate": "2026-12-01",
-  "scope": "extended_targeted_international_primary_study_screening_not_exhaustive",
+  "scope": "targeted_literature_screening_12a03m_not_exhaustive",
   "sources": [
     {
       "id": "INT-WOJCIAK-DOLATOWSKI-2016",
@@ -432,9 +432,146 @@
         "sourceProvidedByUser": true
       },
       "primaryExtractionId": "INT-GALICIAN-CHORIZO-2025-EXTRACT"
+    },
+    {
+      "id": "INT-TURKISH-BAY-SUCUK-2024",
+      "author": null,
+      "year": 2024,
+      "title": "Incorporating bay leaf extract (Laurus nobilis L.) and determining the quality attributes of Turkish fermented sausage (sucuk)",
+      "doi": "10.1002/fsn3.3929",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11016401/",
+      "country": "Turkey",
+      "publicationVenue": "Food Science & Nutrition",
+      "researchInstitution": "Cukurova University, Adana, Turkey",
+      "matrix": "sucuk fermentado bovino",
+      "ingredientIdentities": [
+        {
+          "catalogName": "Louro",
+          "studiedTaxon": "Laurus nobilis L.",
+          "studiedForm": "extratos aquosos/etanólicos concentrados de folhas secas",
+          "matchingPart": true,
+          "matchingCommercialForm": false
+        }
+      ],
+      "evidenceType": "experimental_sensory_comparison",
+      "sensoryMethod": "Avaliação sensorial de diferentes extratos de louro em sucuk fermentado, controle e comparador antioxidante; conferir tamanho painel no método.",
+      "findings": "Extratos de louro geraram atributos sensoriais globalmente similares a controle/comparador no experimento; resultados antioxidantes e aminas biogênicas dependem do tratamento e tempo, não comprovam proteção contra botulismo.",
+      "locator": "Texto PMC Materials and methods; 3.7 TBARS; 3.8 sensory characteristics; Conclusions",
+      "limits": "Extrato não equivale a folha culinária desidratada. Produto fermentado bovino com agentes de cura/processos específicos; não valida NaCl exclusivo. Estudos sobre aminas biogênicas não demonstram segurança microbiológica global.",
+      "countryValidatedAgainstAffiliation": true,
+      "verificationStatus": "pmc_full_text_read",
+      "evidenceProvenance": {
+        "level": "full_text_open",
+        "sources": [
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC11016401/"
+        ]
+      },
+      "scienceValidated": false,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false
+    },
+    {
+      "id": "INT-GERMAN-COOKED-SPICES-2020",
+      "author": "Huynh, D. B. T.; Krickmeier, J.; Schnaeckel, W.",
+      "year": 2020,
+      "title": "Effects of treatment temperatures on redox potential and sensory evaluation of different spices and herbs applied to cooked pork sausages",
+      "doi": "10.1002/jsfa.10316",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32031675/",
+      "country": "Germany",
+      "publicationVenue": "Journal of the Science of Food and Agriculture",
+      "researchInstitution": "Anhalt University of Applied Sciences, Bernburg, Germany",
+      "matrix": "linguiças suínas cozidas a 78 °C",
+      "ingredientIdentities": [
+        {
+          "catalogName": "Cominho",
+          "studiedTaxon": "Cuminum cyminum (nome botânico não especificado no resumo)",
+          "studiedForm": "condimento moído seco, em misturas com mostarda-preta e cebola ou pimenta-preta e levístico",
+          "matchingPart": null,
+          "matchingCommercialForm": null
+        },
+        {
+          "catalogName": "Mostarda",
+          "studiedTaxon": "mostarda-preta (Brassica nigra provável, a confirmar no texto integral)",
+          "studiedForm": "condimento moído seco em mistura com cebola e cominho",
+          "matchingPart": null,
+          "matchingCommercialForm": null
+        },
+        {
+          "catalogName": "Pimenta-do-reino",
+          "studiedTaxon": "Piper nigrum; forma preta",
+          "studiedForm": "pimenta moída em misturas com melissa e salsa ou cominho e levístico",
+          "matchingPart": true,
+          "matchingCommercialForm": null
+        },
+        {
+          "catalogName": "Cebola",
+          "studiedTaxon": "Allium cepa",
+          "studiedForm": "cebola desidratada moída",
+          "matchingPart": true,
+          "matchingCommercialForm": null
+        }
+      ],
+      "evidenceType": "experimental_sensory_comparison",
+      "sensoryMethod": "Quatro misturas de especiarias em linguiça cozida, avaliação sensorial; apenas resumo PubMed consultado.",
+      "findings": "Misturas em maior concentração experimental foram percebidas com aroma e sabor mais intensos e tiveram maior avaliação global. O desenho de misturas não identifica efeitos de cada ingrediente ou sinergia.",
+      "locator": "PubMed Abstract e afiliações; PMID 32031675",
+      "limits": "Dois ou três componentes por mistura, forma e espécie dependentes da formulação; não estimar efeito isolado de cominho/mostarda; nenhuma dose é recomendação e não se extrapola a maturados.",
+      "countryValidatedAgainstAffiliation": true,
+      "verificationStatus": "pubmed_bibliography_and_abstract_not_full_text",
+      "evidenceProvenance": {
+        "level": "bibliographic_and_abstract",
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/32031675/"
+        ],
+        "noFullTextClaim": true
+      },
+      "scienceValidated": false,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false
+    },
+    {
+      "id": "INT-NUTMEG-COOKED-2015",
+      "author": null,
+      "year": 2015,
+      "title": "Effect of nutmeg (Myristica fragrans) essential oil on the oxidative and microbial stability of cooked sausage during refrigerated storage",
+      "doi": null,
+      "url": "https://www.sciencedirect.com/science/article/pii/S0956713515000870",
+      "country": null,
+      "publicationVenue": "Food Control",
+      "researchInstitution": null,
+      "matrix": "linguiça cozida refrigerada",
+      "ingredientIdentities": [
+        {
+          "catalogName": "Noz-moscada",
+          "studiedTaxon": "Myristica fragrans",
+          "studiedForm": "óleo essencial, não noz-moscada ralada/pó",
+          "matchingPart": null,
+          "matchingCommercialForm": false
+        }
+      ],
+      "evidenceType": "experimental_sensory_comparison",
+      "sensoryMethod": "Avaliações sensoriais publicadas no resumo editorial para produtos armazenados até 60 dias; método integral não conferido.",
+      "findings": "Resultados editoriais associam óleo essencial de noz-moscada a mudanças na qualidade sensorial ao longo do armazenamento; magnitude e segurança requerem texto integral.",
+      "locator": "Resumo editorial, sem leitura da tabela experimental",
+      "limits": "Óleo essencial não equivale a noz seca; ensaio de linguiça cozida refrigerada não prova segurança de embutido seco ou substituição de nitrito.",
+      "countryValidatedAgainstAffiliation": false,
+      "verificationStatus": "publisher_abstract_only",
+      "evidenceProvenance": {
+        "level": "publisher_abstract_only",
+        "sources": [
+          "https://www.sciencedirect.com/science/article/pii/S0956713515000870"
+        ],
+        "noFullTextClaim": true
+      },
+      "scienceValidated": false,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false
     }
   ],
-  "sourceCount": 9,
+  "sourceCount": 12,
   "countryRule": "publication_venue_country_does_not_determine_research_origin",
   "promotedAssociations": [],
   "approvedDosages": [],
@@ -443,7 +580,7 @@
   "legalApproval": false,
   "operationalUse": false,
   "metadataAudit": {
-    "stage": "12A.03.02-J",
+    "stage": "12A.03.02-M",
     "date": "2026-12-02",
     "fullyVerifiableDOIs": [
       "INT-MUSTARD-DEODORIZED-2013",
@@ -462,11 +599,18 @@
       "INT-FENUGREEK-EMULSION-2022"
     ],
     "verifiedByPubMed": true,
-    "remainingUnverifiedOriginIds": [],
+    "remainingUnverifiedOriginIds": [
+      "INT-NUTMEG-COOKED-2015"
+    ],
     "resolvedInstitutionalRecord": "INT-GALICIAN-CHORIZO-2025",
     "articleFullTextsRemaining": [
       "INT-MUSTARD-DEODORIZED-2013"
     ],
-    "uploadedPdfReviewedSource": "INT-GALICIAN-CHORIZO-2025"
+    "uploadedPdfReviewedSource": "INT-GALICIAN-CHORIZO-2025",
+    "newInternationalStudies": [
+      "INT-TURKISH-BAY-SUCUK-2024",
+      "INT-GERMAN-COOKED-SPICES-2020",
+      "INT-NUTMEG-COOKED-2015"
+    ]
   }
 }

@@ -1038,3 +1038,6 @@ execFileSync(process.execPath,['tests/check-galician-factorial-estimability-12a0
 
 // 12A.03.02-L: full-catalog 37-row international/Brazilian source linkage integrity.
 execFileSync(process.execPath,['tests/check-spice-literature-crosswalk-12a03.cjs'],{stdio:'inherit'});
+
+// 12A.03.02-M: targeted Brazilian and international research without operational promotion.
+execFileSync(process.execPath,['tests/check-spice-targeted-round-12a03.cjs'],{stdio:'inherit'});

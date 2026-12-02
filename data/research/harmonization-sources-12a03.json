@@ -721,6 +721,39 @@
       "legalApproval": false,
       "operationalUse": false,
       "synergyValidated": false
+    },
+    {
+      "id": "BR-SILVEIRA-2012-EO",
+      "author": "Silveira, S. M.; Cunha Junior, A.; Scheuermann, G. N.; Secchi, F. L.; Vieira, C. R. W.",
+      "year": 2012,
+      "title": "Chemical composition and antimicrobial activity of essential oils from selected herbs cultivated in the South of Brazil against food spoilage and foodborne pathogens",
+      "doi": "10.1590/S0103-84782012000700026",
+      "url": "https://www.scielo.br/j/cr/a/ks5SHYyX3LzXJFnmRLsqHHk/?lang=en",
+      "country": "Brazil",
+      "matrix": "ensaios microbiológicos in vitro; não testou produto cárneo nesta publicação",
+      "form": "óleos essenciais de folhas de louro e canela, entre outros, extraídos de ervas cultivadas no Sul do Brasil",
+      "ingredients": [
+        "Louro",
+        "Canela"
+      ],
+      "additionalPlants": [
+        "Cinnamomum zeylanicum (folha)",
+        "Laurus nobilis (folha)"
+      ],
+      "evidenceType": "in_vitro_antimicrobial_not_meat",
+      "sensoryMethod": null,
+      "findings": "Atividade antibacteriana observada para óleos essenciais em ensaio laboratorial; não houve ensaio sensorial de produto cárneo nem validação de cura.",
+      "locator": "SciELO resumo e artigo texto integral; Métodos e Resultados, tabela de atividade",
+      "limits": "Óleo essencial de folha de canela não equivale a canela-casca em pó; louro como óleo não equivale a folha desidratada; ensaios in vitro não comprovam segurança ou conservação de carnes, especialmente Clostridium botulinum.",
+      "productIds": [],
+      "directCatalogProductEvidence": false,
+      "sourceType": "peer_reviewed_in_vitro_microbiology",
+      "verificationStatus": "scielo_html_abstract_and_methods_checked",
+      "scienceValidated": false,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false,
+      "synergyValidated": false
     }
   ],
   "excludedExtrapolations": [
@@ -737,7 +770,7 @@
   "legalApproval": false,
   "operationalUse": false,
   "scienceValidated": false,
-  "nextAction": "Conferir estudos brasileiros e internacionais em matrizes diretas, separando publicações complementares sem dupla contagem; confrontar pesquisadores da Universidade de Vigo e estudo galego com a versão integral, quando disponível.",
+  "nextAction": "Localizar primárias brasileiras em matrizes de carne para louro/canela e investigar anis/alcaravia/macis/estragão em preparações específicas; revisar separadamente registros genéricos indeterminados.",
   "searchRounds": [
     {
       "id": "BR-ROUND-01",
@@ -766,6 +799,10 @@
     {
       "id": "BR-ROUND-07",
       "description": "Conferido artigo acompanhante DOI 10.1590/S0101-20612011000100017: código T2 coentro/T3 BHT é confirmado por metodologia, resultados e trabalho pareado, mantendo erro no resumo do estudo ADQ."
+    },
+    {
+      "id": "BR-ROUND-08",
+      "description": "Busca em estudos do Brasil: Silveira et al. 2012, óleos essenciais de louro e canela in vitro; não extrapolar a linguiça ou harmonização. Outros estudos brasileiros de louro em linguiça citados em revisões ainda exigem acesso direto."
     }
   ]
 }
