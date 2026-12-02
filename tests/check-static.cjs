@@ -783,7 +783,7 @@ const sourceB=new Set(smokeB.sources.map(x=>x.id));assert.equal(sourceB.size,9);
 for(const s of smokeB.sources)assert.ok(s.url.startsWith('https://')&&s.access&&s.limit);
 for(const x of smokeB.studySummaries){assert.ok(sourceB.has(x.sourceId)&&x.matrix&&x.variables.length&&x.outcomes.length&&x.notComparableTo.length);assert.equal(x.safetyValidation,false);}
 for(const x of smokeB.odourDescriptors){assert.ok(x.compound&&x.plainDescriptors.length&&x.certainty);assert.equal(x.measuredInProject,null);for(const ref of x.sourceIds)assert.ok(sourceB.has(ref));}
-const allWoodIds=new Set(woods05.woodCandidates.map(x=>x.id));assert.equal(allWoodIds.size,22);
+const allWoodIds=new Set(woods05.woodCandidates.map(x=>x.id));assert.equal(allWoodIds.size,24);
 for(const x of smokeB.woodEvidenceCoverage){assert.ok(allWoodIds.has(x.woodId));assert.equal(x.validatedUse,false);assert.equal(x.knownPAH4ForOtherProducts,null);assert.equal(x.sensoryIntensity,null);}
 assert.equal(new Set(smokeB.woodEvidenceCoverage.map(x=>x.woodId)).size,22);
 assert.ok(smokeB.unretrievedSupplementaryTables.includes('S6'));
