@@ -55,19 +55,19 @@
     {
       "id": "POH2012_GLOW",
       "authorYear": "Pöhlmann et al. (2012)",
-      "doi": "10.1016/j.meatsci.2011.07.010",
+      "doi": "10.1016/j.meatsci.2011.06.024",
       "url": "https://pubmed.ncbi.nlm.nih.gov/21764224/",
       "endpoint": "Fumaça incandescente: umidade da madeira, velocidade de ventilação e densidade de fumaça",
-      "access": "resumo PubMed",
+      "access": "resumo PubMed; DOI conferido em PubMed PMID 21764224",
       "limit": "Temperaturas de fonte, câmara e produto são grandezas distintas"
     },
     {
       "id": "POH2013_GEN",
       "authorYear": "Pöhlmann et al. (2013)",
-      "doi": null,
+      "doi": "10.1016/j.foodcont.2013.05.005",
       "url": "https://www.sciencedirect.com/science/article/abs/pii/S0956713513002466",
       "endpoint": "Comparação de métodos de geração de fumaça em salsichas tipo Frankfurt",
-      "access": "resumo indexado; DOI não confirmado nesta rodada",
+      "access": "resumo indexado; DOI não confirmado nesta rodada; DOI conferido na página da editora",
       "limit": "Resultado de método não pode ser atribuído a espécie, e método sem identificação não libera segurança"
     },
     {
