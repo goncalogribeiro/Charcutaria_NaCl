@@ -977,3 +977,17 @@ execFileSync(process.execPath,['--check','src/maturation-prototype-12a07.js'],{s
 execFileSync(process.execPath,['tests/check-maturation-prototype.cjs'],{stdio:'inherit'});
 console.log('12A.07.06: piece identity, chronological provenance and negative safety gates verified');
 }
+
+
+// 12A.07.07: duplicate gravimetric events must be reconciled, not auto-selected.
+{
+const v=JSON.parse(fs.readFileSync('data/research/maturation-duplicate-audit-12a07.json','utf8'));
+assert.equal(v.stage,'12A.07.07');assert.equal(v.checks.length,5);
+for(const k of ['prototypeOnly'])assert.equal(v[k],true);
+for(const k of ['mainAppModified','pwaModified','persistenceEnabled','scienceValidated','safetyValidation','legalApproval','operationalUse','autoRelease'])assert.equal(v[k],false);
+for(const k of ['approvedWeightLoss','approvedAw','approvedShelfLife'])assert.equal(v[k],null);
+assert.ok(fs.readFileSync('src/maturation-prototype-12a07.js','utf8').includes('massDates.has(instant)'));
+execFileSync(process.execPath,['tests/check-maturation-prototype.cjs'],{stdio:'inherit'});
+assert.ok(fs.readFileSync('docs/AUDITORIA-12A-07-07.md','utf8').includes('fuso'));
+console.log('12A.07.07: duplicate absolute timestamps rejected and safety gates retained');
+}

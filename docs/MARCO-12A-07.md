@@ -26,3 +26,6 @@ Registrada [AUDITORIA-12A-07-05.md](AUDITORIA-12A-07-05.md) e `data/research/mat
 
 ### 12A.07.06 — Rastreabilidade por peça (01/12/2026)
 Após aprovação dos workflows #590 e #591 da correção do pH, foi identificado risco de combinação indevida de pesagens de peças diferentes do mesmo lote. A [AUDITORIA-12A-07-06.md](AUDITORIA-12A-07-06.md) documenta a exigência de `pieceId`, dados rastreáveis de massa inicial e coerência temporal, com testes negativos. O protótipo permanece isolado, sem armazenamento, sem integração em `index.html`, sem parâmetros de maturação aprovados e sem classificação de inocuidade.
+
+### 12A.07.07 — Reconciliação de duplicidades temporais (01/12/2026)
+Aprovados #592/#593. Registrada [AUDITORIA-12A-07-07.md](AUDITORIA-12A-07-07.md), com rejeição de pesagens duplicadas no mesmo instante absoluto (mesmo que horários estejam em fusos distintos) e rejeição de dados que contradizem a massa inicial; testes de regressão em `tests/check-maturation-prototype.cjs`. Protótipo isolado, sem persistência, integração ou aprovação de segurança alimentar.

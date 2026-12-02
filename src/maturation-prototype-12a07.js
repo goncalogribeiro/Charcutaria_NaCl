@@ -55,6 +55,9 @@ if(!readings.every(validateRow))throw new TypeError('Medição inválida ou sem 
 if(readings.some(x=>x.parameter==='mass_g'&&x.pieceId!==input.pieceId))throw new TypeError('Pesagens pertencem a peças diferentes ou não identificadas');
 if(input.initialMassG!==null&&input.initialMassG!==undefined&&readings.some(x=>x.parameter==='mass_g'&&Date.parse(x.measuredAt)<Date.parse(input.initialMeasuredAt)))throw new TypeError('Pesagem atual anterior à medição da massa inicial');
 const massReadings=readings.filter(x=>x.parameter==='mass_g'&&x.detectionQualifier==='numeric');
+const massDates=new Set();
+for(const reading of massReadings){const instant=Date.parse(reading.measuredAt);if(massDates.has(instant))throw new TypeError('Pesagens duplicadas no mesmo instante: reconciliação documental necessária');massDates.add(instant);}
+if(input.initialMassG!==null&&input.initialMassG!==undefined&&massReadings.some(x=>Date.parse(x.measuredAt)===Date.parse(input.initialMeasuredAt)&&x.value!==input.initialMassG))throw new TypeError('Massa inicial e medição corrente contraditórias no mesmo instante');
 massReadings.sort((a,b)=>Date.parse(a.measuredAt)-Date.parse(b.measuredAt));
 if(input.startedAt&&massReadings.some(x=>Date.parse(x.measuredAt)<Date.parse(input.startedAt)))throw new TypeError('Pesagem anterior ao início do lote');
 if(input.startedAt&&input.initialMassG!==null&&input.initialMassG!==undefined&&Date.parse(input.initialMeasuredAt)<Date.parse(input.startedAt))throw new TypeError('Massa inicial anterior ao início do lote');
@@ -69,7 +72,7 @@ if(!measured('water_phase_salt_percent'))gaps.push('Sal na fase aquosa não medi
 if(!measured('core_temperature_C'))gaps.push('Temperatura do núcleo não medida: tratamento térmico não verificado, quando aplicável');
 return {batchId:input.batchId,pieceId:input.pieceId||null,productFamilyId:input.productFamilyId,readingsCount:readings.length,lossPercent:loss,measurementGaps:gaps,reviewState:'não verificado — uso operacional bloqueado',statuses:{...statuses}};
 }
-const api=Object.freeze({stage:'12A.07.05',percentLoss,validateRow,buildReport,forbiddenComputedFields:forbidden,statuses});
+const api=Object.freeze({stage:'12A.07.07',percentLoss,validateRow,buildReport,forbiddenComputedFields:forbidden,statuses});
 if(typeof module!=='undefined'&&module.exports)module.exports=api;
 if(global&&typeof global==='object')global.CharcutariaMaturationPrototype=api;
 })(typeof window!=='undefined'?window:null);
