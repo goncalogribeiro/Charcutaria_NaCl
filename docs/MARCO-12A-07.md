@@ -5,12 +5,13 @@
 | Etapa | Escopo | Estado |
 |---|---|---|
 | [12A.07.01](AUDITORIA-12A-07-01.md) | Base de transferência de massa, NaCl, aw, RH, case hardening e indicadores mensuráveis; artigos Brasil/SC | **Primeira rodada documental registrada** |
-| 12A.07.02 | Evidência por família de processo, auditoria de instrumentos, desigualdade núcleo/periferia e limitação dos modelos | Pendente |
-| 12A.07.03 | Especificação de acompanhamento não operacional, registro de dados e critérios de não inferência | Pendente |
-| 12A.03 | Harmonização carnes-especiarias | Posterior |
+| 12A.07.02 | Evidência por família de processo, auditoria de instrumentos, desigualdade núcleo/periferia e limitação dos modelos | Rodada documental registrada |
+| 12A.07.03 | Especificação de acompanhamento não operacional, registro de dados e critérios de não inferência | Rodada documental registrada |
+| 12A.07.04–08 | Protótipo isolado e auditorias | CI aprovada; não operacional |
+| 12A.03 | Harmonização carnes-especiarias | Próxima frente documental |
 | 12A.04 | Formulações/receitas | Bloqueada até gates pertinentes |
 
-Referências e dados: `data/research/maturation-drying-12a07.json`. Nenhuma métrica operacional de aw, sal na fase aquosa ou estabilidade derivada de massa. A matriz `gates[]` não é regra automatizada de aprovação do produto. Estudo brasileiro de SC com 13 locais, 12 registros textuais transcritos sem criar o 13º; reconstruir na 12A.07.02 somente após inspeção da fonte. Preservar resultados como **corte transversal**, não curvas.
+Referências e dados: `data/research/maturation-drying-12a07.json`. Nenhuma métrica operacional de aw, sal na fase aquosa ou estabilidade derivada de massa. A matriz `gates[]` não é regra automatizada de aprovação do produto. Estudo brasileiro de SC com 13 locais: 13/13 registros após retificação na 12A.07.02. Preservar resultados como **corte transversal**, não curvas.
 
 ### 12A.07.02 — Comparação por famílias e retificação do estudo catarinense (01/12/2026)
 Registrada [AUDITORIA-12A-07-02.md](AUDITORIA-12A-07-02.md), dados em `data/research/maturation-family-gates-12a07.json`: oito famílias F01–F08, nove classes de medição, oito referências, e a **Tabela 1 de Degenhardt et al. (2021) completa (13/13)** pela adição de L13 na 12A.07.01. Manta ovina de Pedrosa et al. (2009), pesquisa brasileira, demonstra aw alta em amostras e necessidade de frio. Não são metas de processo nem prova de estabilidade. Próxima **12A.07.03**: especificação de monitoramento sem inferência de segurança.
@@ -32,3 +33,6 @@ Aprovados #592/#593. Registrada [AUDITORIA-12A-07-07.md](AUDITORIA-12A-07-07.md)
 
 ### 12A.07.08 — Calendário real e posição de amostragem (01/12/2026)
 Os workflows #594/#595 passaram. [AUDITORIA-12A-07-08.md](AUDITORIA-12A-07-08.md): corrigida a aceitação de datas calendáricas impossíveis e restringidos dados de aw, pH, umidade, NaCl, WPS e temperatura central sem posição de amostra. Mantidas rejeição de duplicidade de pesagem, identidade por peça e ausência de inferência sanitária. Protótipo permanece isolado.
+
+## Transição 12A.07 → 12A.03
+CI #596/#597 aprovada no HEAD técnico 329e78869fd45f5ae17297c9b1dd878b36ea10e2. Protótipo congelado como demonstrativo não operacional, com limitações preservadas. Ver [novo marco de transição](MARCO-TRANSICAO-12A-07-12A-03-2026-12-01.md).

@@ -155,3 +155,6 @@ Workflow 451 aprovado: static e 34/34 Playwright. Aceitação funcional com ress
 
 ## ADITIVO DE CRONOGRAMA 01/12/2026 — CONSERVAÇÃO ANTES DE FORMULAÇÃO
 A ordem das tarefas do 12A foi reorganizada por deliberação do responsável pelo projeto. P51–P60 e sequência atualizada: **[MARCO-12A-CONSERVACAO-BARREIRAS-2026-12-01.md](MARCO-12A-CONSERVACAO-BARREIRAS-2026-12-01.md)**. A nota antiga de próximas frentes é histórica, não o cronograma ativo. Preservar P33, controles de segurança e rastreabilidade.
+
+## Transição documental 12A.07 → 12A.03
+Consultar [marco atualizado](MARCO-TRANSICAO-12A-07-12A-03-2026-12-01.md) e [prompt de retomada](PROMPT-RETOMADA-12A-03-2026-12-01.md). CI #596/#597 aprovada; nenhuma autorização operacional.
