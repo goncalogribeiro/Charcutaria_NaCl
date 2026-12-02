@@ -31,7 +31,12 @@
     "coverageNote": "Presença de ao menos um estudo contextual por grupo; não é cobertura exaustiva de condimentos, espécies, processos ou produtos.",
     "directProductMatrixStudiesFound": true,
     "directProductMatrixStudiesSafeToPromote": 0,
-    "quarantinedTreatmentConflicts": 1
+    "quarantinedTreatmentConflicts": 1,
+    "vegetableCureNotNaClOnly": true,
+    "fullTextCheckedForNewStudies": [
+      "BR-KAWSKI-2017",
+      "BR-MATOS-2015"
+    ]
   },
   "evidenceRecords": [
     {
@@ -438,6 +443,101 @@
       "legalApproval": false,
       "operationalUse": false,
       "synergyValidated": false
+    },
+    {
+      "id": "BR-KAWSKI-2017",
+      "author": "Kawski, V. L.; Bertol, T. M.; Santos, M. J. H.; Sawitzki, M. C.; Fiorentini, A. M.; Coldebella, A.; Agnes, I. B. L.",
+      "year": 2017,
+      "title": "Sensory and physicochemical characteristics of salamis added with vegetable-based curing ingredients",
+      "doi": "10.1590/0103-8478cr20151510",
+      "url": "https://www.scielo.br/j/cr/a/7VGfdcrw44mvr7DNYvXHRRQ/?lang=en",
+      "country": "Brazil",
+      "matrix": "salame colonial suíno, fermentado e maturado",
+      "form": "extrato oleoso desodorizado de alecrim; ingredientes comerciais Veg 503/504 à base de aipo e sal marinho, fontes de nitrato/nitrito",
+      "ingredients": [
+        "Alecrim"
+      ],
+      "additionalPlants": [
+        "Apium graveolens (ingrediente de cura à base de aipo, NÃO semente de aipo identificada)"
+      ],
+      "evidenceType": "experimental_sensory_comparison",
+      "sensoryMethod": "teste de preferência e comparação múltipla em diferentes tempos de maturação; 4 lotes por tratamento",
+      "findings": "Não houve diferença sensorial significativa entre tratamentos aos 30 dias, mas havia sal de cura convencional e/ou ingredientes vegetais fornecedores de nitrato/nitrito nas três formulações.",
+      "locator": "Resumo, Materials and Methods (Preparation of salamis), Results (sensory characteristics), Conclusions",
+      "limits": "O tratamento com extrato de alecrim incluía sal de cura. O tratamento com aipo fornecia nitrato/nitrito por ingredientes vegetais, não NaCl isolado; sensorial ≠ inocuidade. Não há equivalência entre extrato e alecrim inteiro, nem entre aipo em pó comercial e semente de aipo. Legislação citada em 2017 exige conferência atualizada.",
+      "productIds": [
+        "suina-salame"
+      ],
+      "directCatalogProductEvidence": false,
+      "curingClassification": "C2_or_C3_not_C1",
+      "sourceType": "peer_reviewed_experimental",
+      "verificationStatus": "full_html_methods_checked",
+      "scienceValidated": false,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false,
+      "synergyValidated": false
+    },
+    {
+      "id": "BR-BORTOLOTTO-2018",
+      "author": "Bortolotto, F. C. K.; Ceccoti, S. P. C.; Orso, P. B.; Wolupeck, H. L.; Holley, R. A.; Luciano, F. B.; Macedo, R. E. F.",
+      "year": 2018,
+      "title": "Combined effects of garlic essential oil and allyl isothiocyanate against Escherichia coli O157:H7 in vitro and in pork sausage",
+      "doi": "10.1590/0103-8478cr20180233",
+      "url": "https://www.scielo.br/j/cr/a/zwrYjkCW3JHXt74zPfNP7Vy/?format=pdf&lang=en",
+      "country": "Brazil",
+      "matrix": "linguiça suína fresca experimental refrigerada",
+      "form": "óleo essencial de alho + isotiocianato de alila (substância isolada, não mostarda de cozinha)",
+      "ingredients": [
+        "Alho"
+      ],
+      "additionalPlants": [
+        "isotiocianato de alila — não equivale a semente ou pasta de mostarda"
+      ],
+      "evidenceType": "process_matrix_confounder",
+      "sensoryMethod": "relato de pequenas alterações de sabor/aparência; não equiparar a painel hedônico de harmonização",
+      "findings": "Sinergia antimicrobiana in vitro contra E. coli O157:H7, no sistema testado; redução bacteriana em linguiça sob condições experimentais específicas, sem ensaio de botulismo.",
+      "locator": "Resumo; Materials and methods; Results and Discussion, Tables 1–3",
+      "limits": "Sinergia antimicrobiana não é sinergia sensorial. Óleo essencial não equivale a alho seco/fresco; isotiocianato puro não equivale a mostarda. Desafio com E. coli não valida controle de Clostridium botulinum nem substituição de cura.",
+      "productIds": [],
+      "directCatalogProductEvidence": false,
+      "sourceType": "peer_reviewed_microbiological_challenge",
+      "verificationStatus": "abstract_and_pdf_opened",
+      "scienceValidated": false,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false,
+      "synergyValidated": false
+    },
+    {
+      "id": "BR-MATOS-2015",
+      "author": "Matos Junior, F. E.; Thomazini, M.; Trindade, M. A.; outros coautores a conferir",
+      "year": 2015,
+      "title": "Aplicação de vitamina C livre e encapsulada por spray chilling em salsicha de carne de frango: características físico-químicas, estabilidade e aceitação sensorial",
+      "doi": "10.1590/1981-6723.5615",
+      "url": "https://www.scielo.br/j/bjft/a/Yqn5HbrtK7zSVwFfQH85Vhw/?lang=pt",
+      "country": "Brazil",
+      "matrix": "salsicha cozida de carne de frango",
+      "form": "alho desidratado e cebola in natura presentes nas formulações, mas não randomizados como fatores individuais",
+      "ingredients": [
+        "Alho seco",
+        "Cebola"
+      ],
+      "additionalPlants": [],
+      "evidenceType": "process_matrix_confounder",
+      "sensoryMethod": "aceitação sensorial de tratamentos vitamina C livre/encapsulada/controle",
+      "findings": "Autores observaram aroma e sabor marcantes associados a cebola e alho desidratado, mas o ensaio comparou formas de vitamina C, não comparou doses desses condimentos.",
+      "locator": "Seção 3 (Análise sensorial), Tabela 8, Conclusões",
+      "limits": "Sem isolamento causal do alho ou cebola; salsicha cozida de frango não é jerky, salame ou defumado; a publicação não valida segurança, compatibilidade ou dose das especiarias.",
+      "productIds": [],
+      "directCatalogProductEvidence": false,
+      "sourceType": "peer_reviewed_process_study",
+      "verificationStatus": "full_html_sensory_section_checked",
+      "scienceValidated": false,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false,
+      "synergyValidated": false
     }
   ],
   "excludedExtrapolations": [
@@ -454,7 +554,7 @@
   "legalApproval": false,
   "operationalUse": false,
   "scienceValidated": false,
-  "nextAction": "Completar pesquisa por todos os 37 condimentos, resolver discrepância intradocumental de T2/T3 em Marangoni & Moura 2011, verificar textos integrais restantes e trabalhos internacionais; não promover resultados.",
+  "nextAction": "Revisar estudos internacionais e as lacunas de forma/parte para 37 condimentos, sem classificar cura vegetal como NaCl exclusivo.",
   "searchRounds": [
     {
       "id": "BR-ROUND-01",
@@ -467,6 +567,10 @@
     {
       "id": "BR-ROUND-03",
       "description": "Textos integrais originais SciELO: salame com óleo de coentro e linguiça fresca com óleo de orégano; discrepância T2/T3 em quarentena."
+    },
+    {
+      "id": "BR-ROUND-04",
+      "description": "Kawski et al. 2017 salame colonial alecrim/aipo fonte nitrato-nitrito; Bortolotto et al. 2018 efeito antimicrobiano e não sensorial; Matos Junior et al. 2015 alho seco + cebola não randomizados."
     }
   ]
 }

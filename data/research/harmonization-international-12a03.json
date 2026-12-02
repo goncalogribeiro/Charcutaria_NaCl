@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "stage": "12A.03.02",
+  "status": "research_only",
+  "searchDate": "2026-12-01",
+  "scope": "initial_international_primary_study_crosswalk_not_exhaustive",
+  "sources": [
+    {
+      "id": "INT-WOJCIAK-DOLATOWSKI-2016",
+      "author": "Wójciak, K. M.; Dolatowski, Z. J.",
+      "year": 2016,
+      "title": "Evaluation of natural preservatives in combination with acid whey for use in fermented sausage",
+      "doi": "10.1590/0103-9016-2015-0087",
+      "url": "https://www.scielo.br/j/sa/a/s5HyfGswZxh9CzJN6kSQWWQ/?lang=en",
+      "country": "Poland",
+      "publicationVenue": "Scientia Agricola (Brazil)",
+      "researchInstitution": "University of Life Sciences in Lublin, Poland",
+      "matrix": "embutido fermentado modelo",
+      "ingredientIdentities": [
+        {
+          "catalogName": "Mostarda em semente",
+          "studiedTaxon": "Sinapis alba L.",
+          "studiedForm": "extrato etanólico de sementes secas",
+          "matchingPart": true,
+          "matchingCommercialForm": false
+        },
+        {
+          "catalogName": "Zimbro",
+          "studiedTaxon": "Juniperus communis L.",
+          "studiedForm": "extrato de gálbulos secos",
+          "matchingPart": true,
+          "matchingCommercialForm": false
+        },
+        {
+          "catalogName": "Alecrim",
+          "studiedTaxon": "Rosmarinus officinalis L.",
+          "studiedForm": "extrato de folhas secas",
+          "matchingPart": true,
+          "matchingCommercialForm": false
+        }
+      ],
+      "evidenceType": "experimental_sensory_comparison",
+      "sensoryMethod": "avaliação de odor rançoso, sabor e qualidade global em embutido fermentado com soro ácido",
+      "findings": "Em algumas condições, extratos de mostarda e alecrim reduziram notas de ranço em relação ao controle.",
+      "locator": "Abstract; Materials and Methods; Results, Figura 2; identificação das afiliações",
+      "limits": "Experimento polonês apesar de publicado em periódico brasileiro. Soro ácido compõe o sistema de conservação. Extratos não equivalem a especiarias integrais e resultados não validam conservação com NaCl exclusivo.",
+      "countryValidatedAgainstAffiliation": true,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false,
+      "scienceValidated": false
+    },
+    {
+      "id": "INT-GOK-CAGLAR-TOMAR-2021",
+      "author": "Gök, V.; Çağlar, M. Y.; Tomar, O.",
+      "year": 2021,
+      "title": "Comparison of chemical properties, antioxidant capacity, and phenolic acids of autoclaved and unautoclaved ground mustard seeds",
+      "doi": "10.1590/fst.09020",
+      "url": "https://www.scielo.br/j/cta/a/SqwSGPQVyspQmH7jsMbktCr/?format=html&lang=en&ilang=en",
+      "country": "Turkey",
+      "publicationVenue": "Food Science and Technology (Campinas, Brazil)",
+      "matrix": "sementes de mostarda moídas; sem produto cárneo",
+      "ingredientIdentities": [
+        {
+          "catalogName": "Mostarda em semente",
+          "studiedTaxon": "Sinapis alba, Brassica nigra e Brassica juncea",
+          "studiedForm": "sementes moídas, autoclavadas ou não",
+          "matchingPart": true,
+          "matchingCommercialForm": null
+        }
+      ],
+      "evidenceType": "chemical_characterization_only",
+      "sensoryMethod": null,
+      "findings": "Perfil fenólico e capacidade antioxidante dependem da espécie e do processamento; não houve avaliação sensorial cárnea.",
+      "locator": "Resumo; Material and methods; Tables 1–3",
+      "limits": "Não é evidência brasileira por local da publicação, não é ensaio sensorial e não fornece eficácia sanitária em carne.",
+      "countryValidatedAgainstAffiliation": true,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false,
+      "scienceValidated": false
+    }
+  ],
+  "sourceCount": 2,
+  "countryRule": "publication_venue_country_does_not_determine_research_origin",
+  "promotedAssociations": [],
+  "approvedDosages": [],
+  "scienceValidated": false,
+  "safetyValidation": false,
+  "legalApproval": false,
+  "operationalUse": false
+}

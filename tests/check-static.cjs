@@ -1011,3 +1011,6 @@ for (const p of ['tests/check-harmonization-inventory.cjs','tests/check-harmoniz
 
 // 12A.03.02-C: independently verify complete 37-spice documentary matrix.
 require('node:child_process').execFileSync(process.execPath,['tests/check-spice-coverage-12a03.cjs'],{stdio:'inherit'});
+
+// 12A.03.02-D: source origin and 13-gap reconciliation invariants.
+execFileSync(process.execPath,['tests/check-spice-gap-reconciliation-12a03.cjs'],{stdio:'inherit'});

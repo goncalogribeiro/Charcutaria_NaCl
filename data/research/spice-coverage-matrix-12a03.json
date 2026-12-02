@@ -11,7 +11,7 @@
   ],
   "counts": {
     "spiceEntries": 37,
-    "withRelatedBrazilianScreening": 13,
+    "withRelatedBrazilianScreening": 14,
     "withDirectRelatedExperimentalStudy": 12,
     "withPhytochemicalRecord": 17,
     "verifiedProductSpecificSensoryAssociations": 0,
@@ -74,7 +74,8 @@
       "phytochemicalRecordIds": [],
       "brazilianScreeningIds": [
         "BR-PREPARACOES-2015",
-        "BR-CARRARO-2012"
+        "BR-CARRARO-2012",
+        "BR-MATOS-2015"
       ],
       "directSensoryStudyIds": [
         "BR-CARRARO-2012"
@@ -100,7 +101,8 @@
       ],
       "phytochemicalRecordIds": [],
       "brazilianScreeningIds": [
-        "BR-PREPARACOES-2015"
+        "BR-PREPARACOES-2015",
+        "BR-BORTOLOTTO-2018"
       ],
       "directSensoryStudyIds": [],
       "relevantMatrixAndFormConfirmed": false,
@@ -425,11 +427,13 @@
         "ERIC23-garlic"
       ],
       "phytochemicalRecordIds": [],
-      "brazilianScreeningIds": [],
+      "brazilianScreeningIds": [
+        "BR-MATOS-2015"
+      ],
       "directSensoryStudyIds": [],
       "relevantMatrixAndFormConfirmed": false,
       "sourceSpecificSensoryReviewComplete": false,
-      "coverageState": "gap_not_yet_verified",
+      "coverageState": "contextual_screening_only",
       "sensoryCompatibilityScore": null,
       "synergyValidated": false,
       "scienceValidated": false,
@@ -524,11 +528,13 @@
       "brazilianScreeningIds": [
         "BR-BORBA-2012",
         "BR-AMARAL-2025",
-        "BR-PREPARACOES-2015"
+        "BR-PREPARACOES-2015",
+        "BR-KAWSKI-2017"
       ],
       "directSensoryStudyIds": [
         "BR-BORBA-2012",
-        "BR-AMARAL-2025"
+        "BR-AMARAL-2025",
+        "BR-KAWSKI-2017"
       ],
       "relevantMatrixAndFormConfirmed": false,
       "sourceSpecificSensoryReviewComplete": false,
@@ -1024,7 +1030,9 @@
     "Registros fitoquímicos de óleo essencial não são avaliações hedônicas da carne",
     "Estudo em matriz relacionada não estabelece dosagem ou harmonização do produto do catálogo",
     "Não confundir os T2/T3 do estudo de Marangoni e Moura (2011); tratamento está em quarentena",
-    "Todos os 37 condimentos estão representados na matriz, mas cobertura bibliográfica permanece incompleta"
+    "Todos os 37 condimentos estão representados na matriz, mas cobertura bibliográfica permanece incompleta",
+    "Kawski et al. (2017): produto comercial à base de aipo como fonte de nitrato/nitrito NÃO corresponde à semente de aipo do cadastro nem ao NaCl isolado.",
+    "Bortolotto et al. (2018): sinergia antibacteriana in vitro não demonstra sinergia hedônica."
   ],
   "promotedAssociations": [],
   "approvedDosages": [],
