@@ -1,0 +1,171 @@
+{
+  "schemaVersion": 1,
+  "stage": "12A.03.01",
+  "status": "research_only",
+  "baselineCommit": "b59b9f8ee9b0941a105ddfdac14bb396089be860",
+  "scope": "catalog_inventory_and_scientific_reconciliation",
+  "sourceFiles": [
+    "data/catalog/meats.js",
+    "data/catalog/ingredients.js",
+    "src/catalog.js",
+    "data/references/audit.json",
+    "data/references/taxonomy.json",
+    "data/references/phytochemistry.json"
+  ],
+  "counts": {
+    "groups": 4,
+    "materials": 16,
+    "products": 29,
+    "additionalMaterialCandidates": 2,
+    "additionalProductCandidates": 13,
+    "ingredientEntries": 43,
+    "spices": 37,
+    "complementary": 6,
+    "distinctLegacyProductIngredientNames": 15,
+    "unmatchedLegacyProductIngredientNames": 0,
+    "taxonomyRecords": 43,
+    "auditSources": 13,
+    "auditClaims": 92,
+    "phytochemistrySources": 18,
+    "phytochemistryRecords": 58,
+    "plainLanguageDescriptors": 16
+  },
+  "productsByGroup": {
+    "suina": 10,
+    "bovina": 9,
+    "ovina": 5,
+    "aves": 5
+  },
+  "ingredientNamesInLegacyProducts": [
+    "Pimenta-do-reino",
+    "Alho seco",
+    "Açúcar mascavo",
+    "Zimbro",
+    "Louro",
+    "Noz-moscada",
+    "Alecrim",
+    "Erva-doce",
+    "Alho fresco",
+    "Páprica doce",
+    "Coentro",
+    "Mostarda",
+    "Feno-grego",
+    "Tomilho",
+    "Sálvia"
+  ],
+  "taxonomicReconciliation": [
+    {
+      "names": [
+        "Anis",
+        "Erva-doce"
+      ],
+      "taxa": [
+        "Pimpinella anisum L.",
+        "Foeniculum vulgare Mill."
+      ],
+      "status": "distinct_species"
+    },
+    {
+      "names": [
+        "Pimenta-do-reino",
+        "Pimenta-branca",
+        "Pimenta-do-reino preta ou branca"
+      ],
+      "taxa": [
+        "Piper nigrum L."
+      ],
+      "status": "same_taxon_different_processing"
+    },
+    {
+      "names": [
+        "Macis",
+        "Noz-moscada"
+      ],
+      "taxa": [
+        "Myristica fragrans Houtt."
+      ],
+      "status": "same_species_different_part"
+    },
+    {
+      "names": [
+        "Mostarda",
+        "Mostarda em semente"
+      ],
+      "taxa": [
+        "Sinapis / Brassica"
+      ],
+      "status": "species_indeterminate"
+    },
+    {
+      "names": [
+        "Páprica doce",
+        "Páprica defumada",
+        "Páprica não especificada",
+        "Pimenta-calabresa"
+      ],
+      "taxa": [
+        "Capsicum spp."
+      ],
+      "status": "species_and_processing_require_review"
+    }
+  ],
+  "sourceScreening": [
+    {
+      "id": "BR-ROCCO-1996",
+      "author": "Rocco, S. C.",
+      "year": 1996,
+      "country": "Brazil",
+      "title": "Embutidos, frios e defumados",
+      "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/handle/doc/114148",
+      "evidenceType": "technical_manual",
+      "matrix": "processed meats",
+      "sensoryMethod": null,
+      "locator": "Embrapa metadata; Condimentos chapter",
+      "limitations": "Not sensory interaction trial; page-specific extraction pending"
+    },
+    {
+      "id": "BR-AVES-2012",
+      "author": null,
+      "year": 2012,
+      "country": "Brazil",
+      "title": "Características físico-químicas e sensoriais de embutido fresco de aves de descarte preparado com diferentes antioxidantes naturais",
+      "url": "https://www.scielo.br/j/rbspa/a/tMYz7k7YKD4zTFSYCnSnt4G/abstract/?ilang=pt_BR&lang=pt",
+      "evidenceType": "experimental_sensory_abstract",
+      "matrix": "fresh sausage from spent hens",
+      "ingredients": [
+        "rosemary",
+        "clove",
+        "oregano"
+      ],
+      "sensoryMethod": null,
+      "locator": "abstract",
+      "limitations": "Fresh sausage is not dried or smoked poultry; full text, methods and numeric tables pending"
+    },
+    {
+      "id": "BR-FERMENTADO-2008",
+      "author": null,
+      "year": 2008,
+      "country": "Brazil",
+      "title": "Desenvolvimento de embutido fermentado por Lactobacillus probióticos: características de qualidade",
+      "url": "https://www.scielo.br/j/cta/a/T4BVRQrJxHR4wr3hNVQFgKM/?format=html&ilang=pt_BR",
+      "evidenceType": "process_sensory_context",
+      "matrix": "fermented sausage",
+      "sensoryMethod": null,
+      "locator": "abstract",
+      "limitations": "Starter culture comparison, not evidence for spice pairing"
+    }
+  ],
+  "promotedAssociations": [],
+  "approvedDosages": [],
+  "compatibilityScores": [],
+  "synergyClaims": [],
+  "unknownPolicy": "null_not_zero",
+  "safetyStrategy": "C0_undetermined",
+  "scienceValidated": false,
+  "safetyValidation": false,
+  "legalApproval": false,
+  "operationalUse": false,
+  "recipeApproved": false,
+  "prototypeIntegrated": false,
+  "nextStage": "12A.03.02"
+}
