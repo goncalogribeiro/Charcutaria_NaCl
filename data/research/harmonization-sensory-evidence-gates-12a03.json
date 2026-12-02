@@ -86,7 +86,7 @@
   "legalApproval": false,
   "operationalUse": false,
   "reviewStatus": {
-    "stage": "12A.03.02-J",
+    "stage": "12A.03.03-methodology-preparation",
     "sourceIntegrityRule": "A DOI/affiliation can be promoted only with a directly accessible bibliographic record; abstracts remain abstracts.",
     "confirmedPrimarySources": [
       "INT-ORANGE-REDUCING-2025",
@@ -101,6 +101,9 @@
     "nonIndependentCompanion": "BR-MARANGONI-MOURA-2011-ANTIOX",
     "fullTextReceivedFromUser": [
       "INT-GALICIAN-CHORIZO-2025"
-    ]
+    ],
+    "designContrastGate": "full_binary_factorial_required_for_three_way_interaction",
+    "exemplarSourceId": "INT-GALICIAN-CHORIZO-2025",
+    "inferredSynergyApproved": false
   }
 }

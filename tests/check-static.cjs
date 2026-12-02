@@ -1032,3 +1032,6 @@ execFileSync(process.execPath,['tests/check-harmonization-study-dependency-12a03
 
 // 12A.03.02-J: verified original Galician chorizo PDF, treatment/replication and safety gates.
 execFileSync(process.execPath,['tests/check-galician-primary-pdf-12a03.cjs'],{stdio:'inherit'});
+
+// 12A.03.02-K: factorial rank and causal contrast limitations for future 12A.03.03.
+execFileSync(process.execPath,['tests/check-galician-factorial-estimability-12a03.cjs'],{stdio:'inherit'});

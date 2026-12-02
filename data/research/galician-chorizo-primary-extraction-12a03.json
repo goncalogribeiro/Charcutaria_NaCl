@@ -103,7 +103,8 @@
       "ripening": "21 d a 12°C e 75% UR"
     },
     "experimentalValuesNotRecommendedDoses": true,
-    "notOperationalRecipe": true
+    "notOperationalRecipe": true,
+    "factorialEstimabilityPath": "data/research/galician-chorizo-factorial-estimability-12a03.json"
   },
   "results": {
     "pH_21d_by_batch": {
@@ -150,7 +151,13 @@
     "lipidOxidation": "Não foram observadas diferenças significativas entre as cinco formulações no dia 30, para índices de peróxido e TBA (P>0.05).",
     "lipolysisProteolysis": "Nos tratamentos com alho, especialmente C/E, maiores concentrações de aminoácidos livres e ácidos graxos livres; hipótese de estímulo microbiano carece de caracterização microbiológica independente.",
     "aw": "Medida pelo instrumento; gráfico Fig.1 p.4 mostra queda ao longo dos 30d. Valores precisos por tratamento não extraídos sem tabela integral.",
-    "interactionLimitation": "A interação estatística ANOVA tempo×formula não equivale a interação/sinergia alho×orégano×páprica; desenho A/B/C/D/E não possui todas combinações fatoriais."
+    "interactionLimitation": "A interação estatística ANOVA tempo×formula não equivale a interação/sinergia alho×orégano×páprica; desenho A/B/C/D/E não possui todas combinações fatoriais.",
+    "synergyIdentifiableFromDesign": false,
+    "conditionalSingleAdditionContrasts": [
+      "B_minus_A",
+      "C_minus_A",
+      "D_minus_A"
+    ]
   },
   "citations": [
     {

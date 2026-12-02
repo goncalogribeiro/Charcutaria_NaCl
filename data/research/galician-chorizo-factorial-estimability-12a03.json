@@ -1,0 +1,159 @@
+{
+  "schemaVersion": 1,
+  "stage": "12A.03.03",
+  "status": "methodology_preparation_only_not_gate_approved",
+  "sourceId": "INT-GALICIAN-CHORIZO-2025",
+  "sourcePrimaryExtraction": "data/research/galician-chorizo-primary-extraction-12a03.json",
+  "sourceSha256": "2224415ade28ff6dd2bf224b5ec624f29ef37d20a9fe17b066cdde0bd2133b75",
+  "baselineMatrix": "suína: mesma base com páprica doce em todos os grupos",
+  "factors": [
+    "hotPaprikaPowder",
+    "freshGarlicMinced",
+    "dehydratedOregano"
+  ],
+  "designType": "five_observed_cells_of_three_binary_factor_full_factorial",
+  "completeFactorialCellCount": 8,
+  "observedCellCount": 5,
+  "missingCellCount": 3,
+  "observedCells": [
+    {
+      "id": "A",
+      "factors": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "B",
+      "factors": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "C",
+      "factors": [
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "id": "D",
+      "factors": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "E",
+      "factors": [
+        1,
+        1,
+        1
+      ]
+    }
+  ],
+  "missingCells": [
+    {
+      "id": "unobserved_HG",
+      "factors": [
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "id": "unobserved_HO",
+      "factors": [
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "unobserved_GO",
+      "factors": [
+        0,
+        1,
+        1
+      ]
+    }
+  ],
+  "contrastAssumptions": [
+    "Comparações somente dentro de um mesmo experimento e da mesma base (páprica doce).",
+    "A referência A=sem adições de páprica picante, alho, orégano, não significa ausência absoluta de temperos.",
+    "B-A, C-A, D-A estimam diferenças condicionais de adição isolada à base, não efeitos médios gerais do ingrediente.",
+    "E-A representa a resposta conjunta dos três adicionais, sem decompor efeitos de interação.",
+    "Não há estimativa identificável da interação de primeira ou de segunda ordem em modelo fatorial saturado.",
+    "Diferenças em pH ou aminoácidos livres não são ensaios de interação hedônica."
+  ],
+  "identifiableDescriptiveContrasts": [
+    {
+      "id": "B_minus_A",
+      "formula": "B-A",
+      "description": "adição de páprica picante sobre a base",
+      "estimable": true
+    },
+    {
+      "id": "C_minus_A",
+      "formula": "C-A",
+      "description": "adição de alho fresco sobre a base",
+      "estimable": true
+    },
+    {
+      "id": "D_minus_A",
+      "formula": "D-A",
+      "description": "adição de orégano seco sobre a base",
+      "estimable": true
+    },
+    {
+      "id": "E_minus_A",
+      "formula": "E-A",
+      "description": "três ingredientes em conjunto sobre a base",
+      "estimable": true
+    },
+    {
+      "id": "E_minus_C",
+      "formula": "E-C",
+      "description": "adição conjunta de páprica picante e orégano na presença de alho",
+      "estimable": true,
+      "notAnIsolatedSpiceEffect": true
+    }
+  ],
+  "nonEstimableInteractionParameters": [
+    "hotPaprikaPowder×freshGarlicMinced",
+    "hotPaprikaPowder×dehydratedOregano",
+    "freshGarlicMinced×dehydratedOregano",
+    "hotPaprikaPowder×freshGarlicMinced×dehydratedOregano"
+  ],
+  "fullFactorialDesignMatrixColumns": [
+    "intercept",
+    "H",
+    "G",
+    "O",
+    "HG",
+    "HO",
+    "GO",
+    "HGO"
+  ],
+  "qualifyingIndependentBatchReplicatesPerObservedCell": 3,
+  "measurementCaveats": {
+    "sensoryPanel": "15 julgadores treinados no estudo original; não amostra populacional de consumidores",
+    "longitudinalRepeatedSamples": "Amostragens 0/2/5/9/14/21/30 d não representam unidades de produção independentes",
+    "safety": "pH/aw não substituem estudo de inocuidade; ausência de desafio de C. botulinum",
+    "statisticalClaim": "Sem dados brutos e variâncias, não recalcular p-valores de contrastes."
+  },
+  "experimentalDosesApproved": false,
+  "operationalRecipeApproved": false,
+  "sourcePDFRead": true,
+  "scienceValidated": false,
+  "safetyValidation": false,
+  "legalApproval": false,
+  "operationalUse": false,
+  "promotedAssociations": [],
+  "approvedDosages": []
+}
