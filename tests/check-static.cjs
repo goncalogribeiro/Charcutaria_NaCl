@@ -853,20 +853,45 @@ const dry07=JSON.parse(fs.readFileSync('data/research/maturation-drying-12a07.js
 assert.equal(dry07.stage,'12A.07.01');assert.equal(dry07.sources.length,7);
 assert.equal(dry07.variables.length,11);assert.equal(dry07.mechanisms.length,5);assert.equal(dry07.gates.length,7);
 assert.equal(dry07.brazilEvidence.productionSites,13);
-assert.equal(dry07.brazilEvidence.tableRowsTranscribed,12);
-assert.equal(dry07.brazilEvidence.tableRows.length,12);
+assert.equal(dry07.brazilEvidence.tableRowsTranscribed,13);
+assert.equal(dry07.brazilEvidence.tableRows.length,13);
 assert.equal(dry07.brazilEvidence.hasTimeSeries,false);
 assert.equal(dry07.brazilEvidence.canDeriveAwFromWeightLoss,false);
 const sourceIds07=new Set(dry07.sources.map(x=>x.id));assert.equal(sourceIds07.size,7);
 for(const x of dry07.sources)assert.ok(x.url.startsWith('https://')&&x.locator&&x.limitations);
 for(const m of dry07.mechanisms){assert.ok(m.drivers.length&&m.effect&&m.failure);for(const id of m.sources)assert.ok(sourceIds07.has(id));}
 for(const x of dry07.brazilEvidence.tableRows){assert.ok(x.aw>0&&x.aw<=1&&x.sourceId==='BR_SC_SALAMI_2021');assert.equal(x.operationalUse,false);assert.equal(x.isCrossSection,true);}
-assert.equal(new Set(dry07.brazilEvidence.tableRows.map(x=>x.sampleId)).size,12);
+assert.equal(new Set(dry07.brazilEvidence.tableRows.map(x=>x.sampleId)).size,13);
 for(const x of dry07.brasilSaltStudy.reportedEndAwByCondition)assert.ok(x.aw>0&&x.aw<=1);
 for(const k of ['scienceValidated','safetyValidation','legalApproval','operationalUse'])assert.equal(dry07[k],false);
 for(const k of ['approvedProcess','approvedAw','approvedHumidity','approvedTemperature','approvedTime','approvedWeightLoss','approvedShelfLife','validatedModel'])assert.equal(dry07[k],null);
 assert.ok(dry07.guardrails.includes('P53_no_aw_prediction_from_massloss'));
 assert.ok(fs.readFileSync('docs/AUDITORIA-12A-07-01.md','utf8').includes('Não é série longitudinal'));
 assert.ok(fs.readFileSync('docs/MARCO-12A-07.md','utf8').includes('12A.07.02'));
-console.log('12A.07.01: 7 sources, 11 variables, 5 mechanisms, 7 gates, 12 cross-sectional samples, no approvals');
+console.log('12A.07.01: 7 sources, 11 variables, 5 mechanisms, 7 gates, 13 cross-sectional samples, no approvals');
+}
+
+
+// 12A.07.02 family-specific scientific documentary gate; guard against global constants collision.
+{
+const x=JSON.parse(fs.readFileSync('data/research/maturation-family-gates-12a07.json','utf8'));
+assert.equal(x.stage,'12A.07.02');assert.equal(x.sources.length,8);assert.equal(x.families.length,8);assert.equal(x.instruments.length,9);
+const sources=new Set(x.sources.map(z=>z.id));assert.equal(sources.size,8);
+for(const s of x.sources)assert.ok(s.url.startsWith('https://')&&s.methodCaveat&&s.sourceLocation);
+for(const f of x.families){assert.equal(f.validationStatus,false);assert.ok(f.conditionalMeasurements.length&&f.accessibleObservations.length&&f.misleadingProxy);for(const id of f.evidenceIds)assert.ok(sources.has(id));}
+assert.equal(new Set(x.families.map(f=>f.id)).size,8);
+for(const instrument of x.instruments)assert.ok(instrument.requiredFields.length&&instrument.noInference.length);
+assert.equal(x.table1Reconciliation.completedCount,13);assert.equal(x.table1Reconciliation.row.aw,0.92);
+assert.equal(x.exposureModel.allowsAwPrediction,false);
+assert.equal(x.exposureModel.allowsSafeToEatBadge,false);
+assert.equal(x.exposureModel.allowsAutomaticDryingCompletion,false);
+assert.equal(x.exposureModel.requiresMeasuredDataForSafetyClaims,true);
+for(const k of ['scienceValidated','safetyValidation','legalApproval','operationalUse'])assert.equal(x[k],false);
+for(const k of ['approvedProcess','approvedWeightLoss','approvedAw','approvedPh','approvedShelfLife','validatedLethality'])assert.equal(x[k],null);
+const prior=JSON.parse(fs.readFileSync('data/research/maturation-drying-12a07.json','utf8'));
+assert.equal(prior.brazilEvidence.tableRows.length,13);assert.equal(prior.brazilEvidence.tableRowsTranscribed,13);
+assert.equal(prior.brazilEvidence.tableRows.find(z=>z.sampleId==='L13').wpsPct,10.1);
+assert.equal(prior.brazilEvidence.hasTimeSeries,false);
+assert.ok(fs.readFileSync('docs/AUDITORIA-12A-07-02.md','utf8').includes('L13'));
+console.log('12A.07.02: 8 families, 9 instruments, 8 sources, 13 Brazilian sites, no process approvals');
 }

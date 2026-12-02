@@ -3,7 +3,7 @@
   "stage": "12A.07.01",
   "asOf": "2026-12-01",
   "baselineCommit": "07e57930d3c67f2cb8cb007736a8e522af665da6",
-  "status": "first_documentary_round_drying_gradients_and_monitoring",
+  "status": "12A.07.01_table1_source_reconciled_in_12A.07.02",
   "sources": [
     {
       "id": "BR_SC_SALAMI_2021",
@@ -390,7 +390,7 @@
     "sourceId": "BR_SC_SALAMI_2021",
     "region": "Vale do Rio do Peixe, SC, Brasil",
     "productionSites": 13,
-    "tableRowsTranscribed": 12,
+    "tableRowsTranscribed": 13,
     "tableRows": [
       {
         "sampleId": "L01",
@@ -547,12 +547,27 @@
         "locator": "Table 1",
         "isCrossSection": true,
         "operationalUse": false
+      },
+      {
+        "sampleId": "L13",
+        "ripeningDays": 7,
+        "pH": 5.4,
+        "moisturePct": 39.06,
+        "naclPct": 4.41,
+        "wpsPct": 10.1,
+        "aw": 0.92,
+        "sourceId": "BR_SC_SALAMI_2021",
+        "locator": "Table 1, MDPI Foods 10(8),1957",
+        "isCrossSection": true,
+        "operationalUse": false
       }
     ],
-    "methodNote": "Amostras de estabelecimentos distintos e dias de maturação distintos: NÃO são série temporal de um mesmo lote; tabela original tem 13 linhas, apenas 12 transcritas aqui para evitar inventar a última sem conferência do conteúdo restante.",
+    "methodNote": "Tabela 1 original (Degenhardt et al. 2021), conferida diretamente na publicação MDPI, completa com 13 locais. Corte transversal entre estabelecimentos, NÃO série longitudinal da maturação.",
     "hasTimeSeries": false,
     "canDeriveAwFromWeightLoss": false,
-    "requiredNitriteStatus": "Study reports NaNO2 in preparations, cannot call NaCl-only product."
+    "requiredNitriteStatus": "Study reports NaNO2 in preparations, cannot call NaCl-only product.",
+    "sourceTableVerification": "primary_MDPI_Foods_2021_Table_1_all_13_rows",
+    "warning": "NaCl, WPS, aw e pH não são critérios individuais suficientes de inocuidade; NO2 foi usado segundo o método do estudo."
   },
   "brasilSaltStudy": {
     "sourceId": "BR_SABADINI_2001",
