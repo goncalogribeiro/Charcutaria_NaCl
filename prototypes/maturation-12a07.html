@@ -15,7 +15,10 @@ button{background:#244c3d;color:#fff;cursor:pointer}button:focus-visible,input:f
 <form id="record">
 <label for="batch">Identificador de exemplo de lote</label><input id="batch" name="batch" required maxlength="80" pattern="[A-Za-z0-9._-]{1,80}" value="EXEMPLO-001">
 <label for="family">Família tecnológica</label><select id="family" name="family"><option value="F01">F01 — Carne salgada desidratada</option><option value="F02">F02 — Músculo inteiro curado</option><option value="F03">F03 — Salame fermentado</option><option value="F04">F04 — Cozidos refrigerados</option><option value="F05">F05 — Aves</option><option value="F06">F06 — Manta ovina</option><option value="F07">F07 — Defumados</option><option value="F08">F08 — Frescos destinados à cocção</option></select>
+<label for="pieceId">Identificador da peça</label><input id="pieceId" name="pieceId" required maxlength="80" pattern="[A-Za-z0-9._-]{1,80}" value="PECA-001">
 <label for="initial">Massa inicial medida (g; opcional)</label><input id="initial" name="initial" type="number" step="any" min="0.01" placeholder="Não medida">
+<label for="initialMeasuredAt">Data e hora da massa inicial (obrigatória se informada)</label><input id="initialMeasuredAt" name="initialMeasuredAt" type="datetime-local">
+<label for="initialInstrument">Instrumento da massa inicial (obrigatório se informada)</label><input id="initialInstrument" name="initialInstrument" maxlength="160" placeholder="Identificação da balança inicial">
 <label for="current">Massa atual medida (g; opcional)</label><input id="current" name="current" type="number" step="any" min="0.01" placeholder="Não medida">
 <label for="measuredAt">Data e hora da pesagem atual (obrigatória quando houver massa atual)</label><input id="measuredAt" name="measuredAt" type="datetime-local">
 <label for="instrument">Identificação do instrumento de pesagem (obrigatória quando houver massa atual)</label><input id="instrument" name="instrument" maxlength="160" placeholder="Identificação da balança">
@@ -30,17 +33,19 @@ form.addEventListener('submit',function(e){
 e.preventDefault();
 const initial=document.getElementById('initial'),current=document.getElementById('current'),timestamp=document.getElementById('measuredAt'),instrument=document.getElementById('instrument');
 const hasInitial=initial.value.trim()!=='',hasCurrent=current.value.trim()!=='';
+const pieceId=document.getElementById('pieceId').value,initialDate=document.getElementById('initialMeasuredAt'),initialInstrument=document.getElementById('initialInstrument');
 try{
 if(hasCurrent&&(!timestamp.value||!instrument.value.trim()))throw new TypeError('Registre data, hora e instrumento da pesagem');
+if(hasInitial&&(!initialDate.value||!initialInstrument.value.trim()))throw new TypeError('Registre data, hora e instrumento da massa inicial');
 let readings=[];
 if(hasCurrent){
 const localValue=timestamp.value;
 const zonedTime=new Date(localValue);
 if(!Number.isFinite(zonedTime.getTime()))throw new TypeError('Data inválida');
-readings=[{parameter:'mass_g',value:Number(current.value),unit:'g',recordSource:'manual',samplingPosition:'whole_sample',instrumentId:instrument.value.trim(),method:'pesagem manual declarada',detectionQualifier:'numeric',measuredAt:zonedTime.toISOString()}];
+readings=[{pieceId,parameter:'mass_g',value:Number(current.value),unit:'g',recordSource:'manual',samplingPosition:'whole_sample',instrumentId:instrument.value.trim(),method:'pesagem manual declarada',detectionQualifier:'numeric',measuredAt:zonedTime.toISOString()}];
 }
-const report=api.buildReport({batchId:document.getElementById('batch').value,productFamilyId:document.getElementById('family').value,initialMassG:hasInitial?Number(initial.value):null,measurements:readings});
-out.textContent=['Identificador demonstrativo: '+report.batchId,'Perda de massa observada: '+(report.lossPercent===null?'não calculável':report.lossPercent.toLocaleString('pt-BR')+'%'),'Medições ausentes ou não verificadas:',...report.measurementGaps.map(x=>'• '+x),'Estado: '+report.reviewState].join('\n');
+const report=api.buildReport({batchId:document.getElementById('batch').value,productFamilyId:document.getElementById('family').value,pieceId,initialMassG:hasInitial?Number(initial.value):null,initialMeasuredAt:hasInitial?new Date(initialDate.value).toISOString():null,initialInstrumentId:hasInitial?initialInstrument.value.trim():null,initialMethod:hasInitial?'pesagem inicial declarada':null,measurements:readings});
+out.textContent=['Identificador demonstrativo: '+report.batchId,'Peça declarada: '+(report.pieceId||'não identificada'),'Perda de massa observada: '+(report.lossPercent===null?'não calculável':report.lossPercent.toLocaleString('pt-BR')+'%'),'Medições ausentes ou não verificadas:',...report.measurementGaps.map(x=>'• '+x),'Estado: '+report.reviewState].join('\n');
 }catch(error){out.textContent='Dados inconsistentes: '+error.message+'. Nenhuma liberação sanitária foi calculada.';}
 });
 })();

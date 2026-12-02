@@ -45,11 +45,19 @@ if(input.initialMassG!==null&&input.initialMassG!==undefined&&!finitePositive(in
 if(input.startedAt!==null&&input.startedAt!==undefined&&!realDate(input.startedAt))throw new TypeError('Data inicial inválida');
 if(input.measurements!==undefined&&!Array.isArray(input.measurements))throw new TypeError('Medições devem ser lista');
 const readings=(input.measurements||[]).slice();
+if(input.pieceId!==undefined&&(typeof input.pieceId!=='string'||!/^[A-Za-z0-9._-]{1,80}$/.test(input.pieceId)))throw new TypeError('Identificação da peça inválida');
+if(input.initialMassG!==null&&input.initialMassG!==undefined&&!(typeof input.pieceId==='string'&&/^[A-Za-z0-9._-]{1,80}$/.test(input.pieceId)))throw new TypeError('Vincule a massa inicial a uma peça identificada');
+if(input.initialMassG!==null&&input.initialMassG!==undefined&&!realDate(input.initialMeasuredAt))throw new TypeError('Data e hora da massa inicial são obrigatórias');
+if(input.initialMassG!==null&&input.initialMassG!==undefined&&!nonblank(input.initialInstrumentId))throw new TypeError('Instrumento da massa inicial é obrigatório');
+if(input.initialMassG!==null&&input.initialMassG!==undefined&&!nonblank(input.initialMethod))throw new TypeError('Método da massa inicial é obrigatório');
 if(readings.length>500)throw new RangeError('Excesso de medições');
 if(!readings.every(validateRow))throw new TypeError('Medição inválida ou sem rastreabilidade');
+if(readings.some(x=>x.parameter==='mass_g'&&x.pieceId!==input.pieceId))throw new TypeError('Pesagens pertencem a peças diferentes ou não identificadas');
+if(input.initialMassG!==null&&input.initialMassG!==undefined&&readings.some(x=>x.parameter==='mass_g'&&Date.parse(x.measuredAt)<Date.parse(input.initialMeasuredAt)))throw new TypeError('Pesagem atual anterior à medição da massa inicial');
 const massReadings=readings.filter(x=>x.parameter==='mass_g'&&x.detectionQualifier==='numeric');
 massReadings.sort((a,b)=>Date.parse(a.measuredAt)-Date.parse(b.measuredAt));
 if(input.startedAt&&massReadings.some(x=>Date.parse(x.measuredAt)<Date.parse(input.startedAt)))throw new TypeError('Pesagem anterior ao início do lote');
+if(input.startedAt&&input.initialMassG!==null&&input.initialMassG!==undefined&&Date.parse(input.initialMeasuredAt)<Date.parse(input.startedAt))throw new TypeError('Massa inicial anterior ao início do lote');
 const last=massReadings.length?massReadings[massReadings.length-1]:null;
 const initial=input.initialMassG===undefined?null:input.initialMassG;
 const loss=initial!==null&&last?percentLoss(initial,last.value):null;
@@ -59,7 +67,7 @@ if(!measured('aw'))gaps.push('aw não medida: barreira não verificada');
 if(!measured('pH'))gaps.push('pH não medido: barreira não verificada');
 if(!measured('water_phase_salt_percent'))gaps.push('Sal na fase aquosa não medido: composição não verificada');
 if(!measured('core_temperature_C'))gaps.push('Temperatura do núcleo não medida: tratamento térmico não verificado, quando aplicável');
-return {batchId:input.batchId,productFamilyId:input.productFamilyId,readingsCount:readings.length,lossPercent:loss,measurementGaps:gaps,reviewState:'não verificado — uso operacional bloqueado',statuses:{...statuses}};
+return {batchId:input.batchId,pieceId:input.pieceId||null,productFamilyId:input.productFamilyId,readingsCount:readings.length,lossPercent:loss,measurementGaps:gaps,reviewState:'não verificado — uso operacional bloqueado',statuses:{...statuses}};
 }
 const api=Object.freeze({stage:'12A.07.05',percentLoss,validateRow,buildReport,forbiddenComputedFields:forbidden,statuses});
 if(typeof module!=='undefined'&&module.exports)module.exports=api;

@@ -23,3 +23,6 @@ Registrados [AUDITORIA-12A-07-03.md](AUDITORIA-12A-07-03.md) e `data/research/ma
 
 ### 12A.07.05 — Auditoria de rastreabilidade e acessibilidade (01/12/2026)
 Registrada [AUDITORIA-12A-07-05.md](AUDITORIA-12A-07-05.md) e `data/research/maturation-prototype-audit-12a07.json`: seis problemas de rastreabilidade, ordenação temporal, valores inválidos, qualificadores analíticos, rótulos e avisos corrigidos **somente no protótipo isolado**. Ampliados testes unitários e negativos. Não houve integração, persistência, implantação de funcionalidade no `index.html`, nem autorização de uso em alimentos. Revisão por leitor de tela real e por identificação de peça permanece pendente.
+
+### 12A.07.06 — Rastreabilidade por peça (01/12/2026)
+Após aprovação dos workflows #590 e #591 da correção do pH, foi identificado risco de combinação indevida de pesagens de peças diferentes do mesmo lote. A [AUDITORIA-12A-07-06.md](AUDITORIA-12A-07-06.md) documenta a exigência de `pieceId`, dados rastreáveis de massa inicial e coerência temporal, com testes negativos. O protótipo permanece isolado, sem armazenamento, sem integração em `index.html`, sem parâmetros de maturação aprovados e sem classificação de inocuidade.

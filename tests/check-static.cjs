@@ -961,3 +961,19 @@ execFileSync(process.execPath,['tests/check-maturation-prototype.cjs'],{stdio:'i
 assert.ok(fs.readFileSync('docs/AUDITORIA-12A-07-05.md','utf8').includes('cronológica'));
 console.log('12A.07.05: six defects addressed, provenance and chronology tests, no operational integration');
 }
+
+
+// 12A.07.06: individual piece traceability in isolated prototype.
+{
+const x=JSON.parse(fs.readFileSync('data/research/maturation-piece-traceability-12a07.json','utf8'));
+assert.equal(x.stage,'12A.07.06');assert.equal(x.requirements.length,5);
+for(const k of ['prototypeOnly'])assert.equal(x[k],true);
+for(const k of ['mainAppModified','pwaModified','persistenceEnabled','scienceValidated','safetyValidation','legalApproval','operationalUse','autoRelease'])assert.equal(x[k],false);
+for(const k of ['approvedWeightLoss','approvedAw','approvedShelfLife'])assert.equal(x[k],null);
+const page=fs.readFileSync('prototypes/maturation-12a07.html','utf8');
+for(const id of ['pieceId','initialMeasuredAt','initialInstrument'])assert.ok(page.includes('for="'+id+'"')&&page.includes('id="'+id+'"'));
+assert.ok(!page.includes('indexedDB')&&!page.includes('localStorage'));
+execFileSync(process.execPath,['--check','src/maturation-prototype-12a07.js'],{stdio:'inherit'});
+execFileSync(process.execPath,['tests/check-maturation-prototype.cjs'],{stdio:'inherit'});
+console.log('12A.07.06: piece identity, chronological provenance and negative safety gates verified');
+}
