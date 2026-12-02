@@ -1005,3 +1005,6 @@ execFileSync(process.execPath,['tests/check-maturation-prototype.cjs'],{stdio:'i
 assert.ok(fs.readFileSync('docs/AUDITORIA-12A-07-08.md','utf8').includes('posição de amostragem'));
 console.log('12A.07.08: impossible date and unlocated analytic sampling gates verified');
 }
+
+// 12A.03.01–02: run documentary crosswalk and Brazilian-literature screening guards in CI.
+for (const p of ['tests/check-harmonization-inventory.cjs','tests/check-harmonization-sources.cjs']) execFileSync(process.execPath,[p],{stdio:'inherit'});
