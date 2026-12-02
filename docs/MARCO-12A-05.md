@@ -18,3 +18,6 @@ A identificação botânica não comprova adequação ao alimento; espécie lenh
 
 ### Incremento 12A.05.02B (01/12/2026)
 Registrado [AUDITORIA-12A-05-02B.md](AUDITORIA-12A-05-02B.md) e `data/research/smoking-studies-evidence-12a05.json` com sete estudos por desenho, nove fontes de apoio, cinco descritores de fenóis, 22 vínculos de cobertura e correção de atribuição bibliográfica Hitzel (2013) versus Pöhlmann (2013). **12A.05.02C** permanece pendente para S2–S6 e comparação integral; **12A.05.03** para direito e risco brasileiro. Nenhuma aprovação de combustível ou processo.
+
+### Adendo Brasil — 12A.05.02C (01/12/2026)
+Registrados [AUDITORIA-12A-05-02C.md](AUDITORIA-12A-05-02C.md) e `data/research/smoking-brazil-evidence-12a05.json` com 15 fontes brasileiras (primárias, revisões, manual), Tabela 4 de Merlo/USP 2020 conferida no PDF do projeto e dois novos candidatos de madeira (W23 *Acacia mangium*, W24 *Mimosa scabrella*); inventário total **24**. Reconciliação documenta que artigo Racovita de sete páginas não contém SI S1–S6; dados S1 existentes ficam em quarentena até acesso ao SI autêntico. Próxima 12A.05.02D e depois 12A.05.03. Pesquisa sem uso operacional.

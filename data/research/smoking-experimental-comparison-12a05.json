@@ -37,7 +37,8 @@
         "n": 3,
         "sourceId": "RAC2020",
         "locator": "Supporting Information Table S1, recovered textual table",
-        "operationalUse": false
+        "operationalUse": false,
+        "verificationStatus": "original_S1_table_not_located_in_supplied_main_article"
       },
       {
         "woodId": "W02",
@@ -49,7 +50,8 @@
         "n": 3,
         "sourceId": "RAC2020",
         "locator": "Supporting Information Table S1, recovered textual table",
-        "operationalUse": false
+        "operationalUse": false,
+        "verificationStatus": "original_S1_table_not_located_in_supplied_main_article"
       },
       {
         "woodId": "W05",
@@ -61,7 +63,8 @@
         "n": 3,
         "sourceId": "RAC2020",
         "locator": "Supporting Information Table S1, recovered textual table",
-        "operationalUse": false
+        "operationalUse": false,
+        "verificationStatus": "original_S1_table_not_located_in_supplied_main_article"
       },
       {
         "woodId": "W06",
@@ -73,7 +76,8 @@
         "n": 3,
         "sourceId": "RAC2020",
         "locator": "Supporting Information Table S1, recovered textual table",
-        "operationalUse": false
+        "operationalUse": false,
+        "verificationStatus": "original_S1_table_not_located_in_supplied_main_article"
       },
       {
         "woodId": "W07",
@@ -85,7 +89,8 @@
         "n": 3,
         "sourceId": "RAC2020",
         "locator": "Supporting Information Table S1, recovered textual table",
-        "operationalUse": false
+        "operationalUse": false,
+        "verificationStatus": "original_S1_table_not_located_in_supplied_main_article"
       },
       {
         "woodId": "W04",
@@ -97,7 +102,8 @@
         "n": 3,
         "sourceId": "RAC2020",
         "locator": "Supporting Information Table S1, recovered textual table",
-        "operationalUse": false
+        "operationalUse": false,
+        "verificationStatus": "original_S1_table_not_located_in_supplied_main_article"
       },
       {
         "woodId": "W03",
@@ -109,9 +115,12 @@
         "n": 3,
         "sourceId": "RAC2020",
         "locator": "Supporting Information Table S1, recovered textual table",
-        "operationalUse": false
+        "operationalUse": false,
+        "verificationStatus": "original_S1_table_not_located_in_supplied_main_article"
       }
-    ]
+    ],
+    "verificationStatus": "quarantined_unconfirmed_against_supplied_original_supporting_information",
+    "provenanceCorrection": "Files acs.jafc.0c04116*.pdf are 7-page main article referring to Tables S1-S6, not the actual SI; pre-existing numeric S1 rows preserved for audit, not independent confirmation."
   },
   "priorRecordReferences": [
     "SM11A-01",

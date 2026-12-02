@@ -315,7 +315,8 @@
       "operationalUse": false,
       "approvedWood": null,
       "measuredPah4InProject": null,
-      "validatedSmokeGeneration": null
+      "validatedSmokeGeneration": null,
+      "brazilianPahPrimaryTable4": "Merlo, 2020, thesis p.37 Table 4; taxon for Eucalyptus requires source method reconciling"
     },
     {
       "id": "W13",
@@ -333,7 +334,8 @@
       "operationalUse": false,
       "approvedWood": null,
       "measuredPah4InProject": null,
-      "validatedSmokeGeneration": null
+      "validatedSmokeGeneration": null,
+      "brazilianPahPrimaryTable4": "Merlo, 2020, thesis p.37 Table 4; taxon for Eucalyptus requires source method reconciling"
     },
     {
       "id": "W14",
@@ -464,6 +466,36 @@
       "sourceIds": [],
       "evidenceClass": "candidate_unverified",
       "limitation": "Espécie, resíduos agrícolas e composição de fumaça devem ser caracterizados",
+      "candidateOnly": true,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false,
+      "approvedWood": null,
+      "measuredPah4InProject": null,
+      "validatedSmokeGeneration": null
+    },
+    {
+      "id": "W23",
+      "commonName": "Acácia-mangium",
+      "botanicalIdentity": "Acacia mangium",
+      "sourceIds": [],
+      "evidenceClass": "Brazilian_primary_bacon_PAH_thesis_Table4",
+      "limitation": "Tese Merlo (2020) Tabela 4: medição pontual em bacon, sem validação geral da madeira ou do processo",
+      "candidateOnly": true,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false,
+      "approvedWood": null,
+      "measuredPah4InProject": null,
+      "validatedSmokeGeneration": null
+    },
+    {
+      "id": "W24",
+      "commonName": "Bracatinga",
+      "botanicalIdentity": "Mimosa scabrella",
+      "sourceIds": [],
+      "evidenceClass": "Brazilian_primary_bacon_PAH_thesis_Table4",
+      "limitation": "Tese Merlo (2020) Tabela 4: medição pontual em bacon, sem validação geral da madeira ou do processo",
       "candidateOnly": true,
       "safetyValidation": false,
       "legalApproval": false,
