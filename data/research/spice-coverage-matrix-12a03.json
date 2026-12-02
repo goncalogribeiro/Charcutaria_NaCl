@@ -11,8 +11,8 @@
   ],
   "counts": {
     "spiceEntries": 37,
-    "withRelatedBrazilianScreening": 14,
-    "withDirectRelatedExperimentalStudy": 12,
+    "withRelatedBrazilianScreening": 15,
+    "withDirectRelatedExperimentalStudy": 14,
     "withPhytochemicalRecord": 17,
     "verifiedProductSpecificSensoryAssociations": 0,
     "approvedOperationalAssociations": 0
@@ -102,12 +102,15 @@
       "phytochemicalRecordIds": [],
       "brazilianScreeningIds": [
         "BR-PREPARACOES-2015",
-        "BR-BORTOLOTTO-2018"
+        "BR-BORTOLOTTO-2018",
+        "BR-CLEAN-LABEL-LINGUICA-2024"
       ],
-      "directSensoryStudyIds": [],
+      "directSensoryStudyIds": [
+        "BR-CLEAN-LABEL-LINGUICA-2024"
+      ],
       "relevantMatrixAndFormConfirmed": false,
       "sourceSpecificSensoryReviewComplete": false,
-      "coverageState": "contextual_screening_only",
+      "coverageState": "experimental_related_matrix_not_transferable",
       "sensoryCompatibilityScore": null,
       "synergyValidated": false,
       "scienceValidated": false,
@@ -377,11 +380,15 @@
         "PIP-VIETNAM-160-1",
         "PIP-THAI-28-1"
       ],
-      "brazilianScreeningIds": [],
-      "directSensoryStudyIds": [],
+      "brazilianScreeningIds": [
+        "BR-CLEAN-LABEL-LINGUICA-2024"
+      ],
+      "directSensoryStudyIds": [
+        "BR-CLEAN-LABEL-LINGUICA-2024"
+      ],
       "relevantMatrixAndFormConfirmed": false,
       "sourceSpecificSensoryReviewComplete": false,
-      "coverageState": "chemical_characterization_only",
+      "coverageState": "experimental_related_matrix_not_transferable",
       "sensoryCompatibilityScore": null,
       "synergyValidated": false,
       "scienceValidated": false,
@@ -401,7 +408,8 @@
       ],
       "phytochemicalRecordIds": [],
       "brazilianScreeningIds": [
-        "BR-CARRARO-2012"
+        "BR-CARRARO-2012",
+        "BR-NATURAL-COLORANTS-2021"
       ],
       "directSensoryStudyIds": [
         "BR-CARRARO-2012"
@@ -529,12 +537,14 @@
         "BR-BORBA-2012",
         "BR-AMARAL-2025",
         "BR-PREPARACOES-2015",
-        "BR-KAWSKI-2017"
+        "BR-KAWSKI-2017",
+        "BR-CLEAN-LABEL-LINGUICA-2024"
       ],
       "directSensoryStudyIds": [
         "BR-BORBA-2012",
         "BR-AMARAL-2025",
-        "BR-KAWSKI-2017"
+        "BR-KAWSKI-2017",
+        "BR-CLEAN-LABEL-LINGUICA-2024"
       ],
       "relevantMatrixAndFormConfirmed": false,
       "sourceSpecificSensoryReviewComplete": false,
@@ -1032,7 +1042,8 @@
     "Não confundir os T2/T3 do estudo de Marangoni e Moura (2011); tratamento está em quarentena",
     "Todos os 37 condimentos estão representados na matriz, mas cobertura bibliográfica permanece incompleta",
     "Kawski et al. (2017): produto comercial à base de aipo como fonte de nitrato/nitrito NÃO corresponde à semente de aipo do cadastro nem ao NaCl isolado.",
-    "Bortolotto et al. (2018): sinergia antibacteriana in vitro não demonstra sinergia hedônica."
+    "Bortolotto et al. (2018): sinergia antibacteriana in vitro não demonstra sinergia hedônica.",
+    "Três fontes brasileiras foram acrescentadas: os cruzamentos pela mesma espécie, mas forma/parte diferente, permanecem no ledger, não são promovidos à correspondência por nome exato."
   ],
   "promotedAssociations": [],
   "approvedDosages": [],

@@ -3,7 +3,7 @@
   "stage": "12A.03.02",
   "status": "research_only",
   "searchDate": "2026-12-01",
-  "scope": "initial_international_primary_study_crosswalk_not_exhaustive",
+  "scope": "targeted_international_screening_not_exhaustive",
   "sources": [
     {
       "id": "INT-WOJCIAK-DOLATOWSKI-2016",
@@ -79,9 +79,140 @@
       "legalApproval": false,
       "operationalUse": false,
       "scienceValidated": false
+    },
+    {
+      "id": "INT-MUSTARD-DEODORIZED-2013",
+      "author": null,
+      "year": 2013,
+      "title": "Sensory evaluation of dry-fermented sausage containing ground deodorized yellow mustard",
+      "doi": null,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24025044/",
+      "country": null,
+      "publicationVenue": "Journal of Food Science",
+      "researchInstitution": null,
+      "matrix": "embutido seco fermentado",
+      "ingredientIdentities": [
+        {
+          "catalogName": "Mostarda em semente",
+          "studiedTaxon": "Sinapis alba — atribuição taxonômica a conferir no texto integral",
+          "studiedForm": "mostarda amarela moída e desodorizada",
+          "matchingPart": true,
+          "matchingCommercialForm": false
+        }
+      ],
+      "evidenceType": "experimental_sensory_comparison",
+      "sensoryMethod": "aceitabilidade do consumidor e características físico-químicas; dados integrais pendentes",
+      "findings": "Artigo avalia mostarda amarela moída desodorizada em embutido fermentado; não inferir magnitude sem texto integral.",
+      "locator": "PubMed abstract",
+      "limits": "País de execução, autoria completa e DOI pendentes; espécie não deduzida da denominação comercial e não aplicar dosagens publicadas.",
+      "countryValidatedAgainstAffiliation": false,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false,
+      "scienceValidated": false
+    },
+    {
+      "id": "INT-FENUGREEK-EMULSION-2022",
+      "author": null,
+      "year": 2022,
+      "title": "Incorporation of Trigonella foenum-graecum seed powder in meat emulsion systems with olive oil: effects on physicochemical, texture, and color characteristics",
+      "doi": null,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9046502/",
+      "country": null,
+      "publicationVenue": null,
+      "researchInstitution": null,
+      "matrix": "sistema de emulsão de carne com azeite",
+      "ingredientIdentities": [
+        {
+          "catalogName": "Feno-grego",
+          "studiedTaxon": "Trigonella foenum-graecum",
+          "studiedForm": "pó de sementes",
+          "matchingPart": true,
+          "matchingCommercialForm": null
+        }
+      ],
+      "evidenceType": "chemical_characterization_only",
+      "sensoryMethod": null,
+      "findings": "Estudo de propriedades físico-químicas, textura e cor em emulsão cárnea, não teste de harmonização na basturma.",
+      "locator": "Abstract; estudo original PMC9046502",
+      "limits": "Não transferir propriedades tecnológicas de emulsão para crosta de basturma; país/DOI pendentes; não aprovação sanitária.",
+      "countryValidatedAgainstAffiliation": false,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false,
+      "scienceValidated": false
+    },
+    {
+      "id": "INT-PAPRIKA-CHORIZO-2019",
+      "author": null,
+      "year": 2019,
+      "title": "Type of paprika as a critical quality factor in Iberian chorizo sausage manufacture",
+      "doi": "10.1080/19476337.2019.1668861",
+      "url": "https://www.tandfonline.com/doi/full/10.1080/19476337.2019.1668861",
+      "country": null,
+      "publicationVenue": "CyTA - Journal of Food",
+      "researchInstitution": null,
+      "matrix": "chorizo ibérico",
+      "ingredientIdentities": [
+        {
+          "catalogName": "Páprica defumada",
+          "studiedTaxon": null,
+          "studiedForm": "páprica defumada versus tipos secos ao forno/sol",
+          "matchingPart": true,
+          "matchingCommercialForm": null
+        },
+        {
+          "catalogName": "Páprica doce",
+          "studiedTaxon": null,
+          "studiedForm": "tipo de páprica e processo de secagem diferenciados, mas doçura não confirmada",
+          "matchingPart": true,
+          "matchingCommercialForm": false
+        }
+      ],
+      "evidenceType": "experimental_sensory_comparison",
+      "sensoryMethod": "descritores de sabor e aceitabilidade; texto integral inacessível nesta rodada",
+      "findings": "Resumo indexado reporta maior avaliação de atributos de aroma/sabor de cura e páprica para chorizo elaborado com páprica defumada.",
+      "locator": "Publisher abstract/indexed excerpt; full text blocked",
+      "limits": "Sem leitura integral; espécie/cultivar, condimentos concorrentes, país de execução e delineamento pendentes. Chorizo não equivale a chouriço brasileiro cadastrado sem conferência de processo.",
+      "countryValidatedAgainstAffiliation": false,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false,
+      "scienceValidated": false
+    },
+    {
+      "id": "INT-ORANGE-REDUCING-2025",
+      "author": null,
+      "year": 2025,
+      "title": "Citrus Peel Extract Powders as Reducing Agents for Naturally Cured Pork Sausages: Effects on Cured Color Development",
+      "doi": null,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12027098/",
+      "country": null,
+      "publicationVenue": null,
+      "researchInstitution": null,
+      "matrix": "linguiça suína curada com pó vegetal pré-convertido fornecedor de nitrito",
+      "ingredientIdentities": [
+        {
+          "catalogName": "Casca de laranja",
+          "studiedTaxon": "Citrus spp. (espécie de laranja do estudo a conferir)",
+          "studiedForm": "pó de extrato de casca, não casca culinária",
+          "matchingPart": true,
+          "matchingCommercialForm": false
+        }
+      ],
+      "evidenceType": "chemical_characterization_only",
+      "sensoryMethod": null,
+      "findings": "Avalia pós de extratos cítricos na formação de cor curada na presença de fonte vegetal pré-convertida de nitrito.",
+      "locator": "Abstract; full text PMC12027098",
+      "limits": "A presença de fonte vegetal de nitrito impede classificar como NaCl exclusivo; não demonstrar sinergia olfativa ou aprovação de dosagem; país e autoria pendentes.",
+      "countryValidatedAgainstAffiliation": false,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false,
+      "scienceValidated": false
     }
   ],
-  "sourceCount": 2,
+  "sourceCount": 6,
   "countryRule": "publication_venue_country_does_not_determine_research_origin",
   "promotedAssociations": [],
   "approvedDosages": [],

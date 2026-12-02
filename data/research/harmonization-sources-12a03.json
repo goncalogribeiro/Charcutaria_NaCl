@@ -36,7 +36,8 @@
     "fullTextCheckedForNewStudies": [
       "BR-KAWSKI-2017",
       "BR-MATOS-2015"
-    ]
+    ],
+    "indirectPlantNitriteObserved": true
   },
   "evidenceRecords": [
     {
@@ -538,6 +539,114 @@
       "legalApproval": false,
       "operationalUse": false,
       "synergyValidated": false
+    },
+    {
+      "id": "BR-CAPSICUM-BACCATUM-2022",
+      "author": null,
+      "year": 2022,
+      "title": "Effect of the fruit aqueous extract of balloon pepper (Capsicum baccatum var. Pendulum) on lipid oxidation, microbiological quality and consumer acceptance of fresh pork sausage and smoked",
+      "doi": null,
+      "url": "https://www.scielo.br/j/cta/a/kJ9Wq4LVWHx4ZwTkBtYWdyJ/?lang=en",
+      "country": "Brazil",
+      "matrix": "linguiças suínas frescais e defumadas experimentais",
+      "form": "extrato aquoso dos frutos de Capsicum baccatum var. pendulum, não pimenta calabresa em flocos",
+      "ingredients": [],
+      "additionalPlants": [
+        "Capsicum baccatum var. pendulum"
+      ],
+      "evidenceType": "experimental_sensory_comparison",
+      "sensoryMethod": "escala hedônica de 9 pontos; 51 consumidores não treinados recrutados na UENF",
+      "findings": "A formulação F2 teve médias mais altas em vários atributos e intenção de compra; sabor não diferiu estatisticamente entre tratamentos (p>0,05).",
+      "locator": "Abstract; Materials and Methods, sensory analysis; Results, Table 7; Conclusions",
+      "limits": "Amostras continham sal de cura, e o estudo avaliou extrato aquoso, não flocos de pimenta-calabresa. Não assumir cultivar, espécie ou processamento comercial da pimenta-calabresa cadastrada. Contagens microbiológicas sob normas históricas não validam botulismo, NaCl isolado ou maturação.",
+      "productIds": [],
+      "directCatalogProductEvidence": false,
+      "crosswalkTargets": [
+        "Pimenta-calabresa"
+      ],
+      "taxonomicStatus": "related_taxon_but_not_commercial_form",
+      "curingClassification": "C2_context_not_NaCl_only",
+      "sourceType": "peer_reviewed_experimental",
+      "verificationStatus": "full_html_and_table_checked",
+      "scienceValidated": false,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false,
+      "synergyValidated": false
+    },
+    {
+      "id": "BR-CLEAN-LABEL-LINGUICA-2024",
+      "author": null,
+      "year": 2024,
+      "title": "Clean label fresh sausage: characteristics throughout its shelf life",
+      "doi": "10.1590/1678-992X-2023-0251",
+      "url": "https://www.scielo.br/j/sa/a/gm6dBnyxnTdYJHYRNxbTnfq/?lang=en",
+      "country": "Brazil",
+      "matrix": "linguiça suína frescal refrigerada; indústria no Paraná",
+      "form": "extrato fermentado de aipo com nitrito; extrato/resina de alecrim com curry; alho e pimenta-do-reino na formulação de base",
+      "ingredients": [
+        "Alecrim",
+        "Alho",
+        "Pimenta-do-reino"
+      ],
+      "additionalPlants": [
+        "Apium graveolens — extrato fermentado, não semente de aipo"
+      ],
+      "evidenceType": "experimental_sensory_comparison",
+      "sensoryMethod": "análise sensorial de formulações contendo extratos comerciais; tabela de atributos",
+      "findings": "Os pesquisadores compararam formulações com fontes vegetais de nitrito e antioxidantes; o extrato fermentado de aipo continha nitrito, e os resultados de aceitação dependiam do conjunto tecnológico.",
+      "locator": "Materials and Methods, material and preparation; Physicochemical, microbiological, and sensory characteristics; residual nitrite",
+      "limits": "Extrato fermentado de aipo fornece nitrito, portanto não é formulação com NaCl exclusivo. Ingredientes na base não são fatores individualmente randomizados; extratos comerciais não equivalem a folhas de alecrim ou frutos de aipo. Sem aprovação legal atual ou validação sanitária genérica.",
+      "productIds": [],
+      "directCatalogProductEvidence": false,
+      "crosswalkTargets": [
+        "Semente de aipo"
+      ],
+      "taxonomicStatus": "related_taxon_different_part_and_commercial_form",
+      "curingClassification": "C3_indirect_curing_with_nitrite",
+      "sourceType": "peer_reviewed_experimental",
+      "verificationStatus": "full_html_methods_checked",
+      "scienceValidated": false,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false,
+      "synergyValidated": false
+    },
+    {
+      "id": "BR-NATURAL-COLORANTS-2021",
+      "author": null,
+      "year": 2021,
+      "title": "Natural colorants improved the physicochemical and sensorial properties of frozen Brazilian sausage (linguiça) with reduced nitrite",
+      "doi": null,
+      "url": "https://www.scielo.br/j/sa/a/GQHMBGtsr3Xvm3tBVdTS53q/?lang=en",
+      "country": "Brazil",
+      "matrix": "linguiça suína congelada, submetida a cocção para análise sensorial",
+      "form": "alho natural e pimenta-branca constantes em todos os tratamentos; fatores experimentais: corantes e nitrito",
+      "ingredients": [
+        "Pimenta-branca"
+      ],
+      "additionalPlants": [
+        "alho fresco presente, forma específica da matéria-prima a conferir"
+      ],
+      "evidenceType": "process_matrix_confounder",
+      "sensoryMethod": "80 consumidores, escala hedônica de 9 pontos, aceitação de cor, textura, sabor e global",
+      "findings": "Estudo comparou corantes e níveis reduzidos de nitrito; ingredientes de base, como pimenta-branca, não foram avaliados como fatores isolados.",
+      "locator": "Materials and Methods, Brazilian sausage production; Sensory analysis; Results, Table 4",
+      "limits": "Não permite inferir efeito sensorial causal de alho fresco ou pimenta-branca, nem compatibilidade com produto seco; tratamentos com zero nitrito adicionado não provam inocuidade. Condimentos constantes no delineamento.",
+      "productIds": [],
+      "directCatalogProductEvidence": false,
+      "crosswalkTargets": [
+        "Alho fresco"
+      ],
+      "taxonomicStatus": "commercial_form_not_isolated",
+      "curingClassification": "C2_or_comparative_nitrite_reduction",
+      "sourceType": "peer_reviewed_experimental",
+      "verificationStatus": "full_html_methods_checked",
+      "scienceValidated": false,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false,
+      "synergyValidated": false
     }
   ],
   "excludedExtrapolations": [
@@ -554,7 +663,7 @@
   "legalApproval": false,
   "operationalUse": false,
   "scienceValidated": false,
-  "nextAction": "Revisar estudos internacionais e as lacunas de forma/parte para 37 condimentos, sem classificar cura vegetal como NaCl exclusivo.",
+  "nextAction": "Conferir autores e DOI ausentes, ampliar leitura integral sobre pápricas, mostardas, alhos, cítricos e feno-grego, e completar busca internacional com recorte sistemático sem prometer exaustividade.",
   "searchRounds": [
     {
       "id": "BR-ROUND-01",
@@ -571,6 +680,10 @@
     {
       "id": "BR-ROUND-04",
       "description": "Kawski et al. 2017 salame colonial alecrim/aipo fonte nitrato-nitrito; Bortolotto et al. 2018 efeito antimicrobiano e não sensorial; Matos Junior et al. 2015 alho seco + cebola não randomizados."
+    },
+    {
+      "id": "BR-ROUND-05",
+      "description": "Pesquisa dirigida de extrato de Capsicum baccatum em linguiça; extrato fermentado de aipo/nitrito; condimentos constantes em linguiça com corantes. Estudos de formas não equivalentes mantidos sem promoção."
     }
   ]
 }

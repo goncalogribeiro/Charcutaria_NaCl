@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "stage": "12A.03.02",
+  "status": "research_only",
+  "sourceCommit": "46ec050b5be8fd79954fcbc726e22be184e69207",
+  "scope": "separate related taxon/form/process from exact ingredient matches",
+  "records": [
+    {
+      "spice": "Semente de aipo",
+      "sourceIds": [
+        "BR-CLEAN-LABEL-LINGUICA-2024"
+      ],
+      "status": "related_botanical_species_but_distinct_material_and_indirect_nitrite",
+      "transferable": false,
+      "reason": "Aipo fermentado fornecedor de nitrito ≠ fruto seco de aipo denominado semente; grupo C3."
+    },
+    {
+      "spice": "Pimenta-calabresa",
+      "sourceIds": [
+        "BR-CAPSICUM-BACCATUM-2022"
+      ],
+      "status": "related_capsicum_taxon_but_aqueous_extract_not_flakes",
+      "transferable": false,
+      "reason": "Extrato aquoso de Capsicum baccatum var. pendulum difere de flocos comerciais e espécie do produto não está confirmada."
+    },
+    {
+      "spice": "Alho fresco",
+      "sourceIds": [
+        "BR-NATURAL-COLORANTS-2021"
+      ],
+      "status": "garlic_in_base_formula_not_independent_factor",
+      "transferable": false,
+      "reason": "Alho constante na fórmula com fatores corantes/nitrito, sem contraste de alho isolado e forma fresca não confirmada."
+    },
+    {
+      "spice": "Mostarda em semente",
+      "sourceIds": [
+        "INT-MUSTARD-DEODORIZED-2013"
+      ],
+      "status": "deodorized_powder_vs_raw_seeds",
+      "transferable": false,
+      "reason": "Mostarda amarela moída desodorizada difere de semente do cadastro; texto integral pendente."
+    },
+    {
+      "spice": "Feno-grego",
+      "sourceIds": [
+        "INT-FENUGREEK-EMULSION-2022"
+      ],
+      "status": "seed_powder_emulsion_not_basturma",
+      "transferable": false,
+      "reason": "Ensaio tecnológico de pó de sementes em emulsão, não perfil sensorial de basturma."
+    },
+    {
+      "spice": "Páprica defumada",
+      "sourceIds": [
+        "INT-PAPRIKA-CHORIZO-2019"
+      ],
+      "status": "smoking_process_qualitative_relevance",
+      "transferable": false,
+      "reason": "Comparação de páprica em chorizo; texto integral e cultivar não conferidos."
+    },
+    {
+      "spice": "Páprica doce",
+      "sourceIds": [
+        "INT-PAPRIKA-CHORIZO-2019"
+      ],
+      "status": "unconfirmed_sweet_paprika_identity",
+      "transferable": false,
+      "reason": "Processos de secagem comparados, mas doçura/pimentão e espécie não demonstrados."
+    },
+    {
+      "spice": "Casca de laranja",
+      "sourceIds": [
+        "INT-ORANGE-REDUCING-2025"
+      ],
+      "status": "citrus_extract_in_indirect_cure",
+      "transferable": false,
+      "reason": "Extrato de casca em sistema com nitrito vegetal, não casca alimentar em carne."
+    }
+  ],
+  "counts": {
+    "records": 8,
+    "transferable": 0,
+    "brazilianStudies": 3,
+    "internationalStudies": 4,
+    "legacyGapCasesReconciled": 8
+  },
+  "promotedAssociations": [],
+  "approvedDosages": [],
+  "scienceValidated": false,
+  "safetyValidation": false,
+  "legalApproval": false,
+  "operationalUse": false
+}

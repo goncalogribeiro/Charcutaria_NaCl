@@ -258,5 +258,7 @@
   "safetyValidation": false,
   "legalApproval": false,
   "operationalUse": false,
-  "scienceValidated": false
+  "scienceValidated": false,
+  "followUpCrosswalkPath": "data/research/spice-form-crosswalk-12a03.json",
+  "followUpRound": "BR-ROUND-05 + targeted international"
 }

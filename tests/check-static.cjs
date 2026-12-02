@@ -1014,3 +1014,6 @@ require('node:child_process').execFileSync(process.execPath,['tests/check-spice-
 
 // 12A.03.02-D: source origin and 13-gap reconciliation invariants.
 execFileSync(process.execPath,['tests/check-spice-gap-reconciliation-12a03.cjs'],{stdio:'inherit'});
+
+// 12A.03.02-E: verify form/taxon crosswalk and indirect-plant-nitrite protection.
+execFileSync(process.execPath,['tests/check-spice-form-crosswalk-12a03.cjs'],{stdio:'inherit'});
