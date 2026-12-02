@@ -82,12 +82,12 @@
     },
     {
       "id": "INT-MUSTARD-DEODORIZED-2013",
-      "author": null,
+      "author": "Li, S.; Aliani, M.; Holley, R. A.",
       "year": 2013,
       "title": "Sensory evaluation of dry-fermented sausage containing ground deodorized yellow mustard",
       "doi": "10.1111/1750-3841.12252",
       "url": "https://pubmed.ncbi.nlm.nih.gov/24025044/",
-      "country": null,
+      "country": "Canada",
       "publicationVenue": "Journal of Food Science",
       "researchInstitution": null,
       "matrix": "embutido seco fermentado",
@@ -101,33 +101,34 @@
         }
       ],
       "evidenceType": "experimental_sensory_comparison",
-      "sensoryMethod": "aceitabilidade do consumidor e características físico-químicas; dados integrais pendentes",
-      "findings": "Artigo avalia mostarda amarela moída desodorizada em embutido fermentado; não inferir magnitude sem texto integral.",
+      "sensoryMethod": "Consumer acceptability of uncooked dry-fermented sausages containing ground deodorized yellow mustard; 2013 PubMed abstract",
+      "findings": "Sensory detection and potential reduction in consumer acceptance were reported at mustard levels associated with E. coli O157:H7 control within the original study; no quantitative extrapolation from abstract.",
       "locator": "PubMed abstract",
       "limits": "País de execução, autoria completa e DOI pendentes; espécie não deduzida da denominação comercial e não aplicar dosagens publicadas.",
-      "countryValidatedAgainstAffiliation": false,
+      "countryValidatedAgainstAffiliation": true,
       "safetyValidation": false,
       "legalApproval": false,
       "operationalUse": false,
       "scienceValidated": false,
-      "verificationStatus": "pubmed_publisher_abstract_bibliography_checked",
+      "verificationStatus": "pubmed_full_bibliography_and_abstract_not_full_text",
       "evidenceProvenance": {
         "level": "bibliographic_and_abstract",
         "sources": [
           "https://pubmed.ncbi.nlm.nih.gov/24025044/",
           "https://ift.onlinelibrary.wiley.com/doi/10.1111/1750-3841.12252"
         ],
-        "noFullTextClaim": true
+        "noFullTextClaim": true,
+        "institution": "University of Manitoba, Winnipeg, Canada"
       }
     },
     {
       "id": "INT-FENUGREEK-EMULSION-2022",
-      "author": null,
+      "author": "Frangopoulos, T.",
       "year": 2022,
       "title": "Incorporation of Trigonella foenum-graecum seed powder in meat emulsion systems with olive oil: effects on physicochemical, texture, and color characteristics",
-      "doi": null,
+      "doi": "10.1007/s13197-021-05220-3",
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9046502/",
-      "country": null,
+      "country": "Greece",
       "publicationVenue": null,
       "researchInstitution": null,
       "matrix": "sistema de emulsão de carne com azeite",
@@ -142,14 +143,24 @@
       ],
       "evidenceType": "chemical_characterization_only",
       "sensoryMethod": null,
-      "findings": "Estudo de propriedades físico-químicas, textura e cor em emulsão cárnea, não teste de harmonização na basturma.",
+      "findings": "Estudo tecnológico de emulsão cárnea com azeite, pó de sementes de feno-grego e substituição de amido; propriedades físico-químicas, textura e cor, sem evidência de harmonização hedônica de basturma.",
       "locator": "Abstract; estudo original PMC9046502",
       "limits": "Não transferir propriedades tecnológicas de emulsão para crosta de basturma; país/DOI pendentes; não aprovação sanitária.",
-      "countryValidatedAgainstAffiliation": false,
+      "countryValidatedAgainstAffiliation": true,
       "safetyValidation": false,
       "legalApproval": false,
       "operationalUse": false,
-      "scienceValidated": false
+      "scienceValidated": false,
+      "verificationStatus": "pubmed_author_doi_affiliation_and_open_abstract_checked",
+      "evidenceProvenance": {
+        "level": "pubmed_abstract_plus_oa_index",
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/35531411/",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC9046502/"
+        ],
+        "institution": "International Hellenic University and Aristotle University of Thessaloniki, Greece",
+        "noFullTextClaim": true
+      }
     },
     {
       "id": "INT-PAPRIKA-CHORIZO-2019",
@@ -397,8 +408,8 @@
   "legalApproval": false,
   "operationalUse": false,
   "metadataAudit": {
-    "stage": "12A.03.02-G",
-    "date": "2026-12-01",
+    "stage": "12A.03.02-H",
+    "date": "2026-12-02",
     "fullyVerifiableDOIs": [
       "INT-MUSTARD-DEODORIZED-2013",
       "INT-ORANGE-REDUCING-2025",
@@ -410,6 +421,14 @@
     ],
     "openManuscriptSupportsPaprika": true,
     "recordCountUnchanged": true,
-    "exhaustive": false
+    "exhaustive": false,
+    "newlyResolvedBibliographies": [
+      "INT-MUSTARD-DEODORIZED-2013",
+      "INT-FENUGREEK-EMULSION-2022"
+    ],
+    "verifiedByPubMed": true,
+    "remainingUnverifiedOriginIds": [
+      "INT-GALICIAN-CHORIZO-2025"
+    ]
   }
 }

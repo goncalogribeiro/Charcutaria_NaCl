@@ -1023,3 +1023,6 @@ execFileSync(process.execPath,['tests/check-harmonization-sensory-gates-12a03.cj
 
 // 12A.03.02-G: bibliographic verification with country, document type and curing guards.
 execFileSync(process.execPath,['tests/check-harmonization-bibliography-12a03.cjs'],{stdio:'inherit'});
+
+// 12A.03.02-H: bibliography and nonoperational guards for mustard and fenugreek.
+execFileSync(process.execPath,['tests/check-harmonization-mustard-fenugreek-12a03.cjs'],{stdio:'inherit'});

@@ -8,7 +8,7 @@ for(const [id,doi] of dois)assert.equal(by(id).doi,doi);
 assert.equal(i.sourceCount,i.sources.length);
 assert.equal(i.metadataAudit.exhaustive,false);
 const mustard=by('INT-MUSTARD-DEODORIZED-2013');
-assert.equal(mustard.country,null);assert.equal(mustard.countryValidatedAgainstAffiliation,false);assert.equal(mustard.evidenceProvenance.noFullTextClaim,true);
+assert.equal(mustard.country,'Canada');assert.equal(mustard.countryValidatedAgainstAffiliation,true);assert.equal(mustard.author,'Li, S.; Aliani, M.; Holley, R. A.');assert.equal(mustard.evidenceProvenance.noFullTextClaim,true);
 const citrus=by('INT-ORANGE-REDUCING-2025');
 assert.equal(citrus.country,'South Korea');assert.equal(citrus.countryValidatedAgainstAffiliation,true);assert.equal(citrus.evidenceProvenance.noNaClOnlyClaim,true);
 const paprika=by('INT-PAPRIKA-CHORIZO-2019');assert.equal(paprika.country,'Spain');assert.equal(paprika.countryValidatedAgainstAffiliation,true);assert.equal(paprika.evidenceProvenance.institution,'University of Extremadura, Badajoz, Spain');
