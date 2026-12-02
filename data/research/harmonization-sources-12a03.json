@@ -21,14 +21,14 @@
     "completedSpiceSpecificCoverage": false,
     "coveredMeatGroups": [
       "suina",
-      "aves"
-    ],
-    "otherCatalogMeatGroupsStillToReview": [
+      "aves",
       "bovina",
       "ovina"
     ],
+    "otherCatalogMeatGroupsStillToReview": [],
     "internationalSearchCompleted": false,
-    "uploadedProjectPdfsSystematicallyReviewed": false
+    "uploadedProjectPdfsSystematicallyReviewed": false,
+    "coverageNote": "Presença de ao menos um estudo contextual por grupo; não é cobertura exaustiva de condimentos, espécies, processos ou produtos."
   },
   "evidenceRecords": [
     {
@@ -234,6 +234,142 @@
       "legalApproval": false,
       "operationalUse": false,
       "synergyValidated": false
+    },
+    {
+      "id": "BR-PONSANO-BURGER-2020",
+      "author": "Ponsano et al. (autoria completa a conferir)",
+      "year": 2020,
+      "title": "Spices as natural additives for beef burger production",
+      "doi": null,
+      "url": "https://www.scielo.br/j/cta/a/CKDhhg4pzKTt5hxv8qjYpCB/?lang=en",
+      "country": "Brazil",
+      "matrix": "hambúrguer bovino",
+      "form": "gengibre e outros condimentos em formulações de hambúrguer",
+      "ingredients": [
+        "Gengibre"
+      ],
+      "additionalPlants": [
+        "açafrão",
+        "urucum"
+      ],
+      "evidenceType": "experimental_sensory_comparison",
+      "sensoryMethod": "testes de aceitação e intenção de compra; detalhes a conferir nas tabelas",
+      "findings": "O estudo relatou maior aceitação sensorial e intenção de compra com gengibre entre os condimentos testados.",
+      "locator": "Resumo; seção 2.1; resultados sensoriais",
+      "limits": "Hambúrguer bovino refrigerado/congelado não é charque, bresaola ou biltong; nenhum resultado de contagem bacteriana valida método de cura.",
+      "productIds": [],
+      "directCatalogProductEvidence": false,
+      "scienceValidated": false,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false,
+      "synergyValidated": false
+    },
+    {
+      "id": "BR-CARVALHO-2013",
+      "author": "Carvalho, C. B.; Madrona, G. S.; Corradine, S. S.; Reche, P. M.; Pozza, M. S. S.; Prado, I. N.",
+      "year": 2013,
+      "title": "Evaluation of quality factors of bovine and chicken meat marinated with reduced sodium content",
+      "doi": null,
+      "url": "https://www.scielo.br/j/cta/a/xrmb46N8nYqnQMZt9qC83Lw/?lang=en",
+      "country": "Brazil",
+      "matrix": "carnes bovina e de frango marinadas",
+      "form": "marinada com ervas e especiarias, variando NaCl/KCl",
+      "ingredients": [],
+      "additionalPlants": [],
+      "evidenceType": "process_matrix_confounder",
+      "sensoryMethod": "avaliação sensorial; detalhes na seção de métodos",
+      "findings": "Marinadas com substituição parcial de NaCl por KCl foram comparadas em carne bovina e frango.",
+      "locator": "Resumo; material e métodos",
+      "limits": "Não inferir efeito isolado de cada especiaria, equivalência NaCl/KCl, cura ou estabilidade em carnes secas. KCl não é a preferência NaCl exclusiva do projeto.",
+      "productIds": [],
+      "directCatalogProductEvidence": false,
+      "scienceValidated": false,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false,
+      "synergyValidated": false
+    },
+    {
+      "id": "BR-CARRARO-2012",
+      "author": "Carraro, C. I.; Machado, R.; Espindola, V.; Campagnol, P. C. B.; Pollonio, M. A. R.",
+      "year": 2012,
+      "title": "The effect of sodium reduction and the use of herbs and spices on the quality and safety of bologna sausage",
+      "doi": null,
+      "url": "https://www.scielo.br/j/cta/a/rYdY8bSDNM5qYBwX4xW8ypP/?lang=en",
+      "country": "Brazil",
+      "matrix": "mortadela emulsionada",
+      "form": "misturas de especiarias associadas a substituição parcial de NaCl por KCl",
+      "ingredients": [
+        "Coentro",
+        "Cebola",
+        "Pimenta-branca",
+        "Cardamomo",
+        "Pimenta-da-jamaica"
+      ],
+      "additionalPlants": [],
+      "evidenceType": "experimental_sensory_comparison",
+      "sensoryMethod": "aceitação sensorial e intenção de compra",
+      "findings": "Misturas de ervas e especiarias reduziram parcialmente a rejeição sensorial associada ao emprego de KCl, nas condições estudadas.",
+      "locator": "Resumo; seção 2.1; resultados de intenção de compra",
+      "limits": "Mistura não identifica contribuição isolada de cada ingrediente nem sinergia; mortadela e KCl não são equivalentes às formulações curadas do catálogo; segurança não transferível.",
+      "productIds": [],
+      "directCatalogProductEvidence": false,
+      "scienceValidated": false,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false,
+      "synergyValidated": false
+    },
+    {
+      "id": "BR-FRANCOIS-2009",
+      "author": "François et al.",
+      "year": 2009,
+      "title": "Propriedades físico-químicas e sensoriais de embutidos fermentados formulados com diferentes proporções de carne suína e de ovelhas de descarte",
+      "doi": null,
+      "url": "https://www.scielo.br/j/cr/a/SVpSMpy5h9DHZtsWRtCd4Pr/?lang=pt",
+      "country": "Brazil",
+      "matrix": "salame fermentado misto ovino/suíno",
+      "form": "mistura de carnes em diferentes proporções; condimentos não isolados",
+      "ingredients": [],
+      "additionalPlants": [],
+      "evidenceType": "process_matrix_confounder",
+      "sensoryMethod": "avaliação de cor, odor, sabor e textura",
+      "findings": "A amostra com inclusão de 15% de carne ovina apresentou resultados superiores ao controle suíno para cor, sabor e textura naquele delineamento.",
+      "locator": "Resumo; Material e Métodos; Tabela 2; Conclusões",
+      "limits": "A variável é proporção de carne ovina, não condimento. A acidez e o processo fermentativo podem modificar descritores de odor; nenhum resultado autoriza cura doméstica ou estabilidade.",
+      "productIds": [],
+      "directCatalogProductEvidence": false,
+      "scienceValidated": false,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false,
+      "synergyValidated": false
+    },
+    {
+      "id": "BR-PELEGRINI-2008",
+      "author": "Pelegrini, L. F. V.; Pires, C. C.; Terra, N. N.; Campagnol, P. C. B.; Galvani, D. B.; Chequim, R. M.",
+      "year": 2008,
+      "title": "Elaboração de embutido fermentado tipo salame utilizando carne de ovelhas de descarte",
+      "doi": null,
+      "url": "https://www.scielo.br/j/cta/a/c5wRjW8fbQhCWWwGX75cgNf/?lang=pt",
+      "country": "Brazil",
+      "matrix": "embutido fermentado ovino/suíno",
+      "form": "80% ovino e 20% suíno; condimentos não isolados",
+      "ingredients": [],
+      "additionalPlants": [],
+      "evidenceType": "process_matrix_confounder",
+      "sensoryMethod": "escala hedônica de sete pontos para cor, odor, textura e sabor",
+      "findings": "O estudo encontrou aceitação dos embutidos avaliados, sem diferenças nos fatores genéticos e alimentares testados.",
+      "locator": "Resumo; metodologia; resultados",
+      "limits": "Não testar efeito causal de especiarias. Os parâmetros microbiológicos e tecnológicos são específicos do estudo, sem autorização de reprodução operacional.",
+      "productIds": [],
+      "directCatalogProductEvidence": false,
+      "scienceValidated": false,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false,
+      "synergyValidated": false
     }
   ],
   "excludedExtrapolations": [
@@ -250,5 +386,15 @@
   "legalApproval": false,
   "operationalUse": false,
   "scienceValidated": false,
-  "nextAction": "Expandir pesquisa por todos os 37 condimentos, carne bovina e ovina e literatura internacional; verificar textos integrais, desenhos e dados por matriz sem promoção."
+  "nextAction": "Completar cobertura dos 37 condimentos e pesquisa internacional; verificar autoria, DOI e textos integrais; sintetizar somente associações diretamente testadas.",
+  "searchRounds": [
+    {
+      "id": "BR-ROUND-01",
+      "description": "Primeira triagem de estudos brasileiros (registros existentes)"
+    },
+    {
+      "id": "BR-ROUND-02",
+      "description": "Expansão para matrizes bovina e ovina; leitura direcionada de estudos SciELO, sem inferir harmonização de espécies"
+    }
+  ]
 }

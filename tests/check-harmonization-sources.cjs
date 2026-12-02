@@ -18,3 +18,8 @@ assert.deepEqual(d.promotedAssociations,[]);assert.deepEqual(d.operationalDosage
 assert.ok(d.excludedExtrapolations.some(x=>x.includes('Ocimum selloi')));
 assert.equal(inv.counts.spices,37);
 console.log('12A.03.02 screening: source traceability and non-operational gates passed');
+
+// 12A.03.02 second Brazilian round: four catalog meat groups represented, with no safety promotion.
+assert.deepEqual(new Set(d.coverage.coveredMeatGroups),new Set(['suina','bovina','ovina','aves']));
+for(const id of ['BR-PONSANO-BURGER-2020','BR-CARVALHO-2013','BR-CARRARO-2012','BR-FRANCOIS-2009','BR-PELEGRINI-2008'])assert.ok(d.evidenceRecords.some(x=>x.id===id));
+assert.ok(d.evidenceRecords.length>=12);
