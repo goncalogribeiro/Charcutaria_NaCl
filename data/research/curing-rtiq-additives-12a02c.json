@@ -1,0 +1,376 @@
+{
+  "schemaVersion": 1,
+  "stage": "12A.02C.02",
+  "date": "2026-12-01",
+  "baselineCommit": "0b3440c69d0d0085be1bd6fc8ef076db29175502",
+  "status": "article_level_initial_mapa_anvisa_curing_review_not_product_approval",
+  "sources": [
+    {
+      "id": "MAPA_IN92_2020",
+      "issuer": "MAPA/SDA",
+      "year": 2020,
+      "title": "IN 92/2020 — charque, carne salgada curada dessecada e miúdos",
+      "url": "https://www.gov.br/agricultura/pt-br/assuntos/inspecao/produtos-animal/legislacao/IN922020RTCharqueCarneSalgadaMidoSalgado.pdf",
+      "locator": "Arts. 2º, 4º, 5º, 14, 16, 17, 19 e 28; PDF p. 1, 3 e 4 visualizadas e texto extraído",
+      "reviewStatus": "official_pdf_relevant_articles_visually_reviewed",
+      "limitation": "Confirma o texto disponibilizado pelo MAPA, mas não equivale a varredura exaustiva de alterações posteriores/identidade específica."
+    },
+    {
+      "id": "MAPA_IN22_2000",
+      "issuer": "MAPA/SDA",
+      "year": 2000,
+      "title": "IN 22/2000 — copa, presuntos crus, salames e outros RTIQ",
+      "url": "https://www.gov.br/agricultura/pt-br/assuntos/inspecao/produtos-animal/legislacao/IN222000RTsalamesalaminhocopaprescrupresparmalingcolpepperoni.pdf/@@download/file",
+      "locator": "Anexo I 4.1.1; Anexo III 4.1.1 e 4.1.2; Anexo IV 2.1 e 4.1.1-2; Anexo V 4.1.1, com alteração IN 43/2011 indicada no arquivo; PDFs p. 1, 8 e 11 visualizadas",
+      "reviewStatus": "official_pdf_selected_annexes_text_and_visual",
+      "limitation": "Texto é compêndio com redações consolidadas em trechos; persistem alterações e anexos não revisados integralmente."
+    },
+    {
+      "id": "MAPA_IN55_2003",
+      "issuer": "MAPA/SDA",
+      "year": 2003,
+      "title": "IN 55/2003 — modificação de carboidratos totais em RTIQ de salames",
+      "url": "https://www.defesa.agricultura.sp.gov.br/legislacoes/instrucao-normativa-sda-55-de-07-07-2003%2C660.html",
+      "locator": "Art. 1º, emenda de requisitos de salames (índice estadual)",
+      "reviewStatus": "official_index_excerpt_only_page_open_failed_502",
+      "limitation": "Página retornou erro 502; não afirmar inspeção integral do ato nem mudança de cura."
+    },
+    {
+      "id": "MAPA_IN43_2011",
+      "issuer": "MAPA/SDA",
+      "year": 2011,
+      "title": "IN 43/2011 — alterações textuais indicadas no RTIQ do salame",
+      "url": "https://www.gov.br/agricultura/pt-br/assuntos/inspecao/produtos-animal/legislacao/IN222000RTsalamesalaminhocopaprescrupresparmalingcolpepperoni.pdf/@@download/file",
+      "locator": "Anexo V 4.1 com indicação expressa de redação dada pela IN 43/2011",
+      "reviewStatus": "official_consolidated_pdf_reference_only",
+      "limitation": "Ato autônomo não consultado; apenas anotação da consolidação."
+    },
+    {
+      "id": "ANVISA_IN211_2023",
+      "issuer": "Anvisa",
+      "year": 2023,
+      "title": "IN 211/2023 — funções, condições e categorias de aditivos",
+      "url": "https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&numeroAto=00000211&orgao=DC%2FANVISA%2FMS&tipo=INM&valorAno=2023",
+      "locator": "Arts. 1º-4º; Anexo III, categorias 08.2.1.1, 08.2.1.2, 08.2.1.3 e 08.2.2.1; Anexo de coadjuvantes seção 08.0; trechos linhas de INS 249, 250, 251 e 252",
+      "reviewStatus": "official_consolidated_html_targeted_lines_read_2026_12_01",
+      "limitation": "Consolidação dinâmica por aditivo/categoria, não extraída integralmente; limites, cálculo e exceções não incorporados em fórmulas."
+    },
+    {
+      "id": "ANVISA_RDC778_2023",
+      "issuer": "Anvisa",
+      "year": 2023,
+      "title": "RDC 778/2023 — regras gerais para aditivos e coadjuvantes",
+      "url": "https://www.gov.br/anvisa/pt-br/setorregulado/regularizacao/alimentos/aditivos-alimentares",
+      "locator": "Portal oficial, referência ao conjunto RDC 778/IN 211",
+      "reviewStatus": "official_index_and_prior_research",
+      "limitation": "Dispositivos específicos não reexaminados integralmente nesta rodada."
+    },
+    {
+      "id": "ANVISA_IN432_2026",
+      "issuer": "Anvisa",
+      "year": 2026,
+      "title": "IN 432/2026 — alterações da IN 211 (coadjuvantes em carnes)",
+      "url": "https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&numeroAto=00000211&orgao=DC%2FANVISA%2FMS&tipo=INM&valorAno=2023",
+      "locator": "Anexo de coadjuvantes, entradas 08.2.1.1, 08.2.1.2, 08.2.1.3; notas incluídas pela IN 432 em 01/04/2026",
+      "reviewStatus": "official_consolidated_html_amendment_annotations_read",
+      "limitation": "Adição de transglutaminases em categorias indicadas; não significa alteração dos INS 249–252 nem autorização por produto específico."
+    },
+    {
+      "id": "ANVISA_IN466_2026",
+      "issuer": "Anvisa",
+      "year": 2026,
+      "title": "IN 466/2026 — alteração da IN 211",
+      "url": "https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&numeroAto=00000466&orgao=DC%2FANVISA%2FMS&tipo=INM&valorAno=2026",
+      "locator": "Ato oficial referenciado na 02C.01; impacto cárneo por artigo não isolado nesta consulta",
+      "reviewStatus": "official_act_prior_review_only_scope_pending",
+      "limitation": "Não afirmar efeito em nitrito ou nitrato a partir de numeração do ato."
+    },
+    {
+      "id": "ANVISA_IN476_2026",
+      "issuer": "Anvisa",
+      "year": 2026,
+      "title": "IN 476/2026 — alteração no Anexo de coadjuvantes, categoria 08.0 carnes",
+      "url": "https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&numeroAto=00000211&orgao=DC%2FANVISA%2FMS&tipo=INM&valorAno=2023",
+      "locator": "Seção 08.0 Carnes e produtos cárneos, entrada lavagem de carcaças/cortes de aves, indicação redação IN 476 de 03/11/2026",
+      "reviewStatus": "official_consolidated_html_amendment_annotations_read",
+      "limitation": "Corrige escopo preliminar de 02C.01: alteração de 2026 tem impacto em carnes, mas não prova mudança de limite de nitrito/nitrato."
+    },
+    {
+      "id": "MAPA_PORT1485_2025",
+      "issuer": "MAPA/SDA",
+      "year": 2025,
+      "title": "Portaria SDA/MAPA 1485/2025 — nomenclatura, produtos padronizados e categoria",
+      "url": "https://www.gov.br/agricultura/pt-br/assuntos/inspecao/produtos-animal/legislacao",
+      "locator": "Índice MAPA, seção Registro/Rotulagem e Embalagem, 17/12/2025",
+      "reviewStatus": "official_index_only",
+      "limitation": "Verificar texto/anexos e efeitos sobre registro antes de amarrar identidade do catálogo."
+    },
+    {
+      "id": "MAPA_PORT765_2023",
+      "issuer": "MAPA/SDA",
+      "year": 2023,
+      "title": "Portaria SDA 765/2023 — presuntos cozidos",
+      "url": "https://www.gov.br/agricultura/pt-br/assuntos/inspecao/produtos-animal/legislacao",
+      "locator": "Índice oficial MAPA, seção carnes e derivados",
+      "reviewStatus": "official_index_only",
+      "limitation": "Não transportá-la para presuntos crus; requisitos de ingredientes exigem consulta ao texto integral."
+    }
+  ],
+  "rtiqFindings": [
+    {
+      "id": "RTIQ-01",
+      "identity": "charque",
+      "category": "bovino, podendo haver espécie declarada conforme art. 2º §3º",
+      "document": "MAPA_IN92_2020",
+      "locator": "Art. 2º e art. 4º, incisos I–II; art. 5º",
+      "curingAgentStatus": "not_listed_as_mandatory",
+      "evidence": "Art. 4º enumera carne e NaCl como obrigatórios; art. 5º trata de aditivos opcionais em funções delimitadas.",
+      "caveat": "Não deduzir autorização de nitrito no charque, isenção geral de segurança ou equivalência com carne curada; consultar funções e regulação aplicável.",
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false
+    },
+    {
+      "id": "RTIQ-02",
+      "identity": "carne salgada curada dessecada / jerked beef se bovina",
+      "category": "carne de espécie indicada",
+      "document": "MAPA_IN92_2020",
+      "locator": "Arts. 14 e 16, incisos I–III e §2º",
+      "curingAgentStatus": "explicitly_mandatory_for_this_identity",
+      "evidence": "Carne, NaCl e agentes/sais de cura constam dos ingredientes obrigatórios; nitritos e nitratos de sódio/potássio são citados como agentes.",
+      "caveat": "Não inferir composição de sal de cura comercial nem dose/limite de Anvisa a partir do RTIQ.",
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false
+    },
+    {
+      "id": "RTIQ-03",
+      "identity": "miúdo salgado dessecado e miúdo salgado curado dessecado",
+      "category": "miúdos da espécie e identidade aplicáveis",
+      "document": "MAPA_IN92_2020",
+      "locator": "Art. 28, incisos I–II e parágrafo único",
+      "curingAgentStatus": "curing_agents_authorized_for_cured_variant",
+      "evidence": "O caput lista miúdo e NaCl; o parágrafo especifica agentes de cura autorizados nos miúdos curados.",
+      "caveat": "Distinguir as duas identidades e verificar dispositivos da modalidade curada; não resolver obrigatoriedade apenas pela palavra autorizado.",
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false
+    },
+    {
+      "id": "RTIQ-04",
+      "identity": "copa",
+      "category": "nuca/sobrepaleta suína",
+      "document": "MAPA_IN22_2000",
+      "locator": "Anexo I, 4.1.1",
+      "curingAgentStatus": "explicitly_mandatory_for_this_identity",
+      "evidence": "Lista sal, nitrito e/ou nitrato de sódio e/ou potássio nos ingredientes obrigatórios.",
+      "caveat": "Processos tradicionais sem cura não podem receber denominação legal de copa automaticamente; não atesta segurança.",
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false
+    },
+    {
+      "id": "RTIQ-05",
+      "identity": "presunto tipo Parma",
+      "category": "pernil suíno íntegro",
+      "document": "MAPA_IN22_2000",
+      "locator": "Anexo III, 4.1.1–4.1.2",
+      "curingAgentStatus": "explicitly_optional_in_this_RTIQ",
+      "evidence": "Pernil íntegro e sal aparecem como obrigatórios; nitrito/nitrato como opcionais.",
+      "caveat": "Opcionalidade legal não prova segurança da retirada nem dispensa de demais controles.",
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false
+    },
+    {
+      "id": "RTIQ-06",
+      "identity": "presunto cru",
+      "category": "pernil ou corte de pernil suíno",
+      "document": "MAPA_IN22_2000",
+      "locator": "Anexo IV, definição 2.1 e 4.1.1–4.1.2",
+      "curingAgentStatus": "not_listed_as_mandatory",
+      "evidence": "Definição admite curado ou não; obrigatórios pernil/corte e sal; aditivos intencionais opcionais.",
+      "caveat": "A opção de empregar nitrito e suas condições dependem da legislação de aditivos; não inferir autorização ou eficácia pelo silêncio do RTIQ.",
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false
+    },
+    {
+      "id": "RTIQ-07",
+      "identity": "salame",
+      "category": "embutido cárneo industrializado seco",
+      "document": "MAPA_IN22_2000",
+      "locator": "Anexo V, 4.1.1, com anotação de redação da IN 43/2011",
+      "curingAgentStatus": "explicitly_mandatory_for_this_identity",
+      "evidence": "Sal, nitrito e/ou nitrato de sódio e/ou potássio nos ingredientes obrigatórios.",
+      "caveat": "Não transportar ao embutido fresco; alterações e variantes de salame exigem conferência própria.",
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false
+    },
+    {
+      "id": "RTIQ-08",
+      "identity": "presunto cozido e presunto cozido de aves",
+      "category": "família cozida",
+      "document": "MAPA_PORT765_2023",
+      "locator": "Ementa da Portaria SDA 765/2023 no índice MAPA",
+      "curingAgentStatus": "not_assessed_article_level",
+      "evidence": "Identidades RTIQ separadas do presunto cru.",
+      "caveat": "Ingredientes, exceções e condições ainda não verificados na portaria integral.",
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false
+    },
+    {
+      "id": "RTIQ-09",
+      "identity": "manta ovina, Pinnekjøtt ou magret",
+      "category": "identidades estrangeiras/regionais",
+      "document": "MAPA_PORT1485_2025",
+      "locator": "Padrões de nomenclatura no índice MAPA; sem equivalência de produto conferida",
+      "curingAgentStatus": "no_Brazilian_identity_equivalence_verified",
+      "evidence": "Não encontrada nesta rodada equivalência nominal específica em RTIQ auditados.",
+      "caveat": "Ausência de equivalência demonstrada não significa proibição legal nem aprovação alternativa; analisar entidade e produto específicos.",
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false
+    }
+  ],
+  "additiveCategories": [
+    {
+      "id": "A08-D",
+      "categoryCode": "08.2.1.2",
+      "description": "industrializados secos",
+      "sourceId": "ANVISA_IN211_2023",
+      "locator": "Anexo III, seção 08.2.1.2, linhas INS 249–252",
+      "ins": [
+        "249",
+        "250",
+        "251",
+        "252"
+      ],
+      "regulatoryObservation": "Quatro INS aparecem na classe conservante; condições de uso e regra de combinação e residual estão explicitadas.",
+      "maxUseLevel": null,
+      "residualLimit": null,
+      "approvalForCatalogProduct": false,
+      "caveat": "Categoria de aditivos não é RTIQ automaticamente; não calcular receita a partir de tabela legal."
+    },
+    {
+      "id": "A08-S",
+      "categoryCode": "08.2.2.1",
+      "description": "produtos cárneos processados salgados crus",
+      "sourceId": "ANVISA_IN211_2023",
+      "locator": "Anexo III, seção 08.2.2.1, linhas INS 249–252",
+      "ins": [
+        "249",
+        "250",
+        "251",
+        "252"
+      ],
+      "regulatoryObservation": "Quatro INS aparecem na classe conservante; tabela contém distinção de limite e residual combinado.",
+      "maxUseLevel": null,
+      "residualLimit": null,
+      "approvalForCatalogProduct": false,
+      "caveat": "Cru salgado e desidratado industrializado são classificações diferentes; checar enquadramento com MAPA."
+    },
+    {
+      "id": "A08-F",
+      "categoryCode": "08.2.1.1",
+      "description": "industrializados frescos",
+      "sourceId": "ANVISA_IN211_2023",
+      "locator": "Anexo III, seção 08.2.1.1; trecho analisado para diferenciação de categoria",
+      "ins": [],
+      "regulatoryObservation": "Classe diferente de secos e salgados crus; não importar autorizações entre categorias.",
+      "maxUseLevel": null,
+      "residualLimit": null,
+      "approvalForCatalogProduct": false,
+      "caveat": "Não concluir ausência global de INS apenas porque não foram extraídas todas as linhas."
+    },
+    {
+      "id": "A08-C",
+      "categoryCode": "08.2.1.3",
+      "description": "industrializados cozidos",
+      "sourceId": "ANVISA_IN211_2023",
+      "locator": "Anexo III, título da seção 08.2.1.3",
+      "ins": [],
+      "regulatoryObservation": "Categoria própria; requer verificação direta de INS e condições para identidade de cozidos.",
+      "maxUseLevel": null,
+      "residualLimit": null,
+      "approvalForCatalogProduct": false,
+      "caveat": "Ainda não concluída extração dos quatro INS nem dos requisitos de presuntos cozidos."
+    }
+  ],
+  "amendmentFindings": [
+    {
+      "id": "AM-432",
+      "sourceId": "ANVISA_IN432_2026",
+      "finding": "A consolidação identifica inclusão de transglutaminases como coadjuvantes nas classes frescos, secos e cozidos, com condições próprias.",
+      "affectedCategories": [
+        "08.2.1.1",
+        "08.2.1.2",
+        "08.2.1.3"
+      ],
+      "affectsMeat": true,
+      "nitriteNitrateChangeConfirmed": false,
+      "claimLimit": "Não tratar coadjuvante de estrutura como barreira antibotulínica."
+    },
+    {
+      "id": "AM-466",
+      "sourceId": "ANVISA_IN466_2026",
+      "finding": "Existência do ato registrada na fase 02C.01; impacto exato por produto não foi isolado nesta rodada.",
+      "affectedCategories": [],
+      "affectsMeat": null,
+      "nitriteNitrateChangeConfirmed": false,
+      "claimLimit": "Não presumir nem afirmar ausência de impacto sem cruzamento artigo/anexo."
+    },
+    {
+      "id": "AM-476",
+      "sourceId": "ANVISA_IN476_2026",
+      "finding": "A consolidação identifica alteração de coadjuvante para lavagem de carcaças/cortes de aves na classe 08.0.",
+      "affectedCategories": [
+        "08.0"
+      ],
+      "affectsMeat": true,
+      "nitriteNitrateChangeConfirmed": false,
+      "claimLimit": "Retifica o apontamento preliminar da 02C.01 de que as categorias observadas não eram cárneas; não significa mudança INS 249–252."
+    }
+  ],
+  "reviewedRoles": [
+    "identity_and_mandatory_ingredients",
+    "optional_versus_mandatory_curing_agents",
+    "additive_category_classification",
+    "added_vs_residual_basis",
+    "2026_amendments",
+    "inspection_and_name_version"
+  ],
+  "assertionGuards": [
+    "charque_is_not_jerked_beef",
+    "optional_ingredient_is_not_microbiological_safety",
+    "allowed_additive_is_not_universal_mandate",
+    "rtiq_ingredient_mandate_is_not_allowed_dosage",
+    "legal_aw_identity_limit_is_not_full_process_validation",
+    "coadjuvant_authorization_is_not_nitrite_substitution",
+    "category_08_2_1_2_is_not_08_2_2_1",
+    "unknown_is_null"
+  ],
+  "safetyValidation": false,
+  "scienceValidated": false,
+  "legalApproval": false,
+  "operationalUse": false,
+  "validatedLegalDose": null,
+  "validatedSafetyEndpoint": null,
+  "approvedProductIdentity": null,
+  "verifiedIngredientDose": null,
+  "verifiedNitriteAddedToResidualConversion": null,
+  "approvedCuringStrategy": null,
+  "catalogMappedProducts": null,
+  "legalVersionFullyReconciled": false,
+  "nextStage": "12A.02C.03",
+  "pending": [
+    "Conferir texto integral da IN 466/2026 e todas as alterações de anexos com foco em INS 249–252.",
+    "Reconciliar Portaria SDA/MAPA 1485/2025 para nomenclatura e RTIQ de produtos cadastrados.",
+    "Confrontar Portaria 765/2023 integral e demais RTIQ ausentes.",
+    "Mapear os 29 produtos históricos e 13 candidatos sem transposição automática de classe.",
+    "Distinguir base quantitativa adicionado/residual com exigências laboratoriais apenas quando processo específico for avaliado.",
+    "Conferir outras alterações recentes de IN 211/2023, inclusive alterações após data de corte."
+  ]
+}

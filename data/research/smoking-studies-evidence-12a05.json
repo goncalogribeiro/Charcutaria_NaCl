@@ -1,0 +1,593 @@
+{
+  "schemaVersion": 1,
+  "stage": "12A.05.02B",
+  "date": "2026-12-01",
+  "baselineCommit": "276d6d72e9f9a52fed93f937612edc17de07aefa",
+  "status": "qualitative_primary_study_reconciliation_and_sensory_descriptor_bridge",
+  "supersedesNoPrimaryRecords": true,
+  "correctedBibliography": [
+    {
+      "legacySource": "PAH_WOOD_2013",
+      "previousAttribution": "Pöhlmann e colaboradores",
+      "correctAttribution": "Hitzel et al. (2013)",
+      "doi": "10.1016/j.foodchem.2013.02.011",
+      "sourceId": "HIT2013",
+      "reason": "PMID 23561196 concerns 51 wood-and-spice experiments; Pöhlmann 2013 Food Control DOI 10.1016/j.foodcont.2012.09.030 examines casing/fat"
+    }
+  ],
+  "sources": [
+    {
+      "id": "RAC2020",
+      "authorYear": "Racovita et al. (2020)",
+      "doi": "10.1021/acs.jafc.0c04116",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32786847/",
+      "endpoint": "HAP4 e BaP em linguiça suína; sete tipos de serragem, temperatura e tempo",
+      "access": "resumo PubMed, página ACS indexada e tabela S1 já transcrita em 12A.05.02A",
+      "limit": "S2–S6 não recuperadas; sem converter as médias de S1 em previsão ou tolerância operacional"
+    },
+    {
+      "id": "HIT2013",
+      "authorYear": "Hitzel et al. (2013)",
+      "doi": "10.1016/j.foodchem.2013.02.011",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23561196/",
+      "endpoint": "51 experimentos com madeira e misturas de especiarias; HAP 15+1 e cinco fenóis",
+      "access": "resumo PubMed completo, sem íntegra",
+      "limit": "35–55% é comparação relativa com faia em condições específicas; sem transferir a outro aparelho"
+    },
+    {
+      "id": "HIT2012",
+      "authorYear": "Hitzel et al. (2012)",
+      "doi": "10.5539/jfr.v1n2p45",
+      "url": "https://ccsenet.org/journal/index.php/jfr/article/view/16741",
+      "endpoint": "Defumação fria de embutidos e variáveis de geração por fumaça incandescente",
+      "access": "página do artigo e registros secundários anteriores do projeto",
+      "limit": "Não é o estudo de 2013 sobre diferentes madeiras; série anterior sem tabelas integrais aqui"
+    },
+    {
+      "id": "POH2013_CASING",
+      "authorYear": "Pöhlmann et al. (2013)",
+      "doi": "10.1016/j.foodcont.2012.09.030",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0956713512005300",
+      "endpoint": "Embutidos Frankfurt, envoltórios, percentual de gordura, PAH e fenóis",
+      "access": "resumo/publicação indexada e registros anteriores do projeto",
+      "limit": "Não atribuir a este estudo as sete madeiras de Racovita ou a série de 51 experimentos de Hitzel"
+    },
+    {
+      "id": "POH2012_GLOW",
+      "authorYear": "Pöhlmann et al. (2012)",
+      "doi": "10.1016/j.meatsci.2011.06.024",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21764224/",
+      "endpoint": "Fumaça incandescente: umidade da madeira, velocidade de ventilação e densidade de fumaça",
+      "access": "resumo PubMed; DOI conferido em PubMed PMID 21764224",
+      "limit": "Temperaturas de fonte, câmara e produto são grandezas distintas"
+    },
+    {
+      "id": "POH2013_GEN",
+      "authorYear": "Pöhlmann et al. (2013)",
+      "doi": "10.1016/j.foodcont.2013.05.005",
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S0956713513002466",
+      "endpoint": "Comparação de métodos de geração de fumaça em salsichas tipo Frankfurt",
+      "access": "resumo indexado; DOI não confirmado nesta rodada; DOI conferido na página da editora",
+      "limit": "Resultado de método não pode ser atribuído a espécie, e método sem identificação não libera segurança"
+    },
+    {
+      "id": "MER2020",
+      "authorYear": "Merlo et al. (2020)",
+      "doi": "10.1016/j.meatsci.2020.108110",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32179387/",
+      "endpoint": "Bacon, eucalipto-citriodora e acácia-negra; VOC, oxidação e conservação",
+      "access": "resumo PubMed e registros anteriores MERLO11B",
+      "limit": "Efeito de oxidação não equivale a BaP/HAP4 nem controle de toxinas"
+    },
+    {
+      "id": "SENS2018",
+      "authorYear": "Molecules (2018), estudo sensorial de fenóis",
+      "doi": "10.3390/molecules23040780",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6017423/",
+      "endpoint": "Descritores de odor de derivados fenólicos em concentrações experimentais",
+      "access": "texto completo HTML",
+      "limit": "Descritores de moléculas em solução não são previsão hedônica da carne"
+    },
+    {
+      "id": "GUAI2017",
+      "authorYear": "Estudo de estrutura e odor de derivados de guaiacol (2017)",
+      "doi": null,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28490144/",
+      "endpoint": "Odorantes: defumado, presunto defumado, baunilha/doce e cravo em condições de olfatometria",
+      "access": "resumo PubMed",
+      "limit": "Limiar na fase de análise não é intensidade de alimento"
+    }
+  ],
+  "studySummaries": [
+    {
+      "id": "ST01",
+      "sourceId": "RAC2020",
+      "matrix": "linguiça suína diretamente defumada",
+      "variables": [
+        "tipo de serragem",
+        "temperatura de câmara",
+        "tempo de exposição"
+      ],
+      "outcomes": [
+        "BaP",
+        "BaA",
+        "criseno",
+        "BbF",
+        "HAP4"
+      ],
+      "direction": "S1 documentada em 02A; S2–S6 sem transcrição verificada",
+      "scope": "Somente produto e condições de ensaio",
+      "notComparableTo": [
+        "bacon brasileiro",
+        "fumaça líquida",
+        "madeiras não avaliadas"
+      ],
+      "safetyValidation": false
+    },
+    {
+      "id": "ST02",
+      "sourceId": "HIT2013",
+      "matrix": "frankfurter e minissalame",
+      "variables": [
+        "sete classes comerciais de madeira",
+        "misturas de especiarias (não outras espécies lenhosas)",
+        "configuração de defumação"
+      ],
+      "outcomes": [
+        "15+1 HAP europeus",
+        "guaiacol",
+        "4-metilguaiacol",
+        "siringol",
+        "eugenol",
+        "trans-isoeugenol"
+      ],
+      "direction": "Álamo e hickory reduziram HAPs 35–55% comparativamente a faia no resumo; coníferas não apresentaram necessariamente aumentos no arranjo ensaiado",
+      "scope": "51 ensaios e comparador faia, sem transferência ao Brasil",
+      "notComparableTo": [
+        "dose de nitrito",
+        "C. botulinum",
+        "aprovação de madeira"
+      ],
+      "safetyValidation": false
+    },
+    {
+      "id": "ST03",
+      "sourceId": "HIT2012",
+      "matrix": "minissalame cru defumado a frio",
+      "variables": [
+        "ventilação",
+        "umidade de cavacos",
+        "condições de geração"
+      ],
+      "outcomes": [
+        "fenóis",
+        "HAP"
+      ],
+      "direction": "Dados de série 11A; não converter setpoints experimentais em processo",
+      "scope": "Embutido específico",
+      "notComparableTo": [
+        "método para qualquer peça inteira",
+        "letalidade pela fumaça fria"
+      ],
+      "safetyValidation": false
+    },
+    {
+      "id": "ST04",
+      "sourceId": "POH2013_CASING",
+      "matrix": "frankfurter com diferentes envoltórios e gordura",
+      "variables": [
+        "tipo de tripa",
+        "teor de gordura"
+      ],
+      "outcomes": [
+        "BaP",
+        "cinco fenóis"
+      ],
+      "direction": "Deposição variou com envoltório e gordura; registros anteriores incluem concentrações por condição",
+      "scope": "Análise de salsicha quente e seus envoltórios",
+      "notComparableTo": [
+        "tipo de madeira isoladamente",
+        "índice de aroma em outro alimento"
+      ],
+      "safetyValidation": false
+    },
+    {
+      "id": "ST05",
+      "sourceId": "POH2012_GLOW",
+      "matrix": "frankfurter com fumaça incandescente",
+      "variables": [
+        "velocidade do ventilador",
+        "densidade de fumaça",
+        "umidade do cavaco"
+      ],
+      "outcomes": [
+        "HAP e fenóis"
+      ],
+      "direction": "Condições do equipamento e combustível influenciam exposição; séries não interpoladas",
+      "scope": "Sistema de fumaça incandescente",
+      "notComparableTo": [
+        "temperatura de carne",
+        "vida útil"
+      ],
+      "safetyValidation": false
+    },
+    {
+      "id": "ST06",
+      "sourceId": "POH2013_GEN",
+      "matrix": "frankfurter",
+      "variables": [
+        "método de geração",
+        "condições de fluxo"
+      ],
+      "outcomes": [
+        "15+1 HAP",
+        "cinco fenóis"
+      ],
+      "direction": "Métodos de geração distintos devem ser estratificados, sem recomendação de setpoints",
+      "scope": "63 ensaios identificados em resumo; texto integral pendente",
+      "notComparableTo": [
+        "compatibilidade legal de lenha brasileira",
+        "toxicologia por espécie de árvore"
+      ],
+      "safetyValidation": false
+    },
+    {
+      "id": "ST07",
+      "sourceId": "MER2020",
+      "matrix": "bacon brasileiro refrigerado",
+      "variables": [
+        "Eucalyptus citriodora no artigo",
+        "Acacia mearnsii",
+        "armazenamento"
+      ],
+      "outcomes": [
+        "compostos voláteis",
+        "oxidação lipídica",
+        "microbiologia observada"
+      ],
+      "direction": "Efeitos relativos de fenóis e indicadores oxidativos sem demonstração de redução de HAP4",
+      "scope": "Duas madeiras, bacon, contexto experimental",
+      "notComparableTo": [
+        "concentração PAH4 em linguiça suína",
+        "controle de botulismo"
+      ],
+      "safetyValidation": false
+    }
+  ],
+  "odourDescriptors": [
+    {
+      "id": "C01",
+      "compound": "guaiacol",
+      "chemicalGroup": "metoxifenol",
+      "plainDescriptors": [
+        "defumado",
+        "fenólico",
+        "ocasionalmente semelhante a presunto defumado"
+      ],
+      "sourceIds": [
+        "SENS2018",
+        "GUAI2017"
+      ],
+      "certainty": "descrito em ensaios de aroma; não inferir intensidade de produto",
+      "measuredInProject": null
+    },
+    {
+      "id": "C02",
+      "compound": "4-metilguaiacol",
+      "chemicalGroup": "metoxifenol alquilado",
+      "plainDescriptors": [
+        "defumado",
+        "amadeirado",
+        "especiado em determinados estudos"
+      ],
+      "sourceIds": [
+        "SENS2018",
+        "GUAI2017"
+      ],
+      "certainty": "descritores variam com concentração e meio",
+      "measuredInProject": null
+    },
+    {
+      "id": "C03",
+      "compound": "siringol (2,6-dimetoxifenol)",
+      "chemicalGroup": "dimetoxifenol",
+      "plainDescriptors": [
+        "defumado",
+        "amadeirado"
+      ],
+      "sourceIds": [
+        "SENS2018"
+      ],
+      "certainty": "limiares e descritores experimentais dependentes de concentração",
+      "measuredInProject": null
+    },
+    {
+      "id": "C04",
+      "compound": "eugenol",
+      "chemicalGroup": "fenilpropanoide",
+      "plainDescriptors": [
+        "cravo",
+        "especiado",
+        "defumado em mistura/condições específicas"
+      ],
+      "sourceIds": [
+        "SENS2018",
+        "GUAI2017"
+      ],
+      "certainty": "cravo não equivale à adição da especiaria, nem a grau sensorial no alimento",
+      "measuredInProject": null
+    },
+    {
+      "id": "C05",
+      "compound": "trans-isoeugenol",
+      "chemicalGroup": "fenilpropanoide",
+      "plainDescriptors": [
+        "especiado",
+        "cravo",
+        "defumado em determinados ensaios"
+      ],
+      "sourceIds": [
+        "SENS2018"
+      ],
+      "certainty": "não quantificado no projeto; matriz e mistura podem mudar percepção",
+      "measuredInProject": null
+    }
+  ],
+  "woodEvidenceCoverage": [
+    {
+      "woodId": "W01",
+      "originalEvidenceClass": "direct_pah_comparison",
+      "directPrimaryHapForMeat": true,
+      "brazilianBaconProfileEvidence": false,
+      "validatedUse": false,
+      "knownPAH4ForOtherProducts": null,
+      "sensoryIntensity": null,
+      "eligibility": "research_only_not_recommended"
+    },
+    {
+      "woodId": "W02",
+      "originalEvidenceClass": "direct_pah_comparison",
+      "directPrimaryHapForMeat": true,
+      "brazilianBaconProfileEvidence": false,
+      "validatedUse": false,
+      "knownPAH4ForOtherProducts": null,
+      "sensoryIntensity": null,
+      "eligibility": "research_only_not_recommended"
+    },
+    {
+      "woodId": "W03",
+      "originalEvidenceClass": "direct_pah_comparison",
+      "directPrimaryHapForMeat": true,
+      "brazilianBaconProfileEvidence": false,
+      "validatedUse": false,
+      "knownPAH4ForOtherProducts": null,
+      "sensoryIntensity": null,
+      "eligibility": "research_only_not_recommended"
+    },
+    {
+      "woodId": "W04",
+      "originalEvidenceClass": "direct_pah_comparison",
+      "directPrimaryHapForMeat": true,
+      "brazilianBaconProfileEvidence": false,
+      "validatedUse": false,
+      "knownPAH4ForOtherProducts": null,
+      "sensoryIntensity": null,
+      "eligibility": "research_only_not_recommended"
+    },
+    {
+      "woodId": "W05",
+      "originalEvidenceClass": "direct_pah_comparison",
+      "directPrimaryHapForMeat": true,
+      "brazilianBaconProfileEvidence": false,
+      "validatedUse": false,
+      "knownPAH4ForOtherProducts": null,
+      "sensoryIntensity": null,
+      "eligibility": "research_only_not_recommended"
+    },
+    {
+      "woodId": "W06",
+      "originalEvidenceClass": "direct_pah_comparison",
+      "directPrimaryHapForMeat": true,
+      "brazilianBaconProfileEvidence": false,
+      "validatedUse": false,
+      "knownPAH4ForOtherProducts": null,
+      "sensoryIntensity": null,
+      "eligibility": "research_only_not_recommended"
+    },
+    {
+      "woodId": "W07",
+      "originalEvidenceClass": "direct_pah_comparison",
+      "directPrimaryHapForMeat": true,
+      "brazilianBaconProfileEvidence": false,
+      "validatedUse": false,
+      "knownPAH4ForOtherProducts": null,
+      "sensoryIntensity": null,
+      "eligibility": "research_only_not_recommended"
+    },
+    {
+      "woodId": "W08",
+      "originalEvidenceClass": "primary_smoking_comparison",
+      "directPrimaryHapForMeat": true,
+      "brazilianBaconProfileEvidence": false,
+      "validatedUse": false,
+      "knownPAH4ForOtherProducts": null,
+      "sensoryIntensity": null,
+      "eligibility": "research_only_not_recommended"
+    },
+    {
+      "woodId": "W09",
+      "originalEvidenceClass": "primary_smoking_comparison",
+      "directPrimaryHapForMeat": true,
+      "brazilianBaconProfileEvidence": false,
+      "validatedUse": false,
+      "knownPAH4ForOtherProducts": null,
+      "sensoryIntensity": null,
+      "eligibility": "research_only_not_recommended"
+    },
+    {
+      "woodId": "W10",
+      "originalEvidenceClass": "research_high_uncertainty",
+      "directPrimaryHapForMeat": true,
+      "brazilianBaconProfileEvidence": false,
+      "validatedUse": false,
+      "knownPAH4ForOtherProducts": null,
+      "sensoryIntensity": null,
+      "eligibility": "research_only_not_recommended"
+    },
+    {
+      "woodId": "W11",
+      "originalEvidenceClass": "research_high_uncertainty",
+      "directPrimaryHapForMeat": true,
+      "brazilianBaconProfileEvidence": false,
+      "validatedUse": false,
+      "knownPAH4ForOtherProducts": null,
+      "sensoryIntensity": null,
+      "eligibility": "research_only_not_recommended"
+    },
+    {
+      "woodId": "W12",
+      "originalEvidenceClass": "brazilian_bacon_volatile_and_sensory",
+      "directPrimaryHapForMeat": false,
+      "brazilianBaconProfileEvidence": true,
+      "validatedUse": false,
+      "knownPAH4ForOtherProducts": null,
+      "sensoryIntensity": null,
+      "eligibility": "research_only_not_recommended"
+    },
+    {
+      "woodId": "W13",
+      "originalEvidenceClass": "brazilian_bacon_volatile_and_sensory",
+      "directPrimaryHapForMeat": false,
+      "brazilianBaconProfileEvidence": true,
+      "validatedUse": false,
+      "knownPAH4ForOtherProducts": null,
+      "sensoryIntensity": null,
+      "eligibility": "research_only_not_recommended"
+    },
+    {
+      "woodId": "W14",
+      "originalEvidenceClass": "brazilian_bacon_sensory",
+      "directPrimaryHapForMeat": false,
+      "brazilianBaconProfileEvidence": true,
+      "validatedUse": false,
+      "knownPAH4ForOtherProducts": null,
+      "sensoryIntensity": null,
+      "eligibility": "research_only_not_recommended"
+    },
+    {
+      "woodId": "W15",
+      "originalEvidenceClass": "secondary_screen_only",
+      "directPrimaryHapForMeat": false,
+      "brazilianBaconProfileEvidence": false,
+      "validatedUse": false,
+      "knownPAH4ForOtherProducts": null,
+      "sensoryIntensity": null,
+      "eligibility": "research_only_not_recommended"
+    },
+    {
+      "woodId": "W16",
+      "originalEvidenceClass": "candidate_unverified",
+      "directPrimaryHapForMeat": false,
+      "brazilianBaconProfileEvidence": false,
+      "validatedUse": false,
+      "knownPAH4ForOtherProducts": null,
+      "sensoryIntensity": null,
+      "eligibility": "research_only_not_recommended"
+    },
+    {
+      "woodId": "W17",
+      "originalEvidenceClass": "candidate_unverified",
+      "directPrimaryHapForMeat": false,
+      "brazilianBaconProfileEvidence": false,
+      "validatedUse": false,
+      "knownPAH4ForOtherProducts": null,
+      "sensoryIntensity": null,
+      "eligibility": "research_only_not_recommended"
+    },
+    {
+      "woodId": "W18",
+      "originalEvidenceClass": "candidate_unverified",
+      "directPrimaryHapForMeat": false,
+      "brazilianBaconProfileEvidence": false,
+      "validatedUse": false,
+      "knownPAH4ForOtherProducts": null,
+      "sensoryIntensity": null,
+      "eligibility": "research_only_not_recommended"
+    },
+    {
+      "woodId": "W19",
+      "originalEvidenceClass": "candidate_unverified",
+      "directPrimaryHapForMeat": false,
+      "brazilianBaconProfileEvidence": false,
+      "validatedUse": false,
+      "knownPAH4ForOtherProducts": null,
+      "sensoryIntensity": null,
+      "eligibility": "research_only_not_recommended"
+    },
+    {
+      "woodId": "W20",
+      "originalEvidenceClass": "candidate_unverified",
+      "directPrimaryHapForMeat": false,
+      "brazilianBaconProfileEvidence": false,
+      "validatedUse": false,
+      "knownPAH4ForOtherProducts": null,
+      "sensoryIntensity": null,
+      "eligibility": "research_only_not_recommended"
+    },
+    {
+      "woodId": "W21",
+      "originalEvidenceClass": "candidate_unverified",
+      "directPrimaryHapForMeat": false,
+      "brazilianBaconProfileEvidence": false,
+      "validatedUse": false,
+      "knownPAH4ForOtherProducts": null,
+      "sensoryIntensity": null,
+      "eligibility": "research_only_not_recommended"
+    },
+    {
+      "woodId": "W22",
+      "originalEvidenceClass": "candidate_unverified",
+      "directPrimaryHapForMeat": false,
+      "brazilianBaconProfileEvidence": false,
+      "validatedUse": false,
+      "knownPAH4ForOtherProducts": null,
+      "sensoryIntensity": null,
+      "eligibility": "research_only_not_recommended"
+    }
+  ],
+  "unretrievedSupplementaryTables": [
+    "S2",
+    "S3",
+    "S4",
+    "S5",
+    "S6"
+  ],
+  "openQuestions": [
+    "Obter e inspecionar integralmente material suplementar Racovita e outros estudos antes de tabular séries.",
+    "Reexaminar unidades, base analítica, replicações, LOD, LOQ e método de extração de cada fonte primária.",
+    "Confirmar botânica das madeiras identificadas apenas por denominações comerciais.",
+    "Não equiparar compostos aromáticos com segurança microbiológica ou baixa exposição a HAPs.",
+    "Conferir norma brasileira vigente por categoria em 12A.05.03."
+  ],
+  "noAutoConclusions": [
+    "source_abstract_not_full_method",
+    "smoke_source_temp_not_chamber_or_meat_temp",
+    "aroma_descriptors_not_recipe",
+    "phenolic_signal_not_pah4",
+    "smoking_not_automatic_lethality",
+    "no_wood_approved",
+    "study_comparison_not_cross_product_prediction"
+  ],
+  "scienceValidated": false,
+  "safetyValidation": false,
+  "legalApproval": false,
+  "operationalUse": false,
+  "approvedWood": null,
+  "approvedProcess": null,
+  "validatedPah4": null,
+  "validatedSensoryIntensity": null,
+  "validatedSmokeTime": null,
+  "validatedSmokeTemperature": null,
+  "validatedShelfLife": null,
+  "nextStage": "12A.05.02C"
+}

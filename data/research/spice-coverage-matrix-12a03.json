@@ -1,0 +1,1062 @@
+{
+  "schemaVersion": 1,
+  "stage": "12A.03.02",
+  "status": "research_only",
+  "sourceCommit": "97e01770e85a4bc714be78487e991e0a08b802a0",
+  "description": "Census of all 37 spices from catalog with evidence-state guardrails; not exhaustive research, scores or operational dosages",
+  "catalogPaths": [
+    "data/catalog/ingredients.js",
+    "data/references/phytochemistry.json",
+    "data/research/harmonization-sources-12a03.json"
+  ],
+  "counts": {
+    "spiceEntries": 37,
+    "withRelatedBrazilianScreening": 17,
+    "withDirectRelatedExperimentalStudy": 14,
+    "withPhytochemicalRecord": 17,
+    "verifiedProductSpecificSensoryAssociations": 0,
+    "approvedOperationalAssociations": 0
+  },
+  "entries": [
+    {
+      "name": "Pimenta-do-reino preta ou branca",
+      "category": "spice",
+      "taxon": "Piper nigrum L.",
+      "part": "fruto",
+      "commercialForm": "preta ou branca; apresentação não especificada",
+      "legacyDocumentaryClaimIds": [
+        "HH2007-T3-pepper"
+      ],
+      "phytochemicalRecordIds": [],
+      "brazilianScreeningIds": [],
+      "directSensoryStudyIds": [],
+      "relevantMatrixAndFormConfirmed": false,
+      "sourceSpecificSensoryReviewComplete": false,
+      "coverageState": "gap_not_yet_verified",
+      "sensoryCompatibilityScore": null,
+      "synergyValidated": false,
+      "scienceValidated": false,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false
+    },
+    {
+      "name": "Semente de aipo",
+      "category": "spice",
+      "taxon": "Apium graveolens L.",
+      "part": "fruto seco comercializado como semente",
+      "commercialForm": "fruto seco comercializado como semente",
+      "legacyDocumentaryClaimIds": [
+        "HH2007-T3-celery"
+      ],
+      "phytochemicalRecordIds": [],
+      "brazilianScreeningIds": [],
+      "directSensoryStudyIds": [],
+      "relevantMatrixAndFormConfirmed": false,
+      "sourceSpecificSensoryReviewComplete": false,
+      "coverageState": "gap_not_yet_verified",
+      "sensoryCompatibilityScore": null,
+      "synergyValidated": false,
+      "scienceValidated": false,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false
+    },
+    {
+      "name": "Cebola",
+      "category": "spice",
+      "taxon": "Allium cepa L.",
+      "part": "bulbo",
+      "commercialForm": "não especificada; conferir insumo",
+      "legacyDocumentaryClaimIds": [
+        "HH2007-T3-onion"
+      ],
+      "phytochemicalRecordIds": [],
+      "brazilianScreeningIds": [
+        "BR-PREPARACOES-2015",
+        "BR-CARRARO-2012",
+        "BR-MATOS-2015"
+      ],
+      "directSensoryStudyIds": [
+        "BR-CARRARO-2012"
+      ],
+      "relevantMatrixAndFormConfirmed": false,
+      "sourceSpecificSensoryReviewComplete": false,
+      "coverageState": "experimental_related_matrix_not_transferable",
+      "sensoryCompatibilityScore": null,
+      "synergyValidated": false,
+      "scienceValidated": false,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false
+    },
+    {
+      "name": "Alho",
+      "category": "spice",
+      "taxon": "Allium sativum L.",
+      "part": "bulbo",
+      "commercialForm": "não especificada; conferir insumo",
+      "legacyDocumentaryClaimIds": [
+        "HH2007-T3-garlic"
+      ],
+      "phytochemicalRecordIds": [],
+      "brazilianScreeningIds": [
+        "BR-PREPARACOES-2015",
+        "BR-BORTOLOTTO-2018",
+        "BR-CLEAN-LABEL-LINGUICA-2024"
+      ],
+      "directSensoryStudyIds": [
+        "BR-CLEAN-LABEL-LINGUICA-2024"
+      ],
+      "relevantMatrixAndFormConfirmed": false,
+      "sourceSpecificSensoryReviewComplete": false,
+      "coverageState": "experimental_related_matrix_not_transferable",
+      "sensoryCompatibilityScore": null,
+      "synergyValidated": false,
+      "scienceValidated": false,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false
+    },
+    {
+      "name": "Cardamomo",
+      "category": "spice",
+      "taxon": "Elettaria cardamomum (L.) Maton",
+      "part": "fruto/semente",
+      "commercialForm": "fruto inteiro ou sementes; confirmar",
+      "legacyDocumentaryClaimIds": [
+        "FAO1991-T7-cardamom-0",
+        "FAO1991-T7-cardamom-1",
+        "FAO1991-T7-cardamom-2",
+        "HH2007-T3-cardamom"
+      ],
+      "phytochemicalRecordIds": [
+        "BLAZ-2025-19",
+        "BLAZ-2025-20",
+        "BLAZ-2025-21",
+        "BLAZ-2025-22",
+        "BLAZ-2025-23"
+      ],
+      "brazilianScreeningIds": [
+        "BR-CARRARO-2012"
+      ],
+      "directSensoryStudyIds": [
+        "BR-CARRARO-2012"
+      ],
+      "relevantMatrixAndFormConfirmed": false,
+      "sourceSpecificSensoryReviewComplete": false,
+      "coverageState": "experimental_related_matrix_not_transferable",
+      "sensoryCompatibilityScore": null,
+      "synergyValidated": false,
+      "scienceValidated": false,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false
+    },
+    {
+      "name": "Anis",
+      "category": "spice",
+      "taxon": "Pimpinella anisum L.",
+      "part": "fruto",
+      "commercialForm": "não especificada; conferir insumo",
+      "legacyDocumentaryClaimIds": [
+        "FAO1991-T7-anise-1"
+      ],
+      "phytochemicalRecordIds": [
+        "PLANTS-2022-2617-38",
+        "PLANTS-2022-2617-39"
+      ],
+      "brazilianScreeningIds": [],
+      "directSensoryStudyIds": [],
+      "relevantMatrixAndFormConfirmed": false,
+      "sourceSpecificSensoryReviewComplete": false,
+      "coverageState": "chemical_characterization_only",
+      "sensoryCompatibilityScore": null,
+      "synergyValidated": false,
+      "scienceValidated": false,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false
+    },
+    {
+      "name": "Alcaravia",
+      "category": "spice",
+      "taxon": "Carum carvi L.",
+      "part": "fruto",
+      "commercialForm": "não especificada; conferir insumo",
+      "legacyDocumentaryClaimIds": [
+        "FAO1991-T7-caraway-0",
+        "FAO1991-T7-caraway-1"
+      ],
+      "phytochemicalRecordIds": [
+        "PLANTS-2022-2617-40",
+        "PLANTS-2022-2617-41"
+      ],
+      "brazilianScreeningIds": [],
+      "directSensoryStudyIds": [],
+      "relevantMatrixAndFormConfirmed": false,
+      "sourceSpecificSensoryReviewComplete": false,
+      "coverageState": "chemical_characterization_only",
+      "sensoryCompatibilityScore": null,
+      "synergyValidated": false,
+      "scienceValidated": false,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false
+    },
+    {
+      "name": "Macis",
+      "category": "spice",
+      "taxon": "Myristica fragrans Houtt.",
+      "part": "arilo",
+      "commercialForm": "não especificada; conferir insumo",
+      "legacyDocumentaryClaimIds": [
+        "FAO1991-T7-mace-0",
+        "FAO1991-T7-mace-1",
+        "FAO1991-T7-mace-2",
+        "HH2007-T3-mace"
+      ],
+      "phytochemicalRecordIds": [
+        "MACE-32515616-46",
+        "MACE-32515616-47",
+        "MACE-32515616-48",
+        "MACE-32515616-49",
+        "MACE-32515616-50"
+      ],
+      "brazilianScreeningIds": [],
+      "directSensoryStudyIds": [],
+      "relevantMatrixAndFormConfirmed": false,
+      "sourceSpecificSensoryReviewComplete": false,
+      "coverageState": "chemical_characterization_only",
+      "sensoryCompatibilityScore": null,
+      "synergyValidated": false,
+      "scienceValidated": false,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false
+    },
+    {
+      "name": "Manjerona",
+      "category": "spice",
+      "taxon": "Origanum majorana L.",
+      "part": "partes aéreas",
+      "commercialForm": "não especificada; conferir insumo",
+      "legacyDocumentaryClaimIds": [
+        "FAO1991-T7-marjoram-0",
+        "FAO1991-T7-marjoram-1",
+        "FAO1991-T7-marjoram-2"
+      ],
+      "phytochemicalRecordIds": [],
+      "brazilianScreeningIds": [
+        "BR-RODRIGUES-2011"
+      ],
+      "directSensoryStudyIds": [
+        "BR-RODRIGUES-2011"
+      ],
+      "relevantMatrixAndFormConfirmed": false,
+      "sourceSpecificSensoryReviewComplete": false,
+      "coverageState": "experimental_related_matrix_not_transferable",
+      "sensoryCompatibilityScore": null,
+      "synergyValidated": false,
+      "scienceValidated": false,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false
+    },
+    {
+      "name": "Estragão",
+      "category": "spice",
+      "taxon": "Artemisia dracunculus L.",
+      "part": "partes aéreas",
+      "commercialForm": "não especificada; conferir insumo",
+      "legacyDocumentaryClaimIds": [
+        "FAO1991-T7-tarragon-1",
+        "FAO1991-T7-tarragon-2"
+      ],
+      "phytochemicalRecordIds": [
+        "TARR-2020-42",
+        "TARR-2020-43",
+        "TARR-2020-44",
+        "TARR-2020-45"
+      ],
+      "brazilianScreeningIds": [],
+      "directSensoryStudyIds": [],
+      "relevantMatrixAndFormConfirmed": false,
+      "sourceSpecificSensoryReviewComplete": false,
+      "coverageState": "chemical_characterization_only",
+      "sensoryCompatibilityScore": null,
+      "synergyValidated": false,
+      "scienceValidated": false,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false
+    },
+    {
+      "name": "Mostarda em semente",
+      "category": "spice",
+      "taxon": "Sinapis / Brassica",
+      "part": "semente",
+      "commercialForm": "semente; espécie indeterminada",
+      "legacyDocumentaryClaimIds": [
+        "FAO1991-T7-mustard-0",
+        "FAO1991-T7-mustard-1"
+      ],
+      "phytochemicalRecordIds": [],
+      "brazilianScreeningIds": [],
+      "directSensoryStudyIds": [],
+      "relevantMatrixAndFormConfirmed": false,
+      "sourceSpecificSensoryReviewComplete": false,
+      "coverageState": "gap_not_yet_verified",
+      "sensoryCompatibilityScore": null,
+      "synergyValidated": false,
+      "scienceValidated": false,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false
+    },
+    {
+      "name": "Páprica não especificada",
+      "category": "spice",
+      "taxon": "Capsicum spp.",
+      "part": "fruto",
+      "commercialForm": "tipo e processamento indeterminados",
+      "legacyDocumentaryClaimIds": [
+        "FAO1991-T7-paprika-0",
+        "FAO1991-T7-paprika-1",
+        "FAO1991-T7-paprika-2",
+        "HH2007-T3-paprika"
+      ],
+      "phytochemicalRecordIds": [],
+      "brazilianScreeningIds": [],
+      "directSensoryStudyIds": [],
+      "relevantMatrixAndFormConfirmed": false,
+      "sourceSpecificSensoryReviewComplete": false,
+      "coverageState": "gap_not_yet_verified",
+      "sensoryCompatibilityScore": null,
+      "synergyValidated": false,
+      "scienceValidated": false,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false
+    },
+    {
+      "name": "Pimenta não especificada",
+      "category": "spice",
+      "taxon": null,
+      "part": null,
+      "commercialForm": "não especificada; conferir insumo",
+      "legacyDocumentaryClaimIds": [
+        "FAO1991-T7-pepper-0",
+        "FAO1991-T7-pepper-1",
+        "FAO1991-T7-pepper-2"
+      ],
+      "phytochemicalRecordIds": [],
+      "brazilianScreeningIds": [],
+      "directSensoryStudyIds": [],
+      "relevantMatrixAndFormConfirmed": false,
+      "sourceSpecificSensoryReviewComplete": false,
+      "coverageState": "gap_not_yet_verified",
+      "sensoryCompatibilityScore": null,
+      "synergyValidated": false,
+      "scienceValidated": false,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false
+    },
+    {
+      "name": "Pimenta-do-reino",
+      "category": "spice",
+      "taxon": "Piper nigrum L.",
+      "part": "fruto",
+      "commercialForm": "fruto preto seco; moagem não especificada",
+      "legacyDocumentaryClaimIds": [
+        "FAO-SSSP-T4-black-pepper",
+        "FAO-SSSP-T5-black-pepper",
+        "FAO-SSSP-T6-black-pepper"
+      ],
+      "phytochemicalRecordIds": [
+        "SP21-14",
+        "PIP-KOREA-71-1",
+        "PIP-VIETNAM-160-1",
+        "PIP-THAI-28-1"
+      ],
+      "brazilianScreeningIds": [
+        "BR-CLEAN-LABEL-LINGUICA-2024"
+      ],
+      "directSensoryStudyIds": [
+        "BR-CLEAN-LABEL-LINGUICA-2024"
+      ],
+      "relevantMatrixAndFormConfirmed": false,
+      "sourceSpecificSensoryReviewComplete": false,
+      "coverageState": "experimental_related_matrix_not_transferable",
+      "sensoryCompatibilityScore": null,
+      "synergyValidated": false,
+      "scienceValidated": false,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false
+    },
+    {
+      "name": "Pimenta-branca",
+      "category": "spice",
+      "taxon": "Piper nigrum L.",
+      "part": "fruto",
+      "commercialForm": "fruto sem envoltório externo; moagem não especificada",
+      "legacyDocumentaryClaimIds": [
+        "FAO-SSSP-T4-white-pepper",
+        "FAO-SSSP-T6-white-pepper"
+      ],
+      "phytochemicalRecordIds": [],
+      "brazilianScreeningIds": [
+        "BR-CARRARO-2012",
+        "BR-NATURAL-COLORANTS-2021"
+      ],
+      "directSensoryStudyIds": [
+        "BR-CARRARO-2012"
+      ],
+      "relevantMatrixAndFormConfirmed": false,
+      "sourceSpecificSensoryReviewComplete": false,
+      "coverageState": "experimental_related_matrix_not_transferable",
+      "sensoryCompatibilityScore": null,
+      "synergyValidated": false,
+      "scienceValidated": false,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false
+    },
+    {
+      "name": "Alho seco",
+      "category": "spice",
+      "taxon": "Allium sativum L.",
+      "part": "bulbo",
+      "commercialForm": "seco; pó ou granulado não determinado",
+      "legacyDocumentaryClaimIds": [
+        "AFDO23-garlic",
+        "ERIC23-garlic"
+      ],
+      "phytochemicalRecordIds": [],
+      "brazilianScreeningIds": [
+        "BR-MATOS-2015"
+      ],
+      "directSensoryStudyIds": [],
+      "relevantMatrixAndFormConfirmed": false,
+      "sourceSpecificSensoryReviewComplete": false,
+      "coverageState": "contextual_screening_only",
+      "sensoryCompatibilityScore": null,
+      "synergyValidated": false,
+      "scienceValidated": false,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false
+    },
+    {
+      "name": "Alho fresco",
+      "category": "spice",
+      "taxon": "Allium sativum L.",
+      "part": "bulbo",
+      "commercialForm": "bulbo fresco",
+      "legacyDocumentaryClaimIds": [
+        "FAO-SSSP-FRESH2-garlic",
+        "FAO-SSSP-MERGUEZ1-garlic",
+        "RGM2025-C-garlic"
+      ],
+      "phytochemicalRecordIds": [],
+      "brazilianScreeningIds": [],
+      "directSensoryStudyIds": [],
+      "relevantMatrixAndFormConfirmed": false,
+      "sourceSpecificSensoryReviewComplete": false,
+      "coverageState": "gap_not_yet_verified",
+      "sensoryCompatibilityScore": null,
+      "synergyValidated": false,
+      "scienceValidated": false,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false
+    },
+    {
+      "name": "Páprica doce",
+      "category": "spice",
+      "taxon": "Capsicum spp.",
+      "part": "fruto",
+      "commercialForm": "fruto seco moído; confirmar identidade",
+      "legacyDocumentaryClaimIds": [
+        "RGM2025-A-paprika"
+      ],
+      "phytochemicalRecordIds": [],
+      "brazilianScreeningIds": [],
+      "directSensoryStudyIds": [],
+      "relevantMatrixAndFormConfirmed": false,
+      "sourceSpecificSensoryReviewComplete": false,
+      "coverageState": "gap_not_yet_verified",
+      "sensoryCompatibilityScore": null,
+      "synergyValidated": false,
+      "scienceValidated": false,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false
+    },
+    {
+      "name": "Páprica defumada",
+      "category": "spice",
+      "taxon": "Capsicum spp.",
+      "part": "fruto",
+      "commercialForm": "fruto seco moído; defumação declarada",
+      "legacyDocumentaryClaimIds": [
+        "AFDO23-paprika"
+      ],
+      "phytochemicalRecordIds": [],
+      "brazilianScreeningIds": [],
+      "directSensoryStudyIds": [],
+      "relevantMatrixAndFormConfirmed": false,
+      "sourceSpecificSensoryReviewComplete": false,
+      "coverageState": "gap_not_yet_verified",
+      "sensoryCompatibilityScore": null,
+      "synergyValidated": false,
+      "scienceValidated": false,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false
+    },
+    {
+      "name": "Alecrim",
+      "category": "spice",
+      "taxon": "Salvia rosmarinus Spenn.",
+      "part": "folhas",
+      "commercialForm": "não especificada; conferir insumo",
+      "legacyDocumentaryClaimIds": [
+        "FAO-SSSP-T3-rosemary",
+        "FAO-SSSP-T5-rosemary",
+        "FAO-SSSP-T6-rosemary"
+      ],
+      "phytochemicalRecordIds": [
+        "PLANTS-2023-RO-33",
+        "PLANTS-2023-RO-34",
+        "PLANTS-2023-RO-35"
+      ],
+      "brazilianScreeningIds": [
+        "BR-BORBA-2012",
+        "BR-AMARAL-2025",
+        "BR-PREPARACOES-2015",
+        "BR-KAWSKI-2017",
+        "BR-CLEAN-LABEL-LINGUICA-2024"
+      ],
+      "directSensoryStudyIds": [
+        "BR-BORBA-2012",
+        "BR-AMARAL-2025",
+        "BR-KAWSKI-2017",
+        "BR-CLEAN-LABEL-LINGUICA-2024"
+      ],
+      "relevantMatrixAndFormConfirmed": false,
+      "sourceSpecificSensoryReviewComplete": false,
+      "coverageState": "experimental_related_matrix_not_transferable",
+      "sensoryCompatibilityScore": null,
+      "synergyValidated": false,
+      "scienceValidated": false,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false
+    },
+    {
+      "name": "Tomilho",
+      "category": "spice",
+      "taxon": "Thymus vulgaris L.",
+      "part": "partes aéreas",
+      "commercialForm": "não especificada; conferir insumo",
+      "legacyDocumentaryClaimIds": [
+        "FAO1991-T7-thyme-1",
+        "FAO1991-T7-thyme-2"
+      ],
+      "phytochemicalRecordIds": [
+        "FFT-2021-77-24",
+        "FFT-2021-77-25",
+        "FFT-2021-77-26",
+        "FFT-2021-77-27",
+        "LIFE-2022-1783-36",
+        "LIFE-2022-1783-37"
+      ],
+      "brazilianScreeningIds": [
+        "BR-RODRIGUES-2011"
+      ],
+      "directSensoryStudyIds": [
+        "BR-RODRIGUES-2011"
+      ],
+      "relevantMatrixAndFormConfirmed": false,
+      "sourceSpecificSensoryReviewComplete": false,
+      "coverageState": "experimental_related_matrix_not_transferable",
+      "sensoryCompatibilityScore": null,
+      "synergyValidated": false,
+      "scienceValidated": false,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false
+    },
+    {
+      "name": "Louro",
+      "category": "spice",
+      "taxon": "Laurus nobilis L.",
+      "part": "folhas",
+      "commercialForm": "não especificada; conferir insumo",
+      "legacyDocumentaryClaimIds": [
+        "FAO1991-T7-bay-0",
+        "FAO1991-T7-bay-1"
+      ],
+      "phytochemicalRecordIds": [
+        "SP21-13"
+      ],
+      "brazilianScreeningIds": [
+        "BR-SILVEIRA-2012-EO"
+      ],
+      "directSensoryStudyIds": [],
+      "relevantMatrixAndFormConfirmed": false,
+      "sourceSpecificSensoryReviewComplete": false,
+      "coverageState": "contextual_screening_only",
+      "sensoryCompatibilityScore": null,
+      "synergyValidated": false,
+      "scienceValidated": false,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false
+    },
+    {
+      "name": "Zimbro",
+      "category": "spice",
+      "taxon": "Juniperus communis L.",
+      "part": "gálbulo",
+      "commercialForm": "não especificada; conferir insumo",
+      "legacyDocumentaryClaimIds": [
+        "FAO-SSSP-T4-juniper",
+        "EU-2016-JUN-36"
+      ],
+      "phytochemicalRecordIds": [
+        "JEO-2020-1",
+        "JEO-2020-2",
+        "JEO-2020-3",
+        "JEO-2020-4",
+        "JEO-2020-5",
+        "JEO-2020-6",
+        "JEO-2020-7",
+        "JEO-2020-8"
+      ],
+      "brazilianScreeningIds": [],
+      "directSensoryStudyIds": [],
+      "relevantMatrixAndFormConfirmed": false,
+      "sourceSpecificSensoryReviewComplete": false,
+      "coverageState": "chemical_characterization_only",
+      "sensoryCompatibilityScore": null,
+      "synergyValidated": false,
+      "scienceValidated": false,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false
+    },
+    {
+      "name": "Coentro",
+      "category": "spice",
+      "taxon": "Coriandrum sativum L.",
+      "part": "fruto ou folha não especificado",
+      "commercialForm": "fruto ou folha; confirmar",
+      "legacyDocumentaryClaimIds": [
+        "FAO1991-T7-coriander-0",
+        "FAO1991-T7-coriander-1",
+        "FAO1991-T7-coriander-2",
+        "HH2007-T3-coriander"
+      ],
+      "phytochemicalRecordIds": [
+        "SATYAL-2020-15",
+        "SATYAL-2020-16",
+        "SATYAL-2020-17",
+        "SATYAL-2020-18"
+      ],
+      "brazilianScreeningIds": [
+        "BR-PREPARACOES-2015",
+        "BR-CARRARO-2012",
+        "BR-MARANGONI-MOURA-2011",
+        "BR-MARANGONI-MOURA-2011-ANTIOX"
+      ],
+      "directSensoryStudyIds": [
+        "BR-CARRARO-2012",
+        "BR-MARANGONI-MOURA-2011",
+        "BR-MARANGONI-MOURA-2011-ANTIOX"
+      ],
+      "relevantMatrixAndFormConfirmed": false,
+      "sourceSpecificSensoryReviewComplete": false,
+      "coverageState": "experimental_related_matrix_not_transferable",
+      "sensoryCompatibilityScore": null,
+      "synergyValidated": false,
+      "scienceValidated": false,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false
+    },
+    {
+      "name": "Erva-doce",
+      "category": "spice",
+      "taxon": "Foeniculum vulgare Mill.",
+      "part": "fruto",
+      "commercialForm": "fruto; processamento não especificado",
+      "legacyDocumentaryClaimIds": [
+        "AFDO23-fennel"
+      ],
+      "phytochemicalRecordIds": [
+        "FFT-2021-77-31",
+        "FFT-2021-77-32"
+      ],
+      "brazilianScreeningIds": [],
+      "directSensoryStudyIds": [],
+      "relevantMatrixAndFormConfirmed": false,
+      "sourceSpecificSensoryReviewComplete": false,
+      "coverageState": "chemical_characterization_only",
+      "sensoryCompatibilityScore": null,
+      "synergyValidated": false,
+      "scienceValidated": false,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false
+    },
+    {
+      "name": "Cominho",
+      "category": "spice",
+      "taxon": "Cuminum cyminum L.",
+      "part": "fruto",
+      "commercialForm": "não especificada; conferir insumo",
+      "legacyDocumentaryClaimIds": [
+        "FAO1991-T7-cumin-0",
+        "FAO1991-T7-cumin-1",
+        "FAO1991-T7-cumin-2",
+        "HH2007-T3-cumin"
+      ],
+      "phytochemicalRecordIds": [
+        "SP21-11",
+        "SP21-12"
+      ],
+      "brazilianScreeningIds": [],
+      "directSensoryStudyIds": [],
+      "relevantMatrixAndFormConfirmed": false,
+      "sourceSpecificSensoryReviewComplete": false,
+      "coverageState": "chemical_characterization_only",
+      "sensoryCompatibilityScore": null,
+      "synergyValidated": false,
+      "scienceValidated": false,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false
+    },
+    {
+      "name": "Noz-moscada",
+      "category": "spice",
+      "taxon": "Myristica fragrans Houtt.",
+      "part": "semente",
+      "commercialForm": "não especificada; conferir insumo",
+      "legacyDocumentaryClaimIds": [
+        "FAO1991-T7-nutmeg-0",
+        "FAO1991-T7-nutmeg-1",
+        "FAO1991-T7-nutmeg-2",
+        "HH2007-T3-nutmeg"
+      ],
+      "phytochemicalRecordIds": [
+        "NUTMEG-2010-51",
+        "NUTMEG-2010-52",
+        "NUTMEG-2010-53",
+        "NUTMEG-2010-54"
+      ],
+      "brazilianScreeningIds": [],
+      "directSensoryStudyIds": [],
+      "relevantMatrixAndFormConfirmed": false,
+      "sourceSpecificSensoryReviewComplete": false,
+      "coverageState": "chemical_characterization_only",
+      "sensoryCompatibilityScore": null,
+      "synergyValidated": false,
+      "scienceValidated": false,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false
+    },
+    {
+      "name": "Cravo",
+      "category": "spice",
+      "taxon": "Syzygium aromaticum (L.) Merr. & L.M.Perry",
+      "part": "botão floral",
+      "commercialForm": "não especificada; conferir insumo",
+      "legacyDocumentaryClaimIds": [
+        "FAO1991-T7-clove-0",
+        "FAO1991-T7-clove-1",
+        "FAO1991-T7-clove-2",
+        "HH2007-T3-clove"
+      ],
+      "phytochemicalRecordIds": [
+        "SP21-8"
+      ],
+      "brazilianScreeningIds": [
+        "BR-BORBA-2012",
+        "BR-THESIS-2024"
+      ],
+      "directSensoryStudyIds": [
+        "BR-BORBA-2012"
+      ],
+      "relevantMatrixAndFormConfirmed": false,
+      "sourceSpecificSensoryReviewComplete": false,
+      "coverageState": "experimental_related_matrix_not_transferable",
+      "sensoryCompatibilityScore": null,
+      "synergyValidated": false,
+      "scienceValidated": false,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false
+    },
+    {
+      "name": "Canela",
+      "category": "spice",
+      "taxon": "Cinnamomum spp.",
+      "part": "casca",
+      "commercialForm": "não especificada; conferir insumo",
+      "legacyDocumentaryClaimIds": [
+        "FAO1991-T7-cinnamon-1",
+        "HH2007-T3-cinnamon"
+      ],
+      "phytochemicalRecordIds": [
+        "SP21-9",
+        "SP21-10"
+      ],
+      "brazilianScreeningIds": [
+        "BR-SILVEIRA-2012-EO"
+      ],
+      "directSensoryStudyIds": [],
+      "relevantMatrixAndFormConfirmed": false,
+      "sourceSpecificSensoryReviewComplete": false,
+      "coverageState": "contextual_screening_only",
+      "sensoryCompatibilityScore": null,
+      "synergyValidated": false,
+      "scienceValidated": false,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false
+    },
+    {
+      "name": "Gengibre",
+      "category": "spice",
+      "taxon": "Zingiber officinale Roscoe",
+      "part": "rizoma",
+      "commercialForm": "não especificada; conferir insumo",
+      "legacyDocumentaryClaimIds": [
+        "FAO1991-T7-ginger-0",
+        "FAO1991-T7-ginger-1",
+        "FAO1991-T7-ginger-2",
+        "HH2007-T3-ginger"
+      ],
+      "phytochemicalRecordIds": [],
+      "brazilianScreeningIds": [
+        "BR-THESIS-2024",
+        "BR-PONSANO-BURGER-2020"
+      ],
+      "directSensoryStudyIds": [
+        "BR-PONSANO-BURGER-2020"
+      ],
+      "relevantMatrixAndFormConfirmed": false,
+      "sourceSpecificSensoryReviewComplete": false,
+      "coverageState": "experimental_related_matrix_not_transferable",
+      "sensoryCompatibilityScore": null,
+      "synergyValidated": false,
+      "scienceValidated": false,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false
+    },
+    {
+      "name": "Orégano",
+      "category": "spice",
+      "taxon": "Origanum spp.",
+      "part": "partes aéreas",
+      "commercialForm": "não especificada; conferir insumo",
+      "legacyDocumentaryClaimIds": [
+        "FAO-SSSP-T5-oregano"
+      ],
+      "phytochemicalRecordIds": [
+        "FFT-2021-77-28",
+        "FFT-2021-77-29",
+        "FFT-2021-77-30"
+      ],
+      "brazilianScreeningIds": [
+        "BR-BORBA-2012",
+        "BR-PREPARACOES-2015",
+        "BR-BUSATTA-2007"
+      ],
+      "directSensoryStudyIds": [
+        "BR-BORBA-2012",
+        "BR-BUSATTA-2007"
+      ],
+      "relevantMatrixAndFormConfirmed": false,
+      "sourceSpecificSensoryReviewComplete": false,
+      "coverageState": "experimental_related_matrix_not_transferable",
+      "sensoryCompatibilityScore": null,
+      "synergyValidated": false,
+      "scienceValidated": false,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false
+    },
+    {
+      "name": "Mostarda",
+      "category": "spice",
+      "taxon": "Sinapis / Brassica",
+      "part": "semente",
+      "commercialForm": "semente, farinha ou outra apresentação; confirmar",
+      "legacyDocumentaryClaimIds": [
+        "FAO-SSSP-T3-mustard",
+        "FAO-SSSP-T5-mustard"
+      ],
+      "phytochemicalRecordIds": [],
+      "brazilianScreeningIds": [],
+      "directSensoryStudyIds": [],
+      "relevantMatrixAndFormConfirmed": false,
+      "sourceSpecificSensoryReviewComplete": false,
+      "coverageState": "gap_not_yet_verified",
+      "sensoryCompatibilityScore": null,
+      "synergyValidated": false,
+      "scienceValidated": false,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false
+    },
+    {
+      "name": "Pimenta-da-jamaica",
+      "category": "spice",
+      "taxon": "Pimenta dioica (L.) Merr.",
+      "part": "fruto",
+      "commercialForm": "não especificada; conferir insumo",
+      "legacyDocumentaryClaimIds": [
+        "FAO1991-T7-allspice-0",
+        "FAO1991-T7-allspice-1",
+        "FAO1991-T7-allspice-2",
+        "HH2007-T3-allspice"
+      ],
+      "phytochemicalRecordIds": [],
+      "brazilianScreeningIds": [
+        "BR-CARRARO-2012"
+      ],
+      "directSensoryStudyIds": [
+        "BR-CARRARO-2012"
+      ],
+      "relevantMatrixAndFormConfirmed": false,
+      "sourceSpecificSensoryReviewComplete": false,
+      "coverageState": "experimental_related_matrix_not_transferable",
+      "sensoryCompatibilityScore": null,
+      "synergyValidated": false,
+      "scienceValidated": false,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false
+    },
+    {
+      "name": "Feno-grego",
+      "category": "spice",
+      "taxon": "Trigonella foenum-graecum L.",
+      "part": "semente",
+      "commercialForm": "não especificada; conferir insumo",
+      "legacyDocumentaryClaimIds": [
+        "FAO-SSSP-T3-fenugreek"
+      ],
+      "phytochemicalRecordIds": [],
+      "brazilianScreeningIds": [],
+      "directSensoryStudyIds": [],
+      "relevantMatrixAndFormConfirmed": false,
+      "sourceSpecificSensoryReviewComplete": false,
+      "coverageState": "gap_not_yet_verified",
+      "sensoryCompatibilityScore": null,
+      "synergyValidated": false,
+      "scienceValidated": false,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false
+    },
+    {
+      "name": "Sálvia",
+      "category": "spice",
+      "taxon": "Salvia officinalis L.",
+      "part": "folhas",
+      "commercialForm": "não especificada; conferir insumo",
+      "legacyDocumentaryClaimIds": [
+        "FAO1991-T7-sage-0",
+        "FAO1991-T7-sage-1",
+        "FAO1991-T7-sage-2"
+      ],
+      "phytochemicalRecordIds": [],
+      "brazilianScreeningIds": [
+        "BR-RODRIGUES-2011"
+      ],
+      "directSensoryStudyIds": [
+        "BR-RODRIGUES-2011"
+      ],
+      "relevantMatrixAndFormConfirmed": false,
+      "sourceSpecificSensoryReviewComplete": false,
+      "coverageState": "experimental_related_matrix_not_transferable",
+      "sensoryCompatibilityScore": null,
+      "synergyValidated": false,
+      "scienceValidated": false,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false
+    },
+    {
+      "name": "Pimenta-calabresa",
+      "category": "spice",
+      "taxon": "Capsicum annuum L. var. annuum / Capsicum baccatum L. var. umbilicatum",
+      "part": "fruto",
+      "commercialForm": "flocos ou outra apresentação; confirmar rótulo",
+      "legacyDocumentaryClaimIds": [
+        "CLUBE-CAL-PEPPER"
+      ],
+      "phytochemicalRecordIds": [],
+      "brazilianScreeningIds": [],
+      "directSensoryStudyIds": [],
+      "relevantMatrixAndFormConfirmed": false,
+      "sourceSpecificSensoryReviewComplete": false,
+      "coverageState": "gap_not_yet_verified",
+      "sensoryCompatibilityScore": null,
+      "synergyValidated": false,
+      "scienceValidated": false,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false
+    },
+    {
+      "name": "Casca de laranja",
+      "category": "spice",
+      "taxon": "Citrus spp.",
+      "part": "casca",
+      "commercialForm": "casca; flavedo ou casca integral, fresca ou seca; confirmar",
+      "legacyDocumentaryClaimIds": [
+        "ERIC23-orange"
+      ],
+      "phytochemicalRecordIds": [],
+      "brazilianScreeningIds": [],
+      "directSensoryStudyIds": [],
+      "relevantMatrixAndFormConfirmed": false,
+      "sourceSpecificSensoryReviewComplete": false,
+      "coverageState": "gap_not_yet_verified",
+      "sensoryCompatibilityScore": null,
+      "synergyValidated": false,
+      "scienceValidated": false,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false
+    }
+  ],
+  "notes": [
+    "Comparar nome e taxon/parte/forma; homônimos não equivalem a espécies iguais",
+    "Registros fitoquímicos de óleo essencial não são avaliações hedônicas da carne",
+    "Estudo em matriz relacionada não estabelece dosagem ou harmonização do produto do catálogo",
+    "Não confundir os T2/T3 do estudo de Marangoni e Moura (2011); tratamento está em quarentena",
+    "Todos os 37 condimentos estão representados na matriz, mas cobertura bibliográfica permanece incompleta",
+    "Kawski et al. (2017): produto comercial à base de aipo como fonte de nitrato/nitrito NÃO corresponde à semente de aipo do cadastro nem ao NaCl isolado.",
+    "Bortolotto et al. (2018): sinergia antibacteriana in vitro não demonstra sinergia hedônica.",
+    "Três fontes brasileiras foram acrescentadas: os cruzamentos pela mesma espécie, mas forma/parte diferente, permanecem no ledger, não são promovidos à correspondência por nome exato.",
+    "Marangoni & Moura (2011) artigos ADQ e TBARS são vinculados, sem replicação independente; divergência T2/T3 do resumo resolvida por método, resultados e artigo pareado, mas erro do resumo documentado.",
+    "BR-SILVEIRA-2012-EO: louro e canela são vínculo de triagem in vitro, sem evidência sensorial, sem equivalência de forma ou validação de segurança."
+  ],
+  "promotedAssociations": [],
+  "approvedDosages": [],
+  "safetyValidation": false,
+  "scienceValidated": false,
+  "legalApproval": false,
+  "operationalUse": false
+}

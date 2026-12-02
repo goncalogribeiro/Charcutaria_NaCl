@@ -1,0 +1,560 @@
+{
+  "schemaVersion": 1,
+  "stage": "12A.06.02",
+  "date": "2026-12-01",
+  "baselineCommit": "0e77c1b4cb275bb67087d0f5e1f0cbf18a4a822c",
+  "status": "documentary_comparison_of_technological_operations_not_process_approval",
+  "sources": [
+    {
+      "id": "FSIS_RTE_2023",
+      "year": 2023,
+      "issuer": "USDA-FSIS",
+      "url": "https://fsistraining.fsis.usda.gov/pluginfile.php/34201/mod_resource/content/1/FSIS%20Ready-to-Eat%20Fermented%2C%20Salt-Cured%2C%20and%20Dried%20Products%20Guideline%20.pdf",
+      "locator": "Appendix 15: medidas de fatores intrínsecos e parâmetros por etapa; texto recuperado; tentativa de screenshot indisponível",
+      "limitation": "Diretriz dos EUA, não limite legal brasileiro."
+    },
+    {
+      "id": "FSIS_STAB_2021",
+      "year": 2021,
+      "issuer": "USDA-FSIS",
+      "url": "https://fsistraining.fsis.usda.gov/pluginfile.php/17042/mod_resource/content/2/Appendix-B.pdf",
+      "locator": "Revised Appendix B, p. 5-6, estabilização térmica distinta de letalidade; screenshot indisponível",
+      "limitation": "Não importar opções numéricas estadunidenses."
+    },
+    {
+      "id": "CODEX_CXC1",
+      "year": 2022,
+      "issuer": "Codex Alimentarius",
+      "url": "https://www.fao.org/fao-who-codexalimentarius/sh-proxy/pt/?lnk=1&url=https%253A%252F%252Fworkspace.fao.org%252Fsites%252Fcodex%252FStandards%252FCXC%2B1-1969%252FCXC_001e.pdf",
+      "locator": "CXC 1-1969, Anexo II, lógica APPCC: fluxograma, confirmação e limites validados; screenshot indisponível",
+      "limitation": "Orientação de APPCC, não valida produto ou receita."
+    },
+    {
+      "id": "FAO_DRY",
+      "year": null,
+      "issuer": "FAO",
+      "url": "https://www.fao.org/4/x6932e/X6932E02.htm",
+      "locator": "manual de salga seca, salmoura, secagem e conservação",
+      "limitation": "Referência geral, não parâmetro por variante."
+    },
+    {
+      "id": "FAO_QC",
+      "year": null,
+      "issuer": "FAO",
+      "url": "https://www.fao.org/4/x6932e/X6932E05.htm",
+      "locator": "controle de qualidade, aw e limites da instrumentação simples",
+      "limitation": "Não substituir ensaio sanitário necessário por registro de massa."
+    },
+    {
+      "id": "FAO_HEAT",
+      "year": null,
+      "issuer": "FAO",
+      "url": "https://www.fao.org/4/x6932e/X6932E03.htm",
+      "locator": "tratamento térmico e combinação com barreiras",
+      "limitation": "Não confundir cocção e estabilização."
+    },
+    {
+      "id": "FAO_PACK",
+      "year": null,
+      "issuer": "FAO",
+      "url": "https://www.fao.org/4/x6932e/X6932E04.htm",
+      "locator": "embalagem e armazenamento",
+      "limitation": "Vácuo não torna alimento estéril."
+    },
+    {
+      "id": "MAPA_IN92",
+      "year": 2020,
+      "issuer": "MAPA",
+      "url": "https://www.gov.br/agricultura/pt-br/assuntos/inspecao/produtos-animal/legislacao/IN922020RTCharqueCarneSalgadaMidoSalgado.pdf",
+      "locator": "arts. 4 e 16, referência auditada na etapa 12A.02C.02",
+      "limitation": "Regras dependem da identidade do produto."
+    },
+    {
+      "id": "MAPA_IN22",
+      "year": 2000,
+      "issuer": "MAPA",
+      "url": "https://www.gov.br/agricultura/pt-br/assuntos/inspecao/produtos-animal/legislacao/IN222000RTsalamesalaminhocopaprescrupresparmalingcolpepperoni.pdf/@@download/file",
+      "locator": "anexos I, III, IV, V, referenciados em 12A.02C.02",
+      "limitation": "Não generalizar ingredientes obrigatórios."
+    }
+  ],
+  "modules": [
+    {
+      "id": "M01",
+      "name": "Salga seca",
+      "operationIds": [
+        "OP04"
+      ],
+      "mechanisms": [
+        "difusão de NaCl",
+        "heterogeneidade centro-superfície"
+      ],
+      "observables": [
+        "massa",
+        "geometria",
+        "temperatura",
+        "tempo"
+      ],
+      "instruments": [
+        "balança",
+        "termômetro",
+        "registro de lote"
+      ],
+      "criticalEvidence": [
+        "sal em fase aquosa",
+        "aw em amostra representativa",
+        "história térmica"
+      ],
+      "nonEquivalences": [
+        "Sal superficial não comprova centro protegido",
+        "perda de massa não permite inferir aw"
+      ],
+      "sourceIds": [
+        "FAO_DRY",
+        "FAO_QC",
+        "FSIS_RTE_2023"
+      ]
+    },
+    {
+      "id": "M02",
+      "name": "Salga por equilíbrio",
+      "operationIds": [
+        "OP05"
+      ],
+      "mechanisms": [
+        "partição de solutos",
+        "transferência dependente de matriz"
+      ],
+      "observables": [
+        "massas registradas",
+        "geometria",
+        "temperatura"
+      ],
+      "instruments": [
+        "balança",
+        "termômetro",
+        "registro"
+      ],
+      "criticalEvidence": [
+        "composição efetiva no tecido",
+        "homogeneidade",
+        "aw se pertinente"
+      ],
+      "nonEquivalences": [
+        "balanço teórico não prova equilíbrio local",
+        "sal formulado não é sal em fase aquosa"
+      ],
+      "sourceIds": [
+        "FAO_QC",
+        "FSIS_RTE_2023"
+      ]
+    },
+    {
+      "id": "M03",
+      "name": "Salmoura/imersão",
+      "operationIds": [
+        "OP06"
+      ],
+      "mechanisms": [
+        "transferência líquido-carne",
+        "controle sanitário da salmoura"
+      ],
+      "observables": [
+        "procedência da água",
+        "tempo",
+        "temperatura",
+        "lote"
+      ],
+      "instruments": [
+        "termômetro",
+        "registro de salmoura",
+        "medição de solução quando pertinente"
+      ],
+      "criticalEvidence": [
+        "concentração interna",
+        "higiene e microbiologia da salmoura",
+        "gradiente"
+      ],
+      "nonEquivalences": [
+        "concentração no banho não é a do centro"
+      ],
+      "sourceIds": [
+        "FAO_DRY",
+        "FAO_QC"
+      ]
+    },
+    {
+      "id": "M04",
+      "name": "Fermentação",
+      "operationIds": [
+        "OP09"
+      ],
+      "mechanisms": [
+        "dinâmica de acidificação e microbiota"
+      ],
+      "observables": [
+        "cultura",
+        "pH por etapa",
+        "tempo",
+        "temperatura",
+        "diâmetro"
+      ],
+      "instruments": [
+        "termômetro",
+        "pHmetro adequado quando necessário",
+        "registro"
+      ],
+      "criticalEvidence": [
+        "história de pH",
+        "controle de enterotoxina",
+        "letalidade por perigo"
+      ],
+      "nonEquivalences": [
+        "pH final não prova história segura",
+        "acidificação não demonstra letalidade"
+      ],
+      "sourceIds": [
+        "FSIS_RTE_2023",
+        "CODEX_CXC1"
+      ]
+    },
+    {
+      "id": "M05",
+      "name": "Secagem",
+      "operationIds": [
+        "OP10"
+      ],
+      "mechanisms": [
+        "transferência de massa e gradientes de água"
+      ],
+      "observables": [
+        "massa seriada",
+        "UR",
+        "temperatura",
+        "ventilação",
+        "espessura"
+      ],
+      "instruments": [
+        "balança",
+        "termohigrômetro",
+        "medidor aw quando necessário"
+      ],
+      "criticalEvidence": [
+        "aw por amostragem pertinente",
+        "história antes de atingir barreiras",
+        "centro-superfície"
+      ],
+      "nonEquivalences": [
+        "perda de massa não é aw",
+        "UR ambiente não é aw produto",
+        "aw final não exclui toxina anterior"
+      ],
+      "sourceIds": [
+        "FAO_DRY",
+        "FAO_QC",
+        "FSIS_RTE_2023"
+      ]
+    },
+    {
+      "id": "M06",
+      "name": "Cocção",
+      "operationIds": [
+        "OP13"
+      ],
+      "mechanisms": [
+        "letalidade dependente da história térmica"
+      ],
+      "observables": [
+        "tempo-temperatura internos",
+        "geometria",
+        "posição de sonda"
+      ],
+      "instruments": [
+        "termômetro de penetração",
+        "registrador temporal"
+      ],
+      "criticalEvidence": [
+        "evidência de letalidade para agente-alvo",
+        "ponto frio",
+        "recontaminação"
+      ],
+      "nonEquivalences": [
+        "temperatura pontual não prova letalidade",
+        "cocção não valida resfriamento"
+      ],
+      "sourceIds": [
+        "FAO_HEAT",
+        "FSIS_STAB_2021",
+        "CODEX_CXC1"
+      ]
+    },
+    {
+      "id": "M07",
+      "name": "Resfriamento/estabilização",
+      "operationIds": [
+        "OP14"
+      ],
+      "mechanisms": [
+        "limitação do crescimento de esporulados"
+      ],
+      "observables": [
+        "curva térmica",
+        "espessura",
+        "equipamento",
+        "embalagem"
+      ],
+      "instruments": [
+        "sonda térmica",
+        "relógio",
+        "registro da câmara"
+      ],
+      "criticalEvidence": [
+        "estabilização independente de cocção",
+        "C. perfringens",
+        "C. botulinum"
+      ],
+      "nonEquivalences": [
+        "temperatura final não prova curva segura",
+        "calor não esteriliza esporos"
+      ],
+      "sourceIds": [
+        "FSIS_STAB_2021",
+        "FAO_HEAT"
+      ]
+    },
+    {
+      "id": "M08",
+      "name": "Maturação e armazenamento",
+      "operationIds": [
+        "OP15",
+        "OP16"
+      ],
+      "mechanisms": [
+        "evolução química e de água",
+        "contaminação posterior"
+      ],
+      "observables": [
+        "tempo",
+        "temperatura",
+        "atmosfera",
+        "manuseio"
+      ],
+      "instruments": [
+        "termômetro",
+        "registro de lote",
+        "verificação de embalagem"
+      ],
+      "criticalEvidence": [
+        "controle de Listeria pós-processo",
+        "estabilidade",
+        "prazo fundamentado"
+      ],
+      "nonEquivalences": [
+        "vácuo não esteriliza",
+        "aparência não comprova segurança"
+      ],
+      "sourceIds": [
+        "FAO_PACK",
+        "FSIS_RTE_2023"
+      ]
+    }
+  ],
+  "instruments": [
+    {
+      "id": "I01",
+      "name": "Balança",
+      "className": "routine",
+      "measures": [
+        "massa",
+        "variação de massa"
+      ],
+      "doesNotProve": [
+        "aw",
+        "controle microbiano"
+      ],
+      "qualification": "Amostragem, calibração e método devem corresponder ao desfecho."
+    },
+    {
+      "id": "I02",
+      "name": "Termômetro e registrador",
+      "className": "routine",
+      "measures": [
+        "temperatura onde a sonda está posicionada"
+      ],
+      "doesNotProve": [
+        "letalidade sem tempo",
+        "homogeneidade térmica"
+      ],
+      "qualification": "Amostragem, calibração e método devem corresponder ao desfecho."
+    },
+    {
+      "id": "I03",
+      "name": "Termohigrômetro",
+      "className": "routine",
+      "measures": [
+        "UR ambiente",
+        "temperatura ambiente"
+      ],
+      "doesNotProve": [
+        "aw produto",
+        "temperatura do centro"
+      ],
+      "qualification": "Amostragem, calibração e método devem corresponder ao desfecho."
+    },
+    {
+      "id": "I04",
+      "name": "Registro temporal e de lote",
+      "className": "routine",
+      "measures": [
+        "histórico documentado"
+      ],
+      "doesNotProve": [
+        "efeito microbiológico sem suporte"
+      ],
+      "qualification": "Amostragem, calibração e método devem corresponder ao desfecho."
+    },
+    {
+      "id": "I05",
+      "name": "Medição geométrica",
+      "className": "routine",
+      "measures": [
+        "dimensão e espessura"
+      ],
+      "doesNotProve": [
+        "penetração uniforme de soluto"
+      ],
+      "qualification": "Amostragem, calibração e método devem corresponder ao desfecho."
+    },
+    {
+      "id": "I06",
+      "name": "pHmetro apropriado",
+      "className": "conditional",
+      "measures": [
+        "pH da amostra"
+      ],
+      "doesNotProve": [
+        "trajetória inteira",
+        "letalidade"
+      ],
+      "qualification": "Amostragem, calibração e método devem corresponder ao desfecho."
+    },
+    {
+      "id": "I07",
+      "name": "Analisador de aw apropriado",
+      "className": "conditional",
+      "measures": [
+        "aw da amostra à temperatura de teste"
+      ],
+      "doesNotProve": [
+        "ausência de toxina pré-formada",
+        "representatividade não verificada"
+      ],
+      "qualification": "Amostragem, calibração e método devem corresponder ao desfecho."
+    },
+    {
+      "id": "I08",
+      "name": "Ensaio de sal na fase aquosa",
+      "className": "conditional",
+      "measures": [
+        "NaCl relativo à água da matriz"
+      ],
+      "doesNotProve": [
+        "estabilidade isoladamente"
+      ],
+      "qualification": "Amostragem, calibração e método devem corresponder ao desfecho."
+    },
+    {
+      "id": "I09",
+      "name": "Ensaio especializado por perigo",
+      "className": "conditional",
+      "measures": [
+        "desfecho microbiológico ou químico definido"
+      ],
+      "doesNotProve": [
+        "todos os perigos sem plano"
+      ],
+      "qualification": "Amostragem, calibração e método devem corresponder ao desfecho."
+    }
+  ],
+  "comparability": [
+    {
+      "id": "Q01",
+      "issue": "aw vs umidade vs UR vs perda de massa",
+      "requiredEvidence": "medição direta e base da grandeza",
+      "blockingIfUnknown": true
+    },
+    {
+      "id": "Q02",
+      "issue": "NaCl formulado vs sal em fase aquosa vs salmoura",
+      "requiredEvidence": "análise por matriz e localização",
+      "blockingIfUnknown": true
+    },
+    {
+      "id": "Q03",
+      "issue": "centro vs superfície e geometria",
+      "requiredEvidence": "amostragem por corte e espessura",
+      "blockingIfUnknown": true
+    },
+    {
+      "id": "Q04",
+      "issue": "barreira final vs história até barreira",
+      "requiredEvidence": "curva temporal e análise de toxinogênese",
+      "blockingIfUnknown": true
+    },
+    {
+      "id": "Q05",
+      "issue": "inibição vs letalidade",
+      "requiredEvidence": "desfecho por agente e fase",
+      "blockingIfUnknown": true
+    },
+    {
+      "id": "Q06",
+      "issue": "letalidade por calor vs estabilização",
+      "requiredEvidence": "duas validações independentes",
+      "blockingIfUnknown": true
+    },
+    {
+      "id": "Q07",
+      "issue": "RTE vs exige cocção",
+      "requiredEvidence": "identidade, uso e comprovação",
+      "blockingIfUnknown": true
+    },
+    {
+      "id": "Q08",
+      "issue": "vácuo, prazo e estabilidade",
+      "requiredEvidence": "embalagem e condições verificadas",
+      "blockingIfUnknown": true
+    }
+  ],
+  "safetyValidation": false,
+  "scienceValidated": false,
+  "legalApproval": false,
+  "operationalUse": false,
+  "validatedRecipe": null,
+  "validatedCriticalLimits": null,
+  "validatedAw": null,
+  "validatedPh": null,
+  "validatedWaterPhaseSalt": null,
+  "validatedThermalHistory": null,
+  "validatedShelfLife": null,
+  "approvedHACCP": null,
+  "approvedCoolingProcedure": null,
+  "approvedProcess": null,
+  "guards": [
+    "mass_loss_is_not_aw",
+    "RH_is_not_product_aw",
+    "final_aw_not_trajectory",
+    "theoretical_salt_not_water_phase_salt",
+    "cooking_not_cooling_stabilization",
+    "cured_color_not_botulinum_inhibition",
+    "foreign_guidelines_not_brazilian_limit",
+    "monitoring_not_safety_validation"
+  ],
+  "nextStage": "12A.06.03",
+  "openGaps": [
+    "Vincular grupos de operações às variantes documentais sem editar catálogo.",
+    "Priorizar evidências de difusão de solutos, gradientes e amostragem por espessura.",
+    "Diferenciar registros rotineiros de medições necessárias ao desfecho específico.",
+    "Continuar 12A.05 sobre fumaça/HAPs e 12A.07 sobre maturação."
+  ]
+}

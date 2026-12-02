@@ -1,0 +1,169 @@
+{
+  "schemaVersion": 1,
+  "stage": "12A.05.02",
+  "baselineCommit": "0e4d17fe55a6a78f2933a0cf34b7ff7e90170df8",
+  "status": "partial_primary_experimental_comparison",
+  "sources": [
+    {
+      "id": "RAC2020",
+      "citation": "Racovita et al. (2020)",
+      "url": "https://doi.org/10.1021/acs.jafc.0c04116",
+      "access": "article HTML plus textual supplementary Table S1",
+      "limitation": "No visual PDF inspection in this round; remaining tables S2–S6 not reconciled."
+    },
+    {
+      "id": "POH2013",
+      "citation": "Pöhlmann et al. (2013)",
+      "url": "https://doi.org/10.1016/j.foodcont.2012.09.030",
+      "access": "publisher abstract",
+      "limitation": "Full text pending."
+    }
+  ],
+  "experiment": {
+    "matrix": "directly smoked pork sausage",
+    "endpoint": "published comparative S1 experimental condition, not process recommendation",
+    "table": "S1",
+    "chamberTemperatureC": 75,
+    "durationHours": 2,
+    "replicates": 3,
+    "rows": [
+      {
+        "woodId": "W01",
+        "bapMean": 2.9,
+        "bapSD": 0.4,
+        "pah4Mean": 15.3,
+        "pah4SD": 0.9,
+        "unit": "µg/kg de linguiça defumada",
+        "n": 3,
+        "sourceId": "RAC2020",
+        "locator": "Supporting Information Table S1, recovered textual table",
+        "operationalUse": false,
+        "verificationStatus": "original_S1_table_not_located_in_supplied_main_article"
+      },
+      {
+        "woodId": "W02",
+        "bapMean": 2,
+        "bapSD": 0.2,
+        "pah4Mean": 12.3,
+        "pah4SD": 0.7,
+        "unit": "µg/kg de linguiça defumada",
+        "n": 3,
+        "sourceId": "RAC2020",
+        "locator": "Supporting Information Table S1, recovered textual table",
+        "operationalUse": false,
+        "verificationStatus": "original_S1_table_not_located_in_supplied_main_article"
+      },
+      {
+        "woodId": "W05",
+        "bapMean": 5.1,
+        "bapSD": 0.4,
+        "pah4Mean": 23.4,
+        "pah4SD": 1.4,
+        "unit": "µg/kg de linguiça defumada",
+        "n": 3,
+        "sourceId": "RAC2020",
+        "locator": "Supporting Information Table S1, recovered textual table",
+        "operationalUse": false,
+        "verificationStatus": "original_S1_table_not_located_in_supplied_main_article"
+      },
+      {
+        "woodId": "W06",
+        "bapMean": 4.4,
+        "bapSD": 0.4,
+        "pah4Mean": 18.3,
+        "pah4SD": 1.1,
+        "unit": "µg/kg de linguiça defumada",
+        "n": 3,
+        "sourceId": "RAC2020",
+        "locator": "Supporting Information Table S1, recovered textual table",
+        "operationalUse": false,
+        "verificationStatus": "original_S1_table_not_located_in_supplied_main_article"
+      },
+      {
+        "woodId": "W07",
+        "bapMean": 2,
+        "bapSD": 0.3,
+        "pah4Mean": 10.5,
+        "pah4SD": 0.8,
+        "unit": "µg/kg de linguiça defumada",
+        "n": 3,
+        "sourceId": "RAC2020",
+        "locator": "Supporting Information Table S1, recovered textual table",
+        "operationalUse": false,
+        "verificationStatus": "original_S1_table_not_located_in_supplied_main_article"
+      },
+      {
+        "woodId": "W04",
+        "bapMean": 8.6,
+        "bapSD": 0.7,
+        "pah4Mean": 74.2,
+        "pah4SD": 4.9,
+        "unit": "µg/kg de linguiça defumada",
+        "n": 3,
+        "sourceId": "RAC2020",
+        "locator": "Supporting Information Table S1, recovered textual table",
+        "operationalUse": false,
+        "verificationStatus": "original_S1_table_not_located_in_supplied_main_article"
+      },
+      {
+        "woodId": "W03",
+        "bapMean": 1.6,
+        "bapSD": 0.2,
+        "pah4Mean": 10.2,
+        "pah4SD": 0.6,
+        "unit": "µg/kg de linguiça defumada",
+        "n": 3,
+        "sourceId": "RAC2020",
+        "locator": "Supporting Information Table S1, recovered textual table",
+        "operationalUse": false,
+        "verificationStatus": "original_S1_table_not_located_in_supplied_main_article"
+      }
+    ],
+    "verificationStatus": "quarantined_unconfirmed_against_supplied_original_supporting_information",
+    "provenanceCorrection": "Files acs.jafc.0c04116*.pdf are 7-page main article referring to Tables S1-S6, not the actual SI; pre-existing numeric S1 rows preserved for audit, not independent confirmation."
+  },
+  "priorRecordReferences": [
+    "SM11A-01",
+    "SM11A-02",
+    "SM11A-03",
+    "SM11A-04",
+    "SM11A-05",
+    "SM11A-06"
+  ],
+  "comparability": [
+    "wood species identification",
+    "fuel moisture and geometry",
+    "source versus chamber versus product temperature",
+    "smoke generation and duration",
+    "casing and fat",
+    "sampling and mass basis",
+    "analyte and analytical method",
+    "LOD/LOQ and uncertainty"
+  ],
+  "pah4Components": [
+    "BaP",
+    "BaA",
+    "CHR",
+    "BbF"
+  ],
+  "guards": [
+    "no_global_wood_ranking",
+    "no_phenol_safety_proxy",
+    "no_cold_smoke_lethality",
+    "no_validation_mean_as_food_concentration",
+    "no_missing_value_as_zero"
+  ],
+  "scienceValidated": false,
+  "safetyValidation": false,
+  "legalApproval": false,
+  "operationalUse": false,
+  "approvedWood": null,
+  "approvedProcess": null,
+  "validatedPah4": null,
+  "nextStage": "12A.05.02B",
+  "remaining": [
+    "Reconcile S2–S6 and Merlo primary tables; audit inconsistent alder results across studies.",
+    "Audit Hitzel wood species paper separately from Pöhlmann casing paper.",
+    "Complete evidence coverage for 22 candidates before regulatory synthesis."
+  ]
+}

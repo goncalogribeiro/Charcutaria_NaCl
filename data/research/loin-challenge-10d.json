@@ -1,0 +1,1107 @@
+{
+  "schemaVersion": 1,
+  "stage": "10D",
+  "status": "research_only",
+  "sources": [
+    {
+      "id": "LOIN2022",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8948880/"
+    }
+  ],
+  "limitations": [
+    "Whole muscle pork, surface sampling, garlic and bay leaf marinades, combined barriers; not a general safety validation.",
+    "C. sporogenes surrogate, not direct botulinum toxin test.",
+    "ND is not zero; no recipe inference."
+  ],
+  "records": [
+    {
+      "id": "M0-0",
+      "sourceId": "LOIN2022",
+      "claim": "Clostridium sporogenes",
+      "originalValue": 2.6,
+      "originalUnit": "log CFU/g",
+      "sd": 0.31,
+      "locator": "Table 7",
+      "conditions": {
+        "group": "control",
+        "marinade": "wine",
+        "stage": "filling"
+      },
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false,
+      "qualifier": null
+    },
+    {
+      "id": "M0-1",
+      "sourceId": "LOIN2022",
+      "claim": "Clostridium sporogenes",
+      "originalValue": 1.84,
+      "originalUnit": "log CFU/g",
+      "sd": 0.13,
+      "locator": "Table 7",
+      "conditions": {
+        "group": "nitrite",
+        "marinade": "wine",
+        "stage": "filling"
+      },
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false,
+      "qualifier": null
+    },
+    {
+      "id": "M0-2",
+      "sourceId": "LOIN2022",
+      "claim": "Clostridium sporogenes",
+      "originalValue": 1.83,
+      "originalUnit": "log CFU/g",
+      "sd": 0.09,
+      "locator": "Table 7",
+      "conditions": {
+        "group": "S. xylosus",
+        "marinade": "wine",
+        "stage": "filling"
+      },
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false,
+      "qualifier": null
+    },
+    {
+      "id": "M0-3",
+      "sourceId": "LOIN2022",
+      "claim": "Clostridium sporogenes",
+      "originalValue": 2.97,
+      "originalUnit": "log CFU/g",
+      "sd": 0.18,
+      "locator": "Table 7",
+      "conditions": {
+        "group": "control",
+        "marinade": "water",
+        "stage": "filling"
+      },
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false,
+      "qualifier": null
+    },
+    {
+      "id": "M0-4",
+      "sourceId": "LOIN2022",
+      "claim": "Clostridium sporogenes",
+      "originalValue": 1.8,
+      "originalUnit": "log CFU/g",
+      "sd": 0.04,
+      "locator": "Table 7",
+      "conditions": {
+        "group": "nitrite",
+        "marinade": "water",
+        "stage": "filling"
+      },
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false,
+      "qualifier": null
+    },
+    {
+      "id": "M0-5",
+      "sourceId": "LOIN2022",
+      "claim": "Clostridium sporogenes",
+      "originalValue": 1.64,
+      "originalUnit": "log CFU/g",
+      "sd": 0.19,
+      "locator": "Table 7",
+      "conditions": {
+        "group": "S. xylosus",
+        "marinade": "water",
+        "stage": "filling"
+      },
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false,
+      "qualifier": null
+    },
+    {
+      "id": "M1-0",
+      "sourceId": "LOIN2022",
+      "claim": "Clostridium sporogenes",
+      "originalValue": 0.07,
+      "originalUnit": "log CFU/g",
+      "sd": 0.12,
+      "locator": "Table 7",
+      "conditions": {
+        "group": "control",
+        "marinade": "wine",
+        "stage": "8 days after smoking"
+      },
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false,
+      "qualifier": null
+    },
+    {
+      "id": "M1-1",
+      "sourceId": "LOIN2022",
+      "claim": "Clostridium sporogenes",
+      "originalValue": 0.08,
+      "originalUnit": "log CFU/g",
+      "sd": 0.14,
+      "locator": "Table 7",
+      "conditions": {
+        "group": "nitrite",
+        "marinade": "wine",
+        "stage": "8 days after smoking"
+      },
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false,
+      "qualifier": null
+    },
+    {
+      "id": "M1-2",
+      "sourceId": "LOIN2022",
+      "claim": "Clostridium sporogenes",
+      "originalValue": 0.03,
+      "originalUnit": "log CFU/g",
+      "sd": 0.06,
+      "locator": "Table 7",
+      "conditions": {
+        "group": "S. xylosus",
+        "marinade": "wine",
+        "stage": "8 days after smoking"
+      },
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false,
+      "qualifier": null
+    },
+    {
+      "id": "M1-3",
+      "sourceId": "LOIN2022",
+      "claim": "Clostridium sporogenes",
+      "originalValue": null,
+      "originalUnit": "log CFU/g",
+      "sd": null,
+      "locator": "Table 7",
+      "conditions": {
+        "group": "control",
+        "marinade": "water",
+        "stage": "8 days after smoking"
+      },
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false,
+      "qualifier": "ND"
+    },
+    {
+      "id": "M1-4",
+      "sourceId": "LOIN2022",
+      "claim": "Clostridium sporogenes",
+      "originalValue": null,
+      "originalUnit": "log CFU/g",
+      "sd": null,
+      "locator": "Table 7",
+      "conditions": {
+        "group": "nitrite",
+        "marinade": "water",
+        "stage": "8 days after smoking"
+      },
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false,
+      "qualifier": "ND"
+    },
+    {
+      "id": "M1-5",
+      "sourceId": "LOIN2022",
+      "claim": "Clostridium sporogenes",
+      "originalValue": 0.01,
+      "originalUnit": "log CFU/g",
+      "sd": 0.02,
+      "locator": "Table 7",
+      "conditions": {
+        "group": "S. xylosus",
+        "marinade": "water",
+        "stage": "8 days after smoking"
+      },
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false,
+      "qualifier": null
+    },
+    {
+      "id": "M2-0",
+      "sourceId": "LOIN2022",
+      "claim": "Clostridium sporogenes",
+      "originalValue": null,
+      "originalUnit": "log CFU/g",
+      "sd": null,
+      "locator": "Table 7",
+      "conditions": {
+        "group": "control",
+        "marinade": "wine",
+        "stage": "21 days after smoking"
+      },
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false,
+      "qualifier": "ND"
+    },
+    {
+      "id": "M2-1",
+      "sourceId": "LOIN2022",
+      "claim": "Clostridium sporogenes",
+      "originalValue": null,
+      "originalUnit": "log CFU/g",
+      "sd": null,
+      "locator": "Table 7",
+      "conditions": {
+        "group": "nitrite",
+        "marinade": "wine",
+        "stage": "21 days after smoking"
+      },
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false,
+      "qualifier": "ND"
+    },
+    {
+      "id": "M2-2",
+      "sourceId": "LOIN2022",
+      "claim": "Clostridium sporogenes",
+      "originalValue": null,
+      "originalUnit": "log CFU/g",
+      "sd": null,
+      "locator": "Table 7",
+      "conditions": {
+        "group": "S. xylosus",
+        "marinade": "wine",
+        "stage": "21 days after smoking"
+      },
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false,
+      "qualifier": "ND"
+    },
+    {
+      "id": "M2-3",
+      "sourceId": "LOIN2022",
+      "claim": "Clostridium sporogenes",
+      "originalValue": null,
+      "originalUnit": "log CFU/g",
+      "sd": null,
+      "locator": "Table 7",
+      "conditions": {
+        "group": "control",
+        "marinade": "water",
+        "stage": "21 days after smoking"
+      },
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false,
+      "qualifier": "ND"
+    },
+    {
+      "id": "M2-4",
+      "sourceId": "LOIN2022",
+      "claim": "Clostridium sporogenes",
+      "originalValue": null,
+      "originalUnit": "log CFU/g",
+      "sd": null,
+      "locator": "Table 7",
+      "conditions": {
+        "group": "nitrite",
+        "marinade": "water",
+        "stage": "21 days after smoking"
+      },
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false,
+      "qualifier": "ND"
+    },
+    {
+      "id": "M2-5",
+      "sourceId": "LOIN2022",
+      "claim": "Clostridium sporogenes",
+      "originalValue": null,
+      "originalUnit": "log CFU/g",
+      "sd": null,
+      "locator": "Table 7",
+      "conditions": {
+        "group": "S. xylosus",
+        "marinade": "water",
+        "stage": "21 days after smoking"
+      },
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false,
+      "qualifier": "ND"
+    },
+    {
+      "id": "M3-0",
+      "sourceId": "LOIN2022",
+      "claim": "Listeria monocytogenes",
+      "originalValue": 3.49,
+      "originalUnit": "log CFU/g",
+      "sd": 0.14,
+      "locator": "Table 7",
+      "conditions": {
+        "group": "control",
+        "marinade": "wine",
+        "stage": "filling"
+      },
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false,
+      "qualifier": null
+    },
+    {
+      "id": "M3-1",
+      "sourceId": "LOIN2022",
+      "claim": "Listeria monocytogenes",
+      "originalValue": 3.89,
+      "originalUnit": "log CFU/g",
+      "sd": 0.03,
+      "locator": "Table 7",
+      "conditions": {
+        "group": "nitrite",
+        "marinade": "wine",
+        "stage": "filling"
+      },
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false,
+      "qualifier": null
+    },
+    {
+      "id": "M3-2",
+      "sourceId": "LOIN2022",
+      "claim": "Listeria monocytogenes",
+      "originalValue": 3.81,
+      "originalUnit": "log CFU/g",
+      "sd": 0.17,
+      "locator": "Table 7",
+      "conditions": {
+        "group": "S. xylosus",
+        "marinade": "wine",
+        "stage": "filling"
+      },
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false,
+      "qualifier": null
+    },
+    {
+      "id": "M3-3",
+      "sourceId": "LOIN2022",
+      "claim": "Listeria monocytogenes",
+      "originalValue": 3.94,
+      "originalUnit": "log CFU/g",
+      "sd": 0.06,
+      "locator": "Table 7",
+      "conditions": {
+        "group": "control",
+        "marinade": "water",
+        "stage": "filling"
+      },
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false,
+      "qualifier": null
+    },
+    {
+      "id": "M3-4",
+      "sourceId": "LOIN2022",
+      "claim": "Listeria monocytogenes",
+      "originalValue": 3.69,
+      "originalUnit": "log CFU/g",
+      "sd": 0.01,
+      "locator": "Table 7",
+      "conditions": {
+        "group": "nitrite",
+        "marinade": "water",
+        "stage": "filling"
+      },
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false,
+      "qualifier": null
+    },
+    {
+      "id": "M3-5",
+      "sourceId": "LOIN2022",
+      "claim": "Listeria monocytogenes",
+      "originalValue": 3.5,
+      "originalUnit": "log CFU/g",
+      "sd": 0.27,
+      "locator": "Table 7",
+      "conditions": {
+        "group": "S. xylosus",
+        "marinade": "water",
+        "stage": "filling"
+      },
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false,
+      "qualifier": null
+    },
+    {
+      "id": "M4-0",
+      "sourceId": "LOIN2022",
+      "claim": "Listeria monocytogenes",
+      "originalValue": 2.18,
+      "originalUnit": "log CFU/g",
+      "sd": 0.58,
+      "locator": "Table 7",
+      "conditions": {
+        "group": "control",
+        "marinade": "wine",
+        "stage": "8 days after smoking"
+      },
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false,
+      "qualifier": null
+    },
+    {
+      "id": "M4-1",
+      "sourceId": "LOIN2022",
+      "claim": "Listeria monocytogenes",
+      "originalValue": 2.75,
+      "originalUnit": "log CFU/g",
+      "sd": 1.41,
+      "locator": "Table 7",
+      "conditions": {
+        "group": "nitrite",
+        "marinade": "wine",
+        "stage": "8 days after smoking"
+      },
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false,
+      "qualifier": null
+    },
+    {
+      "id": "M4-2",
+      "sourceId": "LOIN2022",
+      "claim": "Listeria monocytogenes",
+      "originalValue": 1.98,
+      "originalUnit": "log CFU/g",
+      "sd": 0.28,
+      "locator": "Table 7",
+      "conditions": {
+        "group": "S. xylosus",
+        "marinade": "wine",
+        "stage": "8 days after smoking"
+      },
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false,
+      "qualifier": null
+    },
+    {
+      "id": "M4-3",
+      "sourceId": "LOIN2022",
+      "claim": "Listeria monocytogenes",
+      "originalValue": 2.06,
+      "originalUnit": "log CFU/g",
+      "sd": 0.44,
+      "locator": "Table 7",
+      "conditions": {
+        "group": "control",
+        "marinade": "water",
+        "stage": "8 days after smoking"
+      },
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false,
+      "qualifier": null
+    },
+    {
+      "id": "M4-4",
+      "sourceId": "LOIN2022",
+      "claim": "Listeria monocytogenes",
+      "originalValue": 3.06,
+      "originalUnit": "log CFU/g",
+      "sd": 1.15,
+      "locator": "Table 7",
+      "conditions": {
+        "group": "nitrite",
+        "marinade": "water",
+        "stage": "8 days after smoking"
+      },
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false,
+      "qualifier": null
+    },
+    {
+      "id": "M4-5",
+      "sourceId": "LOIN2022",
+      "claim": "Listeria monocytogenes",
+      "originalValue": 1.55,
+      "originalUnit": "log CFU/g",
+      "sd": 1.37,
+      "locator": "Table 7",
+      "conditions": {
+        "group": "S. xylosus",
+        "marinade": "water",
+        "stage": "8 days after smoking"
+      },
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false,
+      "qualifier": null
+    },
+    {
+      "id": "M5-0",
+      "sourceId": "LOIN2022",
+      "claim": "Listeria monocytogenes",
+      "originalValue": null,
+      "originalUnit": "log CFU/g",
+      "sd": null,
+      "locator": "Table 7",
+      "conditions": {
+        "group": "control",
+        "marinade": "wine",
+        "stage": "21 days after smoking"
+      },
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false,
+      "qualifier": "ND"
+    },
+    {
+      "id": "M5-1",
+      "sourceId": "LOIN2022",
+      "claim": "Listeria monocytogenes",
+      "originalValue": null,
+      "originalUnit": "log CFU/g",
+      "sd": null,
+      "locator": "Table 7",
+      "conditions": {
+        "group": "nitrite",
+        "marinade": "wine",
+        "stage": "21 days after smoking"
+      },
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false,
+      "qualifier": "ND"
+    },
+    {
+      "id": "M5-2",
+      "sourceId": "LOIN2022",
+      "claim": "Listeria monocytogenes",
+      "originalValue": null,
+      "originalUnit": "log CFU/g",
+      "sd": null,
+      "locator": "Table 7",
+      "conditions": {
+        "group": "S. xylosus",
+        "marinade": "wine",
+        "stage": "21 days after smoking"
+      },
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false,
+      "qualifier": "ND"
+    },
+    {
+      "id": "M5-3",
+      "sourceId": "LOIN2022",
+      "claim": "Listeria monocytogenes",
+      "originalValue": null,
+      "originalUnit": "log CFU/g",
+      "sd": null,
+      "locator": "Table 7",
+      "conditions": {
+        "group": "control",
+        "marinade": "water",
+        "stage": "21 days after smoking"
+      },
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false,
+      "qualifier": "ND"
+    },
+    {
+      "id": "M5-4",
+      "sourceId": "LOIN2022",
+      "claim": "Listeria monocytogenes",
+      "originalValue": null,
+      "originalUnit": "log CFU/g",
+      "sd": null,
+      "locator": "Table 7",
+      "conditions": {
+        "group": "nitrite",
+        "marinade": "water",
+        "stage": "21 days after smoking"
+      },
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false,
+      "qualifier": "ND"
+    },
+    {
+      "id": "M5-5",
+      "sourceId": "LOIN2022",
+      "claim": "Listeria monocytogenes",
+      "originalValue": 0.43,
+      "originalUnit": "log CFU/g",
+      "sd": 0.74,
+      "locator": "Table 7",
+      "conditions": {
+        "group": "S. xylosus",
+        "marinade": "water",
+        "stage": "21 days after smoking"
+      },
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false,
+      "qualifier": null
+    },
+    {
+      "id": "M6-0",
+      "sourceId": "LOIN2022",
+      "claim": "Salmonella",
+      "originalValue": 4.41,
+      "originalUnit": "log CFU/g",
+      "sd": 0.3,
+      "locator": "Table 7",
+      "conditions": {
+        "group": "control",
+        "marinade": "wine",
+        "stage": "filling"
+      },
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false,
+      "qualifier": null
+    },
+    {
+      "id": "M6-1",
+      "sourceId": "LOIN2022",
+      "claim": "Salmonella",
+      "originalValue": 3.97,
+      "originalUnit": "log CFU/g",
+      "sd": 0.36,
+      "locator": "Table 7",
+      "conditions": {
+        "group": "nitrite",
+        "marinade": "wine",
+        "stage": "filling"
+      },
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false,
+      "qualifier": null
+    },
+    {
+      "id": "M6-2",
+      "sourceId": "LOIN2022",
+      "claim": "Salmonella",
+      "originalValue": 4.24,
+      "originalUnit": "log CFU/g",
+      "sd": 0.07,
+      "locator": "Table 7",
+      "conditions": {
+        "group": "S. xylosus",
+        "marinade": "wine",
+        "stage": "filling"
+      },
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false,
+      "qualifier": null
+    },
+    {
+      "id": "M6-3",
+      "sourceId": "LOIN2022",
+      "claim": "Salmonella",
+      "originalValue": 4.52,
+      "originalUnit": "log CFU/g",
+      "sd": 0.14,
+      "locator": "Table 7",
+      "conditions": {
+        "group": "control",
+        "marinade": "water",
+        "stage": "filling"
+      },
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false,
+      "qualifier": null
+    },
+    {
+      "id": "M6-4",
+      "sourceId": "LOIN2022",
+      "claim": "Salmonella",
+      "originalValue": 4.05,
+      "originalUnit": "log CFU/g",
+      "sd": 0.12,
+      "locator": "Table 7",
+      "conditions": {
+        "group": "nitrite",
+        "marinade": "water",
+        "stage": "filling"
+      },
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false,
+      "qualifier": null
+    },
+    {
+      "id": "M6-5",
+      "sourceId": "LOIN2022",
+      "claim": "Salmonella",
+      "originalValue": 4.2,
+      "originalUnit": "log CFU/g",
+      "sd": 0.16,
+      "locator": "Table 7",
+      "conditions": {
+        "group": "S. xylosus",
+        "marinade": "water",
+        "stage": "filling"
+      },
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false,
+      "qualifier": null
+    },
+    {
+      "id": "M7-0",
+      "sourceId": "LOIN2022",
+      "claim": "Salmonella",
+      "originalValue": 0.89,
+      "originalUnit": "log CFU/g",
+      "sd": 0.78,
+      "locator": "Table 7",
+      "conditions": {
+        "group": "control",
+        "marinade": "wine",
+        "stage": "8 days after smoking"
+      },
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false,
+      "qualifier": null
+    },
+    {
+      "id": "M7-1",
+      "sourceId": "LOIN2022",
+      "claim": "Salmonella",
+      "originalValue": 1.21,
+      "originalUnit": "log CFU/g",
+      "sd": 1.22,
+      "locator": "Table 7",
+      "conditions": {
+        "group": "nitrite",
+        "marinade": "wine",
+        "stage": "8 days after smoking"
+      },
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false,
+      "qualifier": null
+    },
+    {
+      "id": "M7-2",
+      "sourceId": "LOIN2022",
+      "claim": "Salmonella",
+      "originalValue": 2.47,
+      "originalUnit": "log CFU/g",
+      "sd": 0.06,
+      "locator": "Table 7",
+      "conditions": {
+        "group": "S. xylosus",
+        "marinade": "wine",
+        "stage": "8 days after smoking"
+      },
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false,
+      "qualifier": null
+    },
+    {
+      "id": "M7-3",
+      "sourceId": "LOIN2022",
+      "claim": "Salmonella",
+      "originalValue": 2.75,
+      "originalUnit": "log CFU/g",
+      "sd": 0.81,
+      "locator": "Table 7",
+      "conditions": {
+        "group": "control",
+        "marinade": "water",
+        "stage": "8 days after smoking"
+      },
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false,
+      "qualifier": null
+    },
+    {
+      "id": "M7-4",
+      "sourceId": "LOIN2022",
+      "claim": "Salmonella",
+      "originalValue": 2.38,
+      "originalUnit": "log CFU/g",
+      "sd": 0.3,
+      "locator": "Table 7",
+      "conditions": {
+        "group": "nitrite",
+        "marinade": "water",
+        "stage": "8 days after smoking"
+      },
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false,
+      "qualifier": null
+    },
+    {
+      "id": "M7-5",
+      "sourceId": "LOIN2022",
+      "claim": "Salmonella",
+      "originalValue": 2.56,
+      "originalUnit": "log CFU/g",
+      "sd": 0.23,
+      "locator": "Table 7",
+      "conditions": {
+        "group": "S. xylosus",
+        "marinade": "water",
+        "stage": "8 days after smoking"
+      },
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false,
+      "qualifier": null
+    },
+    {
+      "id": "M8-0",
+      "sourceId": "LOIN2022",
+      "claim": "Salmonella",
+      "originalValue": 1.37,
+      "originalUnit": "log CFU/g",
+      "sd": 1.19,
+      "locator": "Table 7",
+      "conditions": {
+        "group": "control",
+        "marinade": "wine",
+        "stage": "21 days after smoking"
+      },
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false,
+      "qualifier": null
+    },
+    {
+      "id": "M8-1",
+      "sourceId": "LOIN2022",
+      "claim": "Salmonella",
+      "originalValue": null,
+      "originalUnit": "log CFU/g",
+      "sd": null,
+      "locator": "Table 7",
+      "conditions": {
+        "group": "nitrite",
+        "marinade": "wine",
+        "stage": "21 days after smoking"
+      },
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false,
+      "qualifier": "ND"
+    },
+    {
+      "id": "M8-2",
+      "sourceId": "LOIN2022",
+      "claim": "Salmonella",
+      "originalValue": null,
+      "originalUnit": "log CFU/g",
+      "sd": null,
+      "locator": "Table 7",
+      "conditions": {
+        "group": "S. xylosus",
+        "marinade": "wine",
+        "stage": "21 days after smoking"
+      },
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false,
+      "qualifier": "ND"
+    },
+    {
+      "id": "M8-3",
+      "sourceId": "LOIN2022",
+      "claim": "Salmonella",
+      "originalValue": 1.18,
+      "originalUnit": "log CFU/g",
+      "sd": 0.31,
+      "locator": "Table 7",
+      "conditions": {
+        "group": "control",
+        "marinade": "water",
+        "stage": "21 days after smoking"
+      },
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false,
+      "qualifier": null
+    },
+    {
+      "id": "M8-4",
+      "sourceId": "LOIN2022",
+      "claim": "Salmonella",
+      "originalValue": 0.48,
+      "originalUnit": "log CFU/g",
+      "sd": 0.83,
+      "locator": "Table 7",
+      "conditions": {
+        "group": "nitrite",
+        "marinade": "water",
+        "stage": "21 days after smoking"
+      },
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false,
+      "qualifier": null
+    },
+    {
+      "id": "M8-5",
+      "sourceId": "LOIN2022",
+      "claim": "Salmonella",
+      "originalValue": 0.43,
+      "originalUnit": "log CFU/g",
+      "sd": 0.37,
+      "locator": "Table 7",
+      "conditions": {
+        "group": "S. xylosus",
+        "marinade": "water",
+        "stage": "21 days after smoking"
+      },
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false,
+      "qualifier": null
+    },
+    {
+      "id": "B0",
+      "sourceId": "LOIN2022",
+      "claim": "Clostridium sporogenes",
+      "originalValue": 2.73,
+      "originalUnit": "log CFU/g",
+      "sd": 0.23,
+      "locator": "Table 7",
+      "conditions": {
+        "stage": "initial"
+      },
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false,
+      "qualifier": null
+    },
+    {
+      "id": "B1",
+      "sourceId": "LOIN2022",
+      "claim": "Listeria monocytogenes",
+      "originalValue": 4.43,
+      "originalUnit": "log CFU/g",
+      "sd": 0.13,
+      "locator": "Table 7",
+      "conditions": {
+        "stage": "initial"
+      },
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false,
+      "qualifier": null
+    },
+    {
+      "id": "B2",
+      "sourceId": "LOIN2022",
+      "claim": "Salmonella",
+      "originalValue": 4.39,
+      "originalUnit": "log CFU/g",
+      "sd": 0.03,
+      "locator": "Table 7",
+      "conditions": {
+        "stage": "initial"
+      },
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false,
+      "qualifier": null
+    },
+    {
+      "id": "S0",
+      "sourceId": "LOIN2022",
+      "claim": "hedonic evaluation",
+      "originalValue": 6.27,
+      "originalUnit": "9-point scale",
+      "sd": 1.38,
+      "locator": "Table 2",
+      "conditions": {
+        "group": "control",
+        "marinade": "wine"
+      },
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false,
+      "qualifier": null
+    },
+    {
+      "id": "S1",
+      "sourceId": "LOIN2022",
+      "claim": "hedonic evaluation",
+      "originalValue": 5.81,
+      "originalUnit": "9-point scale",
+      "sd": 1.63,
+      "locator": "Table 2",
+      "conditions": {
+        "group": "nitrite",
+        "marinade": "wine"
+      },
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false,
+      "qualifier": null
+    },
+    {
+      "id": "S2",
+      "sourceId": "LOIN2022",
+      "claim": "hedonic evaluation",
+      "originalValue": 5.93,
+      "originalUnit": "9-point scale",
+      "sd": 1.66,
+      "locator": "Table 2",
+      "conditions": {
+        "group": "S. xylosus",
+        "marinade": "wine"
+      },
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false,
+      "qualifier": null
+    },
+    {
+      "id": "S3",
+      "sourceId": "LOIN2022",
+      "claim": "hedonic evaluation",
+      "originalValue": 5.74,
+      "originalUnit": "9-point scale",
+      "sd": 1.63,
+      "locator": "Table 2",
+      "conditions": {
+        "group": "control",
+        "marinade": "water"
+      },
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false,
+      "qualifier": null
+    },
+    {
+      "id": "S4",
+      "sourceId": "LOIN2022",
+      "claim": "hedonic evaluation",
+      "originalValue": 6.39,
+      "originalUnit": "9-point scale",
+      "sd": 1.42,
+      "locator": "Table 2",
+      "conditions": {
+        "group": "nitrite",
+        "marinade": "water"
+      },
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false,
+      "qualifier": null
+    },
+    {
+      "id": "S5",
+      "sourceId": "LOIN2022",
+      "claim": "hedonic evaluation",
+      "originalValue": 6.04,
+      "originalUnit": "9-point scale",
+      "sd": 1.71,
+      "locator": "Table 2",
+      "conditions": {
+        "group": "S. xylosus",
+        "marinade": "water"
+      },
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false,
+      "qualifier": null
+    },
+    {
+      "id": "PH",
+      "sourceId": "LOIN2022",
+      "claim": "pH",
+      "originalValue": 5.6,
+      "originalUnit": "1",
+      "sd": 0.2,
+      "locator": "Section 3",
+      "conditions": {
+        "group": "pooled"
+      },
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false,
+      "qualifier": null
+    },
+    {
+      "id": "AW",
+      "sourceId": "LOIN2022",
+      "claim": "aw",
+      "originalValue": 0.87,
+      "originalUnit": "1",
+      "sd": 0.01,
+      "locator": "Section 3",
+      "conditions": {
+        "group": "pooled"
+      },
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false,
+      "qualifier": null
+    }
+  ]
+}

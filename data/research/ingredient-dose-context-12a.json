@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "status": "research_only",
+  "operationalUse": false,
+  "safetyValidation": false,
+  "sources": [
+    {
+      "id": "AFDO-2023",
+      "url": "https://www.afdo.org/wp-content/uploads/2024/01/The-HACCP-Guide-11.28.23.pdf",
+      "year": 2023
+    }
+  ],
+  "records": [
+    {
+      "id": "DOSE12A-RED-FLAKES",
+      "sourceId": "AFDO-2023",
+      "locator": "p. 78, Hot and Spicy",
+      "ingredient": "Pimenta vermelha em flocos",
+      "relatedCatalog": "Pimenta-calabresa",
+      "originalValue": 0.1,
+      "originalUnit": "% m/m",
+      "denominator": "carne crua",
+      "normalizedValue": 1,
+      "normalizedUnit": "g/kg",
+      "product": "Copa",
+      "curingAgents": "nitrito presente",
+      "commercialForm": "red pepper flakes",
+      "verificationStatus": "formula_verified",
+      "limitations": "Espécie e pungência não informadas; não equivale automaticamente à pimenta-calabresa.",
+      "operationalUse": false,
+      "safetyValidation": false
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "stage": "12A.07.07",
+  "asOf": "2026-12-01",
+  "baselineCommit": "0568d1c954674c52dfff9f90b8105902154561c7",
+  "status": "duplicate_timestamp_and_conflicting_baseline_blocked",
+  "checks": [
+    "same_absolute_instant_duplicate_rejected",
+    "timezone_equivalent_times_duplicate_rejected",
+    "conflicting_baseline_reading_rejected",
+    "identical_baseline_reading_allowed",
+    "different_instants_chronologically_ordered"
+  ],
+  "previousRuns": [
+    {
+      "number": 592,
+      "result": "success"
+    },
+    {
+      "number": 593,
+      "result": "success"
+    }
+  ],
+  "prototypeOnly": true,
+  "mainAppModified": false,
+  "pwaModified": false,
+  "persistenceEnabled": false,
+  "scienceValidated": false,
+  "safetyValidation": false,
+  "legalApproval": false,
+  "operationalUse": false,
+  "autoRelease": false,
+  "approvedWeightLoss": null,
+  "approvedAw": null,
+  "approvedShelfLife": null,
+  "remainingRisks": [
+    "instrument_metadata_unverified",
+    "material_piece_id_self_reported",
+    "no_screenreader_field_test",
+    "no_formal_metrological_uncertainty_model"
+  ]
+}

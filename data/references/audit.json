@@ -1,0 +1,3368 @@
+{
+  "schemaVersion": 1,
+  "sources": [
+    {
+      "id": "EM-1996",
+      "author": "Rocco, Sylvio Cesar",
+      "year": 1996,
+      "title": "Embutidos, frios e defumados",
+      "publisher": "Embrapa-SPI; Embrapa-CNPMF",
+      "pages": 94,
+      "isbn": "85-85007-95-8",
+      "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/handle/doc/114148",
+      "fullText": "https://www.infoteca.cnptia.embrapa.br/bitstream/doc/114148/1/Embutidosfriosedefumados.pdf",
+      "status": "metadata_verified",
+      "rights": "Todos os direitos reservados; acesso aberto não implica licença de redistribuição",
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "FAO-1991",
+      "author": "FAO",
+      "year": 1991,
+      "title": "Guidelines for slaughtering, meat cutting and further processing",
+      "url": "https://www.fao.org/4/t0279e/T0279E06.htm",
+      "status": "table_verified",
+      "checked": "2026-11-29",
+      "fullTextStatus": "obtained",
+      "verificationNote": "Tabela 7 conferida diretamente na edição HTML em 2026-11-29; alho e cebola sem valores numéricos; lacunas não equivalem a zero."
+    },
+    {
+      "id": "EP-33",
+      "author": "Epagri",
+      "year": 1999,
+      "title": "Curso profissionalizante de processamento de carne suína - 1: informações técnicas",
+      "edition": 2,
+      "pages": 45,
+      "series": "Boletim didático 33",
+      "url": "https://biblioteca.epagri.sc.gov.br/consulta/busca?b=ad&biblioteca=vazio&busca=%28autoria%3A%22EPAGRI+%28Florianopolis%2C+SC.%22%29&id=15722&paginaAtual=3&paginacao=t&qFacets=%28autoria%3A%22EPAGRI+%28Florianopolis%2C+SC.%22%29&sort=autoria-sort",
+      "status": "metadata_verified",
+      "fullTextStatus": "not_obtained",
+      "topics": [
+        "salame colonial",
+        "copa",
+        "codeguim",
+        "defumação"
+      ],
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "EP-38",
+      "author": "Pigozzi et al.",
+      "year": 2000,
+      "publicationNote": "Catálogo informa ano 2000 e imprenta 1999; conferir exemplar",
+      "title": "Curso profissionalizante de processamento da carne suína - 2: informações técnicas",
+      "edition": 2,
+      "pages": 38,
+      "series": "Boletim didático 38",
+      "url": "https://biblioteca.epagri.sc.gov.br/consulta/busca?b=pc&biblioteca=vazio&busca=%28autoria%3A%22SANTOS%2C+J.+M.%22%29&id=15723&paginaAtual=1&paginacao=t&qFacets=%28autoria%3A%22SANTOS%2C+J.+M.%22%29&sort=autoria-sort",
+      "status": "metadata_verified",
+      "fullTextStatus": "restricted",
+      "topics": [
+        "linguiça Blumenau",
+        "calabresa",
+        "toscana",
+        "salame Cracóvia",
+        "salame italiano",
+        "salame Milano"
+      ],
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "FAO-SSSP",
+      "author": "FAO",
+      "year": 1985,
+      "title": "Small-scale sausage production",
+      "url": "https://www.fao.org/4/x6556e/X6556E02.htm",
+      "status": "table_verified"
+    },
+    {
+      "id": "EU-2016-JUN",
+      "author": "Comissão Europeia",
+      "year": 2016,
+      "title": "Kiełbasa jałowcowa — publicação de especificação",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX%3A52016XC0527%2801%29",
+      "status": "table_verified"
+    },
+    {
+      "id": "HH-2007",
+      "author": "Heinz, G.; Hautzinger, P.",
+      "year": 2007,
+      "title": "Meat Processing Technology for Small- to Medium-Scale Producers",
+      "url": "https://www.fao.org/4/ai407e/ai407e.pdf",
+      "isbn": "978-974-7946-99-4",
+      "status": "table_verified",
+      "fullTextStatus": "obtained"
+    },
+    {
+      "id": "RGM-2025",
+      "author": "Rodríguez-González, M.; Martínez, S.; Carballo, J.",
+      "year": 2025,
+      "title": "Impact of Added Spices on Biogenic Amine Generation During the Manufacture of Two Traditional Spanish Sausages",
+      "doi": "10.31083/JFSFQ44461",
+      "url": "https://www.imrpress.com/journal/JFSFQ/76/4/10.31083/JFSFQ44461",
+      "status": "methods_verified",
+      "fullTextStatus": "obtained"
+    },
+    {
+      "id": "AFDO-2023",
+      "author": "AFDO",
+      "year": 2023,
+      "title": "The HACCP Guide",
+      "url": "https://www.afdo.org/wp-content/uploads/2024/01/The-HACCP-Guide-11.28.23.pdf",
+      "status": "formula_verified"
+    },
+    {
+      "id": "ERIC-2023",
+      "author": "Eric (2 Guys & A Cooler)",
+      "year": 2023,
+      "title": "Mexican Carnitas Sausage",
+      "url": "https://twoguysandacooler.com/mexican-carnitas-sausage/",
+      "status": "recipe_verified"
+    },
+    {
+      "id": "CLUBE-CALABRESA",
+      "author": "Clube da Charcutaria",
+      "year": null,
+      "title": "Receita de Linguiça Calabresa",
+      "url": "https://clubedacharcutaria.com.br/charcutaria/receitas/linguica/linguica-calabresa/",
+      "status": "recipe_verified"
+    },
+    {
+      "id": "ERIC-2024-BUT",
+      "author": "Eric",
+      "year": 2024,
+      "title": "Butifarra Dulce",
+      "url": "https://twoguysandacooler.com/butifarra-dulce/",
+      "status": "recipe_verified"
+    },
+    {
+      "id": "ERIC-BILTONG",
+      "author": "Eric",
+      "year": 2026,
+      "title": "Next Level Biltong",
+      "url": "https://twoguysandacooler.com/next-level-biltong/",
+      "status": "recipe_verified"
+    }
+  ],
+  "claims": [
+    {
+      "id": "FAO1991-T7-allspice-0",
+      "sourceId": "FAO-1991",
+      "locator": "Tabela 7",
+      "kind": "manual",
+      "ingredient": "Pimenta-da-jamaica",
+      "originalValue": [
+        0.5,
+        1
+      ],
+      "originalUnit": "g/kg",
+      "denominator": "mistura do embutido",
+      "normalizedValue": [
+        0.5,
+        1
+      ],
+      "species": null,
+      "product": "Embutido seco",
+      "conditions": "Transcrição conferida na tabela 7 original em 2026-11-29; referência sensorial, não protocolo de cura.",
+      "curingAgents": "desconhecidos",
+      "applicability": "sensorial",
+      "verificationStatus": "table_verified",
+      "safetyValidation": "não demonstrada",
+      "comparisonPolicy": "mixture_context_only",
+      "normalizedUnit": "g/kg",
+      "commercialForm": null,
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_html_table_7",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "id": "FAO1991-T7-allspice-1",
+      "sourceId": "FAO-1991",
+      "locator": "Tabela 7",
+      "kind": "manual",
+      "ingredient": "Pimenta-da-jamaica",
+      "originalValue": [
+        0.3,
+        0.5
+      ],
+      "originalUnit": "g/kg",
+      "denominator": "mistura do embutido",
+      "normalizedValue": [
+        0.3,
+        0.5
+      ],
+      "species": null,
+      "product": "Embutido de matéria-prima pré-cozida",
+      "conditions": "Transcrição conferida na tabela 7 original em 2026-11-29; referência sensorial, não protocolo de cura.",
+      "curingAgents": "desconhecidos",
+      "applicability": "sensorial",
+      "verificationStatus": "table_verified",
+      "safetyValidation": "não demonstrada",
+      "comparisonPolicy": "mixture_context_only",
+      "normalizedUnit": "g/kg",
+      "commercialForm": null,
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_html_table_7",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "id": "FAO1991-T7-allspice-2",
+      "sourceId": "FAO-1991",
+      "locator": "Tabela 7",
+      "kind": "manual",
+      "ingredient": "Pimenta-da-jamaica",
+      "originalValue": [
+        0.1,
+        1
+      ],
+      "originalUnit": "g/kg",
+      "denominator": "mistura do embutido",
+      "normalizedValue": [
+        0.1,
+        1
+      ],
+      "species": null,
+      "product": "Embutido de matéria-prima não cozida",
+      "conditions": "Transcrição conferida na tabela 7 original em 2026-11-29; referência sensorial, não protocolo de cura.",
+      "curingAgents": "desconhecidos",
+      "applicability": "sensorial",
+      "verificationStatus": "table_verified",
+      "safetyValidation": "não demonstrada",
+      "comparisonPolicy": "mixture_context_only",
+      "normalizedUnit": "g/kg",
+      "commercialForm": null,
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_html_table_7",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "id": "FAO1991-T7-cardamom-0",
+      "sourceId": "FAO-1991",
+      "locator": "Tabela 7",
+      "kind": "manual",
+      "ingredient": "Cardamomo",
+      "originalValue": [
+        0.1,
+        0.5
+      ],
+      "originalUnit": "g/kg",
+      "denominator": "mistura do embutido",
+      "normalizedValue": [
+        0.1,
+        0.5
+      ],
+      "species": null,
+      "product": "Embutido seco",
+      "conditions": "Transcrição conferida na tabela 7 original em 2026-11-29; referência sensorial, não protocolo de cura.",
+      "curingAgents": "desconhecidos",
+      "applicability": "sensorial",
+      "verificationStatus": "table_verified",
+      "safetyValidation": "não demonstrada",
+      "comparisonPolicy": "mixture_context_only",
+      "normalizedUnit": "g/kg",
+      "commercialForm": null,
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_html_table_7",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "id": "FAO1991-T7-cardamom-1",
+      "sourceId": "FAO-1991",
+      "locator": "Tabela 7",
+      "kind": "manual",
+      "ingredient": "Cardamomo",
+      "originalValue": [
+        0.2,
+        0.5
+      ],
+      "originalUnit": "g/kg",
+      "denominator": "mistura do embutido",
+      "normalizedValue": [
+        0.2,
+        0.5
+      ],
+      "species": null,
+      "product": "Embutido de matéria-prima pré-cozida",
+      "conditions": "Transcrição conferida na tabela 7 original em 2026-11-29; referência sensorial, não protocolo de cura.",
+      "curingAgents": "desconhecidos",
+      "applicability": "sensorial",
+      "verificationStatus": "table_verified",
+      "safetyValidation": "não demonstrada",
+      "comparisonPolicy": "mixture_context_only",
+      "normalizedUnit": "g/kg",
+      "commercialForm": null,
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_html_table_7",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "id": "FAO1991-T7-cardamom-2",
+      "sourceId": "FAO-1991",
+      "locator": "Tabela 7",
+      "kind": "manual",
+      "ingredient": "Cardamomo",
+      "originalValue": [
+        0.3,
+        0.5
+      ],
+      "originalUnit": "g/kg",
+      "denominator": "mistura do embutido",
+      "normalizedValue": [
+        0.3,
+        0.5
+      ],
+      "species": null,
+      "product": "Embutido de matéria-prima não cozida",
+      "conditions": "Transcrição conferida na tabela 7 original em 2026-11-29; referência sensorial, não protocolo de cura.",
+      "curingAgents": "desconhecidos",
+      "applicability": "sensorial",
+      "verificationStatus": "table_verified",
+      "safetyValidation": "não demonstrada",
+      "comparisonPolicy": "mixture_context_only",
+      "normalizedUnit": "g/kg",
+      "commercialForm": null,
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_html_table_7",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "id": "FAO1991-T7-clove-0",
+      "sourceId": "FAO-1991",
+      "locator": "Tabela 7",
+      "kind": "manual",
+      "ingredient": "Cravo",
+      "originalValue": [
+        0.2,
+        0.5
+      ],
+      "originalUnit": "g/kg",
+      "denominator": "mistura do embutido",
+      "normalizedValue": [
+        0.2,
+        0.5
+      ],
+      "species": null,
+      "product": "Embutido seco",
+      "conditions": "Transcrição conferida na tabela 7 original em 2026-11-29; referência sensorial, não protocolo de cura.",
+      "curingAgents": "desconhecidos",
+      "applicability": "sensorial",
+      "verificationStatus": "table_verified",
+      "safetyValidation": "não demonstrada",
+      "comparisonPolicy": "mixture_context_only",
+      "normalizedUnit": "g/kg",
+      "commercialForm": null,
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_html_table_7",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "id": "FAO1991-T7-clove-1",
+      "sourceId": "FAO-1991",
+      "locator": "Tabela 7",
+      "kind": "manual",
+      "ingredient": "Cravo",
+      "originalValue": [
+        0.1,
+        0.3
+      ],
+      "originalUnit": "g/kg",
+      "denominator": "mistura do embutido",
+      "normalizedValue": [
+        0.1,
+        0.3
+      ],
+      "species": null,
+      "product": "Embutido de matéria-prima pré-cozida",
+      "conditions": "Transcrição conferida na tabela 7 original em 2026-11-29; referência sensorial, não protocolo de cura.",
+      "curingAgents": "desconhecidos",
+      "applicability": "sensorial",
+      "verificationStatus": "table_verified",
+      "safetyValidation": "não demonstrada",
+      "comparisonPolicy": "mixture_context_only",
+      "normalizedUnit": "g/kg",
+      "commercialForm": null,
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_html_table_7",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "id": "FAO1991-T7-clove-2",
+      "sourceId": "FAO-1991",
+      "locator": "Tabela 7",
+      "kind": "manual",
+      "ingredient": "Cravo",
+      "originalValue": [
+        0.3,
+        0.5
+      ],
+      "originalUnit": "g/kg",
+      "denominator": "mistura do embutido",
+      "normalizedValue": [
+        0.3,
+        0.5
+      ],
+      "species": null,
+      "product": "Embutido de matéria-prima não cozida",
+      "conditions": "Transcrição conferida na tabela 7 original em 2026-11-29; referência sensorial, não protocolo de cura.",
+      "curingAgents": "desconhecidos",
+      "applicability": "sensorial",
+      "verificationStatus": "table_verified",
+      "safetyValidation": "não demonstrada",
+      "comparisonPolicy": "mixture_context_only",
+      "normalizedUnit": "g/kg",
+      "commercialForm": null,
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_html_table_7",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "id": "FAO1991-T7-coriander-0",
+      "sourceId": "FAO-1991",
+      "locator": "Tabela 7",
+      "kind": "manual",
+      "ingredient": "Coentro",
+      "originalValue": [
+        0.3,
+        0.5
+      ],
+      "originalUnit": "g/kg",
+      "denominator": "mistura do embutido",
+      "normalizedValue": [
+        0.3,
+        0.5
+      ],
+      "species": null,
+      "product": "Embutido seco",
+      "conditions": "Transcrição conferida na tabela 7 original em 2026-11-29; referência sensorial, não protocolo de cura.",
+      "curingAgents": "desconhecidos",
+      "applicability": "sensorial",
+      "verificationStatus": "table_verified",
+      "safetyValidation": "não demonstrada",
+      "comparisonPolicy": "mixture_context_only",
+      "normalizedUnit": "g/kg",
+      "commercialForm": null,
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_html_table_7",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "id": "FAO1991-T7-coriander-1",
+      "sourceId": "FAO-1991",
+      "locator": "Tabela 7",
+      "kind": "manual",
+      "ingredient": "Coentro",
+      "originalValue": [
+        0.3,
+        1
+      ],
+      "originalUnit": "g/kg",
+      "denominator": "mistura do embutido",
+      "normalizedValue": [
+        0.3,
+        1
+      ],
+      "species": null,
+      "product": "Embutido de matéria-prima pré-cozida",
+      "conditions": "Transcrição conferida na tabela 7 original em 2026-11-29; referência sensorial, não protocolo de cura.",
+      "curingAgents": "desconhecidos",
+      "applicability": "sensorial",
+      "verificationStatus": "table_verified",
+      "safetyValidation": "não demonstrada",
+      "comparisonPolicy": "mixture_context_only",
+      "normalizedUnit": "g/kg",
+      "commercialForm": null,
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_html_table_7",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "id": "FAO1991-T7-coriander-2",
+      "sourceId": "FAO-1991",
+      "locator": "Tabela 7",
+      "kind": "manual",
+      "ingredient": "Coentro",
+      "originalValue": [
+        0.2,
+        1
+      ],
+      "originalUnit": "g/kg",
+      "denominator": "mistura do embutido",
+      "normalizedValue": [
+        0.2,
+        1
+      ],
+      "species": null,
+      "product": "Embutido de matéria-prima não cozida",
+      "conditions": "Transcrição conferida na tabela 7 original em 2026-11-29; referência sensorial, não protocolo de cura.",
+      "curingAgents": "desconhecidos",
+      "applicability": "sensorial",
+      "verificationStatus": "table_verified",
+      "safetyValidation": "não demonstrada",
+      "comparisonPolicy": "mixture_context_only",
+      "normalizedUnit": "g/kg",
+      "commercialForm": null,
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_html_table_7",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "id": "FAO1991-T7-cumin-0",
+      "sourceId": "FAO-1991",
+      "locator": "Tabela 7",
+      "kind": "manual",
+      "ingredient": "Cominho",
+      "originalValue": [
+        0.1,
+        0.5
+      ],
+      "originalUnit": "g/kg",
+      "denominator": "mistura do embutido",
+      "normalizedValue": [
+        0.1,
+        0.5
+      ],
+      "species": null,
+      "product": "Embutido seco",
+      "conditions": "Transcrição conferida na tabela 7 original em 2026-11-29; referência sensorial, não protocolo de cura.",
+      "curingAgents": "desconhecidos",
+      "applicability": "sensorial",
+      "verificationStatus": "table_verified",
+      "safetyValidation": "não demonstrada",
+      "comparisonPolicy": "mixture_context_only",
+      "normalizedUnit": "g/kg",
+      "commercialForm": "fruto comercializado como semente",
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_html_table_7",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "id": "FAO1991-T7-cumin-1",
+      "sourceId": "FAO-1991",
+      "locator": "Tabela 7",
+      "kind": "manual",
+      "ingredient": "Cominho",
+      "originalValue": [
+        0.2,
+        1.5
+      ],
+      "originalUnit": "g/kg",
+      "denominator": "mistura do embutido",
+      "normalizedValue": [
+        0.2,
+        1.5
+      ],
+      "species": null,
+      "product": "Embutido de matéria-prima pré-cozida",
+      "conditions": "Transcrição conferida na tabela 7 original em 2026-11-29; referência sensorial, não protocolo de cura.",
+      "curingAgents": "desconhecidos",
+      "applicability": "sensorial",
+      "verificationStatus": "table_verified",
+      "safetyValidation": "não demonstrada",
+      "comparisonPolicy": "mixture_context_only",
+      "normalizedUnit": "g/kg",
+      "commercialForm": "fruto comercializado como semente",
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_html_table_7",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "id": "FAO1991-T7-cumin-2",
+      "sourceId": "FAO-1991",
+      "locator": "Tabela 7",
+      "kind": "manual",
+      "ingredient": "Cominho",
+      "originalValue": [
+        0.2,
+        0.7
+      ],
+      "originalUnit": "g/kg",
+      "denominator": "mistura do embutido",
+      "normalizedValue": [
+        0.2,
+        0.7
+      ],
+      "species": null,
+      "product": "Embutido de matéria-prima não cozida",
+      "conditions": "Transcrição conferida na tabela 7 original em 2026-11-29; referência sensorial, não protocolo de cura.",
+      "curingAgents": "desconhecidos",
+      "applicability": "sensorial",
+      "verificationStatus": "table_verified",
+      "safetyValidation": "não demonstrada",
+      "comparisonPolicy": "mixture_context_only",
+      "normalizedUnit": "g/kg",
+      "commercialForm": "fruto comercializado como semente",
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_html_table_7",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "id": "FAO1991-T7-ginger-0",
+      "sourceId": "FAO-1991",
+      "locator": "Tabela 7",
+      "kind": "manual",
+      "ingredient": "Gengibre",
+      "originalValue": [
+        0.1,
+        0.3
+      ],
+      "originalUnit": "g/kg",
+      "denominator": "mistura do embutido",
+      "normalizedValue": [
+        0.1,
+        0.3
+      ],
+      "species": null,
+      "product": "Embutido seco",
+      "conditions": "Transcrição conferida na tabela 7 original em 2026-11-29; referência sensorial, não protocolo de cura.",
+      "curingAgents": "desconhecidos",
+      "applicability": "sensorial",
+      "verificationStatus": "table_verified",
+      "safetyValidation": "não demonstrada",
+      "comparisonPolicy": "mixture_context_only",
+      "normalizedUnit": "g/kg",
+      "commercialForm": null,
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_html_table_7",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "id": "FAO1991-T7-ginger-1",
+      "sourceId": "FAO-1991",
+      "locator": "Tabela 7",
+      "kind": "manual",
+      "ingredient": "Gengibre",
+      "originalValue": [
+        0.3,
+        1
+      ],
+      "originalUnit": "g/kg",
+      "denominator": "mistura do embutido",
+      "normalizedValue": [
+        0.3,
+        1
+      ],
+      "species": null,
+      "product": "Embutido de matéria-prima pré-cozida",
+      "conditions": "Transcrição conferida na tabela 7 original em 2026-11-29; referência sensorial, não protocolo de cura.",
+      "curingAgents": "desconhecidos",
+      "applicability": "sensorial",
+      "verificationStatus": "table_verified",
+      "safetyValidation": "não demonstrada",
+      "comparisonPolicy": "mixture_context_only",
+      "normalizedUnit": "g/kg",
+      "commercialForm": null,
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_html_table_7",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "id": "FAO1991-T7-ginger-2",
+      "sourceId": "FAO-1991",
+      "locator": "Tabela 7",
+      "kind": "manual",
+      "ingredient": "Gengibre",
+      "originalValue": [
+        0.3,
+        0.5
+      ],
+      "originalUnit": "g/kg",
+      "denominator": "mistura do embutido",
+      "normalizedValue": [
+        0.3,
+        0.5
+      ],
+      "species": null,
+      "product": "Embutido de matéria-prima não cozida",
+      "conditions": "Transcrição conferida na tabela 7 original em 2026-11-29; referência sensorial, não protocolo de cura.",
+      "curingAgents": "desconhecidos",
+      "applicability": "sensorial",
+      "verificationStatus": "table_verified",
+      "safetyValidation": "não demonstrada",
+      "comparisonPolicy": "mixture_context_only",
+      "normalizedUnit": "g/kg",
+      "commercialForm": null,
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_html_table_7",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "id": "FAO1991-T7-nutmeg-0",
+      "sourceId": "FAO-1991",
+      "locator": "Tabela 7",
+      "kind": "manual",
+      "ingredient": "Noz-moscada",
+      "originalValue": [
+        0.2,
+        0.5
+      ],
+      "originalUnit": "g/kg",
+      "denominator": "mistura do embutido",
+      "normalizedValue": [
+        0.2,
+        0.5
+      ],
+      "species": null,
+      "product": "Embutido seco",
+      "conditions": "Transcrição conferida na tabela 7 original em 2026-11-29; referência sensorial, não protocolo de cura.",
+      "curingAgents": "desconhecidos",
+      "applicability": "sensorial",
+      "verificationStatus": "table_verified",
+      "safetyValidation": "não demonstrada",
+      "comparisonPolicy": "mixture_context_only",
+      "normalizedUnit": "g/kg",
+      "commercialForm": null,
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_html_table_7",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "id": "FAO1991-T7-nutmeg-1",
+      "sourceId": "FAO-1991",
+      "locator": "Tabela 7",
+      "kind": "manual",
+      "ingredient": "Noz-moscada",
+      "originalValue": [
+        0.3,
+        1
+      ],
+      "originalUnit": "g/kg",
+      "denominator": "mistura do embutido",
+      "normalizedValue": [
+        0.3,
+        1
+      ],
+      "species": null,
+      "product": "Embutido de matéria-prima pré-cozida",
+      "conditions": "Transcrição conferida na tabela 7 original em 2026-11-29; referência sensorial, não protocolo de cura.",
+      "curingAgents": "desconhecidos",
+      "applicability": "sensorial",
+      "verificationStatus": "table_verified",
+      "safetyValidation": "não demonstrada",
+      "comparisonPolicy": "mixture_context_only",
+      "normalizedUnit": "g/kg",
+      "commercialForm": null,
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_html_table_7",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "id": "FAO1991-T7-nutmeg-2",
+      "sourceId": "FAO-1991",
+      "locator": "Tabela 7",
+      "kind": "manual",
+      "ingredient": "Noz-moscada",
+      "originalValue": [
+        0.3,
+        1
+      ],
+      "originalUnit": "g/kg",
+      "denominator": "mistura do embutido",
+      "normalizedValue": [
+        0.3,
+        1
+      ],
+      "species": null,
+      "product": "Embutido de matéria-prima não cozida",
+      "conditions": "Transcrição conferida na tabela 7 original em 2026-11-29; referência sensorial, não protocolo de cura.",
+      "curingAgents": "desconhecidos",
+      "applicability": "sensorial",
+      "verificationStatus": "table_verified",
+      "safetyValidation": "não demonstrada",
+      "comparisonPolicy": "mixture_context_only",
+      "normalizedUnit": "g/kg",
+      "commercialForm": null,
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_html_table_7",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "id": "FAO1991-T7-paprika-0",
+      "sourceId": "FAO-1991",
+      "locator": "Tabela 7",
+      "kind": "manual",
+      "ingredient": "Páprica não especificada",
+      "originalValue": [
+        0.1,
+        1
+      ],
+      "originalUnit": "g/kg",
+      "denominator": "mistura do embutido",
+      "normalizedValue": [
+        0.1,
+        1
+      ],
+      "species": null,
+      "product": "Embutido seco",
+      "conditions": "Transcrição conferida na tabela 7 original em 2026-11-29; referência sensorial, não protocolo de cura.",
+      "curingAgents": "desconhecidos",
+      "applicability": "sensorial",
+      "verificationStatus": "table_verified",
+      "safetyValidation": "não demonstrada",
+      "comparisonPolicy": "mixture_context_only",
+      "normalizedUnit": "g/kg",
+      "commercialForm": null,
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_html_table_7",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "id": "FAO1991-T7-paprika-1",
+      "sourceId": "FAO-1991",
+      "locator": "Tabela 7",
+      "kind": "manual",
+      "ingredient": "Páprica não especificada",
+      "originalValue": [
+        0.4,
+        1
+      ],
+      "originalUnit": "g/kg",
+      "denominator": "mistura do embutido",
+      "normalizedValue": [
+        0.4,
+        1
+      ],
+      "species": null,
+      "product": "Embutido de matéria-prima pré-cozida",
+      "conditions": "Transcrição conferida na tabela 7 original em 2026-11-29; referência sensorial, não protocolo de cura.",
+      "curingAgents": "desconhecidos",
+      "applicability": "sensorial",
+      "verificationStatus": "table_verified",
+      "safetyValidation": "não demonstrada",
+      "comparisonPolicy": "mixture_context_only",
+      "normalizedUnit": "g/kg",
+      "commercialForm": null,
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_html_table_7",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "id": "FAO1991-T7-paprika-2",
+      "sourceId": "FAO-1991",
+      "locator": "Tabela 7",
+      "kind": "manual",
+      "ingredient": "Páprica não especificada",
+      "originalValue": [
+        0.5,
+        2
+      ],
+      "originalUnit": "g/kg",
+      "denominator": "mistura do embutido",
+      "normalizedValue": [
+        0.5,
+        2
+      ],
+      "species": null,
+      "product": "Embutido de matéria-prima não cozida",
+      "conditions": "Transcrição conferida na tabela 7 original em 2026-11-29; referência sensorial, não protocolo de cura.",
+      "curingAgents": "desconhecidos",
+      "applicability": "sensorial",
+      "verificationStatus": "table_verified",
+      "safetyValidation": "não demonstrada",
+      "comparisonPolicy": "mixture_context_only",
+      "normalizedUnit": "g/kg",
+      "commercialForm": null,
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_html_table_7",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "id": "FAO1991-T7-pepper-0",
+      "sourceId": "FAO-1991",
+      "locator": "Tabela 7",
+      "kind": "manual",
+      "ingredient": "Pimenta não especificada",
+      "originalValue": [
+        1,
+        4
+      ],
+      "originalUnit": "g/kg",
+      "denominator": "mistura do embutido",
+      "normalizedValue": [
+        1,
+        4
+      ],
+      "species": null,
+      "product": "Embutido seco",
+      "conditions": "Transcrição conferida na tabela 7 original em 2026-11-29; referência sensorial, não protocolo de cura. Identidade da pimenta não especificada; comparação automática desabilitada.",
+      "curingAgents": "desconhecidos",
+      "applicability": "sensorial",
+      "verificationStatus": "table_verified",
+      "safetyValidation": "não demonstrada",
+      "comparisonPolicy": "display_only",
+      "normalizedUnit": "g/kg",
+      "commercialForm": null,
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_html_table_7",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "id": "FAO1991-T7-pepper-1",
+      "sourceId": "FAO-1991",
+      "locator": "Tabela 7",
+      "kind": "manual",
+      "ingredient": "Pimenta não especificada",
+      "originalValue": [
+        1.5,
+        3
+      ],
+      "originalUnit": "g/kg",
+      "denominator": "mistura do embutido",
+      "normalizedValue": [
+        1.5,
+        3
+      ],
+      "species": null,
+      "product": "Embutido de matéria-prima pré-cozida",
+      "conditions": "Transcrição conferida na tabela 7 original em 2026-11-29; referência sensorial, não protocolo de cura. Identidade da pimenta não especificada; comparação automática desabilitada.",
+      "curingAgents": "desconhecidos",
+      "applicability": "sensorial",
+      "verificationStatus": "table_verified",
+      "safetyValidation": "não demonstrada",
+      "comparisonPolicy": "display_only",
+      "normalizedUnit": "g/kg",
+      "commercialForm": null,
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_html_table_7",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "id": "FAO1991-T7-pepper-2",
+      "sourceId": "FAO-1991",
+      "locator": "Tabela 7",
+      "kind": "manual",
+      "ingredient": "Pimenta não especificada",
+      "originalValue": [
+        1,
+        4
+      ],
+      "originalUnit": "g/kg",
+      "denominator": "mistura do embutido",
+      "normalizedValue": [
+        1,
+        4
+      ],
+      "species": null,
+      "product": "Embutido de matéria-prima não cozida",
+      "conditions": "Transcrição conferida na tabela 7 original em 2026-11-29; referência sensorial, não protocolo de cura. Identidade da pimenta não especificada; comparação automática desabilitada.",
+      "curingAgents": "desconhecidos",
+      "applicability": "sensorial",
+      "verificationStatus": "table_verified",
+      "safetyValidation": "não demonstrada",
+      "comparisonPolicy": "display_only",
+      "normalizedUnit": "g/kg",
+      "commercialForm": null,
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_html_table_7",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "id": "FAO1991-T7-sage-0",
+      "sourceId": "FAO-1991",
+      "locator": "Tabela 7",
+      "kind": "manual",
+      "ingredient": "Sálvia",
+      "originalValue": [
+        0.05,
+        0.5
+      ],
+      "originalUnit": "g/kg",
+      "denominator": "mistura do embutido",
+      "normalizedValue": [
+        0.05,
+        0.5
+      ],
+      "species": null,
+      "product": "Embutido seco",
+      "conditions": "Transcrição conferida na tabela 7 original em 2026-11-29; referência sensorial, não protocolo de cura.",
+      "curingAgents": "desconhecidos",
+      "applicability": "sensorial",
+      "verificationStatus": "table_verified",
+      "safetyValidation": "não demonstrada",
+      "comparisonPolicy": "mixture_context_only",
+      "normalizedUnit": "g/kg",
+      "commercialForm": null,
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_html_table_7",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "id": "FAO1991-T7-sage-1",
+      "sourceId": "FAO-1991",
+      "locator": "Tabela 7",
+      "kind": "manual",
+      "ingredient": "Sálvia",
+      "originalValue": [
+        0.1,
+        0.3
+      ],
+      "originalUnit": "g/kg",
+      "denominator": "mistura do embutido",
+      "normalizedValue": [
+        0.1,
+        0.3
+      ],
+      "species": null,
+      "product": "Embutido de matéria-prima pré-cozida",
+      "conditions": "Transcrição conferida na tabela 7 original em 2026-11-29; referência sensorial, não protocolo de cura.",
+      "curingAgents": "desconhecidos",
+      "applicability": "sensorial",
+      "verificationStatus": "table_verified",
+      "safetyValidation": "não demonstrada",
+      "comparisonPolicy": "mixture_context_only",
+      "normalizedUnit": "g/kg",
+      "commercialForm": null,
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_html_table_7",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "id": "FAO1991-T7-sage-2",
+      "sourceId": "FAO-1991",
+      "locator": "Tabela 7",
+      "kind": "manual",
+      "ingredient": "Sálvia",
+      "originalValue": [
+        0.05,
+        0.5
+      ],
+      "originalUnit": "g/kg",
+      "denominator": "mistura do embutido",
+      "normalizedValue": [
+        0.05,
+        0.5
+      ],
+      "species": null,
+      "product": "Embutido de matéria-prima não cozida",
+      "conditions": "Transcrição conferida na tabela 7 original em 2026-11-29; referência sensorial, não protocolo de cura.",
+      "curingAgents": "desconhecidos",
+      "applicability": "sensorial",
+      "verificationStatus": "table_verified",
+      "safetyValidation": "não demonstrada",
+      "comparisonPolicy": "mixture_context_only",
+      "normalizedUnit": "g/kg",
+      "commercialForm": null,
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_html_table_7",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "id": "FAO1991-T7-anise-1",
+      "sourceId": "FAO-1991",
+      "locator": "Tabela 7",
+      "kind": "manual",
+      "ingredient": "Anis",
+      "originalValue": [
+        0.1,
+        0.3
+      ],
+      "originalUnit": "g/kg",
+      "denominator": "mistura do embutido",
+      "normalizedValue": [
+        0.1,
+        0.3
+      ],
+      "species": null,
+      "product": "Embutido de matéria-prima pré-cozida",
+      "conditions": "Transcrição conferida na tabela 7 original em 2026-11-29; referência sensorial, não protocolo de cura.",
+      "curingAgents": "desconhecidos",
+      "applicability": "sensorial",
+      "verificationStatus": "table_verified",
+      "safetyValidation": "não demonstrada",
+      "comparisonPolicy": "mixture_context_only",
+      "normalizedUnit": "g/kg",
+      "commercialForm": null,
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_html_table_7",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "id": "FAO1991-T7-bay-0",
+      "sourceId": "FAO-1991",
+      "locator": "Tabela 7",
+      "kind": "manual",
+      "ingredient": "Louro",
+      "originalValue": [
+        0.01,
+        0.01
+      ],
+      "originalUnit": "g/kg",
+      "denominator": "mistura do embutido",
+      "normalizedValue": [
+        0.01,
+        0.01
+      ],
+      "species": null,
+      "product": "Embutido seco",
+      "conditions": "Transcrição conferida na tabela 7 original em 2026-11-29; referência sensorial, não protocolo de cura.",
+      "curingAgents": "desconhecidos",
+      "applicability": "sensorial",
+      "verificationStatus": "table_verified",
+      "safetyValidation": "não demonstrada",
+      "comparisonPolicy": "mixture_context_only",
+      "normalizedUnit": "g/kg",
+      "commercialForm": "folhas",
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_html_table_7",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "id": "FAO1991-T7-bay-1",
+      "sourceId": "FAO-1991",
+      "locator": "Tabela 7",
+      "kind": "manual",
+      "ingredient": "Louro",
+      "originalValue": [
+        0.05,
+        0.1
+      ],
+      "originalUnit": "g/kg",
+      "denominator": "mistura do embutido",
+      "normalizedValue": [
+        0.05,
+        0.1
+      ],
+      "species": null,
+      "product": "Embutido de matéria-prima pré-cozida",
+      "conditions": "Transcrição conferida na tabela 7 original em 2026-11-29; referência sensorial, não protocolo de cura.",
+      "curingAgents": "desconhecidos",
+      "applicability": "sensorial",
+      "verificationStatus": "table_verified",
+      "safetyValidation": "não demonstrada",
+      "comparisonPolicy": "mixture_context_only",
+      "normalizedUnit": "g/kg",
+      "commercialForm": "folhas",
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_html_table_7",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "id": "FAO1991-T7-caraway-0",
+      "sourceId": "FAO-1991",
+      "locator": "Tabela 7",
+      "kind": "manual",
+      "ingredient": "Alcaravia",
+      "originalValue": [
+        0.2,
+        1.5
+      ],
+      "originalUnit": "g/kg",
+      "denominator": "mistura do embutido",
+      "normalizedValue": [
+        0.2,
+        1.5
+      ],
+      "species": null,
+      "product": "Embutido seco",
+      "conditions": "Transcrição conferida na tabela 7 original em 2026-11-29; referência sensorial, não protocolo de cura.",
+      "curingAgents": "desconhecidos",
+      "applicability": "sensorial",
+      "verificationStatus": "table_verified",
+      "safetyValidation": "não demonstrada",
+      "comparisonPolicy": "mixture_context_only",
+      "normalizedUnit": "g/kg",
+      "commercialForm": "fruto comercializado como semente",
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_html_table_7",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "id": "FAO1991-T7-caraway-1",
+      "sourceId": "FAO-1991",
+      "locator": "Tabela 7",
+      "kind": "manual",
+      "ingredient": "Alcaravia",
+      "originalValue": [
+        0.2,
+        0.7
+      ],
+      "originalUnit": "g/kg",
+      "denominator": "mistura do embutido",
+      "normalizedValue": [
+        0.2,
+        0.7
+      ],
+      "species": null,
+      "product": "Embutido de matéria-prima pré-cozida",
+      "conditions": "Transcrição conferida na tabela 7 original em 2026-11-29; referência sensorial, não protocolo de cura.",
+      "curingAgents": "desconhecidos",
+      "applicability": "sensorial",
+      "verificationStatus": "table_verified",
+      "safetyValidation": "não demonstrada",
+      "comparisonPolicy": "mixture_context_only",
+      "normalizedUnit": "g/kg",
+      "commercialForm": "fruto comercializado como semente",
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_html_table_7",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "id": "FAO1991-T7-cinnamon-1",
+      "sourceId": "FAO-1991",
+      "locator": "Tabela 7",
+      "kind": "manual",
+      "ingredient": "Canela",
+      "originalValue": [
+        0.05,
+        0.2
+      ],
+      "originalUnit": "g/kg",
+      "denominator": "mistura do embutido",
+      "normalizedValue": [
+        0.05,
+        0.2
+      ],
+      "species": null,
+      "product": "Embutido de matéria-prima pré-cozida",
+      "conditions": "Transcrição conferida na tabela 7 original em 2026-11-29; referência sensorial, não protocolo de cura.",
+      "curingAgents": "desconhecidos",
+      "applicability": "sensorial",
+      "verificationStatus": "table_verified",
+      "safetyValidation": "não demonstrada",
+      "comparisonPolicy": "mixture_context_only",
+      "normalizedUnit": "g/kg",
+      "commercialForm": null,
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_html_table_7",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "id": "FAO1991-T7-mace-0",
+      "sourceId": "FAO-1991",
+      "locator": "Tabela 7",
+      "kind": "manual",
+      "ingredient": "Macis",
+      "originalValue": [
+        0.1,
+        1.1
+      ],
+      "originalUnit": "g/kg",
+      "denominator": "mistura do embutido",
+      "normalizedValue": [
+        0.1,
+        1.1
+      ],
+      "species": null,
+      "product": "Embutido seco",
+      "conditions": "Transcrição conferida na tabela 7 original em 2026-11-29; referência sensorial, não protocolo de cura.",
+      "curingAgents": "desconhecidos",
+      "applicability": "sensorial",
+      "verificationStatus": "table_verified",
+      "safetyValidation": "não demonstrada",
+      "comparisonPolicy": "mixture_context_only",
+      "normalizedUnit": "g/kg",
+      "commercialForm": null,
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_html_table_7",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "id": "FAO1991-T7-mace-1",
+      "sourceId": "FAO-1991",
+      "locator": "Tabela 7",
+      "kind": "manual",
+      "ingredient": "Macis",
+      "originalValue": [
+        0.3,
+        1
+      ],
+      "originalUnit": "g/kg",
+      "denominator": "mistura do embutido",
+      "normalizedValue": [
+        0.3,
+        1
+      ],
+      "species": null,
+      "product": "Embutido de matéria-prima pré-cozida",
+      "conditions": "Transcrição conferida na tabela 7 original em 2026-11-29; referência sensorial, não protocolo de cura.",
+      "curingAgents": "desconhecidos",
+      "applicability": "sensorial",
+      "verificationStatus": "table_verified",
+      "safetyValidation": "não demonstrada",
+      "comparisonPolicy": "mixture_context_only",
+      "normalizedUnit": "g/kg",
+      "commercialForm": null,
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_html_table_7",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "id": "FAO1991-T7-mace-2",
+      "sourceId": "FAO-1991",
+      "locator": "Tabela 7",
+      "kind": "manual",
+      "ingredient": "Macis",
+      "originalValue": [
+        0.3,
+        2
+      ],
+      "originalUnit": "g/kg",
+      "denominator": "mistura do embutido",
+      "normalizedValue": [
+        0.3,
+        2
+      ],
+      "species": null,
+      "product": "Embutido de matéria-prima não cozida",
+      "conditions": "Transcrição conferida na tabela 7 original em 2026-11-29; referência sensorial, não protocolo de cura.",
+      "curingAgents": "desconhecidos",
+      "applicability": "sensorial",
+      "verificationStatus": "table_verified",
+      "safetyValidation": "não demonstrada",
+      "comparisonPolicy": "mixture_context_only",
+      "normalizedUnit": "g/kg",
+      "commercialForm": null,
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_html_table_7",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "id": "FAO1991-T7-marjoram-0",
+      "sourceId": "FAO-1991",
+      "locator": "Tabela 7",
+      "kind": "manual",
+      "ingredient": "Manjerona",
+      "originalValue": [
+        0.2,
+        0.3
+      ],
+      "originalUnit": "g/kg",
+      "denominator": "mistura do embutido",
+      "normalizedValue": [
+        0.2,
+        0.3
+      ],
+      "species": null,
+      "product": "Embutido seco",
+      "conditions": "Transcrição conferida na tabela 7 original em 2026-11-29; referência sensorial, não protocolo de cura.",
+      "curingAgents": "desconhecidos",
+      "applicability": "sensorial",
+      "verificationStatus": "table_verified",
+      "safetyValidation": "não demonstrada",
+      "comparisonPolicy": "mixture_context_only",
+      "normalizedUnit": "g/kg",
+      "commercialForm": null,
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_html_table_7",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "id": "FAO1991-T7-marjoram-1",
+      "sourceId": "FAO-1991",
+      "locator": "Tabela 7",
+      "kind": "manual",
+      "ingredient": "Manjerona",
+      "originalValue": [
+        0.5,
+        2
+      ],
+      "originalUnit": "g/kg",
+      "denominator": "mistura do embutido",
+      "normalizedValue": [
+        0.5,
+        2
+      ],
+      "species": null,
+      "product": "Embutido de matéria-prima pré-cozida",
+      "conditions": "Transcrição conferida na tabela 7 original em 2026-11-29; referência sensorial, não protocolo de cura.",
+      "curingAgents": "desconhecidos",
+      "applicability": "sensorial",
+      "verificationStatus": "table_verified",
+      "safetyValidation": "não demonstrada",
+      "comparisonPolicy": "mixture_context_only",
+      "normalizedUnit": "g/kg",
+      "commercialForm": null,
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_html_table_7",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "id": "FAO1991-T7-marjoram-2",
+      "sourceId": "FAO-1991",
+      "locator": "Tabela 7",
+      "kind": "manual",
+      "ingredient": "Manjerona",
+      "originalValue": [
+        0.2,
+        1
+      ],
+      "originalUnit": "g/kg",
+      "denominator": "mistura do embutido",
+      "normalizedValue": [
+        0.2,
+        1
+      ],
+      "species": null,
+      "product": "Embutido de matéria-prima não cozida",
+      "conditions": "Transcrição conferida na tabela 7 original em 2026-11-29; referência sensorial, não protocolo de cura.",
+      "curingAgents": "desconhecidos",
+      "applicability": "sensorial",
+      "verificationStatus": "table_verified",
+      "safetyValidation": "não demonstrada",
+      "comparisonPolicy": "mixture_context_only",
+      "normalizedUnit": "g/kg",
+      "commercialForm": null,
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_html_table_7",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "id": "FAO1991-T7-tarragon-1",
+      "sourceId": "FAO-1991",
+      "locator": "Tabela 7",
+      "kind": "manual",
+      "ingredient": "Estragão",
+      "originalValue": [
+        0.1,
+        0.3
+      ],
+      "originalUnit": "g/kg",
+      "denominator": "mistura do embutido",
+      "normalizedValue": [
+        0.1,
+        0.3
+      ],
+      "species": null,
+      "product": "Embutido de matéria-prima pré-cozida",
+      "conditions": "Transcrição conferida na tabela 7 original em 2026-11-29; referência sensorial, não protocolo de cura.",
+      "curingAgents": "desconhecidos",
+      "applicability": "sensorial",
+      "verificationStatus": "table_verified",
+      "safetyValidation": "não demonstrada",
+      "comparisonPolicy": "mixture_context_only",
+      "normalizedUnit": "g/kg",
+      "commercialForm": null,
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_html_table_7",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "id": "FAO1991-T7-tarragon-2",
+      "sourceId": "FAO-1991",
+      "locator": "Tabela 7",
+      "kind": "manual",
+      "ingredient": "Estragão",
+      "originalValue": [
+        0.05,
+        0.5
+      ],
+      "originalUnit": "g/kg",
+      "denominator": "mistura do embutido",
+      "normalizedValue": [
+        0.05,
+        0.5
+      ],
+      "species": null,
+      "product": "Embutido de matéria-prima não cozida",
+      "conditions": "Transcrição conferida na tabela 7 original em 2026-11-29; referência sensorial, não protocolo de cura.",
+      "curingAgents": "desconhecidos",
+      "applicability": "sensorial",
+      "verificationStatus": "table_verified",
+      "safetyValidation": "não demonstrada",
+      "comparisonPolicy": "mixture_context_only",
+      "normalizedUnit": "g/kg",
+      "commercialForm": null,
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_html_table_7",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "id": "FAO1991-T7-thyme-1",
+      "sourceId": "FAO-1991",
+      "locator": "Tabela 7",
+      "kind": "manual",
+      "ingredient": "Tomilho",
+      "originalValue": [
+        0.1,
+        0.3
+      ],
+      "originalUnit": "g/kg",
+      "denominator": "mistura do embutido",
+      "normalizedValue": [
+        0.1,
+        0.3
+      ],
+      "species": null,
+      "product": "Embutido de matéria-prima pré-cozida",
+      "conditions": "Transcrição conferida na tabela 7 original em 2026-11-29; referência sensorial, não protocolo de cura.",
+      "curingAgents": "desconhecidos",
+      "applicability": "sensorial",
+      "verificationStatus": "table_verified",
+      "safetyValidation": "não demonstrada",
+      "comparisonPolicy": "mixture_context_only",
+      "normalizedUnit": "g/kg",
+      "commercialForm": null,
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_html_table_7",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "id": "FAO1991-T7-thyme-2",
+      "sourceId": "FAO-1991",
+      "locator": "Tabela 7",
+      "kind": "manual",
+      "ingredient": "Tomilho",
+      "originalValue": [
+        0.1,
+        0.3
+      ],
+      "originalUnit": "g/kg",
+      "denominator": "mistura do embutido",
+      "normalizedValue": [
+        0.1,
+        0.3
+      ],
+      "species": null,
+      "product": "Embutido de matéria-prima não cozida",
+      "conditions": "Transcrição conferida na tabela 7 original em 2026-11-29; referência sensorial, não protocolo de cura.",
+      "curingAgents": "desconhecidos",
+      "applicability": "sensorial",
+      "verificationStatus": "table_verified",
+      "safetyValidation": "não demonstrada",
+      "comparisonPolicy": "mixture_context_only",
+      "normalizedUnit": "g/kg",
+      "commercialForm": null,
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_html_table_7",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "id": "FAO1991-T7-mustard-0",
+      "sourceId": "FAO-1991",
+      "locator": "Tabela 7",
+      "kind": "manual",
+      "ingredient": "Mostarda em semente",
+      "originalValue": [
+        0.5,
+        2
+      ],
+      "originalUnit": "g/kg",
+      "denominator": "mistura do embutido",
+      "normalizedValue": [
+        0.5,
+        2
+      ],
+      "species": null,
+      "product": "Embutido seco",
+      "conditions": "Transcrição conferida na tabela 7 original em 2026-11-29; referência sensorial, não protocolo de cura.",
+      "curingAgents": "desconhecidos",
+      "applicability": "sensorial",
+      "verificationStatus": "table_verified",
+      "safetyValidation": "não demonstrada",
+      "comparisonPolicy": "mixture_context_only",
+      "normalizedUnit": "g/kg",
+      "commercialForm": "semente",
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_html_table_7",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "id": "FAO1991-T7-mustard-1",
+      "sourceId": "FAO-1991",
+      "locator": "Tabela 7",
+      "kind": "manual",
+      "ingredient": "Mostarda em semente",
+      "originalValue": [
+        0.1,
+        0.2
+      ],
+      "originalUnit": "g/kg",
+      "denominator": "mistura do embutido",
+      "normalizedValue": [
+        0.1,
+        0.2
+      ],
+      "species": null,
+      "product": "Embutido de matéria-prima pré-cozida",
+      "conditions": "Transcrição conferida na tabela 7 original em 2026-11-29; referência sensorial, não protocolo de cura.",
+      "curingAgents": "desconhecidos",
+      "applicability": "sensorial",
+      "verificationStatus": "table_verified",
+      "safetyValidation": "não demonstrada",
+      "comparisonPolicy": "mixture_context_only",
+      "normalizedUnit": "g/kg",
+      "commercialForm": "semente",
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_html_table_7",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "sourceId": "FAO-SSSP",
+      "id": "FAO-SSSP-T4-juniper",
+      "locator": "Tabela 4",
+      "originalValue": [
+        0.2,
+        0.2
+      ],
+      "originalUnit": "g/kg",
+      "denominator": "formulação",
+      "product": "Embutido emulsionado de pequeno diâmetro",
+      "kind": "manual",
+      "curingAgents": "desconhecidos",
+      "species": null,
+      "normalizedValue": [
+        0.2,
+        0.2
+      ],
+      "ingredient": "Zimbro",
+      "conditions": "Referência sensorial contextual; não aplicar como protocolo de cura",
+      "applicability": "sensorial",
+      "verificationStatus": "table_verified",
+      "safetyValidation": "não demonstrada para NaCl isolado",
+      "comparisonPolicy": "display_only",
+      "normalizedUnit": "g/kg",
+      "commercialForm": null,
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_html_tables_3_6",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "sourceId": "EU-2016-JUN",
+      "id": "EU-2016-JUN-36",
+      "locator": "Seção 3.6",
+      "originalValue": [
+        0.12,
+        0.12
+      ],
+      "originalUnit": "kg/100 kg",
+      "denominator": "carne",
+      "product": "Kiełbasa jałowcowa",
+      "kind": "norma",
+      "curingAgents": "nitrito presente",
+      "species": "suíno; bovino opcional",
+      "normalizedValue": [
+        1.2,
+        1.2
+      ],
+      "ingredient": "Zimbro",
+      "conditions": "Referência sensorial contextual; não aplicar como protocolo de cura A base de 100 kg de carne definida na seção 3.6 inclui 10 kg de gordura; não equiparar a carne exclusivamente magra.",
+      "applicability": "sensorial",
+      "verificationStatus": "table_verified",
+      "safetyValidation": "não demonstrada para NaCl isolado",
+      "comparisonPolicy": "mass_basis_display_only",
+      "normalizedUnit": "g/kg",
+      "commercialForm": "gálbulos de zimbro triturados imediatamente antes da mistura",
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_html_section_3_6",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false,
+        "url": "https://eur-lex.europa.eu/legal-content/GA/TXT/?uri=CELEX%3A52016XC0527%2801%29"
+      }
+    },
+    {
+      "id": "HH2007-T3-pepper",
+      "sourceId": "HH-2007",
+      "locator": "p. 85, tabela 3",
+      "kind": "manual",
+      "ingredient": "Pimenta-do-reino preta ou branca",
+      "originalValue": [
+        1,
+        2.5
+      ],
+      "originalUnit": "g/kg",
+      "denominator": "produto",
+      "normalizedValue": [
+        1,
+        2.5
+      ],
+      "species": null,
+      "product": "Produtos cárneos diversos",
+      "conditions": "Massa de produto conforme cabeçalho; estágio da pesagem não explicitado.",
+      "curingAgents": "desconhecidos",
+      "applicability": "sensorial",
+      "verificationStatus": "table_verified",
+      "safetyValidation": "não demonstrada",
+      "comparisonPolicy": "display_only",
+      "normalizedUnit": "g/kg",
+      "commercialForm": null,
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_pdf_page_85_table_3_visual",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "id": "HH2007-T3-paprika",
+      "sourceId": "HH-2007",
+      "locator": "p. 85, tabela 3",
+      "kind": "manual",
+      "ingredient": "Páprica não especificada",
+      "originalValue": [
+        1,
+        5
+      ],
+      "originalUnit": "g/kg",
+      "denominator": "produto",
+      "normalizedValue": [
+        1,
+        5
+      ],
+      "species": null,
+      "product": "Frankfurter, especialidades de carne triturada e outros produtos",
+      "conditions": "Massa de produto conforme cabeçalho; estágio da pesagem não explicitado.",
+      "curingAgents": "desconhecidos",
+      "applicability": "sensorial",
+      "verificationStatus": "table_verified",
+      "safetyValidation": "não demonstrada",
+      "comparisonPolicy": "display_only",
+      "normalizedUnit": "g/kg",
+      "commercialForm": null,
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_pdf_page_85_table_3_visual",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "id": "HH2007-T3-allspice",
+      "sourceId": "HH-2007",
+      "locator": "p. 85, tabela 3",
+      "kind": "manual",
+      "ingredient": "Pimenta-da-jamaica",
+      "originalValue": [
+        0.3,
+        3
+      ],
+      "originalUnit": "g/kg",
+      "denominator": "produto",
+      "normalizedValue": [
+        0.3,
+        3
+      ],
+      "species": null,
+      "product": "Embutidos diversos",
+      "conditions": "Massa de produto conforme cabeçalho; estágio da pesagem não explicitado.",
+      "curingAgents": "desconhecidos",
+      "applicability": "sensorial",
+      "verificationStatus": "table_verified",
+      "safetyValidation": "não demonstrada",
+      "comparisonPolicy": "display_only",
+      "normalizedUnit": "g/kg",
+      "commercialForm": null,
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_pdf_page_85_table_3_visual",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "id": "HH2007-T3-mace",
+      "sourceId": "HH-2007",
+      "locator": "p. 85, tabela 3",
+      "kind": "manual",
+      "ingredient": "Macis",
+      "originalValue": [
+        0.4,
+        1
+      ],
+      "originalUnit": "g/kg",
+      "denominator": "produto",
+      "normalizedValue": [
+        0.4,
+        1
+      ],
+      "species": null,
+      "product": "Embutidos de fígado, frankfurter, bologna e similares",
+      "conditions": "Massa de produto conforme cabeçalho; estágio da pesagem não explicitado. A fonte chama macis de flor; identificação botânica correta é arilo, sem inferir forma comercial.",
+      "curingAgents": "desconhecidos",
+      "applicability": "sensorial",
+      "verificationStatus": "table_verified",
+      "safetyValidation": "não demonstrada",
+      "comparisonPolicy": "display_only",
+      "normalizedUnit": "g/kg",
+      "commercialForm": null,
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_pdf_page_85_table_3_visual",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "id": "HH2007-T3-ginger",
+      "sourceId": "HH-2007",
+      "locator": "p. 85, tabela 3",
+      "kind": "manual",
+      "ingredient": "Gengibre",
+      "originalValue": [
+        0.3,
+        0.5
+      ],
+      "originalUnit": "g/kg",
+      "denominator": "produto",
+      "normalizedValue": [
+        0.3,
+        0.5
+      ],
+      "species": null,
+      "product": "Frankfurter e similares",
+      "conditions": "Massa de produto conforme cabeçalho; estágio da pesagem não explicitado.",
+      "curingAgents": "desconhecidos",
+      "applicability": "sensorial",
+      "verificationStatus": "table_verified",
+      "safetyValidation": "não demonstrada",
+      "comparisonPolicy": "display_only",
+      "normalizedUnit": "g/kg",
+      "commercialForm": null,
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_pdf_page_85_table_3_visual",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "id": "HH2007-T3-nutmeg",
+      "sourceId": "HH-2007",
+      "locator": "p. 85, tabela 3",
+      "kind": "manual",
+      "ingredient": "Noz-moscada",
+      "originalValue": [
+        0.3,
+        1
+      ],
+      "originalUnit": "g/kg",
+      "denominator": "produto",
+      "normalizedValue": [
+        0.3,
+        1
+      ],
+      "species": null,
+      "product": "Bologna, embutidos de presunto triturado, frankfurter, embutidos de fígado e misturas gelatinosas",
+      "conditions": "Massa de produto conforme cabeçalho; estágio da pesagem não explicitado.",
+      "curingAgents": "desconhecidos",
+      "applicability": "sensorial",
+      "verificationStatus": "table_verified",
+      "safetyValidation": "não demonstrada",
+      "comparisonPolicy": "display_only",
+      "normalizedUnit": "g/kg",
+      "commercialForm": null,
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_pdf_page_85_table_3_visual",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "id": "HH2007-T3-clove",
+      "sourceId": "HH-2007",
+      "locator": "p. 85, tabela 3",
+      "kind": "manual",
+      "ingredient": "Cravo",
+      "originalValue": [
+        0.3,
+        0.5
+      ],
+      "originalUnit": "g/kg",
+      "denominator": "produto",
+      "normalizedValue": [
+        0.3,
+        0.5
+      ],
+      "species": null,
+      "product": "Bologna, misturas cárneas gelatinosas, embutidos de sangue e fígado",
+      "conditions": "Massa de produto conforme cabeçalho; estágio da pesagem não explicitado.",
+      "curingAgents": "desconhecidos",
+      "applicability": "sensorial",
+      "verificationStatus": "table_verified",
+      "safetyValidation": "não demonstrada",
+      "comparisonPolicy": "display_only",
+      "normalizedUnit": "g/kg",
+      "commercialForm": null,
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_pdf_page_85_table_3_visual",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "id": "HH2007-T3-cinnamon",
+      "sourceId": "HH-2007",
+      "locator": "p. 85, tabela 3",
+      "kind": "manual",
+      "ingredient": "Canela",
+      "originalValue": [
+        0.1,
+        0.2
+      ],
+      "originalUnit": "g/kg",
+      "denominator": "produto",
+      "normalizedValue": [
+        0.1,
+        0.2
+      ],
+      "species": null,
+      "product": "Mortadela e Bologna",
+      "conditions": "Massa de produto conforme cabeçalho; estágio da pesagem não explicitado.",
+      "curingAgents": "desconhecidos",
+      "applicability": "sensorial",
+      "verificationStatus": "table_verified",
+      "safetyValidation": "não demonstrada",
+      "comparisonPolicy": "display_only",
+      "normalizedUnit": "g/kg",
+      "commercialForm": null,
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_pdf_page_85_table_3_visual",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "id": "HH2007-T3-cardamom",
+      "sourceId": "HH-2007",
+      "locator": "p. 85, tabela 3",
+      "kind": "manual",
+      "ingredient": "Cardamomo",
+      "originalValue": [
+        0.3,
+        5
+      ],
+      "originalUnit": "g/kg",
+      "denominator": "produto",
+      "normalizedValue": [
+        0.3,
+        5
+      ],
+      "species": null,
+      "product": "Embutidos de fígado e misturas gelatinosas",
+      "conditions": "Massa de produto conforme cabeçalho; estágio da pesagem não explicitado.",
+      "curingAgents": "desconhecidos",
+      "applicability": "sensorial",
+      "verificationStatus": "table_verified",
+      "safetyValidation": "não demonstrada",
+      "comparisonPolicy": "display_only",
+      "normalizedUnit": "g/kg",
+      "commercialForm": null,
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_pdf_page_85_table_3_visual",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "id": "HH2007-T3-celery",
+      "sourceId": "HH-2007",
+      "locator": "p. 85, tabela 3",
+      "kind": "manual",
+      "ingredient": "Semente de aipo",
+      "originalValue": [
+        0.3,
+        2
+      ],
+      "originalUnit": "g/kg",
+      "denominator": "produto",
+      "normalizedValue": [
+        0.3,
+        2
+      ],
+      "species": null,
+      "product": "Linguiça suína fresca",
+      "conditions": "Massa de produto conforme cabeçalho; estágio da pesagem não explicitado.",
+      "curingAgents": "desconhecidos",
+      "applicability": "sensorial",
+      "verificationStatus": "table_verified",
+      "safetyValidation": "não demonstrada",
+      "comparisonPolicy": "display_only",
+      "normalizedUnit": "g/kg",
+      "commercialForm": "fruto comercializado como semente",
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_pdf_page_85_table_3_visual",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "id": "HH2007-T3-coriander",
+      "sourceId": "HH-2007",
+      "locator": "p. 85, tabela 3",
+      "kind": "manual",
+      "ingredient": "Coentro",
+      "originalValue": [
+        0.3,
+        1
+      ],
+      "originalUnit": "g/kg",
+      "denominator": "produto",
+      "normalizedValue": [
+        0.3,
+        1
+      ],
+      "species": null,
+      "product": "Frankfurter, presunto triturado e luncheon meat",
+      "conditions": "Massa de produto conforme cabeçalho; estágio da pesagem não explicitado.",
+      "curingAgents": "desconhecidos",
+      "applicability": "sensorial",
+      "verificationStatus": "table_verified",
+      "safetyValidation": "não demonstrada",
+      "comparisonPolicy": "display_only",
+      "normalizedUnit": "g/kg",
+      "commercialForm": "fruto comercializado como semente",
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_pdf_page_85_table_3_visual",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "id": "HH2007-T3-cumin",
+      "sourceId": "HH-2007",
+      "locator": "p. 85, tabela 3",
+      "kind": "manual",
+      "ingredient": "Cominho",
+      "originalValue": [
+        0.2,
+        0.3
+      ],
+      "originalUnit": "g/kg",
+      "denominator": "produto",
+      "normalizedValue": [
+        0.2,
+        0.3
+      ],
+      "species": null,
+      "product": "Especialidades cárneas",
+      "conditions": "Massa de produto conforme cabeçalho; estágio da pesagem não explicitado.",
+      "curingAgents": "desconhecidos",
+      "applicability": "sensorial",
+      "verificationStatus": "table_verified",
+      "safetyValidation": "não demonstrada",
+      "comparisonPolicy": "display_only",
+      "normalizedUnit": "g/kg",
+      "commercialForm": null,
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_pdf_page_85_table_3_visual",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "id": "HH2007-T3-onion",
+      "sourceId": "HH-2007",
+      "locator": "p. 85, tabela 3",
+      "kind": "manual",
+      "ingredient": "Cebola",
+      "originalValue": [
+        2,
+        10
+      ],
+      "originalUnit": "g/kg",
+      "denominator": "produto",
+      "normalizedValue": [
+        2,
+        10
+      ],
+      "species": null,
+      "product": "Embutidos de fígado, misturas cárneas gelatinosas e pães de carne",
+      "conditions": "Massa de produto conforme cabeçalho; estágio da pesagem não explicitado.",
+      "curingAgents": "desconhecidos",
+      "applicability": "sensorial",
+      "verificationStatus": "table_verified",
+      "safetyValidation": "não demonstrada",
+      "comparisonPolicy": "display_only",
+      "normalizedUnit": "g/kg",
+      "commercialForm": "bulbo; processamento não especificado",
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_pdf_page_85_table_3_visual",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "id": "HH2007-T3-garlic",
+      "sourceId": "HH-2007",
+      "locator": "p. 85, tabela 3",
+      "kind": "manual",
+      "ingredient": "Alho",
+      "originalValue": [
+        0.1,
+        0.2
+      ],
+      "originalUnit": "g/kg",
+      "denominator": "produto",
+      "normalizedValue": [
+        0.1,
+        0.2
+      ],
+      "species": null,
+      "product": "Embutidos crus submetidos a cocção",
+      "conditions": "Massa de produto conforme cabeçalho; estágio da pesagem não explicitado.",
+      "curingAgents": "desconhecidos",
+      "applicability": "sensorial",
+      "verificationStatus": "table_verified",
+      "safetyValidation": "não demonstrada",
+      "comparisonPolicy": "display_only",
+      "normalizedUnit": "g/kg",
+      "commercialForm": "bulbo; processamento não especificado",
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_pdf_page_85_table_3_visual",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "id": "FAO-SSSP-T3-rosemary",
+      "sourceId": "FAO-SSSP",
+      "locator": "Tabela 3",
+      "kind": "manual",
+      "ingredient": "Alecrim",
+      "originalValue": [
+        0.3,
+        0.3
+      ],
+      "originalUnit": "g/kg",
+      "denominator": "formulação",
+      "normalizedValue": [
+        0.3,
+        0.3
+      ],
+      "product": "Embutidos secos e semissecos",
+      "species": null,
+      "curingAgents": "desconhecidos",
+      "conditions": "Tabela original consultada em 2026-11-30; forma comercial e granulometria não especificadas; referência documental, não dose recomendada",
+      "applicability": "sensorial; contexto específico",
+      "verificationStatus": "table_verified",
+      "safetyValidation": "não demonstrada para NaCl isolado",
+      "commercialForm": null,
+      "comparisonPolicy": "display_only",
+      "normalizedUnit": "g/kg",
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_html_tables_3_6",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "id": "FAO-SSSP-T3-fenugreek",
+      "sourceId": "FAO-SSSP",
+      "locator": "Tabela 3",
+      "kind": "manual",
+      "ingredient": "Feno-grego",
+      "originalValue": [
+        0.5,
+        1
+      ],
+      "originalUnit": "g/kg",
+      "denominator": "formulação",
+      "normalizedValue": [
+        0.5,
+        1
+      ],
+      "product": "Embutidos secos e semissecos",
+      "species": null,
+      "curingAgents": "desconhecidos",
+      "conditions": "Tabela original consultada em 2026-11-30; forma comercial e granulometria não especificadas; referência documental, não dose recomendada",
+      "applicability": "sensorial; contexto específico",
+      "verificationStatus": "table_verified",
+      "safetyValidation": "não demonstrada para NaCl isolado",
+      "commercialForm": null,
+      "comparisonPolicy": "display_only",
+      "normalizedUnit": "g/kg",
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_html_tables_3_6",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "id": "FAO-SSSP-T3-mustard",
+      "sourceId": "FAO-SSSP",
+      "locator": "Tabela 3",
+      "kind": "manual",
+      "ingredient": "Mostarda",
+      "originalValue": [
+        1,
+        2
+      ],
+      "originalUnit": "g/kg",
+      "denominator": "formulação",
+      "normalizedValue": [
+        1,
+        2
+      ],
+      "product": "Embutidos secos e semissecos",
+      "species": null,
+      "curingAgents": "desconhecidos",
+      "conditions": "Tabela original consultada em 2026-11-30; forma comercial e granulometria não especificadas; referência documental, não dose recomendada",
+      "applicability": "sensorial; contexto específico",
+      "verificationStatus": "table_verified",
+      "safetyValidation": "não demonstrada para NaCl isolado",
+      "commercialForm": null,
+      "comparisonPolicy": "display_only",
+      "normalizedUnit": "g/kg",
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_html_tables_3_6",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "id": "FAO-SSSP-T4-white-pepper",
+      "sourceId": "FAO-SSSP",
+      "locator": "Tabela 4",
+      "kind": "manual",
+      "ingredient": "Pimenta-branca",
+      "originalValue": [
+        2.1,
+        2.5
+      ],
+      "originalUnit": "g/kg",
+      "denominator": "formulação",
+      "normalizedValue": [
+        2.1,
+        2.5
+      ],
+      "product": "Embutido emulsionado de pequeno diâmetro",
+      "species": null,
+      "curingAgents": "desconhecidos",
+      "conditions": "Tabela original consultada em 2026-11-30; forma comercial e granulometria não especificadas; referência documental, não dose recomendada",
+      "applicability": "sensorial; contexto específico",
+      "verificationStatus": "table_verified",
+      "safetyValidation": "não demonstrada para NaCl isolado",
+      "commercialForm": null,
+      "comparisonPolicy": "display_only",
+      "normalizedUnit": "g/kg",
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_html_tables_3_6",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "id": "FAO-SSSP-T4-black-pepper",
+      "sourceId": "FAO-SSSP",
+      "locator": "Tabela 4",
+      "kind": "manual",
+      "ingredient": "Pimenta-do-reino",
+      "originalValue": [
+        2,
+        2.5
+      ],
+      "originalUnit": "g/kg",
+      "denominator": "formulação",
+      "normalizedValue": [
+        2,
+        2.5
+      ],
+      "product": "Embutido emulsionado de pequeno diâmetro",
+      "species": null,
+      "curingAgents": "desconhecidos",
+      "conditions": "Tabela original consultada em 2026-11-30; forma comercial e granulometria não especificadas; referência documental, não dose recomendada",
+      "applicability": "sensorial; contexto específico",
+      "verificationStatus": "table_verified",
+      "safetyValidation": "não demonstrada para NaCl isolado",
+      "commercialForm": null,
+      "comparisonPolicy": "display_only",
+      "normalizedUnit": "g/kg",
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_html_tables_3_6",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "id": "FAO-SSSP-T5-black-pepper",
+      "sourceId": "FAO-SSSP",
+      "locator": "Tabela 5",
+      "kind": "manual",
+      "ingredient": "Pimenta-do-reino",
+      "originalValue": [
+        1,
+        2.5
+      ],
+      "originalUnit": "g/kg",
+      "denominator": "formulação",
+      "normalizedValue": [
+        1,
+        2.5
+      ],
+      "product": "Embutido emulsionado de grande diâmetro",
+      "species": null,
+      "curingAgents": "desconhecidos",
+      "conditions": "Tabela original consultada em 2026-11-30; forma comercial e granulometria não especificadas; referência documental, não dose recomendada",
+      "applicability": "sensorial; contexto específico",
+      "verificationStatus": "table_verified",
+      "safetyValidation": "não demonstrada para NaCl isolado",
+      "commercialForm": null,
+      "comparisonPolicy": "display_only",
+      "normalizedUnit": "g/kg",
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_html_tables_3_6",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "id": "FAO-SSSP-T5-rosemary",
+      "sourceId": "FAO-SSSP",
+      "locator": "Tabela 5",
+      "kind": "manual",
+      "ingredient": "Alecrim",
+      "originalValue": [
+        0.1,
+        0.3
+      ],
+      "originalUnit": "g/kg",
+      "denominator": "formulação",
+      "normalizedValue": [
+        0.1,
+        0.3
+      ],
+      "product": "Embutido emulsionado de grande diâmetro",
+      "species": null,
+      "curingAgents": "desconhecidos",
+      "conditions": "Tabela original consultada em 2026-11-30; forma comercial e granulometria não especificadas; referência documental, não dose recomendada",
+      "applicability": "sensorial; contexto específico",
+      "verificationStatus": "table_verified",
+      "safetyValidation": "não demonstrada para NaCl isolado",
+      "commercialForm": null,
+      "comparisonPolicy": "display_only",
+      "normalizedUnit": "g/kg",
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_html_tables_3_6",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "id": "FAO-SSSP-T5-oregano",
+      "sourceId": "FAO-SSSP",
+      "locator": "Tabela 5",
+      "kind": "manual",
+      "ingredient": "Orégano",
+      "originalValue": [
+        0.3,
+        0.5
+      ],
+      "originalUnit": "g/kg",
+      "denominator": "formulação",
+      "normalizedValue": [
+        0.3,
+        0.5
+      ],
+      "product": "Embutido emulsionado de grande diâmetro",
+      "species": null,
+      "curingAgents": "desconhecidos",
+      "conditions": "Tabela original consultada em 2026-11-30; forma comercial e granulometria não especificadas; referência documental, não dose recomendada",
+      "applicability": "sensorial; contexto específico",
+      "verificationStatus": "table_verified",
+      "safetyValidation": "não demonstrada para NaCl isolado",
+      "commercialForm": null,
+      "comparisonPolicy": "display_only",
+      "normalizedUnit": "g/kg",
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_html_tables_3_6",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "id": "FAO-SSSP-T5-mustard",
+      "sourceId": "FAO-SSSP",
+      "locator": "Tabela 5",
+      "kind": "manual",
+      "ingredient": "Mostarda",
+      "originalValue": [
+        1.5,
+        1.5
+      ],
+      "originalUnit": "g/kg",
+      "denominator": "formulação",
+      "normalizedValue": [
+        1.5,
+        1.5
+      ],
+      "product": "Embutido emulsionado de grande diâmetro",
+      "species": null,
+      "curingAgents": "desconhecidos",
+      "conditions": "Tabela original consultada em 2026-11-30; forma comercial e granulometria não especificadas; referência documental, não dose recomendada",
+      "applicability": "sensorial; contexto específico",
+      "verificationStatus": "table_verified",
+      "safetyValidation": "não demonstrada para NaCl isolado",
+      "commercialForm": null,
+      "comparisonPolicy": "display_only",
+      "normalizedUnit": "g/kg",
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_html_tables_3_6",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "id": "FAO-SSSP-T6-white-pepper",
+      "sourceId": "FAO-SSSP",
+      "locator": "Tabela 6",
+      "kind": "manual",
+      "ingredient": "Pimenta-branca",
+      "originalValue": [
+        2,
+        4
+      ],
+      "originalUnit": "g/kg",
+      "denominator": "formulação",
+      "normalizedValue": [
+        2,
+        4
+      ],
+      "product": "Embutidos cozidos",
+      "species": null,
+      "curingAgents": "desconhecidos",
+      "conditions": "Tabela original consultada em 2026-11-30; forma comercial e granulometria não especificadas; referência documental, não dose recomendada",
+      "applicability": "sensorial; contexto específico",
+      "verificationStatus": "table_verified",
+      "safetyValidation": "não demonstrada para NaCl isolado",
+      "commercialForm": null,
+      "comparisonPolicy": "display_only",
+      "normalizedUnit": "g/kg",
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_html_tables_3_6",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "id": "FAO-SSSP-T6-black-pepper",
+      "sourceId": "FAO-SSSP",
+      "locator": "Tabela 6",
+      "kind": "manual",
+      "ingredient": "Pimenta-do-reino",
+      "originalValue": [
+        2,
+        2
+      ],
+      "originalUnit": "g/kg",
+      "denominator": "formulação",
+      "normalizedValue": [
+        2,
+        2
+      ],
+      "product": "Embutidos cozidos",
+      "species": null,
+      "curingAgents": "desconhecidos",
+      "conditions": "Tabela original consultada em 2026-11-30; forma comercial e granulometria não especificadas; referência documental, não dose recomendada",
+      "applicability": "sensorial; contexto específico",
+      "verificationStatus": "table_verified",
+      "safetyValidation": "não demonstrada para NaCl isolado",
+      "commercialForm": null,
+      "comparisonPolicy": "display_only",
+      "normalizedUnit": "g/kg",
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_html_tables_3_6",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "id": "FAO-SSSP-T6-rosemary",
+      "sourceId": "FAO-SSSP",
+      "locator": "Tabela 6",
+      "kind": "manual",
+      "ingredient": "Alecrim",
+      "originalValue": [
+        0.1,
+        0.3
+      ],
+      "originalUnit": "g/kg",
+      "denominator": "formulação",
+      "normalizedValue": [
+        0.1,
+        0.3
+      ],
+      "product": "Embutidos cozidos",
+      "species": null,
+      "curingAgents": "desconhecidos",
+      "conditions": "Tabela original consultada em 2026-11-30; forma comercial e granulometria não especificadas; referência documental, não dose recomendada",
+      "applicability": "sensorial; contexto específico",
+      "verificationStatus": "table_verified",
+      "safetyValidation": "não demonstrada para NaCl isolado",
+      "commercialForm": null,
+      "comparisonPolicy": "display_only",
+      "normalizedUnit": "g/kg",
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_html_tables_3_6",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "id": "FAO-SSSP-FRESH2-garlic",
+      "sourceId": "FAO-SSSP",
+      "ingredient": "Alho fresco",
+      "originalValue": [
+        0.1,
+        0.1
+      ],
+      "originalUnit": "g/kg",
+      "normalizedValue": [
+        0.1,
+        0.1
+      ],
+      "denominator": "carne e gordura",
+      "product": "Linguiça suína fresca",
+      "locator": "Capítulo Fresh sausages, formulação 2",
+      "commercialForm": "fresh garlic",
+      "kind": "manual",
+      "curingAgents": "nitrito/nitrato não listados na formulação",
+      "species": null,
+      "conditions": "Formulação específica; não extrapolar a outras formas ou produtos. Comparação automática indisponível. Base descrita: 60 kg barriga e 40 kg carne magra.",
+      "applicability": "referência documental de condimentação",
+      "verificationStatus": "formula_verified",
+      "safetyValidation": "não demonstrada para NaCl isolado",
+      "sourceUrl": "https://www.fao.org/4/x6556e/X6556E04.htm",
+      "comparisonPolicy": "display_only",
+      "normalizedUnit": "g/kg",
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_html_fresh_formulation",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "id": "FAO-SSSP-MERGUEZ1-garlic",
+      "sourceId": "FAO-SSSP",
+      "ingredient": "Alho fresco",
+      "originalValue": [
+        0.4,
+        0.4
+      ],
+      "originalUnit": "g/kg",
+      "normalizedValue": [
+        0.4,
+        0.4
+      ],
+      "denominator": "formulação",
+      "product": "Merguez",
+      "locator": "Capítulo Fresh sausages, seção 5, formulação 1",
+      "commercialForm": "garlic, fresh",
+      "kind": "manual",
+      "curingAgents": "nitrito/nitrato não listados na formulação",
+      "species": null,
+      "conditions": "Formulação específica; não extrapolar a outras formas ou produtos. Comparação automática indisponível. Base descrita: 98 kg de carne/gordura e 2 kg de gelo por 100 kg de ingredientes básicos.",
+      "applicability": "referência documental de condimentação",
+      "verificationStatus": "formula_verified",
+      "safetyValidation": "não demonstrada para NaCl isolado",
+      "sourceUrl": "https://www.fao.org/4/x6556e/X6556E04.htm",
+      "comparisonPolicy": "display_only",
+      "normalizedUnit": "g/kg",
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_html_fresh_formulation",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "id": "RGM2025-C-garlic",
+      "sourceId": "RGM-2025",
+      "ingredient": "Alho fresco",
+      "originalValue": [
+        4,
+        4
+      ],
+      "originalUnit": "g/kg",
+      "normalizedValue": [
+        4,
+        4
+      ],
+      "denominator": "base de massa não explicitada além de g/kg na formulação",
+      "product": "Chouriço galego experimental",
+      "locator": "Seções 2.1 e 2.3, lotes C/E",
+      "commercialForm": "dentes frescos finamente picados",
+      "kind": "experimento",
+      "curingAgents": "nitrito/nitrato não listados nos lotes de chouriço",
+      "species": null,
+      "conditions": "Formulação específica; não extrapolar a outras formas ou produtos. Comparação automática indisponível. A mistura básica contém 80% carne suína magra e 20% gordura dorsal; denominador exato dos g/kg não explicitado adicionalmente. Não presumir base de produto acabado.",
+      "applicability": "referência documental de condimentação",
+      "verificationStatus": "methods_verified",
+      "safetyValidation": "não demonstrada para NaCl isolado",
+      "sourceUrl": "https://www.imrpress.com/journal/JFSFQ/76/4/10.31083/JFSFQ44461",
+      "comparisonPolicy": "display_only",
+      "normalizedUnit": "g/kg",
+      "doseEvidenceClass": "experimental_observation",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_html_methods",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "id": "RGM2025-A-paprika",
+      "sourceId": "RGM-2025",
+      "ingredient": "Páprica doce",
+      "originalValue": [
+        22,
+        22
+      ],
+      "originalUnit": "g/kg",
+      "normalizedValue": [
+        22,
+        22
+      ],
+      "denominator": "base de massa não explicitada além de g/kg na formulação",
+      "product": "Chouriço galego experimental",
+      "locator": "Seções 2.1 e 2.3, lotes A–E",
+      "commercialForm": "páprica doce comercial; defumação não especificada",
+      "kind": "experimento",
+      "curingAgents": "nitrito/nitrato não listados nos lotes de chouriço",
+      "species": null,
+      "conditions": "Formulação específica; não extrapolar a outras formas ou produtos. Comparação automática indisponível. A mistura básica contém 80% carne suína magra e 20% gordura dorsal; denominador exato dos g/kg não explicitado adicionalmente. Não presumir base de produto acabado.",
+      "applicability": "referência documental de condimentação",
+      "verificationStatus": "methods_verified",
+      "safetyValidation": "não demonstrada para NaCl isolado",
+      "sourceUrl": "https://www.imrpress.com/journal/JFSFQ/76/4/10.31083/JFSFQ44461",
+      "comparisonPolicy": "display_only",
+      "normalizedUnit": "g/kg",
+      "doseEvidenceClass": "experimental_observation",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_html_methods",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "id": "AFDO23-garlic",
+      "sourceId": "AFDO-2023",
+      "ingredient": "Alho seco",
+      "originalValue": [
+        0.1,
+        0.1
+      ],
+      "originalUnit": "% m/m",
+      "normalizedValue": [
+        1,
+        1
+      ],
+      "normalizedUnit": "g/kg",
+      "denominator": "carne",
+      "product": "Copa — duas variantes",
+      "locator": "p. 77–78, Dry Cure Formula for Shoulder (Capicola)",
+      "commercialForm": "granulado",
+      "kind": "manual",
+      "curingAgents": "nitrito presente",
+      "species": "Sus scrofa",
+      "conditions": "Forma específica; referência de condimentação, não recomendação; não extrapolar a outro produto ou forma. Percentual sobre massa crua da carne (green weight), não massa maturada.",
+      "applicability": "documentary_display_only",
+      "verificationStatus": "formula_verified",
+      "safetyValidation": "não demonstrada para NaCl isolado",
+      "comparisonPolicy": "display_only",
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_pdf_printed_pages_77_78_visual",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "id": "AFDO23-fennel",
+      "sourceId": "AFDO-2023",
+      "ingredient": "Erva-doce",
+      "originalValue": [
+        0.2,
+        0.2
+      ],
+      "originalUnit": "% m/m",
+      "normalizedValue": [
+        2,
+        2
+      ],
+      "normalizedUnit": "g/kg",
+      "denominator": "carne",
+      "product": "Copa — variante suave",
+      "locator": "p. 77–78, Dry Cure Formula for Shoulder (Capicola)",
+      "commercialForm": "frutos comercializados como sementes; espécie não informada",
+      "kind": "manual",
+      "curingAgents": "nitrito presente",
+      "species": "Sus scrofa",
+      "conditions": "Forma específica; referência de condimentação, não recomendação; não extrapolar a outro produto ou forma. Percentual sobre massa crua da carne (green weight), não massa maturada.",
+      "applicability": "documentary_display_only",
+      "verificationStatus": "formula_verified",
+      "safetyValidation": "não demonstrada para NaCl isolado",
+      "comparisonPolicy": "display_only",
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_pdf_printed_pages_77_78_visual",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "id": "AFDO23-paprika",
+      "sourceId": "AFDO-2023",
+      "ingredient": "Páprica defumada",
+      "originalValue": [
+        0.3,
+        0.3
+      ],
+      "originalUnit": "% m/m",
+      "normalizedValue": [
+        3,
+        3
+      ],
+      "normalizedUnit": "g/kg",
+      "denominator": "carne",
+      "product": "Copa — variante picante",
+      "locator": "p. 77–78, Dry Cure Formula for Shoulder (Capicola)",
+      "commercialForm": "páprica doce espanhola defumada",
+      "kind": "manual",
+      "curingAgents": "nitrito presente",
+      "species": "Sus scrofa",
+      "conditions": "Forma específica; referência de condimentação, não recomendação; não extrapolar a outro produto ou forma. Percentual sobre massa crua da carne (green weight), não massa maturada.",
+      "applicability": "documentary_display_only",
+      "verificationStatus": "formula_verified",
+      "safetyValidation": "não demonstrada para NaCl isolado",
+      "comparisonPolicy": "display_only",
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_pdf_printed_pages_77_78_visual",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "id": "ERIC23-garlic",
+      "sourceId": "ERIC-2023",
+      "ingredient": "Alho seco",
+      "originalValue": [
+        1.25,
+        1.25
+      ],
+      "originalUnit": "g/kg",
+      "normalizedValue": [
+        1.25,
+        1.25
+      ],
+      "normalizedUnit": "g/kg",
+      "denominator": "carne",
+      "product": "Linguiça fresca estilo carnitas",
+      "locator": "Ingredients, 1000 g pork shoulder",
+      "commercialForm": "pó",
+      "kind": "prática culinária",
+      "curingAgents": "nitrito/nitrato não listados",
+      "species": "Sus scrofa",
+      "conditions": "Forma específica; referência de condimentação, não recomendação; não extrapolar a outro produto ou forma. Base de 1000 g de pernil suíno 70/30; receita contém também alho picado e outros ingredientes, sem inferência de equivalência.",
+      "applicability": "documentary_display_only",
+      "verificationStatus": "recipe_verified",
+      "safetyValidation": "não demonstrada para NaCl isolado",
+      "comparisonPolicy": "display_only",
+      "doseEvidenceClass": "published_culinary_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_recipe_ingredients",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "id": "ERIC23-orange",
+      "sourceId": "ERIC-2023",
+      "ingredient": "Casca de laranja",
+      "originalValue": [
+        10.5,
+        10.5
+      ],
+      "originalUnit": "g/kg",
+      "normalizedValue": [
+        10.5,
+        10.5
+      ],
+      "normalizedUnit": "g/kg",
+      "denominator": "carne",
+      "product": "Linguiça fresca estilo carnitas",
+      "locator": "Ingredients, 1000 g pork shoulder",
+      "commercialForm": "raspas frescas",
+      "kind": "prática culinária",
+      "curingAgents": "nitrito/nitrato não listados",
+      "species": "Sus scrofa",
+      "conditions": "Forma específica; referência de condimentação, não recomendação; não extrapolar a outro produto ou forma. Base de 1000 g de pernil suíno 70/30; receita contém também alho picado e outros ingredientes, sem inferência de equivalência.",
+      "applicability": "documentary_display_only",
+      "verificationStatus": "recipe_verified",
+      "safetyValidation": "não demonstrada para NaCl isolado",
+      "comparisonPolicy": "display_only",
+      "doseEvidenceClass": "published_culinary_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_recipe_ingredients",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "id": "CLUBE-CAL-PEPPER",
+      "sourceId": "CLUBE-CALABRESA",
+      "ingredient": "Pimenta-calabresa",
+      "originalValue": [
+        5,
+        5
+      ],
+      "originalUnit": "g/kg",
+      "normalizedValue": [
+        5,
+        5
+      ],
+      "normalizedUnit": "g/kg",
+      "denominator": "carne e gordura",
+      "product": "Linguiça calabresa defumada",
+      "commercialForm": "forma comercial não detalhada",
+      "curingAgents": "sal de cura 1 presente",
+      "kind": "prática culinária",
+      "locator": "Tabela de ingredientes: 700 g pernil + 300 g gordura",
+      "species": null,
+      "conditions": "Observação documental contextual; não é recomendação. Não converter volume em massa, nem extrapolar para outro produto. A fonte lista sal de cura 1; não extrapolar para NaCl isolado.",
+      "applicability": "documentary_display_only",
+      "verificationStatus": "recipe_verified",
+      "safetyValidation": "não demonstrada para NaCl isolado",
+      "comparisonPolicy": "display_only",
+      "doseEvidenceClass": "published_culinary_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_recipe_ingredients",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "id": "ERIC23-BROWN",
+      "sourceId": "ERIC-2023",
+      "ingredient": "Açúcar mascavo",
+      "originalValue": [
+        4,
+        4
+      ],
+      "originalUnit": "g/kg",
+      "normalizedValue": [
+        4,
+        4
+      ],
+      "normalizedUnit": "g/kg",
+      "denominator": "carne",
+      "product": "Linguiça fresca estilo carnitas",
+      "commercialForm": "brown sugar; equivalência composicional não demonstrada",
+      "curingAgents": "nitrito/nitrato não listados",
+      "kind": "prática culinária",
+      "locator": "Ingredients: 1000 g pork shoulder",
+      "species": null,
+      "conditions": "Observação documental contextual; não é recomendação. Não converter volume em massa, nem extrapolar para outro produto. Base de 1000 g de pernil suíno 70/30; receita contém também alho picado e outros ingredientes, sem inferência de equivalência.",
+      "applicability": "documentary_display_only",
+      "verificationStatus": "recipe_verified",
+      "safetyValidation": "não demonstrada para NaCl isolado",
+      "comparisonPolicy": "display_only",
+      "doseEvidenceClass": "published_culinary_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_recipe_ingredients",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "id": "ERIC24-HONEY",
+      "sourceId": "ERIC-2024-BUT",
+      "ingredient": "Mel",
+      "originalValue": [
+        20,
+        20
+      ],
+      "originalUnit": "g/kg",
+      "normalizedValue": [
+        20,
+        20
+      ],
+      "normalizedUnit": "g/kg",
+      "denominator": "carne e gordura",
+      "product": "Butifarra dulce",
+      "commercialForm": "mel; origem floral não informada",
+      "curingAgents": "nitrito/nitrato não listados",
+      "kind": "prática culinária",
+      "locator": "Ingredients: 700 g pork shoulder + 300 g pork back fat",
+      "species": null,
+      "conditions": "Observação documental contextual; não é recomendação. Não converter volume em massa, nem extrapolar para outro produto.",
+      "applicability": "documentary_display_only",
+      "verificationStatus": "recipe_verified",
+      "safetyValidation": "não demonstrada para NaCl isolado",
+      "comparisonPolicy": "display_only",
+      "doseEvidenceClass": "published_culinary_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_recipe_ingredients",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "id": "FAO85-FRESH-SALT",
+      "sourceId": "FAO-SSSP",
+      "ingredient": "NaCl",
+      "originalValue": [
+        18,
+        18
+      ],
+      "originalUnit": "g/kg",
+      "normalizedValue": [
+        18,
+        18
+      ],
+      "normalizedUnit": "g/kg",
+      "denominator": "carne e gordura",
+      "product": "Linguiça suína fresca",
+      "commercialForm": "sal alimentar; pureza não informada",
+      "curingAgents": "nitrito/nitrato não listados na formulação",
+      "kind": "manual",
+      "locator": "Fresh sausages, Fresh pork sausages, Formulation No. 1",
+      "species": null,
+      "conditions": "Observação documental contextual; não é recomendação. Não converter volume em massa, nem extrapolar para outro produto.",
+      "applicability": "documentary_display_only",
+      "verificationStatus": "formula_verified",
+      "safetyValidation": "não demonstrada para NaCl isolado",
+      "comparisonPolicy": "display_only",
+      "doseEvidenceClass": "documented_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_html_fresh_formulation",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "id": "ERIC23-WATER",
+      "sourceId": "ERIC-2023",
+      "ingredient": "Água",
+      "originalValue": [
+        75,
+        75
+      ],
+      "originalUnit": "mL/kg",
+      "normalizedValue": null,
+      "normalizedUnit": null,
+      "denominator": "carne",
+      "product": "Linguiça fresca estilo carnitas",
+      "commercialForm": "água fria",
+      "curingAgents": "nitrito/nitrato não listados",
+      "kind": "prática culinária",
+      "locator": "Ingredients: 1000 g pork shoulder",
+      "species": null,
+      "conditions": "Observação documental contextual; não é recomendação. Não converter volume em massa, nem extrapolar para outro produto. Base de 1000 g de pernil suíno 70/30; receita contém também alho picado e outros ingredientes, sem inferência de equivalência.",
+      "applicability": "documentary_display_only",
+      "verificationStatus": "recipe_verified",
+      "safetyValidation": "não demonstrada para NaCl isolado",
+      "comparisonPolicy": "display_only",
+      "doseEvidenceClass": "published_culinary_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_recipe_ingredients",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "id": "ERIC24-WINE",
+      "sourceId": "ERIC-2024-BUT",
+      "ingredient": "Vinho",
+      "originalValue": [
+        30,
+        30
+      ],
+      "originalUnit": "g/kg",
+      "normalizedValue": [
+        30,
+        30
+      ],
+      "normalizedUnit": "g/kg",
+      "denominator": "carne e gordura",
+      "product": "Butifarra dulce",
+      "commercialForm": "jerez (sherry)",
+      "curingAgents": "nitrito/nitrato não listados",
+      "kind": "prática culinária",
+      "locator": "Ingredients: 700 g pork shoulder + 300 g pork back fat",
+      "species": null,
+      "conditions": "Observação documental contextual; não é recomendação. Não converter volume em massa, nem extrapolar para outro produto.",
+      "applicability": "documentary_display_only",
+      "verificationStatus": "recipe_verified",
+      "safetyValidation": "não demonstrada para NaCl isolado",
+      "comparisonPolicy": "display_only",
+      "doseEvidenceClass": "published_culinary_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_recipe_ingredients",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "id": "ERIC-BILT-VINEGAR",
+      "sourceId": "ERIC-BILTONG",
+      "ingredient": "Vinagre",
+      "originalValue": [
+        27,
+        27
+      ],
+      "originalUnit": "mL/kg",
+      "normalizedValue": null,
+      "normalizedUnit": null,
+      "denominator": "carne",
+      "product": "Biltong",
+      "commercialForm": "vinagre de malte; acidez não informada",
+      "curingAgents": "nitrito/nitrato não listados",
+      "kind": "prática culinária",
+      "locator": "Ingredients: 1000 g beef",
+      "species": null,
+      "conditions": "Observação documental contextual; não é recomendação. Não converter volume em massa, nem extrapolar para outro produto. Acidez do vinagre não especificada; a receita inclui molho Worcestershire, cuja composição não foi auditada.",
+      "applicability": "documentary_display_only",
+      "verificationStatus": "recipe_verified",
+      "safetyValidation": "não demonstrada para NaCl isolado",
+      "comparisonPolicy": "display_only",
+      "doseEvidenceClass": "published_culinary_practice",
+      "sourceReview": {
+        "date": "2026-11-30",
+        "scope": "original_recipe_ingredients",
+        "status": "numeric_value_and_context_checked",
+        "safetyValidation": false,
+        "operationalUse": false
+      }
+    }
+  ]
+}

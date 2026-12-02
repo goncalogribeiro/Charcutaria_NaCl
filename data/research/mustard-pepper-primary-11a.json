@@ -1,0 +1,142 @@
+{
+  "schemaVersion": 1,
+  "status": "research_only",
+  "safetyValidation": false,
+  "operationalUse": false,
+  "records": [
+    {
+      "id": "MUSPEP11A-1",
+      "sourceId": "ZHANG2022",
+      "doi": "10.1016/j.scienta.2021.110765",
+      "matrix": "Brassica juncea seeds",
+      "kind": "total glucosinolates",
+      "originalValue": [
+        46.84,
+        89.3
+      ],
+      "originalUnit": "µmol/g FW",
+      "locator": "abstract",
+      "verificationStatus": "abstract_checked",
+      "normalizedValue": null,
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "MUSPEP11A-2",
+      "sourceId": "ZHANG2022",
+      "doi": "10.1016/j.scienta.2021.110765",
+      "matrix": "Brassica juncea seeds",
+      "kind": "total breakdown products",
+      "originalValue": [
+        23.07,
+        82.2
+      ],
+      "originalUnit": "µmol/g FW",
+      "locator": "abstract",
+      "verificationStatus": "abstract_checked",
+      "normalizedValue": null,
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "MUSPEP11A-3",
+      "sourceId": "ZHANG2022",
+      "doi": "10.1016/j.scienta.2021.110765",
+      "matrix": "Brassica juncea cultivar L8 seeds",
+      "kind": "allyl isothiocyanate",
+      "originalValue": 72.06,
+      "originalUnit": "µmol/g FW",
+      "locator": "abstract",
+      "verificationStatus": "abstract_checked",
+      "normalizedValue": null,
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "MUSPEP11A-4",
+      "sourceId": "ZHANG2022",
+      "doi": "10.1016/j.scienta.2021.110765",
+      "matrix": "Brassica juncea seeds",
+      "kind": "cultivar count",
+      "originalValue": 50,
+      "originalUnit": "count",
+      "locator": "abstract",
+      "verificationStatus": "abstract_checked",
+      "normalizedValue": null,
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "MUSPEP11A-5",
+      "sourceId": "BAKY2024",
+      "doi": "10.1039/D4RA00100A",
+      "matrix": "black pepper dry powder",
+      "kind": "piperine",
+      "originalValue": 20.2,
+      "originalUnit": "mg/g DW",
+      "locator": "section 3.2 p10806",
+      "verificationStatus": "primary_text_checked",
+      "normalizedValue": null,
+      "safetyValidation": false,
+      "operationalUse": false,
+      "supersedes": "PEPPER11A-1"
+    },
+    {
+      "id": "MUSPEP11A-6",
+      "sourceId": "BAKY2024",
+      "doi": "10.1039/D4RA00100A",
+      "matrix": "white pepper dry powder",
+      "kind": "piperine",
+      "originalValue": 23.9,
+      "originalUnit": "mg/g DW",
+      "locator": "section 3.2 p10806",
+      "verificationStatus": "primary_text_checked",
+      "normalizedValue": null,
+      "safetyValidation": false,
+      "operationalUse": false,
+      "supersedes": "PEPPER11A-2"
+    },
+    {
+      "id": "MUSPEP11A-7",
+      "sourceId": "BAKY2024",
+      "doi": "10.1039/D4RA00100A",
+      "matrix": "black pepper dry powder",
+      "kind": "chavicine",
+      "originalValue": 7.9,
+      "originalUnit": "mg/g DW",
+      "locator": "section 3.2 p10806",
+      "verificationStatus": "primary_text_checked",
+      "normalizedValue": null,
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "MUSPEP11A-8",
+      "sourceId": "BAKY2024",
+      "doi": "10.1039/D4RA00100A",
+      "matrix": "white pepper dry powder",
+      "kind": "chavicine",
+      "originalValue": 5.6,
+      "originalUnit": "mg/g DW",
+      "locator": "section 3.2 p10806",
+      "verificationStatus": "primary_text_checked",
+      "normalizedValue": null,
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "MUSPEP11A-9",
+      "sourceId": "COOLS2018",
+      "doi": "10.1016/j.foodchem.2018.01.096",
+      "matrix": "Brassica juncea prepared condiments",
+      "kind": "processing comparison",
+      "originalValue": "Wholegrain processing had lesser effect on total isothiocyanates and sinigrin than Dijon-style processing",
+      "originalUnit": null,
+      "locator": "abstract",
+      "verificationStatus": "abstract_checked",
+      "normalizedValue": null,
+      "safetyValidation": false,
+      "operationalUse": false
+    }
+  ]
+}

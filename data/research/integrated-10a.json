@@ -1,0 +1,400 @@
+{
+  "schemaVersion": 1,
+  "status": "research_only",
+  "sources": [
+    {
+      "id": "K2022",
+      "url": "https://doi.org/10.3390/pr10020268"
+    },
+    {
+      "id": "EMB",
+      "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140887/1/Especies-Arboreas-Brasileiras-vol-2-Pitangueira.pdf"
+    }
+  ],
+  "records": [
+    {
+      "id": "K-0-0",
+      "sourceId": "K2022",
+      "locator": "Table 2",
+      "kind": "experimento",
+      "claim": "HAP16",
+      "originalValue": 1294.41,
+      "originalUnit": "µg/kg",
+      "denominator": "produto",
+      "normalizedValue": null,
+      "species": null,
+      "product": "Slavonska slanina",
+      "conditions": {
+        "region": "interior",
+        "method": "tradicional"
+      },
+      "curingAgents": "desconhecidos",
+      "applicability": "Comparação entre processos; não valida segurança",
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false
+    },
+    {
+      "id": "K-0-1",
+      "sourceId": "K2022",
+      "locator": "Table 2",
+      "kind": "experimento",
+      "claim": "HAP16",
+      "originalValue": 80.48,
+      "originalUnit": "µg/kg",
+      "denominator": "produto",
+      "normalizedValue": null,
+      "species": null,
+      "product": "Slavonska slanina",
+      "conditions": {
+        "region": "interior",
+        "method": "industrial"
+      },
+      "curingAgents": "desconhecidos",
+      "applicability": "Comparação entre processos; não valida segurança",
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false
+    },
+    {
+      "id": "K-1-0",
+      "sourceId": "K2022",
+      "locator": "Table 2",
+      "kind": "experimento",
+      "claim": "HAP16",
+      "originalValue": 676.04,
+      "originalUnit": "µg/kg",
+      "denominator": "produto",
+      "normalizedValue": null,
+      "species": null,
+      "product": "Slavonska slanina",
+      "conditions": {
+        "region": "superfície",
+        "method": "tradicional"
+      },
+      "curingAgents": "desconhecidos",
+      "applicability": "Comparação entre processos; não valida segurança",
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false
+    },
+    {
+      "id": "K-1-1",
+      "sourceId": "K2022",
+      "locator": "Table 2",
+      "kind": "experimento",
+      "claim": "HAP16",
+      "originalValue": 21.62,
+      "originalUnit": "µg/kg",
+      "denominator": "produto",
+      "normalizedValue": null,
+      "species": null,
+      "product": "Slavonska slanina",
+      "conditions": {
+        "region": "superfície",
+        "method": "industrial"
+      },
+      "curingAgents": "desconhecidos",
+      "applicability": "Comparação entre processos; não valida segurança",
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false
+    },
+    {
+      "id": "K-2-0",
+      "sourceId": "K2022",
+      "locator": "Table 2",
+      "kind": "experimento",
+      "claim": "HAP16",
+      "originalValue": 1076.52,
+      "originalUnit": "µg/kg",
+      "denominator": "produto",
+      "normalizedValue": null,
+      "species": null,
+      "product": "Slavonska slanina",
+      "conditions": {
+        "region": "pele",
+        "method": "tradicional"
+      },
+      "curingAgents": "desconhecidos",
+      "applicability": "Comparação entre processos; não valida segurança",
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false
+    },
+    {
+      "id": "K-2-1",
+      "sourceId": "K2022",
+      "locator": "Table 2",
+      "kind": "experimento",
+      "claim": "HAP16",
+      "originalValue": 18.62,
+      "originalUnit": "µg/kg",
+      "denominator": "produto",
+      "normalizedValue": null,
+      "species": null,
+      "product": "Slavonska slanina",
+      "conditions": {
+        "region": "pele",
+        "method": "industrial"
+      },
+      "curingAgents": "desconhecidos",
+      "applicability": "Comparação entre processos; não valida segurança",
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false
+    },
+    {
+      "id": "P-0-0",
+      "sourceId": "K2022",
+      "locator": "Table 1",
+      "kind": "experimento",
+      "claim": "proteína",
+      "originalValue": 21.09,
+      "originalUnit": "%",
+      "denominator": "produto",
+      "normalizedValue": null,
+      "species": null,
+      "product": "Slavonska slanina",
+      "conditions": {
+        "method": "tradicional"
+      },
+      "curingAgents": "desconhecidos",
+      "applicability": "Descritivo",
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false
+    },
+    {
+      "id": "P-0-1",
+      "sourceId": "K2022",
+      "locator": "Table 1",
+      "kind": "experimento",
+      "claim": "proteína",
+      "originalValue": 22.18,
+      "originalUnit": "%",
+      "denominator": "produto",
+      "normalizedValue": null,
+      "species": null,
+      "product": "Slavonska slanina",
+      "conditions": {
+        "method": "industrial"
+      },
+      "curingAgents": "desconhecidos",
+      "applicability": "Descritivo",
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false
+    },
+    {
+      "id": "P-1-0",
+      "sourceId": "K2022",
+      "locator": "Table 1",
+      "kind": "experimento",
+      "claim": "gordura",
+      "originalValue": 35.74,
+      "originalUnit": "%",
+      "denominator": "produto",
+      "normalizedValue": null,
+      "species": null,
+      "product": "Slavonska slanina",
+      "conditions": {
+        "method": "tradicional"
+      },
+      "curingAgents": "desconhecidos",
+      "applicability": "Descritivo",
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false
+    },
+    {
+      "id": "P-1-1",
+      "sourceId": "K2022",
+      "locator": "Table 1",
+      "kind": "experimento",
+      "claim": "gordura",
+      "originalValue": 33.09,
+      "originalUnit": "%",
+      "denominator": "produto",
+      "normalizedValue": null,
+      "species": null,
+      "product": "Slavonska slanina",
+      "conditions": {
+        "method": "industrial"
+      },
+      "curingAgents": "desconhecidos",
+      "applicability": "Descritivo",
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false
+    },
+    {
+      "id": "P-2-0",
+      "sourceId": "K2022",
+      "locator": "Table 1",
+      "kind": "experimento",
+      "claim": "umidade",
+      "originalValue": 39.57,
+      "originalUnit": "%",
+      "denominator": "produto",
+      "normalizedValue": null,
+      "species": null,
+      "product": "Slavonska slanina",
+      "conditions": {
+        "method": "tradicional"
+      },
+      "curingAgents": "desconhecidos",
+      "applicability": "Descritivo",
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false
+    },
+    {
+      "id": "P-2-1",
+      "sourceId": "K2022",
+      "locator": "Table 1",
+      "kind": "experimento",
+      "claim": "umidade",
+      "originalValue": 40.74,
+      "originalUnit": "%",
+      "denominator": "produto",
+      "normalizedValue": null,
+      "species": null,
+      "product": "Slavonska slanina",
+      "conditions": {
+        "method": "industrial"
+      },
+      "curingAgents": "desconhecidos",
+      "applicability": "Descritivo",
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false
+    },
+    {
+      "id": "P-3-0",
+      "sourceId": "K2022",
+      "locator": "Table 1",
+      "kind": "experimento",
+      "claim": "colágeno",
+      "originalValue": 2.16,
+      "originalUnit": "%",
+      "denominator": "produto",
+      "normalizedValue": null,
+      "species": null,
+      "product": "Slavonska slanina",
+      "conditions": {
+        "method": "tradicional"
+      },
+      "curingAgents": "desconhecidos",
+      "applicability": "Descritivo",
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false
+    },
+    {
+      "id": "P-3-1",
+      "sourceId": "K2022",
+      "locator": "Table 1",
+      "kind": "experimento",
+      "claim": "colágeno",
+      "originalValue": 1.83,
+      "originalUnit": "%",
+      "denominator": "produto",
+      "normalizedValue": null,
+      "species": null,
+      "product": "Slavonska slanina",
+      "conditions": {
+        "method": "industrial"
+      },
+      "curingAgents": "desconhecidos",
+      "applicability": "Descritivo",
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false
+    },
+    {
+      "id": "P-4-0",
+      "sourceId": "K2022",
+      "locator": "Table 1",
+      "kind": "experimento",
+      "claim": "pH",
+      "originalValue": 5.59,
+      "originalUnit": "1",
+      "denominator": null,
+      "normalizedValue": null,
+      "species": null,
+      "product": "Slavonska slanina",
+      "conditions": {
+        "method": "tradicional"
+      },
+      "curingAgents": "desconhecidos",
+      "applicability": "Descritivo",
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false
+    },
+    {
+      "id": "P-4-1",
+      "sourceId": "K2022",
+      "locator": "Table 1",
+      "kind": "experimento",
+      "claim": "pH",
+      "originalValue": 5.58,
+      "originalUnit": "1",
+      "denominator": null,
+      "normalizedValue": null,
+      "species": null,
+      "product": "Slavonska slanina",
+      "conditions": {
+        "method": "industrial"
+      },
+      "curingAgents": "desconhecidos",
+      "applicability": "Descritivo",
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false
+    },
+    {
+      "id": "P-5-0",
+      "sourceId": "K2022",
+      "locator": "Table 1",
+      "kind": "experimento",
+      "claim": "aw",
+      "originalValue": 0.92,
+      "originalUnit": "1",
+      "denominator": null,
+      "normalizedValue": null,
+      "species": null,
+      "product": "Slavonska slanina",
+      "conditions": {
+        "method": "tradicional"
+      },
+      "curingAgents": "desconhecidos",
+      "applicability": "Descritivo",
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false
+    },
+    {
+      "id": "P-5-1",
+      "sourceId": "K2022",
+      "locator": "Table 1",
+      "kind": "experimento",
+      "claim": "aw",
+      "originalValue": 0.92,
+      "originalUnit": "1",
+      "denominator": null,
+      "normalizedValue": null,
+      "species": null,
+      "product": "Slavonska slanina",
+      "conditions": {
+        "method": "industrial"
+      },
+      "curingAgents": "desconhecidos",
+      "applicability": "Descritivo",
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false
+    },
+    {
+      "id": "E01",
+      "sourceId": "EMB",
+      "locator": "Características da Madeira",
+      "kind": "manual",
+      "claim": "Massa específica aparente",
+      "originalValue": 0.74,
+      "originalUnit": "g/cm³",
+      "denominator": "umidade não especificada",
+      "normalizedValue": null,
+      "species": "Eugenia uniflora",
+      "product": null,
+      "conditions": "referência histórica Wasjutin 1958",
+      "curingAgents": "desconhecidos",
+      "applicability": "Caracterização florestal; não aprovação alimentar",
+      "verificationStatus": "trecho_conferido",
+      "safetyValidation": false
+    }
+  ]
+}

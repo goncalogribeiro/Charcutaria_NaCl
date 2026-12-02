@@ -1,0 +1,253 @@
+{
+  "schemaVersion": 1,
+  "stage": "12A.02E.04",
+  "date": "2026-12-01",
+  "baselineCommit": "42b38b85d6b211ba4908e66e5e1c533692490ee3",
+  "status": "documentary_kinetics_screening_not_process_validation",
+  "sources": [
+    {
+      "id": "FAO_1991",
+      "title": "Guidelines for slaughtering, meat cutting and further processing",
+      "type": "FAO_technical_manual",
+      "url": "https://www.fao.org/4/t0279e/T0279E06.htm",
+      "locator": "Dry sausages §Manufacture, paragraphs on rate of drying, crust formation and internal drying",
+      "reviewStatus": "official_html_relevant_section_read",
+      "support": "Secagem excessivamente rápida pode produzir crosta externa que retarda a secagem interna; ambiente excessivamente úmido favorece crescimento superficial",
+      "limitation": "Manual tecnológico geral, desatualizado em alguns parâmetros; NÃO importar tempos, temperaturas, taxas ou recomendações microbiológicas como regras de processo."
+    },
+    {
+      "id": "FAO_SIMPLE",
+      "title": "Manual on simple methods of meat preservation",
+      "type": "FAO_technical_manual",
+      "url": "https://www.fao.org/4/x6932e/X6932E05.htm",
+      "locator": "Water activity and weight changes during drying",
+      "reviewStatus": "official_html_relevant_section",
+      "support": "Massa perdida e atividade de água atendem a finalidades diferentes, e a secagem deve ser compreendida como histórico de transferência de massa",
+      "limitation": "Exemplos de produtos não validam processos domésticos ou brasileiros."
+    },
+    {
+      "id": "REVIEW_2021",
+      "title": "Drying dynamics of meat highlighting areas of relevance to dry-aging of beef",
+      "type": "peer_reviewed_scientific_review",
+      "url": "https://doi.org/10.1111/1541-4337.12845",
+      "locator": "Abstract and review sections on moisture gradients, drying curves, Fick assumptions",
+      "reviewStatus": "indexed_and_publisher_excerpt",
+      "support": "Revisão distingue gradientes superfície-centro e hipóteses de difusão; transferência para dry aging requer geometria tridimensional, encolhimento e resistência externa",
+      "limitation": "A maior parte da modelagem se refere a carne bovina ou modelos de outros produtos; texto integral não foi auditado linha a linha."
+    },
+    {
+      "id": "REVIEW_HAM_2014",
+      "title": "Manufacture of dry-cured ham: A review. Part 2. Drying kinetics, modeling and equipment",
+      "type": "peer_reviewed_review_institutional_index",
+      "url": "https://www.sintef.no/en/publications/publication/0198cc50009f-d39f1646-3b48-4ebd-be3c-977692da7951/",
+      "locator": "SINTEF publication abstract",
+      "reviewStatus": "institutional_index_abstract_only",
+      "support": "Revisão específica de presuntos secos reúne cinética, modelos e equipamentos, sem inferir que há algoritmo universal",
+      "limitation": "Somente resenha/registro institucional examinado; modelos e resultados quantitativos integrais pendentes."
+    },
+    {
+      "id": "PORK_2011",
+      "title": "Drying modelling of defrosted pork meat under forced convection conditions",
+      "type": "experimental_article_abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21334143/",
+      "locator": "PubMed indexed abstract, four models with/without shrinkage and external mass transfer resistance",
+      "reviewStatus": "indexed_abstract_only",
+      "support": "Resistência externa afeta ajuste dos modelos de secagem de carne suína; estudo compara hipóteses de contração",
+      "limitation": "Texto completo não examinado; não transplantar coeficientes nem recomendar temperatura ou fluxo de ar."
+    },
+    {
+      "id": "BEEF_GEOMETRY_2023",
+      "title": "Influence of meat sample geometry on dehydration dynamics during dry-aging of beef",
+      "type": "experimental_article_abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37207552/",
+      "locator": "PubMed abstract, geometry and spatial measurements of moisture, aw and LF-NMR",
+      "reviewStatus": "indexed_abstract_only",
+      "support": "Geometria interfere na dinâmica de desidratação; estudos medem umidade e aw em posições distintas",
+      "limitation": "Resultados relativos ao dry-aging bovino; não são indicação de procedimento de charcutaria com cura."
+    },
+    {
+      "id": "GOAT_2024",
+      "title": "Mathematical Modeling of Goat Meat Drying Kinetics with Thermal Oscillations",
+      "type": "experimental_article_index",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11640360/",
+      "locator": "Search-index excerpts on temperature measurements, mass composition and model M5",
+      "reviewStatus": "indexed_excerpt_only",
+      "support": "Há estudo específico de carne caprina relacionando temperatura amostral e cinética modelada",
+      "limitation": "Artigo integral não consultado; não inferir desempenho de carne ovina, letalidade, controle de aw ou processo com NaCl."
+    }
+  ],
+  "relations": [
+    {
+      "id": "02E04-R01",
+      "mechanism": "internal_moisture_gradient",
+      "statement": "Durante secagem não homogênea, regiões superficiais podem apresentar menor umidade que o núcleo; a média global ou a perda de massa não comprovam condições internas.",
+      "sourceIds": [
+        "REVIEW_2021",
+        "FAO_1991"
+      ],
+      "extrapolation": "qualitative_mechanism_only"
+    },
+    {
+      "id": "02E04-R02",
+      "mechanism": "case_hardening",
+      "statement": "Secagem superficial excessivamente rápida pode formar crosta endurecida e retardar a migração da água do interior; não é indicador de que o produto está seguro.",
+      "sourceIds": [
+        "FAO_1991"
+      ],
+      "extrapolation": "qualitative_failure_mechanism"
+    },
+    {
+      "id": "02E04-R03",
+      "mechanism": "external_resistance",
+      "statement": "A resistência de transferência de massa entre superfície e ar pode alterar curvas de secagem; modelos sem esse efeito podem ser inadequados no escopo experimental estudado.",
+      "sourceIds": [
+        "PORK_2011",
+        "REVIEW_2021"
+      ],
+      "extrapolation": "contextual_model_only"
+    },
+    {
+      "id": "02E04-R04",
+      "mechanism": "geometry",
+      "statement": "Espessura, formato e orientação das fibras modificam a relação área/volume e o percurso efetivo de transporte; geometria específica importa para modelos.",
+      "sourceIds": [
+        "BEEF_GEOMETRY_2023",
+        "REVIEW_2021"
+      ],
+      "extrapolation": "qualitative_and_species_restricted"
+    },
+    {
+      "id": "02E04-R05",
+      "mechanism": "temperature_and_environment",
+      "statement": "Temperatura, UR, ventilação e histórico de exposição podem alterar fluxos evaporativos e equilíbrio local; não são limiares definidos nesta etapa.",
+      "sourceIds": [
+        "FAO_1991",
+        "FAO_SIMPLE",
+        "REVIEW_2021"
+      ],
+      "extrapolation": "qualitative_mechanism_only"
+    },
+    {
+      "id": "02E04-R06",
+      "mechanism": "shrinkage",
+      "statement": "A contração geométrica durante a desidratação é hipótese relevante em modelos de difusão e impede assumir geometria invariável sem verificação.",
+      "sourceIds": [
+        "PORK_2011",
+        "REVIEW_2021"
+      ],
+      "extrapolation": "model_assumption_only"
+    },
+    {
+      "id": "02E04-R07",
+      "mechanism": "fick_assumptions",
+      "statement": "Coeficientes efetivos de difusão e leis aproximadas exigem condições de contorno, matriz, geometria, temperatura e método de ajuste declarados.",
+      "sourceIds": [
+        "REVIEW_2021",
+        "REVIEW_HAM_2014"
+      ],
+      "extrapolation": "theoretical_scoping_only"
+    },
+    {
+      "id": "02E04-R08",
+      "mechanism": "species_specificity",
+      "statement": "Dados de dry-aging de carne bovina, de secagem caprina, presunto suíno ou embutidos não demonstram equivalência cinética nem segurança para matriz ovina ou magret.",
+      "sourceIds": [
+        "GOAT_2024",
+        "BEEF_GEOMETRY_2023",
+        "REVIEW_HAM_2014"
+      ],
+      "extrapolation": "no_cross_species_parameter_transfer"
+    }
+  ],
+  "monitoring": [
+    {
+      "key": "mass",
+      "unit": "g",
+      "instrument": "balança com identificação e tareamento",
+      "status": "routine_observation",
+      "safetyProxy": false
+    },
+    {
+      "key": "mass_loss_percent",
+      "unit": "%",
+      "instrument": "cálculo documentado sobre duas massas reais",
+      "status": "derived_observation",
+      "safetyProxy": false
+    },
+    {
+      "key": "ambient_temperature",
+      "unit": "°C",
+      "instrument": "termômetro e registro de posição no secador",
+      "status": "routine_observation",
+      "safetyProxy": false
+    },
+    {
+      "key": "relative_humidity",
+      "unit": "%UR",
+      "instrument": "termohigrômetro e registro de posição",
+      "status": "routine_observation",
+      "safetyProxy": false
+    },
+    {
+      "key": "elapsed_time",
+      "unit": "h",
+      "instrument": "registro de intervalo e interrupções",
+      "status": "routine_observation",
+      "safetyProxy": false
+    },
+    {
+      "key": "dimensions",
+      "unit": "mm",
+      "instrument": "régua/paquímetro e região anatômica registrada",
+      "status": "routine_observation",
+      "safetyProxy": false
+    },
+    {
+      "key": "core_surface_aw",
+      "unit": "adimensional",
+      "instrument": "medição específica, amostragem adequada e temperatura documentadas",
+      "status": "conditional_measurement",
+      "safetyProxy": false
+    },
+    {
+      "key": "core_surface_moisture",
+      "unit": "%m/m",
+      "instrument": "análise composicional em localização definida",
+      "status": "conditional_measurement",
+      "safetyProxy": false
+    }
+  ],
+  "requiredResearchDescriptors": [
+    "species",
+    "cut",
+    "piece_geometry",
+    "initial_mass",
+    "measurement_time",
+    "air_temperature_history",
+    "relative_humidity_history",
+    "airflow_description",
+    "ambient_sensor_position",
+    "sample_core_or_surface",
+    "salt_treatment_history",
+    "moisture_measurement_method",
+    "aw_measurement_method",
+    "shrinkage_handling",
+    "model_assumptions",
+    "model_validation_population",
+    "uncertainty"
+  ],
+  "safetyValidation": false,
+  "legalApproval": false,
+  "operationalUse": false,
+  "validatedDryingEndpoint": null,
+  "validatedTimeTemperature": null,
+  "modeledWaterActivity": null,
+  "validatedShelfLife": null,
+  "openQuestions": [
+    "Auditar texto integral das fontes experimentais e extrair condições, dados e limitações",
+    "Distinguir modelo empírico de transferência de massa e prova de segurança microbiológica",
+    "Identificar ensaio acessível somente quando necessário para decisão específica",
+    "Pesquisar efeitos de pele/gordura, desossa e heterogeneidade em magret/peças inteiras",
+    "Cruzar secagem, toxinogênese e cadeia de refrigeração no módulo de barreiras sem prescrever processo"
+  ]
+}

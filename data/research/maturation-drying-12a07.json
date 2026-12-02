@@ -1,0 +1,612 @@
+{
+  "schemaVersion": 1,
+  "stage": "12A.07.01",
+  "asOf": "2026-12-01",
+  "baselineCommit": "07e57930d3c67f2cb8cb007736a8e522af665da6",
+  "status": "12A.07.01_table1_source_reconciled_in_12A.07.02",
+  "sources": [
+    {
+      "id": "BR_SC_SALAMI_2021",
+      "authors": "autores do estudo Detection of Enteric Viruses and Core Microbiome Analysis",
+      "year": 2021,
+      "title": "Detection of Enteric Viruses and Core Microbiome Analysis in Artisanal Colonial Salami-Type Dry-Fermented Sausages from Santa Catarina, Brazil",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8392621/",
+      "type": "Brazil_primary_market_physical_microbiological",
+      "locator": "Table 1, 13 collection sites in Vale do Rio do Peixe (SC), physical-chemical data, ripening times and hazards",
+      "access": "full_HTML_primary",
+      "limitations": "Cross-sectional samples from producers, not longitudinal within-batch curves; no case hardening inference; viral non-detection in sampled items is not viral lethality validation"
+    },
+    {
+      "id": "BR_SABADINI_2001",
+      "authors": "Sabadini, Hubinger, Sobral & Carvalho Jr.",
+      "year": 2001,
+      "title": "Alterações da atividade de água e da cor da carne no processo de elaboração da carne salgada desidratada",
+      "url": "https://new.scielo.br/j/cta/a/byfJBJFDYmpTzWJK8PqHNCJ/?ilang=pt_BR&lang=pt",
+      "type": "Brazil_primary_salted_beef",
+      "locator": "Resumo e resultados: comparação salga seca e úmida, aw 0,79 (10°C) e 0,75 (20°C) ao fim dos experimentos",
+      "access": "full_HTML_primary",
+      "limitations": "Esses valores são resultados de amostras de carne salgada desidratada, não limites gerais ou metas de outras carnes"
+    },
+    {
+      "id": "PATARATA_2022",
+      "authors": "Patarata et al.",
+      "year": 2022,
+      "title": "The Risk of Salt Reduction in Dry-Cured Sausage Assessed by the Influence on Water Activity and the Survival of Salmonella",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8833945/",
+      "type": "primary_challenge_experiment",
+      "locator": "Abstract, Table 1, curves and Salmonella outcomes for eight formulation variants",
+      "access": "full_HTML_primary",
+      "limitations": "Shows fitted aw–mass-loss relationships within specific recipes; does not justify use of mass loss as a universal proxy or certify other products"
+    },
+    {
+      "id": "FAO_SMALL_SCALE",
+      "authors": "FAO",
+      "year": null,
+      "title": "Small-scale sausage production",
+      "url": "https://www.fao.org/4/x6556e/x6556e05.htm",
+      "type": "international_technical_manual",
+      "locator": "Drying: surface protein skin hardening impairs internal moisture migration",
+      "access": "full_HTML_manual",
+      "limitations": "Historical descriptive guidance, no automatic parameters or safe limits for this project"
+    },
+    {
+      "id": "FAO_PRESERVATION",
+      "authors": "FAO",
+      "year": null,
+      "title": "Manual on simple methods of meat preservation",
+      "url": "https://www.fao.org/4/x6932e/X6932E05.htm",
+      "type": "international_technical_manual",
+      "locator": "Water activity and humidity monitoring in meat preservation",
+      "access": "full_HTML_manual",
+      "limitations": "Practical descriptions not validated shelf-life for particular formulation"
+    },
+    {
+      "id": "MEAT_DRY_REVIEW_2022",
+      "authors": "Comprehensive review authors (2022)",
+      "year": 2022,
+      "title": "A comprehensive review of drying meat products and the associated effects and changes",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9742493/",
+      "type": "review",
+      "locator": "Drying physics and influence of temperature, moisture and quality",
+      "access": "full_HTML",
+      "limitations": "Review not an independent experimental replication"
+    },
+    {
+      "id": "DRY_DYNAMICS_2021",
+      "authors": "Drying dynamics of meat review authors (2021)",
+      "year": 2021,
+      "title": "Drying dynamics of meat highlighting areas of relevance to dry-aging of beef",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34601801/",
+      "type": "review",
+      "locator": "Model limitations: three-dimensional geometry, isotropy, shrinkage, internal/external resistances",
+      "access": "PubMed_indexed_summary",
+      "limitations": "Beef dry-aging differs from dry-cured sausages and whole muscle curing"
+    }
+  ],
+  "variables": [
+    {
+      "id": "VAR01",
+      "name": "massa",
+      "symbol": "m",
+      "unit": "g ou kg",
+      "kind": "direct_accessible",
+      "method": "balança identificada e registro em série",
+      "canInfer": [
+        "perda percentual de massa",
+        "rendimento"
+      ],
+      "cannotInfer": [
+        "aw",
+        "pH",
+        "distribuição interna de água",
+        "segurança",
+        "pronto para consumo"
+      ]
+    },
+    {
+      "id": "VAR02",
+      "name": "perda de massa",
+      "symbol": "L",
+      "unit": "% em relação à massa inicial",
+      "kind": "derived_accessible",
+      "method": "L=(m0-mt)/m0×100 (m0>0; mesmo lote e peça)",
+      "canInfer": [
+        "tendência gravimétrica"
+      ],
+      "cannotInfer": [
+        "aw universal",
+        "umidade da matriz",
+        "disponibilidade de água",
+        "letalidade",
+        "vida útil"
+      ]
+    },
+    {
+      "id": "VAR03",
+      "name": "temperatura da câmara",
+      "symbol": "T",
+      "unit": "°C",
+      "kind": "direct_accessible",
+      "method": "termômetro datado/calibrado, posição documentada",
+      "canInfer": [
+        "histórico ambiental"
+      ],
+      "cannotInfer": [
+        "temperatura central",
+        "letalidade sem tempo e medições específicas"
+      ]
+    },
+    {
+      "id": "VAR04",
+      "name": "umidade relativa ambiente",
+      "symbol": "RH",
+      "unit": "%",
+      "kind": "direct_accessible",
+      "method": "higrômetro calibrado e posição documentada",
+      "canInfer": [
+        "condição do ar"
+      ],
+      "cannotInfer": [
+        "aw do centro",
+        "teor de água do alimento"
+      ]
+    },
+    {
+      "id": "VAR05",
+      "name": "velocidade do ar",
+      "symbol": "v",
+      "unit": "m/s",
+      "kind": "optional_instrument",
+      "method": "anemômetro ou caracterização do fluxo com instrumentação adequada",
+      "canInfer": [
+        "condições locais de convecção"
+      ],
+      "cannotInfer": [
+        "umidade do núcleo",
+        "homogeneidade em toda câmara por medição pontual"
+      ]
+    },
+    {
+      "id": "VAR06",
+      "name": "geometria e espessura",
+      "symbol": "d",
+      "unit": "mm",
+      "kind": "direct_accessible",
+      "method": "medição do produto e estado do envoltório",
+      "canInfer": [
+        "contexto qualitativo de transporte"
+      ],
+      "cannotInfer": [
+        "tempo necessário de cura universal"
+      ]
+    },
+    {
+      "id": "VAR07",
+      "name": "tempo e registro de etapa",
+      "symbol": "t",
+      "unit": "h/dias",
+      "kind": "direct_accessible",
+      "method": "carimbo temporal/lote",
+      "canInfer": [
+        "histórico de exposição"
+      ],
+      "cannotInfer": [
+        "maturação concluída",
+        "controle de patógeno"
+      ]
+    },
+    {
+      "id": "VAR08",
+      "name": "atividade de água",
+      "symbol": "aw",
+      "unit": "adimensional",
+      "kind": "requires_suitable_measurement",
+      "method": "medidor apropriado com amostragem e temperatura descritas",
+      "canInfer": [
+        "barreira físico-química no local amostrado"
+      ],
+      "cannotInfer": [
+        "ausência de toxinas preformadas",
+        "ausência de patógenos",
+        "segurança por si só"
+      ]
+    },
+    {
+      "id": "VAR09",
+      "name": "pH",
+      "symbol": "pH",
+      "unit": "adimensional",
+      "kind": "requires_suitable_measurement",
+      "method": "pHmetro adequado à matriz e calibração",
+      "canInfer": [
+        "barreira ácida no material amostrado"
+      ],
+      "cannotInfer": [
+        "conformidade integral"
+      ]
+    },
+    {
+      "id": "VAR10",
+      "name": "NaCl na fase aquosa",
+      "symbol": "WPS",
+      "unit": "% de sal no sistema sal+água",
+      "kind": "requires_composition_measurement",
+      "method": "WPS=100×mNaCl/(mNaCl+mÁgua), baseado em composição medida",
+      "canInfer": [
+        "barreira salina aproximada na fase aquosa em amostra"
+      ],
+      "cannotInfer": [
+        "perfil espacial do sal",
+        "segurança sozinho",
+        "estimativa confiável só pela dosagem original"
+      ]
+    },
+    {
+      "id": "VAR11",
+      "name": "temperatura do núcleo",
+      "symbol": "Ti",
+      "unit": "°C",
+      "kind": "conditional_direct",
+      "method": "sonda e tempo de retenção para processo térmico aplicável",
+      "canInfer": [
+        "histórico térmico central"
+      ],
+      "cannotInfer": [
+        "letalidade sem modelo validado"
+      ]
+    }
+  ],
+  "mechanisms": [
+    {
+      "id": "M01",
+      "name": "evaporação superficial",
+      "drivers": [
+        "temperatura",
+        "RH",
+        "velocidade do ar",
+        "superfície exposta"
+      ],
+      "effect": "fluxo superficial de água para o ar",
+      "failure": "fluxo demasiado rápido pode superar migração de água interna",
+      "sources": [
+        "FAO_SMALL_SCALE",
+        "MEAT_DRY_REVIEW_2022"
+      ]
+    },
+    {
+      "id": "M02",
+      "name": "migração interna de água",
+      "drivers": [
+        "gradiente de atividade química da água",
+        "microestrutura",
+        "temperatura",
+        "espessura",
+        "sal"
+      ],
+      "effect": "transporte entre núcleo e superfície com não uniformidade temporal",
+      "failure": "centro úmido apesar da perda de massa externa",
+      "sources": [
+        "DRY_DYNAMICS_2021",
+        "FAO_SMALL_SCALE"
+      ]
+    },
+    {
+      "id": "M03",
+      "name": "difusão e redistribuição de NaCl",
+      "drivers": [
+        "geometria",
+        "sal disponível",
+        "tempo",
+        "microestrutura",
+        "temperatura"
+      ],
+      "effect": "gradiente local de NaCl pode alterar retenção hídrica e aw",
+      "failure": "superfície salgada não significa concentração homogênea",
+      "sources": [
+        "BR_SABADINI_2001",
+        "PATARATA_2022"
+      ]
+    },
+    {
+      "id": "M04",
+      "name": "endurecimento superficial (case hardening)",
+      "drivers": [
+        "secagem superficial excessiva",
+        "fluxo de ar",
+        "RH",
+        "diferença interior exterior"
+      ],
+      "effect": "camada periférica endurece e retarda migração",
+      "failure": "crosta e núcleo úmido, textura e segurança heterogêneas",
+      "sources": [
+        "FAO_SMALL_SCALE",
+        "DRY_DYNAMICS_2021"
+      ]
+    },
+    {
+      "id": "M05",
+      "name": "variação entre matrizes",
+      "drivers": [
+        "carne inteira versus emulsão",
+        "pH",
+        "teor lipídico",
+        "diâmetro",
+        "tipo de tripa",
+        "teor de NaCl"
+      ],
+      "effect": "aw e secagem não seguem uma única curva universal",
+      "failure": "modelos de uma receita não se transferem sem calibração",
+      "sources": [
+        "PATARATA_2022",
+        "MEAT_DRY_REVIEW_2022"
+      ]
+    }
+  ],
+  "gates": [
+    {
+      "id": "G01",
+      "topic": "mass-loss graph",
+      "allowed": "Registro de massas e L calculado com dado medido",
+      "blocked": "Liberar a partir de uma meta genérica de perda"
+    },
+    {
+      "id": "G02",
+      "topic": "aw",
+      "allowed": "Registrá-la quando medida e contextualizada por matriz e amostragem",
+      "blocked": "Predizer ou preencher automaticamente aw a partir de L"
+    },
+    {
+      "id": "G03",
+      "topic": "salt",
+      "allowed": "Rastrear dose adicionada e teor analítico se houver",
+      "blocked": "Assumir distribuição e WPS pelo sal adicionado"
+    },
+    {
+      "id": "G04",
+      "topic": "case hardening",
+      "allowed": "Registrar sinais físicos e investigar distribuição",
+      "blocked": "Diagnosticar aw central só pela aparência"
+    },
+    {
+      "id": "G05",
+      "topic": "microbiology",
+      "allowed": "Identificar perigos por categoria e validação disponível",
+      "blocked": "Confundir não detecção em poucas amostras com eliminação ou letalidade"
+    },
+    {
+      "id": "G06",
+      "topic": "scope",
+      "allowed": "Separar fermentado, curado inteiro, dessecado bovino, salame e dry-aged",
+      "blocked": "Transferir mesma curva/processo entre famílias"
+    },
+    {
+      "id": "G07",
+      "topic": "storage",
+      "allowed": "Registrar temperatura, embalagem e validade quando fundamentada",
+      "blocked": "Promover estabilidade à temperatura ambiente só porque houve secagem"
+    }
+  ],
+  "brazilEvidence": {
+    "sourceId": "BR_SC_SALAMI_2021",
+    "region": "Vale do Rio do Peixe, SC, Brasil",
+    "productionSites": 13,
+    "tableRowsTranscribed": 13,
+    "tableRows": [
+      {
+        "sampleId": "L01",
+        "ripeningDays": 40,
+        "pH": 5.5,
+        "moisturePct": 30.02,
+        "naclPct": 4.3,
+        "wpsPct": 12.5,
+        "aw": 0.891,
+        "sourceId": "BR_SC_SALAMI_2021",
+        "locator": "Table 1",
+        "isCrossSection": true,
+        "operationalUse": false
+      },
+      {
+        "sampleId": "L02",
+        "ripeningDays": 16,
+        "pH": 6.3,
+        "moisturePct": 50.53,
+        "naclPct": 3.7,
+        "wpsPct": 6.8,
+        "aw": 0.95,
+        "sourceId": "BR_SC_SALAMI_2021",
+        "locator": "Table 1",
+        "isCrossSection": true,
+        "operationalUse": false
+      },
+      {
+        "sampleId": "L03",
+        "ripeningDays": 1,
+        "pH": 6.1,
+        "moisturePct": 51.14,
+        "naclPct": 3.17,
+        "wpsPct": 5.8,
+        "aw": 0.957,
+        "sourceId": "BR_SC_SALAMI_2021",
+        "locator": "Table 1",
+        "isCrossSection": true,
+        "operationalUse": false
+      },
+      {
+        "sampleId": "L04",
+        "ripeningDays": 7,
+        "pH": 5.1,
+        "moisturePct": 30.2,
+        "naclPct": 6.15,
+        "wpsPct": 16.9,
+        "aw": 0.829,
+        "sourceId": "BR_SC_SALAMI_2021",
+        "locator": "Table 1",
+        "isCrossSection": true,
+        "operationalUse": false
+      },
+      {
+        "sampleId": "L05",
+        "ripeningDays": 2,
+        "pH": 5.8,
+        "moisturePct": 50.22,
+        "naclPct": 4.2,
+        "wpsPct": 7.7,
+        "aw": 0.943,
+        "sourceId": "BR_SC_SALAMI_2021",
+        "locator": "Table 1",
+        "isCrossSection": true,
+        "operationalUse": false
+      },
+      {
+        "sampleId": "L06",
+        "ripeningDays": 9,
+        "pH": 5.5,
+        "moisturePct": 41.03,
+        "naclPct": 4.32,
+        "wpsPct": 9.5,
+        "aw": 0.927,
+        "sourceId": "BR_SC_SALAMI_2021",
+        "locator": "Table 1",
+        "isCrossSection": true,
+        "operationalUse": false
+      },
+      {
+        "sampleId": "L07",
+        "ripeningDays": 12,
+        "pH": 6.4,
+        "moisturePct": 40.85,
+        "naclPct": 4.75,
+        "wpsPct": 10.4,
+        "aw": 0.917,
+        "sourceId": "BR_SC_SALAMI_2021",
+        "locator": "Table 1",
+        "isCrossSection": true,
+        "operationalUse": false
+      },
+      {
+        "sampleId": "L08",
+        "ripeningDays": 6,
+        "pH": 5.6,
+        "moisturePct": 38.1,
+        "naclPct": 3.01,
+        "wpsPct": 7.3,
+        "aw": 0.946,
+        "sourceId": "BR_SC_SALAMI_2021",
+        "locator": "Table 1",
+        "isCrossSection": true,
+        "operationalUse": false
+      },
+      {
+        "sampleId": "L09",
+        "ripeningDays": 6,
+        "pH": 6,
+        "moisturePct": 56.69,
+        "naclPct": 4.18,
+        "wpsPct": 6.9,
+        "aw": 0.949,
+        "sourceId": "BR_SC_SALAMI_2021",
+        "locator": "Table 1",
+        "isCrossSection": true,
+        "operationalUse": false
+      },
+      {
+        "sampleId": "L10",
+        "ripeningDays": 16,
+        "pH": 6,
+        "moisturePct": 28.48,
+        "naclPct": 5.04,
+        "wpsPct": 15,
+        "aw": 0.857,
+        "sourceId": "BR_SC_SALAMI_2021",
+        "locator": "Table 1",
+        "isCrossSection": true,
+        "operationalUse": false
+      },
+      {
+        "sampleId": "L11",
+        "ripeningDays": 2,
+        "pH": 6,
+        "moisturePct": 43.22,
+        "naclPct": 4.49,
+        "wpsPct": 9.4,
+        "aw": 0.928,
+        "sourceId": "BR_SC_SALAMI_2021",
+        "locator": "Table 1",
+        "isCrossSection": true,
+        "operationalUse": false
+      },
+      {
+        "sampleId": "L12",
+        "ripeningDays": 10,
+        "pH": 5.7,
+        "moisturePct": 39.02,
+        "naclPct": 4.92,
+        "wpsPct": 11.2,
+        "aw": 0.908,
+        "sourceId": "BR_SC_SALAMI_2021",
+        "locator": "Table 1",
+        "isCrossSection": true,
+        "operationalUse": false
+      },
+      {
+        "sampleId": "L13",
+        "ripeningDays": 7,
+        "pH": 5.4,
+        "moisturePct": 39.06,
+        "naclPct": 4.41,
+        "wpsPct": 10.1,
+        "aw": 0.92,
+        "sourceId": "BR_SC_SALAMI_2021",
+        "locator": "Table 1, MDPI Foods 10(8),1957",
+        "isCrossSection": true,
+        "operationalUse": false
+      }
+    ],
+    "methodNote": "Tabela 1 original (Degenhardt et al. 2021), conferida diretamente na publicação MDPI, completa com 13 locais. Corte transversal entre estabelecimentos, NÃO série longitudinal da maturação.",
+    "hasTimeSeries": false,
+    "canDeriveAwFromWeightLoss": false,
+    "requiredNitriteStatus": "Study reports NaNO2 in preparations, cannot call NaCl-only product.",
+    "sourceTableVerification": "primary_MDPI_Foods_2021_Table_1_all_13_rows",
+    "warning": "NaCl, WPS, aw e pH não são critérios individuais suficientes de inocuidade; NO2 foi usado segundo o método do estudo."
+  },
+  "brasilSaltStudy": {
+    "sourceId": "BR_SABADINI_2001",
+    "sample": "carne bovina salgada desidratada",
+    "reportedEndAwByCondition": [
+      {
+        "temperatureC": 10,
+        "aw": 0.79
+      },
+      {
+        "temperatureC": 20,
+        "aw": 0.75
+      }
+    ],
+    "meaning": "experimental endpoint only, not target threshold",
+    "operationalUse": false
+  },
+  "guardrails": [
+    "P51_moisture_aw_RH_massloss_distinct",
+    "P52_aw_alone_not_safety",
+    "P53_no_aw_prediction_from_massloss",
+    "P54_hazard_specific_hurdles",
+    "P56_practical_monitoring_with_unmeasured_flags",
+    "P58_case_hardening_and_internal_gradients",
+    "no_universal_humidity_temperature_time_criteria",
+    "no_recipe_no_process_no_shelf_life",
+    "Brazil_SC_salumi_cross_section_not_longitudinal"
+  ],
+  "scienceValidated": false,
+  "safetyValidation": false,
+  "legalApproval": false,
+  "operationalUse": false,
+  "approvedProcess": null,
+  "approvedAw": null,
+  "approvedHumidity": null,
+  "approvedTemperature": null,
+  "approvedTime": null,
+  "approvedWeightLoss": null,
+  "approvedShelfLife": null,
+  "validatedModel": null,
+  "nextStage": "12A.07.02"
+}

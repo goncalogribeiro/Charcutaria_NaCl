@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "stage": "12A.07.06",
+  "asOf": "2026-12-01",
+  "baselineCommit": "e7de91cc1e8e0dc9bbf4dae7cf5ef7dd7b2da479",
+  "scope": "single_piece_gravimetric_data_lineage",
+  "requirements": [
+    "piece_id_same_for_initial_and_current",
+    "initial_mass_datetime_and_instrument",
+    "current_datetime_and_instrument",
+    "current_not_prior_to_initial",
+    "no_cross_piece_aggregation"
+  ],
+  "prototypeOnly": true,
+  "mainAppModified": false,
+  "pwaModified": false,
+  "persistenceEnabled": false,
+  "scienceValidated": false,
+  "safetyValidation": false,
+  "legalApproval": false,
+  "operationalUse": false,
+  "autoRelease": false,
+  "approvedWeightLoss": null,
+  "approvedAw": null,
+  "approvedShelfLife": null,
+  "openIssues": [
+    "instrument_identity_self_reported",
+    "no_material_sample_authentication",
+    "screenreader_experimental_test_pending",
+    "same_timestamp_duplicates_not_reconciled"
+  ]
+}

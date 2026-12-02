@@ -1,0 +1,939 @@
+{
+  "schemaVersion": 1,
+  "stage": "12A.06.01",
+  "date": "2026-12-01",
+  "baselineCommit": "9c5f3e0b57711c7a7bd36713c3c4c712fa970a41",
+  "status": "documentary_process_flow_hazard_mapping_without_process_parameters",
+  "taxonomy": "C0 indeterminado; C1 NaCl; C2 convencional; C3 vegetal indireta; C4 outras barreiras",
+  "sources": [
+    {
+      "id": "FSIS_2023",
+      "issuer": "USDA-FSIS",
+      "year": 2023,
+      "title": "Ready-to-Eat Fermented, Salt-Cured, and Dried Products Guideline",
+      "url": "https://fsistraining.fsis.usda.gov/pluginfile.php/34201/mod_resource/content/1/FSIS%20Ready-to-Eat%20Fermented%2C%20Salt-Cured%2C%20and%20Dried%20Products%20Guideline%20.pdf",
+      "locator": "p. impressa 10–12, tabela 1, dois elementos de validação, perigos por produto; texto PDF aberto, imagem pela ferramenta indisponível nesta sessão",
+      "access": "official_pdf_text_relevant_sections_read",
+      "caution": "Requisitos de desempenho EUA não são automaticamente válidos no Brasil; sem importação de valores."
+    },
+    {
+      "id": "FSIS_2021B",
+      "issuer": "USDA-FSIS",
+      "year": 2021,
+      "title": "Stabilization Guideline for Meat and Poultry Products (Revised Appendix B)",
+      "url": "https://fsistraining.fsis.usda.gov/pluginfile.php/17042/mod_resource/content/2/Appendix-B.pdf",
+      "locator": "p. impressa 5–6; estabilização e resfriamento de cozidos/parcialmente cozidos",
+      "access": "official_pdf_text_relevant_sections_read",
+      "caution": "Processo de estabilização é diferente de letalidade e demanda parâmetros próprios; exemplos numéricos EUA não migrados."
+    },
+    {
+      "id": "FAO_DRY",
+      "issuer": "FAO",
+      "year": null,
+      "title": "Manual on simple methods of meat preservation — drying and salting",
+      "url": "https://www.fao.org/4/x6932e/X6932E02.htm",
+      "locator": "seções de secagem, salga, cura e defumação",
+      "access": "official_html_relevant_sections",
+      "caution": "Manual geral descreve processos, não libera produto específico."
+    },
+    {
+      "id": "FAO_HEAT",
+      "issuer": "FAO",
+      "year": null,
+      "title": "Manual on simple methods of meat preservation — thermal treatment",
+      "url": "https://www.fao.org/4/x6932e/X6932E03.htm",
+      "locator": "seções de processos térmicos de produtos cárneos",
+      "access": "official_html_relevant_sections",
+      "caution": "Cocção/pasteurização não equivale a esterilidade; embalagem e resfriamento requerem avaliação."
+    },
+    {
+      "id": "FAO_PACK",
+      "issuer": "FAO",
+      "year": null,
+      "title": "Manual on simple methods of meat preservation — packaging and storage",
+      "url": "https://www.fao.org/4/x6932e/X6932E04.htm",
+      "locator": "embalagem, conservação e contaminação durante distribuição",
+      "access": "official_html_relevant_sections",
+      "caution": "Vácuo sozinho não cria segurança microbiológica nem validade."
+    },
+    {
+      "id": "FAO_QC",
+      "issuer": "FAO",
+      "year": null,
+      "title": "Manual on simple methods of meat preservation — quality control",
+      "url": "https://www.fao.org/4/x6932e/X6932E05.htm",
+      "locator": "controle acessível e necessidade de análises específicas para toxinas/resíduos",
+      "access": "official_html_relevant_sections",
+      "caution": "Instrumentos de campo não substituem laboratório quando o desfecho requer medição."
+    },
+    {
+      "id": "CODEX_HACCP",
+      "issuer": "Codex/FAO",
+      "year": null,
+      "title": "General Principles of Food Hygiene — HACCP principles and verification of flow diagrams (older online text)",
+      "url": "https://www.fao.org/4/w6419e/w6419e03.htm",
+      "locator": "construção do fluxograma pela equipe APPCC, validação, verificação e atualização",
+      "access": "official_html_older_text",
+      "caution": "Versão online histórica, texto atualizado da CXC 1-1969 requer confirmação; guia metodológico, não norma brasileira atual."
+    },
+    {
+      "id": "MAPA_IN92",
+      "issuer": "MAPA",
+      "year": 2020,
+      "title": "IN 92/2020 — charque e carne salgada curada dessecada",
+      "url": "https://www.gov.br/agricultura/pt-br/assuntos/inspecao/produtos-animal/legislacao/IN922020RTCharqueCarneSalgadaMidoSalgado.pdf",
+      "locator": "arts. 4º e 16 conforme auditoria 12A.02C.02",
+      "access": "official_pdf_selected_prior_review",
+      "caution": "Regras RTIQ variam por identidade; não validar perigos por cumprir nome."
+    },
+    {
+      "id": "MAPA_IN22",
+      "issuer": "MAPA",
+      "year": 2000,
+      "title": "IN 22/2000 — copa, salame e presuntos crus",
+      "url": "https://www.gov.br/agricultura/pt-br/assuntos/inspecao/produtos-animal/legislacao/IN222000RTsalamesalaminhocopaprescrupresparmalingcolpepperoni.pdf/@@download/file",
+      "locator": "anexos I, III, IV, V conforme auditoria 12A.02C.02",
+      "access": "official_pdf_selected_prior_review",
+      "caution": "Salame não é presunto cru; parâmetros e exigências de cura próprios."
+    },
+    {
+      "id": "ANVISA_724",
+      "issuer": "Anvisa",
+      "year": 2022,
+      "title": "RDC 724/2022 e IN 161/2022 — padrões microbiológicos",
+      "url": "https://www.gov.br/anvisa/pt-br/assuntos/alimentos/seguranca-de-alimentos/controle-de-micro-organismos",
+      "locator": "portal Anvisa sobre padrões microbiológicos, atos referidos em auditoria 12A.02E.07",
+      "access": "official_portal_prior_audit",
+      "caution": "Padrões por categoria e alterações não foram revalidados integralmente nesta etapa."
+    }
+  ],
+  "operations": [
+    {
+      "id": "OP01",
+      "name": "recebimento/seleção de matéria-prima",
+      "category": "preprocess",
+      "mechanisms": [
+        "origem e contaminação inicial"
+      ],
+      "hazards": [
+        "Salmonella",
+        "STEC quando bovinos",
+        "Listeria",
+        "S. aureus",
+        "Trichinella quando aplicável"
+      ],
+      "records": [
+        "identidade",
+        "procedência",
+        "temperatura de recebimento",
+        "lote",
+        "integridade"
+      ],
+      "requiresValidation": [
+        "aceitação legal",
+        "risco por espécie"
+      ],
+      "sources": [
+        "CODEX_HACCP",
+        "FAO_QC"
+      ]
+    },
+    {
+      "id": "OP02",
+      "name": "corte, toalete e preparo geométrico",
+      "category": "preprocess",
+      "mechanisms": [
+        "área superficial e heterogeneidade",
+        "risco de recontaminação"
+      ],
+      "hazards": [
+        "contaminação cruzada",
+        "gradientes de água e sal"
+      ],
+      "records": [
+        "peça",
+        "espessura e geometria",
+        "higiene",
+        "tempo exposto"
+      ],
+      "requiresValidation": [
+        "equivalência geométrica com suporte científico"
+      ],
+      "sources": [
+        "FAO_DRY",
+        "FSIS_2023"
+      ]
+    },
+    {
+      "id": "OP03",
+      "name": "moagem, embutimento e manipulação",
+      "category": "preprocess",
+      "mechanisms": [
+        "redistribuição microbiológica",
+        "maior área superficial"
+      ],
+      "hazards": [
+        "patógenos distribuídos no interior",
+        "recontaminação"
+      ],
+      "records": [
+        "estrutura moída ou inteira",
+        "equipamento",
+        "higiene",
+        "temperatura e tempo"
+      ],
+      "requiresValidation": [
+        "matriz moída e controle da operação"
+      ],
+      "sources": [
+        "FSIS_2023",
+        "CODEX_HACCP"
+      ]
+    },
+    {
+      "id": "OP04",
+      "name": "salga seca",
+      "category": "solute",
+      "mechanisms": [
+        "difusão de NaCl e redução potencial de aw"
+      ],
+      "hazards": [
+        "gradientes de concentração",
+        "sal insuficiente no centro",
+        "patógenos antes de a barreira estabelecer"
+      ],
+      "records": [
+        "identidade do sal",
+        "distribuição/cobertura",
+        "geometria",
+        "tempo",
+        "temperatura"
+      ],
+      "requiresValidation": [
+        "concentração na fase aquosa quando pertinente",
+        "cinética por peça"
+      ],
+      "sources": [
+        "FAO_DRY",
+        "FSIS_2023"
+      ]
+    },
+    {
+      "id": "OP05",
+      "name": "salga em equilíbrio",
+      "category": "solute",
+      "mechanisms": [
+        "transferência de soluto dependente de massa, composição e tempo"
+      ],
+      "hazards": [
+        "desigualdade de difusão",
+        "dependência de aw real"
+      ],
+      "records": [
+        "massa das partes e lotes",
+        "geometria",
+        "temperatura",
+        "histórico de contato"
+      ],
+      "requiresValidation": [
+        "homogeneidade e sal efetivo",
+        "não usar percentual de sal como prova automática"
+      ],
+      "sources": [
+        "FSIS_2023",
+        "FAO_DRY"
+      ]
+    },
+    {
+      "id": "OP06",
+      "name": "salmoura/imersão",
+      "category": "solute",
+      "mechanisms": [
+        "transferência de soluto em meio líquido"
+      ],
+      "hazards": [
+        "contaminação de salmoura",
+        "difusão desigual",
+        "tempo sem barreira"
+      ],
+      "records": [
+        "origem salmoura",
+        "qualidade da água",
+        "temperatura",
+        "renovação",
+        "geometria"
+      ],
+      "requiresValidation": [
+        "controle microbiológico da salmoura",
+        "concentração por tecido"
+      ],
+      "sources": [
+        "FAO_DRY",
+        "CODEX_HACCP"
+      ]
+    },
+    {
+      "id": "OP07",
+      "name": "cura convencional C2",
+      "category": "curing",
+      "mechanisms": [
+        "nitrito/nitrato condicionais ao RTIQ e à matriz"
+      ],
+      "hazards": [
+        "botulismo se barreiras inadequadas",
+        "dose/composição incorreta",
+        "N-nitrosos"
+      ],
+      "records": [
+        "INS e concentração declarados",
+        "lote",
+        "forma de uso",
+        "função"
+      ],
+      "requiresValidation": [
+        "legalidade da categoria",
+        "efeito para perigo e produto",
+        "added versus residual"
+      ],
+      "sources": [
+        "MAPA_IN22",
+        "MAPA_IN92",
+        "FSIS_2023"
+      ]
+    },
+    {
+      "id": "OP08",
+      "name": "cura vegetal indireta C3 (hipótese)",
+      "category": "curing",
+      "mechanisms": [
+        "nitrato/nitrito oriundos da planta sob transformação"
+      ],
+      "hazards": [
+        "variabilidade",
+        "conversão incompleta",
+        "falsa impressão sem nitrito",
+        "inadequação legal"
+      ],
+      "records": [
+        "espécie e tecido botânico",
+        "preparo",
+        "conversão",
+        "teor por lote"
+      ],
+      "requiresValidation": [
+        "autorização concreta",
+        "desfecho microbiológico",
+        "química do extrato"
+      ],
+      "sources": [
+        "FSIS_2023",
+        "CODEX_HACCP"
+      ]
+    },
+    {
+      "id": "OP09",
+      "name": "fermentação de embutidos",
+      "category": "fermentation",
+      "mechanisms": [
+        "acidificação dependente de cultura e processo",
+        "competição microbiana"
+      ],
+      "hazards": [
+        "S. aureus antes da acidificação",
+        "Salmonella e STEC sobreviventes",
+        "botulismo por múltiplas barreiras"
+      ],
+      "records": [
+        "cultura declarada",
+        "história de pH",
+        "temperatura",
+        "tempo",
+        "diâmetro"
+      ],
+      "requiresValidation": [
+        "trajetória de acidificação",
+        "letalidade real",
+        "controle de toxina"
+      ],
+      "sources": [
+        "FSIS_2023"
+      ]
+    },
+    {
+      "id": "OP10",
+      "name": "secagem/desidratação",
+      "category": "drying",
+      "mechanisms": [
+        "fluxo de água",
+        "redução potencial de aw"
+      ],
+      "hazards": [
+        "endurecimento superficial",
+        "centro úmido",
+        "toxinas pré-formadas",
+        "contaminação"
+      ],
+      "records": [
+        "massa",
+        "UR",
+        "temperatura",
+        "ventilação",
+        "geometria",
+        "amostragem aw quando necessária"
+      ],
+      "requiresValidation": [
+        "atividade de água validada",
+        "condição de todo processo",
+        "homogeneidade"
+      ],
+      "sources": [
+        "FAO_DRY",
+        "FSIS_2023"
+      ]
+    },
+    {
+      "id": "OP11",
+      "name": "defumação a frio (estudo posterior 12A.05)",
+      "category": "smoking",
+      "mechanisms": [
+        "depósito de compostos de fumaça",
+        "modificação sensorial"
+      ],
+      "hazards": [
+        "HAPs",
+        "exposição prolongada sem etapa letal",
+        "recontaminação"
+      ],
+      "records": [
+        "origem lenhosa",
+        "equipamento",
+        "temperatura",
+        "tempo",
+        "contato"
+      ],
+      "requiresValidation": [
+        "controle HAPs",
+        "ausência de suposta letalidade",
+        "higiene"
+      ],
+      "sources": [
+        "FAO_DRY",
+        "FSIS_2023"
+      ]
+    },
+    {
+      "id": "OP12",
+      "name": "defumação a quente",
+      "category": "smoking",
+      "mechanisms": [
+        "fumaça e potencial aporte térmico"
+      ],
+      "hazards": [
+        "aquecimento insuficiente",
+        "HAPs",
+        "recontaminação"
+      ],
+      "records": [
+        "temperatura real no centro",
+        "histórico",
+        "origem fumaça"
+      ],
+      "requiresValidation": [
+        "letalidade validada se alegada",
+        "estabilização posterior"
+      ],
+      "sources": [
+        "FAO_DRY",
+        "FAO_HEAT"
+      ]
+    },
+    {
+      "id": "OP13",
+      "name": "cocção/tratamento térmico",
+      "category": "thermal",
+      "mechanisms": [
+        "letalidade por combinação validada de tempo e temperatura"
+      ],
+      "hazards": [
+        "letalidade insuficiente",
+        "gradientes em peça",
+        "Trichinella onde aplicável"
+      ],
+      "records": [
+        "temperatura interna validada",
+        "histórico térmico",
+        "geometria",
+        "instrumento"
+      ],
+      "requiresValidation": [
+        "letalidade para patógenos relevantes",
+        "posição do sensor"
+      ],
+      "sources": [
+        "FAO_HEAT",
+        "FSIS_2021B"
+      ]
+    },
+    {
+      "id": "OP14",
+      "name": "resfriamento e estabilização",
+      "category": "thermal",
+      "mechanisms": [
+        "limitar crescimento de microrganismos esporulados após aquecimento"
+      ],
+      "hazards": [
+        "C. perfringens",
+        "C. botulinum",
+        "zona térmica favorável"
+      ],
+      "records": [
+        "curva de resfriamento",
+        "geometria",
+        "equipamento",
+        "embalagem"
+      ],
+      "requiresValidation": [
+        "estabilização específica independentemente da cocção"
+      ],
+      "sources": [
+        "FSIS_2021B"
+      ]
+    },
+    {
+      "id": "OP15",
+      "name": "maturação",
+      "category": "aging",
+      "mechanisms": [
+        "transformações proteolíticas/lipolíticas e transporte de massa"
+      ],
+      "hazards": [
+        "mofo indesejado",
+        "contaminação",
+        "gradientes de secagem"
+      ],
+      "records": [
+        "tempo",
+        "temperatura",
+        "UR",
+        "perda de massa",
+        "superfície e centro"
+      ],
+      "requiresValidation": [
+        "microbiota e secagem",
+        "condição final e trajetória"
+      ],
+      "sources": [
+        "FAO_DRY",
+        "FSIS_2023"
+      ]
+    },
+    {
+      "id": "OP16",
+      "name": "embalagem/armazenamento/distribuição",
+      "category": "postprocess",
+      "mechanisms": [
+        "atmosfera e cadeia de conservação"
+      ],
+      "hazards": [
+        "Listeria pós-processo",
+        "botulismo em embalagem pouco oxigenada",
+        "crescimento residual"
+      ],
+      "records": [
+        "tipo de embalagem",
+        "temperatura",
+        "lote",
+        "destino",
+        "vida útil aprovada se houver"
+      ],
+      "requiresValidation": [
+        "estabilidade no prazo",
+        "perigos sob embalagem real"
+      ],
+      "sources": [
+        "FAO_PACK",
+        "FSIS_2023"
+      ]
+    }
+  ],
+  "flowFamilies": [
+    {
+      "id": "F01",
+      "family": "peça inteira salgada e dessecada",
+      "examples": [
+        "charque",
+        "carne salgada curada dessecada"
+      ],
+      "sequence": [
+        "OP01",
+        "OP02",
+        "OP04",
+        "OP10",
+        "OP16"
+      ],
+      "branches": [
+        {
+          "condition": "identidade carne salgada curada dessecada exige agentes de cura no RTIQ",
+          "insert": "OP07",
+          "placement": "antes_de_OP10",
+          "status": "documentary_conditional"
+        }
+      ],
+      "consumptionStatus": "requires_product_specific_determination",
+      "essentialHazards": [
+        "C. botulinum",
+        "S. aureus enterotoxina",
+        "Salmonella",
+        "STEC",
+        "Listeria"
+      ],
+      "limitations": [
+        "C1 não atende automaticamente à identidade curada dessecada",
+        "perda de massa não é aw"
+      ]
+    },
+    {
+      "id": "F02",
+      "family": "músculo inteiro maturado",
+      "examples": [
+        "presunto cru",
+        "presunto tipo Parma",
+        "copa"
+      ],
+      "sequence": [
+        "OP01",
+        "OP02",
+        "OP04",
+        "OP10",
+        "OP15",
+        "OP16"
+      ],
+      "branches": [
+        {
+          "condition": "RTIQ copa exige nitrito e/ou nitrato; requisitos diferem para presunto cru e Parma",
+          "insert": "OP07",
+          "placement": "após_OP04",
+          "status": "documentary_conditional"
+        }
+      ],
+      "consumptionStatus": "RTE_only_if_validated",
+      "essentialHazards": [
+        "C. botulinum",
+        "S. aureus enterotoxina",
+        "Salmonella",
+        "Listeria"
+      ],
+      "limitations": [
+        "exigência específica por denominação",
+        "difusão no centro/face"
+      ]
+    },
+    {
+      "id": "F03",
+      "family": "embutido fermentado/seco",
+      "examples": [
+        "salame"
+      ],
+      "sequence": [
+        "OP01",
+        "OP03",
+        "OP07",
+        "OP09",
+        "OP10",
+        "OP16"
+      ],
+      "branches": [
+        {
+          "condition": "experimento com cura vegetal indireta necessita autorização específica e não supre automaticamente exigência do RTIQ",
+          "insert": "OP08",
+          "placement": "only_alternative_research_not_operational",
+          "status": "research_only"
+        }
+      ],
+      "consumptionStatus": "RTE_only_if_validated",
+      "essentialHazards": [
+        "Salmonella",
+        "STEC",
+        "S. aureus enterotoxina",
+        "C. botulinum",
+        "Listeria"
+      ],
+      "limitations": [
+        "pH final não prova curva de acidificação",
+        "letalidade não inferida de secagem"
+      ]
+    },
+    {
+      "id": "F04",
+      "family": "cárneo cozido e resfriado",
+      "examples": [
+        "presunto cozido",
+        "frankfurter"
+      ],
+      "sequence": [
+        "OP01",
+        "OP03",
+        "OP13",
+        "OP14",
+        "OP16"
+      ],
+      "branches": [
+        {
+          "condition": "salga, mistura e cura convencional dependem da identidade exata e da autorização",
+          "insert": "OP07",
+          "placement": "antes_de_OP13",
+          "status": "documentary_conditional"
+        }
+      ],
+      "consumptionStatus": "RTE_only_if_lethality_and_postprocess_validated",
+      "essentialHazards": [
+        "Salmonella",
+        "Listeria",
+        "C. perfringens",
+        "C. botulinum"
+      ],
+      "limitations": [
+        "cocção e resfriamento são gates distintos",
+        "vácuo não esteriliza"
+      ]
+    },
+    {
+      "id": "F05",
+      "family": "produto de ave com pele/gordura",
+      "examples": [
+        "magret/peito de ave"
+      ],
+      "sequence": [
+        "OP01",
+        "OP02",
+        "OP04",
+        "OP10",
+        "OP16"
+      ],
+      "branches": [
+        {
+          "condition": "consumo com cocção exige plano térmico avaliado",
+          "insert": "OP13",
+          "placement": "before_consumption_when_relevant",
+          "status": "consumption_conditional"
+        }
+      ],
+      "consumptionStatus": "not_demonstrated_RTE",
+      "essentialHazards": [
+        "Salmonella",
+        "Listeria",
+        "C. botulinum"
+      ],
+      "limitations": [
+        "pele/gordura afetam difusão",
+        "sem importar parâmetros suínos"
+      ]
+    },
+    {
+      "id": "F06",
+      "family": "cárneo ovino seco ou com dessalga e cocção",
+      "examples": [
+        "manta ovina",
+        "Pinnekjøtt"
+      ],
+      "sequence": [
+        "OP01",
+        "OP02",
+        "OP04",
+        "OP10",
+        "OP16"
+      ],
+      "branches": [
+        {
+          "condition": "Pinnekjøtt requer dessalga/cocção no consumo",
+          "insert": "OP13",
+          "placement": "pre_consumption_after_desalting_not_described_in_steps",
+          "status": "consumption_conditional"
+        }
+      ],
+      "consumptionStatus": "not_demonstrated_RTE",
+      "essentialHazards": [
+        "Salmonella",
+        "S. aureus enterotoxina",
+        "C. botulinum"
+      ],
+      "limitations": [
+        "identidade brasileira de produto estrangeiro pendente",
+        "salga não implica estabilidade ambiente"
+      ]
+    },
+    {
+      "id": "F07",
+      "family": "defumado sem ou com aporte térmico",
+      "examples": [
+        "peça defumada a frio",
+        "peça defumada a quente"
+      ],
+      "sequence": [
+        "OP01",
+        "OP02",
+        "OP11",
+        "OP16"
+      ],
+      "branches": [
+        {
+          "condition": "uso a quente pode incluir OP12 e tratamento térmico comprovado OP13 quando aplicável",
+          "insert": "OP12",
+          "placement": "instead_of_OP11",
+          "status": "study_12A05_pending"
+        }
+      ],
+      "consumptionStatus": "cannot_infer_from_smoke_label",
+      "essentialHazards": [
+        "C. botulinum",
+        "Listeria",
+        "Salmonella",
+        "HAPs"
+      ],
+      "limitations": [
+        "defumação fria não é etapa letal presumida",
+        "espécie lenhosa e HAPs pendentes"
+      ]
+    },
+    {
+      "id": "F08",
+      "family": "produto fresco submetido a cocção pelo consumidor",
+      "examples": [
+        "embutido fresco"
+      ],
+      "sequence": [
+        "OP01",
+        "OP03",
+        "OP16"
+      ],
+      "branches": [
+        {
+          "condition": "necessita tratamento térmico adequado antes do consumo",
+          "insert": "OP13",
+          "placement": "consumer_phase_not_currently_validated",
+          "status": "requires_cooking_label"
+        }
+      ],
+      "consumptionStatus": "requires_cooking",
+      "essentialHazards": [
+        "Salmonella",
+        "STEC",
+        "Listeria",
+        "contaminação cruzada"
+      ],
+      "limitations": [
+        "não classificar como RTE",
+        "temperatura de armazenamento necessária conforme produto"
+      ]
+    }
+  ],
+  "gates": [
+    {
+      "id": "G1",
+      "type": "legal",
+      "question": "Qual denominação legal, RTIQ, agente de cura exigido ou permitido e inspeção competente?",
+      "evidence": "ato vigente e enquadramento por espécie e categoria",
+      "unknownEffect": "hold"
+    },
+    {
+      "id": "G2",
+      "type": "species_and_geometry",
+      "question": "Qual espécie, corte, osso, pele, gordura, moído/inteiro, dimensão e lote?",
+      "evidence": "identificação física/registro",
+      "unknownEffect": "hold"
+    },
+    {
+      "id": "G3",
+      "type": "hygiene",
+      "question": "Qual contaminação inicial e risco de multiplicação/manipulação até a primeira barreira?",
+      "evidence": "procedência, higiene, registros e suporte por perigo",
+      "unknownEffect": "hold"
+    },
+    {
+      "id": "G4",
+      "type": "hurdles",
+      "question": "Como variam aw, sal na fase aquosa, pH, temperatura e tempo ao longo do processo?",
+      "evidence": "histórico e medição apropriada por matriz",
+      "unknownEffect": "hold"
+    },
+    {
+      "id": "G5",
+      "type": "lethality",
+      "question": "Há tratamento letal comprovado para espécie e patógenos-alvo se o consumo for RTE?",
+      "evidence": "suporte científico + demonstração execução",
+      "unknownEffect": "hold"
+    },
+    {
+      "id": "G6",
+      "type": "stabilization",
+      "question": "Em cozidos, o resfriamento limita crescimento de esporulados conforme método validado?",
+      "evidence": "curva temporal de temperatura + evidência específica",
+      "unknownEffect": "hold"
+    },
+    {
+      "id": "G7",
+      "type": "toxins",
+      "question": "É demonstrado que toxinas não se formam antes de as barreiras se estabelecerem?",
+      "evidence": "validação de processo por perigo e fase",
+      "unknownEffect": "hold"
+    },
+    {
+      "id": "G8",
+      "type": "packaging",
+      "question": "Embalagem, oxigênio, recontaminação e armazenamento estão contemplados?",
+      "evidence": "embalagem, cadeia fria, validade e controle ambiental",
+      "unknownEffect": "hold"
+    },
+    {
+      "id": "G9",
+      "type": "chemical",
+      "question": "Nitrito/nitrato, N-nitrosos, madeira e HAPs foram avaliados se relevantes?",
+      "evidence": "fonte química/RTIQ/estudos aplicáveis",
+      "unknownEffect": "hold"
+    },
+    {
+      "id": "G10",
+      "type": "method",
+      "question": "Qual método, amostragem, instrumentos e incerteza permitem a alegação de segurança?",
+      "evidence": "plano de medição e rastreabilidade",
+      "unknownEffect": "hold"
+    }
+  ],
+  "crossCuttingGuards": [
+    "moisture_content_not_water_activity",
+    "mass_loss_not_water_activity",
+    "RH_not_product_aw",
+    "cooking_lethality_not_cooling_stabilization",
+    "RTE_requires_product_specific_validation",
+    "smoking_is_not_automatic_lethality",
+    "final_aw_not_previous_toxin_prevention",
+    "vacuum_is_not_sterility",
+    "mandatory_curing_agent_RTIQ_not_omittable_by_analogy",
+    "foreign_guideline_not_Brazilian_rule",
+    "design_scientific_support_not_execution_validation",
+    "unknown_parameters_do_not_become_zero"
+  ],
+  "safetyValidation": false,
+  "scienceValidated": false,
+  "legalApproval": false,
+  "operationalUse": false,
+  "validatedTemperature": null,
+  "validatedTime": null,
+  "validatedAw": null,
+  "validatedPh": null,
+  "validatedSaltWaterPhase": null,
+  "validatedMassLoss": null,
+  "validatedShelfLife": null,
+  "approvedHazardControl": null,
+  "approvedProcessFlow": null,
+  "processSpecificLegalClearance": null,
+  "nextStage": "12A.06.02",
+  "openQuestions": [
+    "Reconciliar fluxos documentais com todos os 29 produtos e 13 candidatos sem editar catálogo.",
+    "Definir evidências e instrumentos mínimos por gate sem tornar monitoramento doméstico um ensaio de validação.",
+    "Aprofundar diferenças entre salga seca/equilíbrio/salmoura por difusão e heterogeneidade, especialmente no centro.",
+    "Distinguir fluxos NRTE e RTE por norma de produto e desfecho microbiológico.",
+    "Auditar espécies lenhosas e HAPs na 12A.05, e gradientes/maturação na 12A.07.",
+    "Conferir versão atualizada do Codex CXC 1-1969 e regulamentação brasileira por tipo de processo."
+  ]
+}

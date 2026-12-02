@@ -1,0 +1,450 @@
+{
+  "schemaVersion": 1,
+  "stage": "12A.02E.03",
+  "date": "2026-12-01",
+  "baselineCommit": "608940f629989f625da46dd16cdb71cfcf9ff299",
+  "status": "documentary_hazard_screening_not_HACCP_validation",
+  "sources": [
+    {
+      "id": "FSIS_2023",
+      "title": "FSIS Ready-to-Eat Fermented, Salt-Cured, and Dried Products Guideline",
+      "authority": "USDA FSIS",
+      "year": 2023,
+      "url": "https://fsistraining.fsis.usda.gov/pluginfile.php/34201/mod_resource/content/1/FSIS%20Ready-to-Eat%20Fermented%2C%20Salt-Cured%2C%20and%20Dried%20Products%20Guideline%20.pdf",
+      "locator": "PDF páginas impressas 15, 19 e 21 (screenshots inspecionadas); tabelas 3–5 e discussão de perigos de carnes fermentadas, curadas e secas",
+      "reviewStatus": "pdf_selected_pages_visually_reviewed",
+      "role": "foreign_official_guideline",
+      "limitation": "Não é norma brasileira. Outras seções e apêndices não foram examinados integralmente. Metas de redução logarítmica do texto não foram transpostas como critérios locais."
+    },
+    {
+      "id": "FDA_BADBUG_2012",
+      "title": "Bad Bug Book, 2nd ed., chapter Staphylococcus aureus",
+      "authority": "FDA",
+      "year": 2012,
+      "url": "https://www.fda.gov/media/83271/download",
+      "locator": "Capítulo S. aureus, pp. impressas 86–88; PDF p. 88 visualmente inspecionada e texto p. anterior lido",
+      "reviewStatus": "pdf_selected_page_visually_reviewed",
+      "role": "official_microbiology_handbook",
+      "limitation": "Condições ideais de crescimento e estabilidade de enterotoxinas não são limites gerais de processo ou recomendações de aw."
+    },
+    {
+      "id": "FDA_LISTERIA",
+      "title": "Listeria (Listeriosis)",
+      "authority": "FDA",
+      "year": null,
+      "url": "https://www.fda.gov/food/foodborne-pathogens/listeria-listeriosis",
+      "locator": "Seções sobre alimentos prontos para consumo, armazenamento refrigerado e contaminação cruzada",
+      "reviewStatus": "official_html_relevant_paragraphs_read",
+      "role": "official_public_health",
+      "limitation": "Texto de prevenção geral; não fornece redução microbiana validada para cada produto cárneo."
+    },
+    {
+      "id": "CAN_LISTERIA_2023",
+      "title": "Control measures for Listeria monocytogenes in ready-to-eat foods",
+      "authority": "CFIA",
+      "year": 2023,
+      "url": "https://inspection.canada.ca/en/making-trading-food/food-safety-industry/preventive-control-plans/listeria-monocytogenes",
+      "locator": "Controles ambientais e intervenções pós-letalidade para alimentos RTE",
+      "reviewStatus": "official_html_indexed_scope",
+      "role": "official_foreign_guidance",
+      "limitation": "Relevância conceitual de recontaminação; requer leitura dirigida da política e normas brasileiras."
+    },
+    {
+      "id": "STAPH_AW_EXPERIMENT_1988",
+      "title": "Effect of water activity on growth and enterotoxin D production of Staphylococcus aureus",
+      "authority": "artigo experimental indexado PubMed",
+      "year": 1988,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3275292/",
+      "locator": "Resumo experimental: enterotoxina D e crescimento dependentes de inoculação e aw",
+      "reviewStatus": "peer_reviewed_abstract_only",
+      "role": "primary_experiment_abstract",
+      "limitation": "Meio, inóculo e condições experimentais não representam uma peça de charcutaria nem validação de conservação."
+    }
+  ],
+  "hazards": [
+    {
+      "id": "HZ_CBOT",
+      "scientificName": "Clostridium botulinum",
+      "hazardType": "spore_former_neurotoxin",
+      "phenomena": [
+        "spores_survive",
+        "germination_and_growth",
+        "toxin_formation"
+      ],
+      "contexts": [
+        "anaerobic_packaging",
+        "salt_cured_meat",
+        "fermentation",
+        "refrigerated_extended_storage"
+      ],
+      "possibleBarriers": [
+        "validated_nitrite_nitrate_strategy_where_legal",
+        "pH",
+        "water_activity",
+        "temperature_time_control",
+        "heat_treatment_if_applicable"
+      ],
+      "requiredEvidence": [
+        "strain_group_proteolytic_vs_nonproteolytic",
+        "matrix_and_packaging",
+        "spore_source_and_process_history",
+        "validated_combined_hurdles"
+      ],
+      "notEquivalent": [
+        "no_growth_is_not_spore_elimination",
+        "aw_final_does_not_exclude_previous_toxin",
+        "vacuum_does_not_imply_safe"
+      ],
+      "sourceIds": [
+        "FSIS_2023"
+      ],
+      "reviewStatus": "official_guideline_relevant_table",
+      "validation": false
+    },
+    {
+      "id": "HZ_SAUR",
+      "scientificName": "Staphylococcus aureus",
+      "hazardType": "enterotoxin_former",
+      "phenomena": [
+        "growth",
+        "preformed_heat_stable_enterotoxin"
+      ],
+      "contexts": [
+        "handling_contamination",
+        "fermented_sausages",
+        "slow_drying"
+      ],
+      "possibleBarriers": [
+        "sanitation",
+        "time_temperature_control",
+        "prompt_effective_acidification_if_applicable",
+        "validated_drying_schedule"
+      ],
+      "requiredEvidence": [
+        "time_profile_until_inhibitory_conditions",
+        "growth_and_toxin_hazard_validation",
+        "handling_and_hygiene"
+      ],
+      "notEquivalent": [
+        "kill_bacterium_is_not_inactivate_enterotoxin",
+        "final_aw_is_not_proof_no_earlier_toxin"
+      ],
+      "sourceIds": [
+        "FSIS_2023",
+        "FDA_BADBUG_2012",
+        "STAPH_AW_EXPERIMENT_1988"
+      ],
+      "reviewStatus": "official_guideline_and_handbook",
+      "validation": false
+    },
+    {
+      "id": "HZ_LMONO",
+      "scientificName": "Listeria monocytogenes",
+      "hazardType": "ready_to_eat_contamination_growth",
+      "phenomena": [
+        "survival",
+        "refrigerated_growth",
+        "post_process_recontamination"
+      ],
+      "contexts": [
+        "RTE_sliced_products",
+        "post_lethality_handling",
+        "refrigerated_storage"
+      ],
+      "possibleBarriers": [
+        "hygienic_zoning_and_sanitation",
+        "temperature_duration",
+        "validated_lethality_where_applicable",
+        "post_process_contamination_prevention",
+        "aw_pH_combination"
+      ],
+      "requiredEvidence": [
+        "RTE_status",
+        "post_process_exposure",
+        "growth_support_during_shelf_life",
+        "environmental_control_program"
+      ],
+      "notEquivalent": [
+        "refrigeration_does_not_guarantee_no_growth",
+        "cure_does_not_prove_absence"
+      ],
+      "sourceIds": [
+        "FSIS_2023",
+        "FDA_LISTERIA",
+        "CAN_LISTERIA_2023"
+      ],
+      "reviewStatus": "official_html_and_selected_pdf",
+      "validation": false
+    },
+    {
+      "id": "HZ_SALM",
+      "scientificName": "Salmonella enterica (spp.)",
+      "hazardType": "vegetative_pathogen",
+      "phenomena": [
+        "survival_during_drying",
+        "inadequate_lethality",
+        "cross_contamination"
+      ],
+      "contexts": [
+        "RTE_dried_meat",
+        "raw_meat_and_spices",
+        "fermented_products"
+      ],
+      "possibleBarriers": [
+        "validated_lethality_combined_treatment",
+        "temperature_time",
+        "acidification_when_validated",
+        "drying_after_lethality",
+        "prevention_of_recontamination"
+      ],
+      "requiredEvidence": [
+        "reduction_demonstrated_for_actual_product_process",
+        "process_critical_parameters",
+        "source_material_and_spice_controls"
+      ],
+      "notEquivalent": [
+        "drying_only_is_not_validated_lethality",
+        "survival_is_distinct_from_growth_prevention"
+      ],
+      "sourceIds": [
+        "FSIS_2023"
+      ],
+      "reviewStatus": "official_guideline_selected_pages",
+      "validation": false
+    },
+    {
+      "id": "HZ_STEC",
+      "scientificName": "Shiga toxin-producing Escherichia coli (STEC)",
+      "hazardType": "vegetative_pathogen",
+      "phenomena": [
+        "survival_during_drying",
+        "inadequate_lethality"
+      ],
+      "contexts": [
+        "raw_beef",
+        "RTE_beef_dried_or_fermented"
+      ],
+      "possibleBarriers": [
+        "validated_intervention_or_lethality",
+        "raw_material_controls",
+        "cross_contamination_prevention"
+      ],
+      "requiredEvidence": [
+        "species_specific_risk",
+        "validated_reduction_for_beef_process",
+        "process_parameters"
+      ],
+      "notEquivalent": [
+        "salting_or_drying_not_automatically_kill"
+      ],
+      "sourceIds": [
+        "FSIS_2023"
+      ],
+      "reviewStatus": "official_guideline_selected_pages",
+      "validation": false
+    },
+    {
+      "id": "HZ_CPERF",
+      "scientificName": "Clostridium perfringens",
+      "hazardType": "spore_former_outgrowth",
+      "phenomena": [
+        "spores_survive",
+        "outgrowth_during_stabilization"
+      ],
+      "contexts": [
+        "temperature_abuse",
+        "cooling_or_stabilization_of_cured_products"
+      ],
+      "possibleBarriers": [
+        "validated_cooling_and_stabilization",
+        "time_temperature_control",
+        "water_activity_and_pH"
+      ],
+      "requiredEvidence": [
+        "history_of_stabilization",
+        "matrix_and_hurdles"
+      ],
+      "notEquivalent": [
+        "final_cold_storage_not_proof_of_prior_control"
+      ],
+      "sourceIds": [
+        "FSIS_2023"
+      ],
+      "reviewStatus": "official_guideline_table",
+      "validation": false
+    },
+    {
+      "id": "HZ_TRICH",
+      "scientificName": "Trichinella spp. (incluindo T. spiralis)",
+      "hazardType": "parasitic_larvae",
+      "phenomena": [
+        "larval_survival"
+      ],
+      "contexts": [
+        "raw_pork_high_risk_supply",
+        "non_heat_processed_pork"
+      ],
+      "possibleBarriers": [
+        "controlled_raw_material_source",
+        "validated_parasite_inactivation"
+      ],
+      "requiredEvidence": [
+        "animal_origin_and_inspection",
+        "species_specific_inactivation_validation"
+      ],
+      "notEquivalent": [
+        "generic_salt_or_drying_not_guaranteed_parasite_elimination"
+      ],
+      "sourceIds": [
+        "FSIS_2023"
+      ],
+      "reviewStatus": "official_guideline_table",
+      "validation": false
+    }
+  ],
+  "steps": [
+    {
+      "id": "STEP_RAW",
+      "step": "matéria-prima e especiarias",
+      "hazardIds": [
+        "HZ_SALM",
+        "HZ_STEC",
+        "HZ_LMONO",
+        "HZ_SAUR",
+        "HZ_CBOT",
+        "HZ_TRICH"
+      ],
+      "controls": [
+        "supplier_documentation",
+        "hygiene",
+        "input_inspection"
+      ],
+      "limit": "Nenhum controle de fornecedor substitui necessariamente etapa de letalidade específica."
+    },
+    {
+      "id": "STEP_PREP",
+      "step": "corte, manipulação e mistura",
+      "hazardIds": [
+        "HZ_SAUR",
+        "HZ_SALM",
+        "HZ_LMONO",
+        "HZ_STEC"
+      ],
+      "controls": [
+        "sanitation",
+        "cross_contamination_prevention",
+        "time_temperature_control"
+      ],
+      "limit": "Manipulação pode introduzir contaminantes mesmo quando ingrediente era adequado."
+    },
+    {
+      "id": "STEP_CURE",
+      "step": "salga, cura e equilíbrio",
+      "hazardIds": [
+        "HZ_CBOT",
+        "HZ_SAUR",
+        "HZ_SALM",
+        "HZ_STEC",
+        "HZ_LMONO"
+      ],
+      "controls": [
+        "validated_salt_diffusion",
+        "temperature_time_control",
+        "appropriate_curing_agents_if_justified"
+      ],
+      "limit": "Sal superficial e receita nominal não demonstram barreiras internas."
+    },
+    {
+      "id": "STEP_FERMENT",
+      "step": "fermentação/acidificação",
+      "hazardIds": [
+        "HZ_SAUR",
+        "HZ_SALM",
+        "HZ_STEC",
+        "HZ_CBOT",
+        "HZ_CPERF"
+      ],
+      "controls": [
+        "validated_acidification",
+        "starter_culture_controls",
+        "temperature_time_control"
+      ],
+      "limit": "Fermentação não garante reduções de patógenos sem evidência específica."
+    },
+    {
+      "id": "STEP_DRY",
+      "step": "secagem e maturação",
+      "hazardIds": [
+        "HZ_SAUR",
+        "HZ_SALM",
+        "HZ_STEC",
+        "HZ_LMONO",
+        "HZ_CBOT"
+      ],
+      "controls": [
+        "aw_measured_where_required",
+        "core_sampling",
+        "temperature_relative_humidity_time",
+        "validated_lethality_if_RTE"
+      ],
+      "limit": "Aw final não demonstra inocuidade durante fase anterior de aw alta."
+    },
+    {
+      "id": "STEP_THERMAL",
+      "step": "cocção/tratamento térmico, quando presente",
+      "hazardIds": [
+        "HZ_SALM",
+        "HZ_STEC",
+        "HZ_LMONO",
+        "HZ_TRICH",
+        "HZ_SAUR"
+      ],
+      "controls": [
+        "validated_time_temperature_profile",
+        "core_probe_if_applicable"
+      ],
+      "limit": "Tratamento não necessariamente destrói enterotoxina estafilocócica pré-formada."
+    },
+    {
+      "id": "STEP_POST",
+      "step": "fatiamento, embalagem e armazenamento",
+      "hazardIds": [
+        "HZ_LMONO",
+        "HZ_CBOT",
+        "HZ_SAUR",
+        "HZ_SALM"
+      ],
+      "controls": [
+        "post_lethality_hygiene",
+        "packaging_assessment",
+        "refrigerated_time_temperature_management",
+        "RTE_label_and_controls"
+      ],
+      "limit": "Refrigeração não esteriliza; ambiente anaeróbio pode mudar perfil de perigos."
+    }
+  ],
+  "distinctions": [
+    "growth_vs_survival",
+    "spores_vs_vegetative_cells",
+    "toxin_formation_vs_cell_viability",
+    "lethality_vs_shelf_stability",
+    "raw_requires_cooking_vs_RTE",
+    "refrigeration_vs_elimination",
+    "post_lethality_recontamination",
+    "aw_final_vs_whole_process_history"
+  ],
+  "regulatoryScope": "comparative_foreign_guidance_not_brazil_legal_clearance",
+  "safetyValidation": false,
+  "legalApproval": false,
+  "operationalUse": false,
+  "validatedCriticalLimits": null,
+  "shelfLifeDays": null,
+  "curingDose": null,
+  "remainingGaps": [
+    "Revisar integralmente FSIS 2023 incluindo apêndices específicos e métodos dos estudos citados.",
+    "Consultar normas brasileiras vigentes aplicáveis a cada espécie, produto, inspeção e risco.",
+    "Estratificar cepas/grupos fisiológicos de C. botulinum e ambiente anaeróbio sem valores universais de aw.",
+    "Examinar patógenos e parasitas adicionais conforme espécie e origem, incluindo Toxoplasma quando pertinente.",
+    "Vincular matriz aos produtos concretos somente após revisão de composição, geometria, uso RTE ou cocção e processo."
+  ]
+}

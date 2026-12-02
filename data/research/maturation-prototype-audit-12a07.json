@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "stage": "12A.07.05",
+  "asOf": "2026-12-01",
+  "baselineCommit": "9303fa6d66d469daf7f5cf73e048fc3a895b2ccf",
+  "status": "isolated_prototype_security_and_accessibility_code_review",
+  "findings": [
+    {
+      "id": "A01",
+      "issue": "missing provenance metadata",
+      "fixed": true
+    },
+    {
+      "id": "A02",
+      "issue": "last array row mistaken for most recent",
+      "fixed": true
+    },
+    {
+      "id": "A03",
+      "issue": "invalid initial silently treated as missing",
+      "fixed": true
+    },
+    {
+      "id": "A04",
+      "issue": "measurement qualifiers not distinguished",
+      "fixed": true
+    },
+    {
+      "id": "A05",
+      "issue": "missing time and instrument UI fields",
+      "fixed": true
+    },
+    {
+      "id": "A06",
+      "issue": "unnecessary alert semantics",
+      "fixed": true
+    }
+  ],
+  "stillUnverified": [
+    "real_screenreader_testing",
+    "instrument_calibration",
+    "real_piece_identity_binding",
+    "clinical_or_food_safety_validation",
+    "real_batch_persistence"
+  ],
+  "noMainAppModification": true,
+  "noPwaModification": true,
+  "noPersistence": true,
+  "autoRelease": false,
+  "scienceValidated": false,
+  "safetyValidation": false,
+  "legalApproval": false,
+  "operationalUse": false,
+  "recipeApproved": false,
+  "approvedProcess": null,
+  "approvedAw": null,
+  "approvedShelfLife": null,
+  "nextStage": "12A.07.06_or_12A.03_documentary"
+}

@@ -1,0 +1,1062 @@
+{
+  "schemaVersion": 1,
+  "stage": "10H",
+  "status": "research_only",
+  "source": {
+    "doi": "10.1016/j.lwt.2023.114971",
+    "license": "CC BY"
+  },
+  "supersedes": {
+    "path": "data/research/audit-contaminants-10g.json",
+    "ids": [
+      "Z2023-2",
+      "Z2023-3"
+    ],
+    "reason": "Abstract values conflict with detailed results; use section 3.2/3.3 medians, preserve abstract as disputed."
+  },
+  "records": [
+    {
+      "id": "Z23-L0-0",
+      "sourceId": "Z2023",
+      "claim": "9FLO",
+      "locator": "Table 3 p6",
+      "originalValue": 94,
+      "originalUnit": "%",
+      "denominator": "total analyte in complete sample",
+      "conditions": {
+        "n": 8,
+        "statistic": "median proportion",
+        "layer": "outer 0–5 mm",
+        "setup": "Offset1+2"
+      },
+      "safetyValidation": false
+    },
+    {
+      "id": "Z23-L0-1",
+      "sourceId": "Z2023",
+      "claim": "9FLO",
+      "locator": "Table 3 p6",
+      "originalValue": 4,
+      "originalUnit": "%",
+      "denominator": "total analyte in complete sample",
+      "conditions": {
+        "n": 8,
+        "statistic": "median proportion",
+        "layer": "middle 5–10 mm",
+        "setup": "Offset1+2"
+      },
+      "safetyValidation": false
+    },
+    {
+      "id": "Z23-L0-2",
+      "sourceId": "Z2023",
+      "claim": "9FLO",
+      "locator": "Table 3 p6",
+      "originalValue": 2,
+      "originalUnit": "%",
+      "denominator": "total analyte in complete sample",
+      "conditions": {
+        "n": 8,
+        "statistic": "median proportion",
+        "layer": "inner >10 mm",
+        "setup": "Offset1+2"
+      },
+      "safetyValidation": false
+    },
+    {
+      "id": "Z23-L1-0",
+      "sourceId": "Z2023",
+      "claim": "ATQ",
+      "locator": "Table 3 p6",
+      "originalValue": 97,
+      "originalUnit": "%",
+      "denominator": "total analyte in complete sample",
+      "conditions": {
+        "n": 8,
+        "statistic": "median proportion",
+        "layer": "outer 0–5 mm",
+        "setup": "Offset1+2"
+      },
+      "safetyValidation": false
+    },
+    {
+      "id": "Z23-L1-1",
+      "sourceId": "Z2023",
+      "claim": "ATQ",
+      "locator": "Table 3 p6",
+      "originalValue": 3,
+      "originalUnit": "%",
+      "denominator": "total analyte in complete sample",
+      "conditions": {
+        "n": 8,
+        "statistic": "median proportion",
+        "layer": "middle 5–10 mm",
+        "setup": "Offset1+2"
+      },
+      "safetyValidation": false
+    },
+    {
+      "id": "Z23-L1-2",
+      "sourceId": "Z2023",
+      "claim": "ATQ",
+      "locator": "Table 3 p6",
+      "originalValue": 0,
+      "originalUnit": "%",
+      "denominator": "total analyte in complete sample",
+      "conditions": {
+        "n": 8,
+        "statistic": "median proportion",
+        "layer": "inner >10 mm",
+        "setup": "Offset1+2"
+      },
+      "safetyValidation": false
+    },
+    {
+      "id": "Z23-L2-0",
+      "sourceId": "Z2023",
+      "claim": "BbFLO",
+      "locator": "Table 3 p6",
+      "originalValue": 100,
+      "originalUnit": "%",
+      "denominator": "total analyte in complete sample",
+      "conditions": {
+        "n": 8,
+        "statistic": "median proportion",
+        "layer": "outer 0–5 mm",
+        "setup": "Offset1+2"
+      },
+      "safetyValidation": false
+    },
+    {
+      "id": "Z23-L2-1",
+      "sourceId": "Z2023",
+      "claim": "BbFLO",
+      "locator": "Table 3 p6",
+      "originalValue": 0,
+      "originalUnit": "%",
+      "denominator": "total analyte in complete sample",
+      "conditions": {
+        "n": 8,
+        "statistic": "median proportion",
+        "layer": "middle 5–10 mm",
+        "setup": "Offset1+2"
+      },
+      "safetyValidation": false
+    },
+    {
+      "id": "Z23-L2-2",
+      "sourceId": "Z2023",
+      "claim": "BbFLO",
+      "locator": "Table 3 p6",
+      "originalValue": 0,
+      "originalUnit": "%",
+      "denominator": "total analyte in complete sample",
+      "conditions": {
+        "n": 8,
+        "statistic": "median proportion",
+        "layer": "inner >10 mm",
+        "setup": "Offset1+2"
+      },
+      "safetyValidation": false
+    },
+    {
+      "id": "Z23-L3-0",
+      "sourceId": "Z2023",
+      "claim": "BZA",
+      "locator": "Table 3 p6",
+      "originalValue": 100,
+      "originalUnit": "%",
+      "denominator": "total analyte in complete sample",
+      "conditions": {
+        "n": 8,
+        "statistic": "median proportion",
+        "layer": "outer 0–5 mm",
+        "setup": "Offset1+2"
+      },
+      "safetyValidation": false
+    },
+    {
+      "id": "Z23-L3-1",
+      "sourceId": "Z2023",
+      "claim": "BZA",
+      "locator": "Table 3 p6",
+      "originalValue": 0,
+      "originalUnit": "%",
+      "denominator": "total analyte in complete sample",
+      "conditions": {
+        "n": 8,
+        "statistic": "median proportion",
+        "layer": "middle 5–10 mm",
+        "setup": "Offset1+2"
+      },
+      "safetyValidation": false
+    },
+    {
+      "id": "Z23-L3-2",
+      "sourceId": "Z2023",
+      "claim": "BZA",
+      "locator": "Table 3 p6",
+      "originalValue": 0,
+      "originalUnit": "%",
+      "denominator": "total analyte in complete sample",
+      "conditions": {
+        "n": 8,
+        "statistic": "median proportion",
+        "layer": "inner >10 mm",
+        "setup": "Offset1+2"
+      },
+      "safetyValidation": false
+    },
+    {
+      "id": "Z23-L4-0",
+      "sourceId": "Z2023",
+      "claim": "BaAQ",
+      "locator": "Table 3 p6",
+      "originalValue": 100,
+      "originalUnit": "%",
+      "denominator": "total analyte in complete sample",
+      "conditions": {
+        "n": 8,
+        "statistic": "median proportion",
+        "layer": "outer 0–5 mm",
+        "setup": "Offset1+2"
+      },
+      "safetyValidation": false
+    },
+    {
+      "id": "Z23-L4-1",
+      "sourceId": "Z2023",
+      "claim": "BaAQ",
+      "locator": "Table 3 p6",
+      "originalValue": 0,
+      "originalUnit": "%",
+      "denominator": "total analyte in complete sample",
+      "conditions": {
+        "n": 8,
+        "statistic": "median proportion",
+        "layer": "middle 5–10 mm",
+        "setup": "Offset1+2"
+      },
+      "safetyValidation": false
+    },
+    {
+      "id": "Z23-L4-2",
+      "sourceId": "Z2023",
+      "claim": "BaAQ",
+      "locator": "Table 3 p6",
+      "originalValue": 0,
+      "originalUnit": "%",
+      "denominator": "total analyte in complete sample",
+      "conditions": {
+        "n": 8,
+        "statistic": "median proportion",
+        "layer": "inner >10 mm",
+        "setup": "Offset1+2"
+      },
+      "safetyValidation": false
+    },
+    {
+      "id": "Z23-L5-0",
+      "sourceId": "Z2023",
+      "claim": "NAPHQ",
+      "locator": "Table 3 p6",
+      "originalValue": 100,
+      "originalUnit": "%",
+      "denominator": "total analyte in complete sample",
+      "conditions": {
+        "n": 8,
+        "statistic": "median proportion",
+        "layer": "outer 0–5 mm",
+        "setup": "Offset1+2"
+      },
+      "safetyValidation": false
+    },
+    {
+      "id": "Z23-L5-1",
+      "sourceId": "Z2023",
+      "claim": "NAPHQ",
+      "locator": "Table 3 p6",
+      "originalValue": 0,
+      "originalUnit": "%",
+      "denominator": "total analyte in complete sample",
+      "conditions": {
+        "n": 8,
+        "statistic": "median proportion",
+        "layer": "middle 5–10 mm",
+        "setup": "Offset1+2"
+      },
+      "safetyValidation": false
+    },
+    {
+      "id": "Z23-L5-2",
+      "sourceId": "Z2023",
+      "claim": "NAPHQ",
+      "locator": "Table 3 p6",
+      "originalValue": 0,
+      "originalUnit": "%",
+      "denominator": "total analyte in complete sample",
+      "conditions": {
+        "n": 8,
+        "statistic": "median proportion",
+        "layer": "inner >10 mm",
+        "setup": "Offset1+2"
+      },
+      "safetyValidation": false
+    },
+    {
+      "id": "Z23-L6-0",
+      "sourceId": "Z2023",
+      "claim": "BcdPO",
+      "locator": "Table 3 p6",
+      "originalValue": 100,
+      "originalUnit": "%",
+      "denominator": "total analyte in complete sample",
+      "conditions": {
+        "n": 8,
+        "statistic": "median proportion",
+        "layer": "outer 0–5 mm",
+        "setup": "Offset1+2"
+      },
+      "safetyValidation": false
+    },
+    {
+      "id": "Z23-L6-1",
+      "sourceId": "Z2023",
+      "claim": "BcdPO",
+      "locator": "Table 3 p6",
+      "originalValue": 0,
+      "originalUnit": "%",
+      "denominator": "total analyte in complete sample",
+      "conditions": {
+        "n": 8,
+        "statistic": "median proportion",
+        "layer": "middle 5–10 mm",
+        "setup": "Offset1+2"
+      },
+      "safetyValidation": false
+    },
+    {
+      "id": "Z23-L6-2",
+      "sourceId": "Z2023",
+      "claim": "BcdPO",
+      "locator": "Table 3 p6",
+      "originalValue": 0,
+      "originalUnit": "%",
+      "denominator": "total analyte in complete sample",
+      "conditions": {
+        "n": 8,
+        "statistic": "median proportion",
+        "layer": "inner >10 mm",
+        "setup": "Offset1+2"
+      },
+      "safetyValidation": false
+    },
+    {
+      "id": "Z23-L7-0",
+      "sourceId": "Z2023",
+      "claim": "OPAH4",
+      "locator": "Table 3 p6",
+      "originalValue": 100,
+      "originalUnit": "%",
+      "denominator": "total analyte in complete sample",
+      "conditions": {
+        "n": 8,
+        "statistic": "median proportion",
+        "layer": "outer 0–5 mm",
+        "setup": "Offset1+2"
+      },
+      "safetyValidation": false
+    },
+    {
+      "id": "Z23-L7-1",
+      "sourceId": "Z2023",
+      "claim": "OPAH4",
+      "locator": "Table 3 p6",
+      "originalValue": 0,
+      "originalUnit": "%",
+      "denominator": "total analyte in complete sample",
+      "conditions": {
+        "n": 8,
+        "statistic": "median proportion",
+        "layer": "middle 5–10 mm",
+        "setup": "Offset1+2"
+      },
+      "safetyValidation": false
+    },
+    {
+      "id": "Z23-L7-2",
+      "sourceId": "Z2023",
+      "claim": "OPAH4",
+      "locator": "Table 3 p6",
+      "originalValue": 0,
+      "originalUnit": "%",
+      "denominator": "total analyte in complete sample",
+      "conditions": {
+        "n": 8,
+        "statistic": "median proportion",
+        "layer": "inner >10 mm",
+        "setup": "Offset1+2"
+      },
+      "safetyValidation": false
+    },
+    {
+      "id": "Z23-L8-0",
+      "sourceId": "Z2023",
+      "claim": "OPAH8",
+      "locator": "Table 3 p6",
+      "originalValue": 95,
+      "originalUnit": "%",
+      "denominator": "total analyte in complete sample",
+      "conditions": {
+        "n": 8,
+        "statistic": "median proportion",
+        "layer": "outer 0–5 mm",
+        "setup": "Offset1+2"
+      },
+      "safetyValidation": false
+    },
+    {
+      "id": "Z23-L8-1",
+      "sourceId": "Z2023",
+      "claim": "OPAH8",
+      "locator": "Table 3 p6",
+      "originalValue": 3,
+      "originalUnit": "%",
+      "denominator": "total analyte in complete sample",
+      "conditions": {
+        "n": 8,
+        "statistic": "median proportion",
+        "layer": "middle 5–10 mm",
+        "setup": "Offset1+2"
+      },
+      "safetyValidation": false
+    },
+    {
+      "id": "Z23-L8-2",
+      "sourceId": "Z2023",
+      "claim": "OPAH8",
+      "locator": "Table 3 p6",
+      "originalValue": 2,
+      "originalUnit": "%",
+      "denominator": "total analyte in complete sample",
+      "conditions": {
+        "n": 8,
+        "statistic": "median proportion",
+        "layer": "inner >10 mm",
+        "setup": "Offset1+2"
+      },
+      "safetyValidation": false
+    },
+    {
+      "id": "Z23-L9-0",
+      "sourceId": "Z2023",
+      "claim": "FLU",
+      "locator": "Table 3 p6",
+      "originalValue": 74,
+      "originalUnit": "%",
+      "denominator": "total analyte in complete sample",
+      "conditions": {
+        "n": 8,
+        "statistic": "median proportion",
+        "layer": "outer 0–5 mm",
+        "setup": "Offset1+2"
+      },
+      "safetyValidation": false
+    },
+    {
+      "id": "Z23-L9-1",
+      "sourceId": "Z2023",
+      "claim": "FLU",
+      "locator": "Table 3 p6",
+      "originalValue": 14,
+      "originalUnit": "%",
+      "denominator": "total analyte in complete sample",
+      "conditions": {
+        "n": 8,
+        "statistic": "median proportion",
+        "layer": "middle 5–10 mm",
+        "setup": "Offset1+2"
+      },
+      "safetyValidation": false
+    },
+    {
+      "id": "Z23-L9-2",
+      "sourceId": "Z2023",
+      "claim": "FLU",
+      "locator": "Table 3 p6",
+      "originalValue": 13,
+      "originalUnit": "%",
+      "denominator": "total analyte in complete sample",
+      "conditions": {
+        "n": 8,
+        "statistic": "median proportion",
+        "layer": "inner >10 mm",
+        "setup": "Offset1+2"
+      },
+      "safetyValidation": false
+    },
+    {
+      "id": "Z23-L10-0",
+      "sourceId": "Z2023",
+      "claim": "ANT",
+      "locator": "Table 3 p6",
+      "originalValue": 80,
+      "originalUnit": "%",
+      "denominator": "total analyte in complete sample",
+      "conditions": {
+        "n": 8,
+        "statistic": "median proportion",
+        "layer": "outer 0–5 mm",
+        "setup": "Offset1+2"
+      },
+      "safetyValidation": false
+    },
+    {
+      "id": "Z23-L10-1",
+      "sourceId": "Z2023",
+      "claim": "ANT",
+      "locator": "Table 3 p6",
+      "originalValue": 10,
+      "originalUnit": "%",
+      "denominator": "total analyte in complete sample",
+      "conditions": {
+        "n": 8,
+        "statistic": "median proportion",
+        "layer": "middle 5–10 mm",
+        "setup": "Offset1+2"
+      },
+      "safetyValidation": false
+    },
+    {
+      "id": "Z23-L10-2",
+      "sourceId": "Z2023",
+      "claim": "ANT",
+      "locator": "Table 3 p6",
+      "originalValue": 9,
+      "originalUnit": "%",
+      "denominator": "total analyte in complete sample",
+      "conditions": {
+        "n": 8,
+        "statistic": "median proportion",
+        "layer": "inner >10 mm",
+        "setup": "Offset1+2"
+      },
+      "safetyValidation": false
+    },
+    {
+      "id": "Z23-L11-0",
+      "sourceId": "Z2023",
+      "claim": "BaA",
+      "locator": "Table 3 p6",
+      "originalValue": 86,
+      "originalUnit": "%",
+      "denominator": "total analyte in complete sample",
+      "conditions": {
+        "n": 8,
+        "statistic": "median proportion",
+        "layer": "outer 0–5 mm",
+        "setup": "Offset1+2"
+      },
+      "safetyValidation": false
+    },
+    {
+      "id": "Z23-L11-1",
+      "sourceId": "Z2023",
+      "claim": "BaA",
+      "locator": "Table 3 p6",
+      "originalValue": 8,
+      "originalUnit": "%",
+      "denominator": "total analyte in complete sample",
+      "conditions": {
+        "n": 8,
+        "statistic": "median proportion",
+        "layer": "middle 5–10 mm",
+        "setup": "Offset1+2"
+      },
+      "safetyValidation": false
+    },
+    {
+      "id": "Z23-L11-2",
+      "sourceId": "Z2023",
+      "claim": "BaA",
+      "locator": "Table 3 p6",
+      "originalValue": 7,
+      "originalUnit": "%",
+      "denominator": "total analyte in complete sample",
+      "conditions": {
+        "n": 8,
+        "statistic": "median proportion",
+        "layer": "inner >10 mm",
+        "setup": "Offset1+2"
+      },
+      "safetyValidation": false
+    },
+    {
+      "id": "Z23-L12-0",
+      "sourceId": "Z2023",
+      "claim": "CHR",
+      "locator": "Table 3 p6",
+      "originalValue": 100,
+      "originalUnit": "%",
+      "denominator": "total analyte in complete sample",
+      "conditions": {
+        "n": 8,
+        "statistic": "median proportion",
+        "layer": "outer 0–5 mm",
+        "setup": "Offset1+2"
+      },
+      "safetyValidation": false
+    },
+    {
+      "id": "Z23-L12-1",
+      "sourceId": "Z2023",
+      "claim": "CHR",
+      "locator": "Table 3 p6",
+      "originalValue": 0,
+      "originalUnit": "%",
+      "denominator": "total analyte in complete sample",
+      "conditions": {
+        "n": 8,
+        "statistic": "median proportion",
+        "layer": "middle 5–10 mm",
+        "setup": "Offset1+2"
+      },
+      "safetyValidation": false
+    },
+    {
+      "id": "Z23-L12-2",
+      "sourceId": "Z2023",
+      "claim": "CHR",
+      "locator": "Table 3 p6",
+      "originalValue": 0,
+      "originalUnit": "%",
+      "denominator": "total analyte in complete sample",
+      "conditions": {
+        "n": 8,
+        "statistic": "median proportion",
+        "layer": "inner >10 mm",
+        "setup": "Offset1+2"
+      },
+      "safetyValidation": false
+    },
+    {
+      "id": "Z23-L13-0",
+      "sourceId": "Z2023",
+      "claim": "BbF",
+      "locator": "Table 3 p6",
+      "originalValue": 100,
+      "originalUnit": "%",
+      "denominator": "total analyte in complete sample",
+      "conditions": {
+        "n": 8,
+        "statistic": "median proportion",
+        "layer": "outer 0–5 mm",
+        "setup": "Offset1+2"
+      },
+      "safetyValidation": false
+    },
+    {
+      "id": "Z23-L13-1",
+      "sourceId": "Z2023",
+      "claim": "BbF",
+      "locator": "Table 3 p6",
+      "originalValue": 0,
+      "originalUnit": "%",
+      "denominator": "total analyte in complete sample",
+      "conditions": {
+        "n": 8,
+        "statistic": "median proportion",
+        "layer": "middle 5–10 mm",
+        "setup": "Offset1+2"
+      },
+      "safetyValidation": false
+    },
+    {
+      "id": "Z23-L13-2",
+      "sourceId": "Z2023",
+      "claim": "BbF",
+      "locator": "Table 3 p6",
+      "originalValue": 0,
+      "originalUnit": "%",
+      "denominator": "total analyte in complete sample",
+      "conditions": {
+        "n": 8,
+        "statistic": "median proportion",
+        "layer": "inner >10 mm",
+        "setup": "Offset1+2"
+      },
+      "safetyValidation": false
+    },
+    {
+      "id": "Z23-L14-0",
+      "sourceId": "Z2023",
+      "claim": "BaP",
+      "locator": "Table 3 p6",
+      "originalValue": 100,
+      "originalUnit": "%",
+      "denominator": "total analyte in complete sample",
+      "conditions": {
+        "n": 8,
+        "statistic": "median proportion",
+        "layer": "outer 0–5 mm",
+        "setup": "Offset1+2"
+      },
+      "safetyValidation": false
+    },
+    {
+      "id": "Z23-L14-1",
+      "sourceId": "Z2023",
+      "claim": "BaP",
+      "locator": "Table 3 p6",
+      "originalValue": 0,
+      "originalUnit": "%",
+      "denominator": "total analyte in complete sample",
+      "conditions": {
+        "n": 8,
+        "statistic": "median proportion",
+        "layer": "middle 5–10 mm",
+        "setup": "Offset1+2"
+      },
+      "safetyValidation": false
+    },
+    {
+      "id": "Z23-L14-2",
+      "sourceId": "Z2023",
+      "claim": "BaP",
+      "locator": "Table 3 p6",
+      "originalValue": 0,
+      "originalUnit": "%",
+      "denominator": "total analyte in complete sample",
+      "conditions": {
+        "n": 8,
+        "statistic": "median proportion",
+        "layer": "inner >10 mm",
+        "setup": "Offset1+2"
+      },
+      "safetyValidation": false
+    },
+    {
+      "id": "Z23-L15-0",
+      "sourceId": "Z2023",
+      "claim": "PAH4",
+      "locator": "Table 3 p6",
+      "originalValue": 94,
+      "originalUnit": "%",
+      "denominator": "total analyte in complete sample",
+      "conditions": {
+        "n": 8,
+        "statistic": "median proportion",
+        "layer": "outer 0–5 mm",
+        "setup": "Offset1+2"
+      },
+      "safetyValidation": false
+    },
+    {
+      "id": "Z23-L15-1",
+      "sourceId": "Z2023",
+      "claim": "PAH4",
+      "locator": "Table 3 p6",
+      "originalValue": 4,
+      "originalUnit": "%",
+      "denominator": "total analyte in complete sample",
+      "conditions": {
+        "n": 8,
+        "statistic": "median proportion",
+        "layer": "middle 5–10 mm",
+        "setup": "Offset1+2"
+      },
+      "safetyValidation": false
+    },
+    {
+      "id": "Z23-L15-2",
+      "sourceId": "Z2023",
+      "claim": "PAH4",
+      "locator": "Table 3 p6",
+      "originalValue": 2,
+      "originalUnit": "%",
+      "denominator": "total analyte in complete sample",
+      "conditions": {
+        "n": 8,
+        "statistic": "median proportion",
+        "layer": "inner >10 mm",
+        "setup": "Offset1+2"
+      },
+      "safetyValidation": false
+    },
+    {
+      "id": "Z23-L16-0",
+      "sourceId": "Z2023",
+      "claim": "PAH6",
+      "locator": "Table 3 p6",
+      "originalValue": 79,
+      "originalUnit": "%",
+      "denominator": "total analyte in complete sample",
+      "conditions": {
+        "n": 8,
+        "statistic": "median proportion",
+        "layer": "outer 0–5 mm",
+        "setup": "Offset1+2"
+      },
+      "safetyValidation": false
+    },
+    {
+      "id": "Z23-L16-1",
+      "sourceId": "Z2023",
+      "claim": "PAH6",
+      "locator": "Table 3 p6",
+      "originalValue": 11,
+      "originalUnit": "%",
+      "denominator": "total analyte in complete sample",
+      "conditions": {
+        "n": 8,
+        "statistic": "median proportion",
+        "layer": "middle 5–10 mm",
+        "setup": "Offset1+2"
+      },
+      "safetyValidation": false
+    },
+    {
+      "id": "Z23-L16-2",
+      "sourceId": "Z2023",
+      "claim": "PAH6",
+      "locator": "Table 3 p6",
+      "originalValue": 10,
+      "originalUnit": "%",
+      "denominator": "total analyte in complete sample",
+      "conditions": {
+        "n": 8,
+        "statistic": "median proportion",
+        "layer": "inner >10 mm",
+        "setup": "Offset1+2"
+      },
+      "safetyValidation": false
+    },
+    {
+      "id": "Z23-L17-0",
+      "sourceId": "Z2023",
+      "claim": "3-MCPD",
+      "locator": "Table 3 p6",
+      "originalValue": 65,
+      "originalUnit": "%",
+      "denominator": "total analyte in complete sample",
+      "conditions": {
+        "n": 4,
+        "statistic": "median proportion",
+        "layer": "outer 0–5 mm",
+        "setup": "Offset1"
+      },
+      "safetyValidation": false
+    },
+    {
+      "id": "Z23-L17-1",
+      "sourceId": "Z2023",
+      "claim": "3-MCPD",
+      "locator": "Table 3 p6",
+      "originalValue": 25,
+      "originalUnit": "%",
+      "denominator": "total analyte in complete sample",
+      "conditions": {
+        "n": 4,
+        "statistic": "median proportion",
+        "layer": "middle 5–10 mm",
+        "setup": "Offset1"
+      },
+      "safetyValidation": false
+    },
+    {
+      "id": "Z23-L17-2",
+      "sourceId": "Z2023",
+      "claim": "3-MCPD",
+      "locator": "Table 3 p6",
+      "originalValue": 10,
+      "originalUnit": "%",
+      "denominator": "total analyte in complete sample",
+      "conditions": {
+        "n": 4,
+        "statistic": "median proportion",
+        "layer": "inner >10 mm",
+        "setup": "Offset1"
+      },
+      "safetyValidation": false
+    },
+    {
+      "id": "Z23-L18-0",
+      "sourceId": "Z2023",
+      "claim": "2-MCPD",
+      "locator": "Table 3 p6",
+      "originalValue": 61,
+      "originalUnit": "%",
+      "denominator": "total analyte in complete sample",
+      "conditions": {
+        "n": 3,
+        "statistic": "median proportion",
+        "layer": "outer 0–5 mm",
+        "setup": "Offset1"
+      },
+      "safetyValidation": false
+    },
+    {
+      "id": "Z23-L18-1",
+      "sourceId": "Z2023",
+      "claim": "2-MCPD",
+      "locator": "Table 3 p6",
+      "originalValue": 27,
+      "originalUnit": "%",
+      "denominator": "total analyte in complete sample",
+      "conditions": {
+        "n": 3,
+        "statistic": "median proportion",
+        "layer": "middle 5–10 mm",
+        "setup": "Offset1"
+      },
+      "safetyValidation": false
+    },
+    {
+      "id": "Z23-L18-2",
+      "sourceId": "Z2023",
+      "claim": "2-MCPD",
+      "locator": "Table 3 p6",
+      "originalValue": 12,
+      "originalUnit": "%",
+      "denominator": "total analyte in complete sample",
+      "conditions": {
+        "n": 3,
+        "statistic": "median proportion",
+        "layer": "inner >10 mm",
+        "setup": "Offset1"
+      },
+      "safetyValidation": false
+    }
+  ],
+  "models": [
+    {
+      "y": "9FLO",
+      "x": "FLU",
+      "intercept": 23,
+      "slope": 1.77,
+      "r2adj": 0.9,
+      "rmse": 31.35,
+      "meanY": 91.07,
+      "rmsePercent": 34,
+      "n": 28,
+      "locator": "Table 2 p5",
+      "externalValidation": false
+    },
+    {
+      "y": "ATQ",
+      "x": "ANT",
+      "intercept": 3.34,
+      "slope": 0.54,
+      "r2adj": 0.94,
+      "rmse": 5.5,
+      "meanY": 17.15,
+      "rmsePercent": 32,
+      "n": 28,
+      "locator": "Table 2 p5",
+      "externalValidation": false
+    },
+    {
+      "y": "BaAQ",
+      "x": "BaA",
+      "intercept": -0.06,
+      "slope": 0.1,
+      "r2adj": 1,
+      "rmse": 0.07,
+      "meanY": 0.64,
+      "rmsePercent": 11,
+      "n": 28,
+      "locator": "Table 2 p5",
+      "externalValidation": false
+    },
+    {
+      "y": "OPAH4",
+      "x": "PAH4",
+      "intercept": 0,
+      "slope": 0.46,
+      "r2adj": 0.99,
+      "rmse": 1.68,
+      "meanY": 9.81,
+      "rmsePercent": 17,
+      "n": 28,
+      "locator": "Table 2 p5",
+      "externalValidation": false
+    },
+    {
+      "y": "OPAH8",
+      "x": "PAH4",
+      "intercept": 39.24,
+      "slope": 4.29,
+      "r2adj": 0.93,
+      "rmse": 38.33,
+      "meanY": 125.53,
+      "rmsePercent": 31,
+      "n": 28,
+      "locator": "Table 2 p5",
+      "externalValidation": false
+    }
+  ],
+  "concentrations": [
+    {
+      "claim": "3-MCPD",
+      "setup": "Offset1",
+      "originalValue": 80,
+      "originalUnit": "µg/kg",
+      "statistic": "median",
+      "locator": "section 3.2 pp5–6",
+      "safetyValidation": false
+    },
+    {
+      "claim": "3-MCPD",
+      "setup": "Offset2",
+      "originalValue": 22,
+      "originalUnit": "µg/kg",
+      "statistic": "median",
+      "locator": "section 3.2 pp5–6",
+      "safetyValidation": false
+    },
+    {
+      "claim": "2-MCPD",
+      "setup": "Offset1",
+      "originalValue": 5.2,
+      "originalUnit": "µg/kg",
+      "statistic": "median",
+      "locator": "section 3.2 pp5–6",
+      "safetyValidation": false
+    },
+    {
+      "claim": "2-MCPD",
+      "setup": "Offset2",
+      "originalValue": 1,
+      "originalUnit": "µg/kg",
+      "statistic": "median",
+      "locator": "section 3.2 pp5–6",
+      "safetyValidation": false
+    },
+    {
+      "claim": "3-MCPD",
+      "setup": "Offset3",
+      "originalValue": 6.2,
+      "originalUnit": "µg/kg",
+      "statistic": "median",
+      "locator": "section 3.2 pp5–6",
+      "safetyValidation": false
+    },
+    {
+      "claim": "3-MCPD",
+      "setup": "Offset4",
+      "originalValue": 8.4,
+      "originalUnit": "µg/kg",
+      "statistic": "median",
+      "locator": "section 3.2 pp5–6",
+      "safetyValidation": false
+    }
+  ],
+  "limitations": [
+    "Seasoned treatment contains sugar, salt, paprika, garlic, onion and pepper; no isolated salt treatment.",
+    "Beech only, pork neck, chamber 120–140 C, core 75 C.",
+    "Layer percentages are medians; rounding can yield sums other than 100.",
+    "Table 2 preferred over inconsistent prose R2 and RMSE.",
+    "No external validation or transfer to cold smoking.",
+    "Raw data available on request."
+  ]
+}

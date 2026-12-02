@@ -1,0 +1,710 @@
+{
+  "schemaVersion": 1,
+  "status": "research_only",
+  "safetyValidation": false,
+  "operationalUse": false,
+  "sourceBlob": "b6fabfa036f2b317f54b400476dca544a9598378",
+  "method": "Unweighted least squares on six published means; saturation zero intercept, grid 400 logarithmically spaced k from 0.001 to 3 per hour; AICc counts two mean parameters plus variance; LOOCV refits each fold. No external validation or extrapolation.",
+  "records": [
+    {
+      "id": "RAC-FIT-Beech-BaP",
+      "wood": "Beech",
+      "analyte": "BaP",
+      "sourceRecordIds": [
+        "RAC2020-S1-Beech-0",
+        "RAC2020-S2-Beech-0",
+        "RAC2020-S3-Beech-0",
+        "RAC2020-S4-Beech-0",
+        "RAC2020-S5-Beech-0",
+        "RAC2020-S6-Beech-0"
+      ],
+      "models": [
+        {
+          "model": "linear",
+          "parameters": {
+            "intercept": 1.903999999999999,
+            "coefficient": 0.8720000000000001,
+            "k": null
+          },
+          "rmse": 0.8191052028484087,
+          "aicc": 15.605486993135242,
+          "loocvRmse": 1.2355312071485187
+        },
+        {
+          "model": "log",
+          "parameters": {
+            "intercept": -0.07503099102195243,
+            "coefficient": 4.292693180638223,
+            "k": null
+          },
+          "rmse": 0.4686893456448961,
+          "aicc": 8.906218727670593,
+          "loocvRmse": 0.6328840130508347
+        },
+        {
+          "model": "saturation",
+          "parameters": {
+            "intercept": 0,
+            "coefficient": 11.949812978411408,
+            "k": 0.16680933490376554
+          },
+          "rmse": 0.5307006867895593,
+          "aicc": 10.397314859652202,
+          "loocvRmse": 0.759825662463295
+        }
+      ],
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "RAC-FIT-Beech-PAH4",
+      "wood": "Beech",
+      "analyte": "PAH4",
+      "sourceRecordIds": [
+        "RAC2020-S1-Beech-4",
+        "RAC2020-S2-Beech-4",
+        "RAC2020-S3-Beech-4",
+        "RAC2020-S4-Beech-4",
+        "RAC2020-S5-Beech-4",
+        "RAC2020-S6-Beech-4"
+      ],
+      "models": [
+        {
+          "model": "linear",
+          "parameters": {
+            "intercept": 9.67466666666667,
+            "coefficient": 3.4773333333333327,
+            "k": null
+          },
+          "rmse": 1.3188210223107952,
+          "aicc": 21.320858070873204,
+          "loocvRmse": 2.0988490810955014
+        },
+        {
+          "model": "log",
+          "parameters": {
+            "intercept": 2.7917485960234103,
+            "coefficient": 16.478956862355858,
+            "k": null
+          },
+          "rmse": 0.7928384509040464,
+          "aicc": 15.214370435865444,
+          "loocvRmse": 1.48886539033529
+        },
+        {
+          "model": "saturation",
+          "parameters": {
+            "intercept": 0,
+            "coefficient": 49.78136415104675,
+            "k": 0.17363990117057557
+          },
+          "rmse": 0.44023323593591834,
+          "aicc": 8.154592669908608,
+          "loocvRmse": 0.6123693809903462
+        }
+      ],
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "RAC-FIT-Oak-BaP",
+      "wood": "Oak",
+      "analyte": "BaP",
+      "sourceRecordIds": [
+        "RAC2020-S1-Oak-0",
+        "RAC2020-S2-Oak-0",
+        "RAC2020-S3-Oak-0",
+        "RAC2020-S4-Oak-0",
+        "RAC2020-S5-Oak-0",
+        "RAC2020-S6-Oak-0"
+      ],
+      "models": [
+        {
+          "model": "linear",
+          "parameters": {
+            "intercept": 0.777333333333333,
+            "coefficient": 0.9253333333333335,
+            "k": null
+          },
+          "rmse": 0.7375936851983242,
+          "aicc": 14.34765398329801,
+          "loocvRmse": 1.1097446813189662
+        },
+        {
+          "model": "log",
+          "parameters": {
+            "intercept": -1.232558419550089,
+            "coefficient": 4.498104164512704,
+            "k": null
+          },
+          "rmse": 0.4265824951150447,
+          "aicc": 7.776605912731446,
+          "loocvRmse": 0.5763386064514207
+        },
+        {
+          "model": "saturation",
+          "parameters": {
+            "intercept": 0,
+            "coefficient": 14.984545982524098,
+            "k": 0.09703455784651033
+          },
+          "rmse": 0.583097674532109,
+          "aicc": 11.527193173516698,
+          "loocvRmse": 0.8411142638184901
+        }
+      ],
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "RAC-FIT-Oak-PAH4",
+      "wood": "Oak",
+      "analyte": "PAH4",
+      "sourceRecordIds": [
+        "RAC2020-S1-Oak-4",
+        "RAC2020-S2-Oak-4",
+        "RAC2020-S3-Oak-4",
+        "RAC2020-S4-Oak-4",
+        "RAC2020-S5-Oak-4",
+        "RAC2020-S6-Oak-4"
+      ],
+      "models": [
+        {
+          "model": "linear",
+          "parameters": {
+            "intercept": 7.230666666666668,
+            "coefficient": 3.685333333333333,
+            "k": null
+          },
+          "rmse": 2.3376246253170967,
+          "aicc": 28.18962355683785,
+          "loocvRmse": 3.568463645951874
+        },
+        {
+          "model": "log",
+          "parameters": {
+            "intercept": -0.5062154552770188,
+            "coefficient": 17.744876777636417,
+            "k": null
+          },
+          "rmse": 1.1961649965199708,
+          "aicc": 20.14944723563702,
+          "loocvRmse": 1.6083207729827416
+        },
+        {
+          "model": "saturation",
+          "parameters": {
+            "intercept": 0,
+            "coefficient": 53.168696422477204,
+            "k": 0.1449500012662465
+          },
+          "rmse": 1.3341734027488228,
+          "aicc": 21.45974311336714,
+          "loocvRmse": 1.851526552382006
+        }
+      ],
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "RAC-FIT-Alder-BaP",
+      "wood": "Alder",
+      "analyte": "BaP",
+      "sourceRecordIds": [
+        "RAC2020-S1-Alder-0",
+        "RAC2020-S2-Alder-0",
+        "RAC2020-S3-Alder-0",
+        "RAC2020-S4-Alder-0",
+        "RAC2020-S5-Alder-0",
+        "RAC2020-S6-Alder-0"
+      ],
+      "models": [
+        {
+          "model": "linear",
+          "parameters": {
+            "intercept": 2.299999999999999,
+            "coefficient": 1.6666666666666667,
+            "k": null
+          },
+          "rmse": 0.8273115763993901,
+          "aicc": 15.725113201255251,
+          "loocvRmse": 1.2470511566460336
+        },
+        {
+          "model": "log",
+          "parameters": {
+            "intercept": -1.0401836232380344,
+            "coefficient": 7.924402267957558,
+            "k": null
+          },
+          "rmse": 0.5590545661069257,
+          "aicc": 11.021901638352402,
+          "loocvRmse": 0.9720409828650285
+        },
+        {
+          "model": "saturation",
+          "parameters": {
+            "intercept": 0,
+            "coefficient": 27.029456077805175,
+            "k": 0.10727521146970863
+          },
+          "rmse": 0.5092242879548923,
+          "aicc": 9.90159941790428,
+          "loocvRmse": 0.7725789530767158
+        }
+      ],
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "RAC-FIT-Alder-PAH4",
+      "wood": "Alder",
+      "analyte": "PAH4",
+      "sourceRecordIds": [
+        "RAC2020-S1-Alder-4",
+        "RAC2020-S2-Alder-4",
+        "RAC2020-S3-Alder-4",
+        "RAC2020-S4-Alder-4",
+        "RAC2020-S5-Alder-4",
+        "RAC2020-S6-Alder-4"
+      ],
+      "models": [
+        {
+          "model": "linear",
+          "parameters": {
+            "intercept": 12.824000000000005,
+            "coefficient": 5.932,
+            "k": null
+          },
+          "rmse": 2.4860142128850917,
+          "aicc": 28.928168522908393,
+          "loocvRmse": 3.525525582629552
+        },
+        {
+          "model": "log",
+          "parameters": {
+            "intercept": 1.368280852337847,
+            "coefficient": 27.930395510624116,
+            "k": null
+          },
+          "rmse": 2.41135826713866,
+          "aicc": 28.562282220778798,
+          "loocvRmse": 4.029092527364687
+        },
+        {
+          "model": "saturation",
+          "parameters": {
+            "intercept": 0,
+            "coefficient": 88.55502547315122,
+            "k": 0.14207041002739468
+          },
+          "rmse": 1.7782932699222012,
+          "aicc": 24.90784880643922,
+          "loocvRmse": 2.3770676877084806
+        }
+      ],
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "RAC-FIT-Birch-BaP",
+      "wood": "Birch",
+      "analyte": "BaP",
+      "sourceRecordIds": [
+        "RAC2020-S1-Birch-0",
+        "RAC2020-S2-Birch-0",
+        "RAC2020-S3-Birch-0",
+        "RAC2020-S4-Birch-0",
+        "RAC2020-S5-Birch-0",
+        "RAC2020-S6-Birch-0"
+      ],
+      "models": [
+        {
+          "model": "linear",
+          "parameters": {
+            "intercept": 2.006666666666666,
+            "coefficient": 1.4866666666666666,
+            "k": null
+          },
+          "rmse": 1.069787102392081,
+          "aicc": 18.809515907396225,
+          "loocvRmse": 1.5084456112464835
+        },
+        {
+          "model": "log",
+          "parameters": {
+            "intercept": -1.106107784547012,
+            "coefficient": 7.1530457888919035,
+            "k": null
+          },
+          "rmse": 0.7136272819637409,
+          "aicc": 13.95126639605148,
+          "loocvRmse": 1.0992325214270118
+        },
+        {
+          "model": "saturation",
+          "parameters": {
+            "intercept": 0,
+            "coefficient": 22.790908300221233,
+            "k": 0.11624057183449008
+          },
+          "rmse": 0.7866243032728851,
+          "aicc": 15.119945725771128,
+          "loocvRmse": 1.099171133769631
+        }
+      ],
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "RAC-FIT-Birch-PAH4",
+      "wood": "Birch",
+      "analyte": "PAH4",
+      "sourceRecordIds": [
+        "RAC2020-S1-Birch-4",
+        "RAC2020-S2-Birch-4",
+        "RAC2020-S3-Birch-4",
+        "RAC2020-S4-Birch-4",
+        "RAC2020-S5-Birch-4",
+        "RAC2020-S6-Birch-4"
+      ],
+      "models": [
+        {
+          "model": "linear",
+          "parameters": {
+            "intercept": 8.574666666666655,
+            "coefficient": 5.7106666666666674,
+            "k": null
+          },
+          "rmse": 2.3863873207097877,
+          "aicc": 28.437367692706495,
+          "loocvRmse": 3.280009665941896
+        },
+        {
+          "model": "log",
+          "parameters": {
+            "intercept": -2.5296064117224404,
+            "coefficient": 26.93640911374737,
+            "k": null
+          },
+          "rmse": 2.1503971799342145,
+          "aicc": 27.18783071917575,
+          "loocvRmse": 3.5676298514137375
+        },
+        {
+          "model": "saturation",
+          "parameters": {
+            "intercept": 0,
+            "coefficient": 92.74686443261712,
+            "k": 0.10944954713210717
+          },
+          "rmse": 1.6480271912777886,
+          "aicc": 23.994947170955143,
+          "loocvRmse": 2.2801737500778816
+        }
+      ],
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "RAC-FIT-Walnut-BaP",
+      "wood": "Walnut",
+      "analyte": "BaP",
+      "sourceRecordIds": [
+        "RAC2020-S1-Walnut-0",
+        "RAC2020-S2-Walnut-0",
+        "RAC2020-S3-Walnut-0",
+        "RAC2020-S4-Walnut-0",
+        "RAC2020-S5-Walnut-0",
+        "RAC2020-S6-Walnut-0"
+      ],
+      "models": [
+        {
+          "model": "linear",
+          "parameters": {
+            "intercept": -0.3706666666666667,
+            "coefficient": 1.1613333333333333,
+            "k": null
+          },
+          "rmse": 0.37243940595902464,
+          "aicc": 6.147828924469609,
+          "loocvRmse": 0.6252793226304115
+        },
+        {
+          "model": "log",
+          "parameters": {
+            "intercept": -2.4768886991348884,
+            "coefficient": 5.381558733305488,
+            "k": null
+          },
+          "rmse": 0.6242640879919574,
+          "aicc": 12.345818613500029,
+          "loocvRmse": 1.0997902059617297
+        },
+        {
+          "model": "saturation",
+          "parameters": {
+            "intercept": 0,
+            "coefficient": 1109.5527683826429,
+            "k": 0.001
+          },
+          "rmse": 0.4039638908625444,
+          "aicc": 7.122842591176314,
+          "loocvRmse": 0.5443280054056115
+        }
+      ],
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "RAC-FIT-Walnut-PAH4",
+      "wood": "Walnut",
+      "analyte": "PAH4",
+      "sourceRecordIds": [
+        "RAC2020-S1-Walnut-4",
+        "RAC2020-S2-Walnut-4",
+        "RAC2020-S3-Walnut-4",
+        "RAC2020-S4-Walnut-4",
+        "RAC2020-S5-Walnut-4",
+        "RAC2020-S6-Walnut-4"
+      ],
+      "models": [
+        {
+          "model": "linear",
+          "parameters": {
+            "intercept": 4.018666666666672,
+            "coefficient": 4.302666666666666,
+            "k": null
+          },
+          "rmse": 1.8199389489149853,
+          "aicc": 25.185635471686403,
+          "loocvRmse": 2.9845215370309783
+        },
+        {
+          "model": "log",
+          "parameters": {
+            "intercept": -4.61288812624786,
+            "coefficient": 20.463045822763654,
+            "k": null
+          },
+          "rmse": 0.8781068444530028,
+          "aicc": 16.440155975642693,
+          "loocvRmse": 1.43787778070415
+        },
+        {
+          "model": "saturation",
+          "parameters": {
+            "intercept": 0,
+            "coefficient": 77.93232606431619,
+            "k": 0.08431877802783475
+          },
+          "rmse": 1.076635935256855,
+          "aicc": 18.88609566064806,
+          "loocvRmse": 1.6854278532990572
+        }
+      ],
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "RAC-FIT-Plum-BaP",
+      "wood": "Plum",
+      "analyte": "BaP",
+      "sourceRecordIds": [
+        "RAC2020-S1-Plum-0",
+        "RAC2020-S2-Plum-0",
+        "RAC2020-S3-Plum-0",
+        "RAC2020-S4-Plum-0",
+        "RAC2020-S5-Plum-0",
+        "RAC2020-S6-Plum-0"
+      ],
+      "models": [
+        {
+          "model": "linear",
+          "parameters": {
+            "intercept": 1.5186666666666646,
+            "coefficient": 3.6360000000000006,
+            "k": null
+          },
+          "rmse": 1.7156016113564603,
+          "aicc": 24.477165754776003,
+          "loocvRmse": 2.4316699043096954
+        },
+        {
+          "model": "log",
+          "parameters": {
+            "intercept": -5.521537581740262,
+            "coefficient": 17.13154008411883,
+            "k": null
+          },
+          "rmse": 1.6409762446745364,
+          "aicc": 23.94349603050636,
+          "loocvRmse": 3.129195077665479
+        },
+        {
+          "model": "saturation",
+          "parameters": {
+            "intercept": 0,
+            "coefficient": 92.26158674028773,
+            "k": 0.0500431886325685
+          },
+          "rmse": 1.47404813894079,
+          "aicc": 22.656149423344647,
+          "loocvRmse": 2.13995308299015
+        }
+      ],
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "RAC-FIT-Plum-PAH4",
+      "wood": "Plum",
+      "analyte": "PAH4",
+      "sourceRecordIds": [
+        "RAC2020-S1-Plum-4",
+        "RAC2020-S2-Plum-4",
+        "RAC2020-S3-Plum-4",
+        "RAC2020-S4-Plum-4",
+        "RAC2020-S5-Plum-4",
+        "RAC2020-S6-Plum-4"
+      ],
+      "models": [
+        {
+          "model": "linear",
+          "parameters": {
+            "intercept": 21.838666666666683,
+            "coefficient": 29.962666666666664,
+            "k": null
+          },
+          "rmse": 16.000422216651376,
+          "aicc": 51.27138132518785,
+          "loocvRmse": 24.34560196401777
+        },
+        {
+          "model": "log",
+          "parameters": {
+            "intercept": -38.280755644651265,
+            "coefficient": 142.50668037750452,
+            "k": null
+          },
+          "rmse": 11.497822285787429,
+          "aicc": 47.30589181180616,
+          "loocvRmse": 20.556455949587072
+        },
+        {
+          "model": "saturation",
+          "parameters": {
+            "intercept": 0,
+            "coefficient": 577.3204734390744,
+            "k": 0.07475440107772582
+          },
+          "rmse": 12.247841524270608,
+          "aicc": 48.06419663237956,
+          "loocvRmse": 19.536628089249092
+        }
+      ],
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "RAC-FIT-Apple-BaP",
+      "wood": "Apple",
+      "analyte": "BaP",
+      "sourceRecordIds": [
+        "RAC2020-S1-Apple-0",
+        "RAC2020-S2-Apple-0",
+        "RAC2020-S3-Apple-0",
+        "RAC2020-S4-Apple-0",
+        "RAC2020-S5-Apple-0",
+        "RAC2020-S6-Apple-0"
+      ],
+      "models": [
+        {
+          "model": "linear",
+          "parameters": {
+            "intercept": 0.8479999999999994,
+            "coefficient": 0.564,
+            "k": null
+          },
+          "rmse": 0.566627449623354,
+          "aicc": 11.183361041425856,
+          "loocvRmse": 0.8139102591329432
+        },
+        {
+          "model": "log",
+          "parameters": {
+            "intercept": -0.41513322825060417,
+            "coefficient": 2.765770026191747,
+            "k": null
+          },
+          "rmse": 0.3860413252623998,
+          "aicc": 6.578269740209246,
+          "loocvRmse": 0.5221744144555848
+        },
+        {
+          "model": "saturation",
+          "parameters": {
+            "intercept": 0,
+            "coefficient": 8.0800824789012,
+            "k": 0.13377035051506325
+          },
+          "rmse": 0.43812645128834193,
+          "aicc": 8.09702749559504,
+          "loocvRmse": 0.6118725103551689
+        }
+      ],
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "RAC-FIT-Apple-PAH4",
+      "wood": "Apple",
+      "analyte": "PAH4",
+      "sourceRecordIds": [
+        "RAC2020-S1-Apple-4",
+        "RAC2020-S2-Apple-4",
+        "RAC2020-S3-Apple-4",
+        "RAC2020-S4-Apple-4",
+        "RAC2020-S5-Apple-4",
+        "RAC2020-S6-Apple-4"
+      ],
+      "models": [
+        {
+          "model": "linear",
+          "parameters": {
+            "intercept": 5.456000000000003,
+            "coefficient": 2.9413333333333336,
+            "k": null
+          },
+          "rmse": 1.4653933866978444,
+          "aicc": 22.585484757195946,
+          "loocvRmse": 2.131768282283709
+        },
+        {
+          "model": "log",
+          "parameters": {
+            "intercept": -0.42454852283219324,
+            "coefficient": 13.975983157680373,
+            "k": null
+          },
+          "rmse": 1.0296403188129262,
+          "aicc": 18.350514434631286,
+          "loocvRmse": 1.5927636188320207
+        },
+        {
+          "model": "saturation",
+          "parameters": {
+            "intercept": 0,
+            "coefficient": 44.4607538148375,
+            "k": 0.13111285533744152
+          },
+          "rmse": 0.8861774025952528,
+          "aicc": 16.54994256291209,
+          "loocvRmse": 1.18481785233855
+        }
+      ],
+      "safetyValidation": false,
+      "operationalUse": false
+    }
+  ]
+}

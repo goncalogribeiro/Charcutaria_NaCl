@@ -1,0 +1,460 @@
+{
+  "schemaVersion": 1,
+  "stage": "12A.07.03",
+  "asOf": "2026-12-01",
+  "baselineCommit": "2f3aaa6628b7535a483fb492c4b49ed3d4d6dfdb",
+  "status": "documentary_specification_only_no_operational_deployment",
+  "type": "batch_tracking_schema_design",
+  "supportsFamilies": [
+    "F01",
+    "F02",
+    "F03",
+    "F04",
+    "F05",
+    "F06",
+    "F07",
+    "F08"
+  ],
+  "premises": [
+    "P51",
+    "P52",
+    "P53",
+    "P54",
+    "P55",
+    "P56",
+    "P57",
+    "P58",
+    "P59",
+    "P60"
+  ],
+  "documents": [
+    {
+      "kind": "batch",
+      "fields": [
+        {
+          "name": "batchId",
+          "type": "string",
+          "required": true,
+          "example": "LOTE-EXEMPLO-001",
+          "notes": "Identificador opaco de lote; não presumir origem validada"
+        },
+        {
+          "name": "productFamilyId",
+          "type": "enum_family_ref",
+          "required": true,
+          "example": "F03",
+          "notes": "Usar oito famílias de 12A.07.02 sem deduzir status regulatório"
+        },
+        {
+          "name": "productName",
+          "type": "string",
+          "required": false,
+          "example": null,
+          "notes": "Nome declarado, sem aprovação legal"
+        },
+        {
+          "name": "intendedUse",
+          "type": "enum",
+          "values": [
+            "unknown",
+            "must_cook",
+            "ready_to_eat_claim_unverified"
+          ],
+          "required": true,
+          "example": "unknown",
+          "notes": "Ready-to-eat é alegação documental, não certificado"
+        },
+        {
+          "name": "startAt",
+          "type": "iso8601",
+          "required": true,
+          "example": "2026-12-01T08:00:00-03:00",
+          "notes": "Registro temporal, sem duração segura implícita"
+        },
+        {
+          "name": "initialMassG",
+          "type": "positive_number_or_null",
+          "required": false,
+          "example": null,
+          "notes": "Balança e identidade da peça; sem massa inicial, não computar perda"
+        },
+        {
+          "name": "curingStrategy",
+          "type": "enum",
+          "values": [
+            "C0",
+            "C1",
+            "C2",
+            "C3",
+            "C4"
+          ],
+          "required": true,
+          "example": "C0",
+          "notes": "Classificação preliminar da estratégia de cura"
+        },
+        {
+          "name": "recipeApproved",
+          "type": "fixed_false",
+          "required": true,
+          "example": false,
+          "notes": "Nenhum candidato do banco científico é uma receita aprovada"
+        },
+        {
+          "name": "safetyValidation",
+          "type": "fixed_false",
+          "required": true,
+          "example": false,
+          "notes": "Nível documental"
+        },
+        {
+          "name": "legalApproval",
+          "type": "fixed_false",
+          "required": true,
+          "example": false,
+          "notes": "Nível documental"
+        },
+        {
+          "name": "operationalUse",
+          "type": "fixed_false",
+          "required": true,
+          "example": false,
+          "notes": "Nível documental"
+        }
+      ]
+    },
+    {
+      "kind": "event",
+      "fields": [
+        {
+          "name": "eventId",
+          "type": "string",
+          "required": true,
+          "example": "EVT-001",
+          "notes": "Identificador único por lote"
+        },
+        {
+          "name": "batchId",
+          "type": "batch_ref",
+          "required": true,
+          "example": "LOTE-EXEMPLO-001",
+          "notes": "Chave estrangeira"
+        },
+        {
+          "name": "eventType",
+          "type": "enum",
+          "required": true,
+          "values": [
+            "mass",
+            "ambient",
+            "dimension",
+            "observation",
+            "instrument_measurement",
+            "sample_result",
+            "hold"
+          ],
+          "example": "mass",
+          "notes": "Eventos de amostragem e hold são somente registro, não liberação"
+        },
+        {
+          "name": "measuredAt",
+          "type": "iso8601",
+          "required": true,
+          "example": "2026-12-01T09:00:00-03:00",
+          "notes": "Com fuso e data explícitos"
+        },
+        {
+          "name": "measurement",
+          "type": "typed_object_or_null",
+          "required": false,
+          "example": null,
+          "notes": "Unidade, instrumento, ponto e método obrigatórios se medido"
+        },
+        {
+          "name": "note",
+          "type": "string_or_null",
+          "required": false,
+          "example": null,
+          "notes": "Observação em linguagem objetiva"
+        },
+        {
+          "name": "recordSource",
+          "type": "enum",
+          "values": [
+            "manual",
+            "instrument",
+            "laboratory",
+            "third_party"
+          ],
+          "required": true,
+          "example": "manual",
+          "notes": "Proveniência de dado real, não estimativa artificial"
+        },
+        {
+          "name": "evidenceStatus",
+          "type": "enum",
+          "values": [
+            "observed",
+            "measured",
+            "not_measured",
+            "not_verified"
+          ],
+          "required": true,
+          "example": "observed",
+          "notes": "Status por campo, não aprovação do lote"
+        }
+      ]
+    },
+    {
+      "kind": "measurement",
+      "fields": [
+        {
+          "name": "parameter",
+          "type": "enum",
+          "values": [
+            "mass_g",
+            "air_temperature_C",
+            "air_RH_percent",
+            "air_velocity_m_s",
+            "thickness_mm",
+            "aw",
+            "pH",
+            "moisture_percent",
+            "nacl_percent",
+            "water_phase_salt_percent",
+            "core_temperature_C",
+            "microbiological_result"
+          ],
+          "required": true,
+          "example": "mass_g",
+          "notes": "Separar peso, umidade, aw e UR"
+        },
+        {
+          "name": "value",
+          "type": "finite_number_or_null",
+          "required": false,
+          "example": null,
+          "notes": "Nulo quando ausente, jamais interpolação automática para aw/pH"
+        },
+        {
+          "name": "unit",
+          "type": "string",
+          "required": false,
+          "example": null,
+          "notes": "Unidade vinculada ao parâmetro"
+        },
+        {
+          "name": "method",
+          "type": "string_or_null",
+          "required": false,
+          "example": null,
+          "notes": "Método e procedimento de medição"
+        },
+        {
+          "name": "instrumentId",
+          "type": "string_or_null",
+          "required": false,
+          "example": null,
+          "notes": "Calibração e rastreio quando aplicável"
+        },
+        {
+          "name": "samplingPosition",
+          "type": "enum",
+          "values": [
+            "ambient",
+            "surface",
+            "core",
+            "whole_sample",
+            "not_applicable",
+            "unknown"
+          ],
+          "required": true,
+          "example": "unknown",
+          "notes": "Uma única medida agregada não demonstra homogeneidade interna"
+        },
+        {
+          "name": "measurementTemperatureC",
+          "type": "number_or_null",
+          "required": false,
+          "example": null,
+          "notes": "Temperatura da amostra para medições de aw"
+        },
+        {
+          "name": "detectionQualifier",
+          "type": "enum",
+          "values": [
+            "numeric",
+            "not_detected",
+            "less_than_loq",
+            "not_measured"
+          ],
+          "required": true,
+          "example": "not_measured",
+          "notes": "ND não é igual a zero; <LOQ não é não detectado"
+        }
+      ]
+    }
+  ],
+  "calculations": [
+    {
+      "id": "C01",
+      "label": "Perda de massa gravimétrica",
+      "formula": "lossPercent = 100*(initialMassG - currentMassG)/initialMassG",
+      "permittedOnlyWhen": [
+        "initialMassG is finite and > 0",
+        "currentMassG is finite and > 0",
+        "same batch and same product piece",
+        "both masses actually measured",
+        "weighing instruments and units reconciled"
+      ],
+      "unit": "%",
+      "status": "descriptive_only",
+      "mayClaimSafety": false,
+      "mayEstimateAw": false,
+      "mayRecommendReady": false
+    },
+    {
+      "id": "C02",
+      "label": "Sal na fase aquosa",
+      "formula": "WPS = 100*measuredNaClMass/(measuredNaClMass+measuredWaterMass)",
+      "permittedOnlyWhen": [
+        "sal e agua efetivamente medidos na mesma base e amostra",
+        "metodo analitico e temperatura rastreaveis"
+      ],
+      "unit": "%",
+      "status": "documentary_if_analytical_inputs_available",
+      "mayClaimSafety": false,
+      "mayEstimateAw": false,
+      "mayRecommendReady": false
+    }
+  ],
+  "missingMeasurements": [
+    {
+      "parameter": "aw",
+      "unknownReason": "not_measured",
+      "display": "aw: não medida — avaliação desta barreira pendente",
+      "neverPopulateFrom": [
+        "mass_loss",
+        "ambient_RH",
+        "elapsed_days",
+        "nacl_dose"
+      ]
+    },
+    {
+      "parameter": "pH",
+      "unknownReason": "not_measured",
+      "display": "pH: não medido — avaliação da acidificação pendente",
+      "neverPopulateFrom": [
+        "fermentation_days",
+        "mass_loss",
+        "taste",
+        "color"
+      ]
+    },
+    {
+      "parameter": "core_temperature_C",
+      "unknownReason": "not_measured",
+      "display": "Temperatura do núcleo: não medida — letalidade térmica não verificada",
+      "neverPopulateFrom": [
+        "chamber_temperature",
+        "smoke_color",
+        "elapsed_days"
+      ]
+    },
+    {
+      "parameter": "water_phase_salt_percent",
+      "unknownReason": "not_measured",
+      "display": "Sal na fase aquosa: não medido — teor analítico pendente",
+      "neverPopulateFrom": [
+        "recipe_added_salt",
+        "mass_loss"
+      ]
+    },
+    {
+      "parameter": "microbiological_result",
+      "unknownReason": "not_measured",
+      "display": "Validação microbiológica: ausente",
+      "neverPopulateFrom": [
+        "aw_alone",
+        "pH_alone",
+        "mass_loss",
+        "odor"
+      ]
+    }
+  ],
+  "forbiddenComputedFields": [
+    "predictedAw",
+    "predictedPh",
+    "validatedShelfLife",
+    "safeToEat",
+    "automatedDryingCompletion",
+    "microbiologicalSafety",
+    "legalCompliance",
+    "botulismControl",
+    "validatedLethality"
+  ],
+  "displayStates": [
+    "sem dados suficientes",
+    "observação registrada",
+    "medição registrada",
+    "barreira não verificada",
+    "evidência experimental não transferível",
+    "uso operacional bloqueado"
+  ],
+  "statuses": {
+    "scienceValidated": false,
+    "safetyValidation": false,
+    "legalApproval": false,
+    "operationalUse": false,
+    "recipeApproved": false,
+    "approvedDryingTime": null,
+    "approvedTemperature": null,
+    "approvedRH": null,
+    "approvedAw": null,
+    "approvedPh": null,
+    "approvedWeightLoss": null,
+    "approvedShelfLife": null
+  },
+  "sourceTrace": [
+    {
+      "id": "MARCO_P51_P60",
+      "path": "docs/MARCO-12A-CONSERVACAO-BARREIRAS-2026-12-01.md",
+      "scope": "premissas de controle de agua, indicadores e seguranca"
+    },
+    {
+      "id": "12A_07_01",
+      "path": "data/research/maturation-drying-12a07.json",
+      "scope": "grandezas separadas, fontes e mecanismos"
+    },
+    {
+      "id": "12A_07_02",
+      "path": "data/research/maturation-family-gates-12a07.json",
+      "scope": "oito familias e instrumentacao associada"
+    },
+    {
+      "id": "BR_SC_DEGENHARDT_2021",
+      "url": "https://www.mdpi.com/2304-8158/10/8/1957",
+      "scope": "diferencas de aw/pH/NaCl entre 13 lotes; corte transversal"
+    },
+    {
+      "id": "BR_SABADINI_2001",
+      "url": "https://new.scielo.br/j/cta/a/byfJBJFDYmpTzWJK8PqHNCJ/?ilang=pt_BR&lang=pt",
+      "scope": "aw experimental em carne salgada"
+    },
+    {
+      "id": "PATARATA_2022",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8833945/",
+      "scope": "efeitos da reformulacao de sal em aw; nao transpor modelo"
+    }
+  ],
+  "safetyPolicy": {
+    "defaultState": "not_verified",
+    "autoRelease": false,
+    "allowBatchStatusReady": false,
+    "canInferSafetyFromMassLoss": false,
+    "canInferSafetyFromAwAlone": false,
+    "canPredictExpiry": false,
+    "noThresholdsWithoutProductSpecificValidatedSource": true,
+    "requiresRiskBasedValidation": true
+  },
+  "nextStage": "12A.07.04_or_12A.03_scientific_harmonization_after_review"
+}

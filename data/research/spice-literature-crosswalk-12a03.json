@@ -1,0 +1,1286 @@
+{
+  "schemaVersion": 1,
+  "stage": "12A.03.02-L",
+  "status": "documentary_crosswalk_only",
+  "baselineCommit": "24d0de70cbc1b1e707484d50e5c0e9edb2d7dd0a",
+  "catalog": "data/catalog/ingredients.js",
+  "sourceCatalog": "data/research/spice-coverage-matrix-12a03.json",
+  "sources": {
+    "brazil": "data/research/harmonization-sources-12a03.json",
+    "international": "data/research/harmonization-international-12a03.json",
+    "crosswalk": "data/research/spice-form-crosswalk-12a03.json"
+  },
+  "sourceScope": "new primary records added for Brazilian in-vitro spice tests and international sausage studies; systematic exhaustiveness not established",
+  "taxonomyGuard": "catalog name match is not necessarily same taxon, part, processing, experimental dose, matrix or endpoint",
+  "rows": [
+    {
+      "catalogName": "Pimenta-do-reino preta ou branca",
+      "currentCoverageState": "gap_not_yet_verified",
+      "brazilianExactNameSourceIds": [],
+      "internationalRelated": [],
+      "additionalCrosswalkSourceIds": [],
+      "catalogLinkCoverage": {
+        "hasBrazilianNameExact": false,
+        "hasInternationalNameExact": false,
+        "relatedButNotExact": false,
+        "hasAnyMappedSource": false
+      },
+      "directExperimentEvidenceApproved": false,
+      "identicalMatrixFormDoseAndProcessConfirmed": false,
+      "sensoryScore": null,
+      "operationalCompatibilityStatus": "not_evaluated",
+      "scienceValidated": false,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false,
+      "taxonomicResolutionStatus": "disjunction_requires_form_resolution",
+      "relatedCandidateSourceIds": [
+        "INT-SUSTAINABLE-SALAMI-2023",
+        "INT-GERMAN-COOKED-SPICES-2020"
+      ],
+      "relatedCandidateCatalogNames": [
+        "Pimenta-do-reino",
+        "Pimenta-branca"
+      ],
+      "relatedCandidateIsExperimentalEvidence": false
+    },
+    {
+      "catalogName": "Semente de aipo",
+      "currentCoverageState": "gap_not_yet_verified",
+      "brazilianExactNameSourceIds": [],
+      "internationalRelated": [],
+      "additionalCrosswalkSourceIds": [
+        "BR-CLEAN-LABEL-LINGUICA-2024"
+      ],
+      "catalogLinkCoverage": {
+        "hasBrazilianNameExact": false,
+        "hasInternationalNameExact": false,
+        "relatedButNotExact": true,
+        "hasAnyMappedSource": true
+      },
+      "directExperimentEvidenceApproved": false,
+      "identicalMatrixFormDoseAndProcessConfirmed": false,
+      "sensoryScore": null,
+      "operationalCompatibilityStatus": "not_evaluated",
+      "scienceValidated": false,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false
+    },
+    {
+      "catalogName": "Cebola",
+      "currentCoverageState": "experimental_related_matrix_not_transferable",
+      "brazilianExactNameSourceIds": [
+        "BR-PREPARACOES-2015",
+        "BR-CARRARO-2012",
+        "BR-MATOS-2015"
+      ],
+      "internationalRelated": [
+        {
+          "sourceId": "INT-GERMAN-COOKED-SPICES-2020",
+          "catalogName": "Cebola",
+          "sourceYear": 2020,
+          "formObserved": "cebola desidratada moída",
+          "sourceTaxon": "Allium cepa",
+          "matchingPart": true,
+          "formMatchingStatus": "undetermined",
+          "qualityLevel": "bibliographic_and_abstract",
+          "country": "Germany",
+          "sourceType": "experimental_sensory_comparison"
+        }
+      ],
+      "additionalCrosswalkSourceIds": [],
+      "catalogLinkCoverage": {
+        "hasBrazilianNameExact": true,
+        "hasInternationalNameExact": true,
+        "relatedButNotExact": false,
+        "hasAnyMappedSource": true
+      },
+      "directExperimentEvidenceApproved": false,
+      "identicalMatrixFormDoseAndProcessConfirmed": false,
+      "sensoryScore": null,
+      "operationalCompatibilityStatus": "not_evaluated",
+      "scienceValidated": false,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false
+    },
+    {
+      "catalogName": "Alho",
+      "currentCoverageState": "experimental_related_matrix_not_transferable",
+      "brazilianExactNameSourceIds": [
+        "BR-PREPARACOES-2015",
+        "BR-BORTOLOTTO-2018",
+        "BR-CLEAN-LABEL-LINGUICA-2024"
+      ],
+      "internationalRelated": [
+        {
+          "sourceId": "INT-GALICIAN-CHORIZO-2025",
+          "catalogName": "Alho",
+          "sourceYear": 2025,
+          "formObserved": "dentes frescos finamente picados",
+          "sourceTaxon": "Allium sativum L.",
+          "matchingPart": true,
+          "formMatchingStatus": "reported_match_requires_context",
+          "qualityLevel": "uploaded_primary_full_text",
+          "country": "Spain",
+          "sourceType": "experimental_sensory_comparison"
+        }
+      ],
+      "additionalCrosswalkSourceIds": [],
+      "catalogLinkCoverage": {
+        "hasBrazilianNameExact": true,
+        "hasInternationalNameExact": true,
+        "relatedButNotExact": false,
+        "hasAnyMappedSource": true
+      },
+      "directExperimentEvidenceApproved": false,
+      "identicalMatrixFormDoseAndProcessConfirmed": false,
+      "sensoryScore": null,
+      "operationalCompatibilityStatus": "not_evaluated",
+      "scienceValidated": false,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false
+    },
+    {
+      "catalogName": "Cardamomo",
+      "currentCoverageState": "experimental_related_matrix_not_transferable",
+      "brazilianExactNameSourceIds": [
+        "BR-CARRARO-2012"
+      ],
+      "internationalRelated": [],
+      "additionalCrosswalkSourceIds": [],
+      "catalogLinkCoverage": {
+        "hasBrazilianNameExact": true,
+        "hasInternationalNameExact": false,
+        "relatedButNotExact": false,
+        "hasAnyMappedSource": true
+      },
+      "directExperimentEvidenceApproved": false,
+      "identicalMatrixFormDoseAndProcessConfirmed": false,
+      "sensoryScore": null,
+      "operationalCompatibilityStatus": "not_evaluated",
+      "scienceValidated": false,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false
+    },
+    {
+      "catalogName": "Anis",
+      "currentCoverageState": "chemical_characterization_only",
+      "brazilianExactNameSourceIds": [],
+      "internationalRelated": [
+        {
+          "sourceId": "INT-IRAN-ANISE-CHICKEN-2021",
+          "catalogName": "Anis",
+          "sourceYear": 2021,
+          "formObserved": "óleo essencial de fruto incorporado ao filme de gelatina; não fruto seco adicionado diretamente",
+          "sourceTaxon": "Pimpinella anisum L.",
+          "matchingPart": false,
+          "formMatchingStatus": "reported_mismatch",
+          "qualityLevel": "pubmed_abstract_and_bibliography",
+          "country": "Iran",
+          "sourceType": "experimental_sensory_comparison"
+        }
+      ],
+      "additionalCrosswalkSourceIds": [],
+      "catalogLinkCoverage": {
+        "hasBrazilianNameExact": false,
+        "hasInternationalNameExact": true,
+        "relatedButNotExact": false,
+        "hasAnyMappedSource": true
+      },
+      "directExperimentEvidenceApproved": false,
+      "identicalMatrixFormDoseAndProcessConfirmed": false,
+      "sensoryScore": null,
+      "operationalCompatibilityStatus": "not_evaluated",
+      "scienceValidated": false,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false
+    },
+    {
+      "catalogName": "Alcaravia",
+      "currentCoverageState": "chemical_characterization_only",
+      "brazilianExactNameSourceIds": [],
+      "internationalRelated": [
+        {
+          "sourceId": "INT-SERBIA-CARAWAY-2022",
+          "catalogName": "Alcaravia",
+          "sourceYear": 2022,
+          "formObserved": "óleo essencial de alcaravia, não fruto inteiro/moído",
+          "sourceTaxon": "Carum carvi L.",
+          "matchingPart": false,
+          "formMatchingStatus": "reported_mismatch",
+          "qualityLevel": "publisher_abstract_and_bibliography",
+          "country": "Serbia",
+          "sourceType": "experimental_sensory_comparison"
+        }
+      ],
+      "additionalCrosswalkSourceIds": [],
+      "catalogLinkCoverage": {
+        "hasBrazilianNameExact": false,
+        "hasInternationalNameExact": true,
+        "relatedButNotExact": false,
+        "hasAnyMappedSource": true
+      },
+      "directExperimentEvidenceApproved": false,
+      "identicalMatrixFormDoseAndProcessConfirmed": false,
+      "sensoryScore": null,
+      "operationalCompatibilityStatus": "not_evaluated",
+      "scienceValidated": false,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false
+    },
+    {
+      "catalogName": "Macis",
+      "currentCoverageState": "chemical_characterization_only",
+      "brazilianExactNameSourceIds": [],
+      "internationalRelated": [],
+      "additionalCrosswalkSourceIds": [],
+      "catalogLinkCoverage": {
+        "hasBrazilianNameExact": false,
+        "hasInternationalNameExact": false,
+        "relatedButNotExact": false,
+        "hasAnyMappedSource": false
+      },
+      "directExperimentEvidenceApproved": false,
+      "identicalMatrixFormDoseAndProcessConfirmed": false,
+      "sensoryScore": null,
+      "operationalCompatibilityStatus": "not_evaluated",
+      "scienceValidated": false,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false,
+      "taxonomicResolutionStatus": "distinct_plant_part_no_direct_meat_experiment",
+      "relatedCandidateSourceIds": [
+        "INT-NUTMEG-COOKED-2015"
+      ],
+      "relatedCandidateCatalogNames": [
+        "Noz-moscada"
+      ],
+      "relatedCandidateIsExperimentalEvidence": false
+    },
+    {
+      "catalogName": "Manjerona",
+      "currentCoverageState": "experimental_related_matrix_not_transferable",
+      "brazilianExactNameSourceIds": [
+        "BR-RODRIGUES-2011"
+      ],
+      "internationalRelated": [],
+      "additionalCrosswalkSourceIds": [],
+      "catalogLinkCoverage": {
+        "hasBrazilianNameExact": true,
+        "hasInternationalNameExact": false,
+        "relatedButNotExact": false,
+        "hasAnyMappedSource": true
+      },
+      "directExperimentEvidenceApproved": false,
+      "identicalMatrixFormDoseAndProcessConfirmed": false,
+      "sensoryScore": null,
+      "operationalCompatibilityStatus": "not_evaluated",
+      "scienceValidated": false,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false
+    },
+    {
+      "catalogName": "Estragão",
+      "currentCoverageState": "chemical_characterization_only",
+      "brazilianExactNameSourceIds": [],
+      "internationalRelated": [
+        {
+          "sourceId": "INT-TURKEY-TARRAGON-2019",
+          "catalogName": "Estragão",
+          "sourceYear": 2019,
+          "formObserved": "óleo essencial de folhas frescas obtido por hidrodestilação, não folhas secas/frescas culinárias",
+          "sourceTaxon": "Artemisia dracunculus L.",
+          "matchingPart": true,
+          "formMatchingStatus": "reported_mismatch",
+          "qualityLevel": "publisher_html_abstract_and_metadata",
+          "country": "Turkey",
+          "sourceType": "experimental_sensory_comparison"
+        }
+      ],
+      "additionalCrosswalkSourceIds": [],
+      "catalogLinkCoverage": {
+        "hasBrazilianNameExact": false,
+        "hasInternationalNameExact": true,
+        "relatedButNotExact": false,
+        "hasAnyMappedSource": true
+      },
+      "directExperimentEvidenceApproved": false,
+      "identicalMatrixFormDoseAndProcessConfirmed": false,
+      "sensoryScore": null,
+      "operationalCompatibilityStatus": "not_evaluated",
+      "scienceValidated": false,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false
+    },
+    {
+      "catalogName": "Mostarda em semente",
+      "currentCoverageState": "gap_not_yet_verified",
+      "brazilianExactNameSourceIds": [],
+      "internationalRelated": [
+        {
+          "sourceId": "INT-WOJCIAK-DOLATOWSKI-2016",
+          "catalogName": "Mostarda em semente",
+          "sourceYear": 2016,
+          "formObserved": "extrato etanólico de sementes secas",
+          "sourceTaxon": "Sinapis alba L.",
+          "matchingPart": true,
+          "formMatchingStatus": "reported_mismatch",
+          "qualityLevel": "unspecified",
+          "country": "Poland",
+          "sourceType": "experimental_sensory_comparison"
+        },
+        {
+          "sourceId": "INT-GOK-CAGLAR-TOMAR-2021",
+          "catalogName": "Mostarda em semente",
+          "sourceYear": 2021,
+          "formObserved": "sementes moídas, autoclavadas ou não",
+          "sourceTaxon": "Sinapis alba, Brassica nigra e Brassica juncea",
+          "matchingPart": true,
+          "formMatchingStatus": "undetermined",
+          "qualityLevel": "unspecified",
+          "country": "Turkey",
+          "sourceType": "chemical_characterization_only"
+        },
+        {
+          "sourceId": "INT-MUSTARD-DEODORIZED-2013",
+          "catalogName": "Mostarda em semente",
+          "sourceYear": 2013,
+          "formObserved": "mostarda amarela moída e desodorizada",
+          "sourceTaxon": "Sinapis alba — atribuição taxonômica a conferir no texto integral",
+          "matchingPart": true,
+          "formMatchingStatus": "reported_mismatch",
+          "qualityLevel": "bibliographic_and_abstract",
+          "country": "Canada",
+          "sourceType": "experimental_sensory_comparison"
+        }
+      ],
+      "additionalCrosswalkSourceIds": [
+        "INT-MUSTARD-DEODORIZED-2013"
+      ],
+      "catalogLinkCoverage": {
+        "hasBrazilianNameExact": false,
+        "hasInternationalNameExact": true,
+        "relatedButNotExact": true,
+        "hasAnyMappedSource": true
+      },
+      "directExperimentEvidenceApproved": false,
+      "identicalMatrixFormDoseAndProcessConfirmed": false,
+      "sensoryScore": null,
+      "operationalCompatibilityStatus": "not_evaluated",
+      "scienceValidated": false,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false
+    },
+    {
+      "catalogName": "Páprica não especificada",
+      "currentCoverageState": "gap_not_yet_verified",
+      "brazilianExactNameSourceIds": [],
+      "internationalRelated": [],
+      "additionalCrosswalkSourceIds": [],
+      "catalogLinkCoverage": {
+        "hasBrazilianNameExact": false,
+        "hasInternationalNameExact": false,
+        "relatedButNotExact": false,
+        "hasAnyMappedSource": false
+      },
+      "directExperimentEvidenceApproved": false,
+      "identicalMatrixFormDoseAndProcessConfirmed": false,
+      "sensoryScore": null,
+      "operationalCompatibilityStatus": "not_evaluated",
+      "scienceValidated": false,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false,
+      "taxonomicResolutionStatus": "underspecified_capsicum_processing",
+      "relatedCandidateSourceIds": [
+        "INT-GALICIAN-CHORIZO-2025",
+        "INT-PAPRIKA-CHORIZO-2019"
+      ],
+      "relatedCandidateCatalogNames": [
+        "Páprica doce",
+        "Páprica defumada"
+      ],
+      "relatedCandidateIsExperimentalEvidence": false
+    },
+    {
+      "catalogName": "Pimenta não especificada",
+      "currentCoverageState": "gap_not_yet_verified",
+      "brazilianExactNameSourceIds": [],
+      "internationalRelated": [],
+      "additionalCrosswalkSourceIds": [],
+      "catalogLinkCoverage": {
+        "hasBrazilianNameExact": false,
+        "hasInternationalNameExact": false,
+        "relatedButNotExact": false,
+        "hasAnyMappedSource": false
+      },
+      "directExperimentEvidenceApproved": false,
+      "identicalMatrixFormDoseAndProcessConfirmed": false,
+      "sensoryScore": null,
+      "operationalCompatibilityStatus": "not_evaluated",
+      "scienceValidated": false,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false,
+      "taxonomicResolutionStatus": "unresolved_multiple_botanical_families",
+      "relatedCandidateSourceIds": [
+        "INT-KOREAN-SEASONINGS-2016",
+        "INT-GALICIAN-CHORIZO-2025"
+      ],
+      "relatedCandidateCatalogNames": [
+        "Pimenta-do-reino",
+        "Pimenta-calabresa",
+        "Pimenta-branca"
+      ],
+      "relatedCandidateIsExperimentalEvidence": false
+    },
+    {
+      "catalogName": "Pimenta-do-reino",
+      "currentCoverageState": "experimental_related_matrix_not_transferable",
+      "brazilianExactNameSourceIds": [
+        "BR-CLEAN-LABEL-LINGUICA-2024"
+      ],
+      "internationalRelated": [
+        {
+          "sourceId": "INT-SUSTAINABLE-SALAMI-2023",
+          "catalogName": "Pimenta-do-reino",
+          "sourceYear": 2023,
+          "formObserved": "pimenta-preta em formulações comparativas",
+          "sourceTaxon": "Piper nigrum",
+          "matchingPart": true,
+          "formMatchingStatus": "undetermined",
+          "qualityLevel": "publisher_full_text",
+          "country": "Italy",
+          "sourceType": "experimental_sensory_comparison"
+        },
+        {
+          "sourceId": "INT-GERMAN-COOKED-SPICES-2020",
+          "catalogName": "Pimenta-do-reino",
+          "sourceYear": 2020,
+          "formObserved": "pimenta moída em misturas com melissa e salsa ou cominho e levístico",
+          "sourceTaxon": "Piper nigrum; forma preta",
+          "matchingPart": true,
+          "formMatchingStatus": "undetermined",
+          "qualityLevel": "bibliographic_and_abstract",
+          "country": "Germany",
+          "sourceType": "experimental_sensory_comparison"
+        }
+      ],
+      "additionalCrosswalkSourceIds": [],
+      "catalogLinkCoverage": {
+        "hasBrazilianNameExact": true,
+        "hasInternationalNameExact": true,
+        "relatedButNotExact": false,
+        "hasAnyMappedSource": true
+      },
+      "directExperimentEvidenceApproved": false,
+      "identicalMatrixFormDoseAndProcessConfirmed": false,
+      "sensoryScore": null,
+      "operationalCompatibilityStatus": "not_evaluated",
+      "scienceValidated": false,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false
+    },
+    {
+      "catalogName": "Pimenta-branca",
+      "currentCoverageState": "experimental_related_matrix_not_transferable",
+      "brazilianExactNameSourceIds": [
+        "BR-CARRARO-2012",
+        "BR-NATURAL-COLORANTS-2021"
+      ],
+      "internationalRelated": [],
+      "additionalCrosswalkSourceIds": [],
+      "catalogLinkCoverage": {
+        "hasBrazilianNameExact": true,
+        "hasInternationalNameExact": false,
+        "relatedButNotExact": false,
+        "hasAnyMappedSource": true
+      },
+      "directExperimentEvidenceApproved": false,
+      "identicalMatrixFormDoseAndProcessConfirmed": false,
+      "sensoryScore": null,
+      "operationalCompatibilityStatus": "not_evaluated",
+      "scienceValidated": false,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false
+    },
+    {
+      "catalogName": "Alho seco",
+      "currentCoverageState": "contextual_screening_only",
+      "brazilianExactNameSourceIds": [
+        "BR-MATOS-2015"
+      ],
+      "internationalRelated": [],
+      "additionalCrosswalkSourceIds": [],
+      "catalogLinkCoverage": {
+        "hasBrazilianNameExact": true,
+        "hasInternationalNameExact": false,
+        "relatedButNotExact": false,
+        "hasAnyMappedSource": true
+      },
+      "directExperimentEvidenceApproved": false,
+      "identicalMatrixFormDoseAndProcessConfirmed": false,
+      "sensoryScore": null,
+      "operationalCompatibilityStatus": "not_evaluated",
+      "scienceValidated": false,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false
+    },
+    {
+      "catalogName": "Alho fresco",
+      "currentCoverageState": "gap_not_yet_verified",
+      "brazilianExactNameSourceIds": [],
+      "internationalRelated": [
+        {
+          "sourceId": "INT-SUSTAINABLE-SALAMI-2023",
+          "catalogName": "Alho fresco",
+          "sourceYear": 2023,
+          "formObserved": "dentes de alho macerados em vinho, não alho fresco diretamente adicionado",
+          "sourceTaxon": "Allium sativum (identificação do material no método)",
+          "matchingPart": true,
+          "formMatchingStatus": "reported_mismatch",
+          "qualityLevel": "publisher_full_text",
+          "country": "Italy",
+          "sourceType": "experimental_sensory_comparison"
+        },
+        {
+          "sourceId": "INT-KOREAN-SEASONINGS-2016",
+          "catalogName": "Alho fresco",
+          "sourceYear": 2016,
+          "formObserved": "alho fresco moído (tabela de tratamentos)",
+          "sourceTaxon": "Allium sativum",
+          "matchingPart": true,
+          "formMatchingStatus": "undetermined",
+          "qualityLevel": "full_text_and_pubmed_metadata",
+          "country": "South Korea",
+          "sourceType": "experimental_sensory_comparison"
+        },
+        {
+          "sourceId": "INT-GALICIAN-CHORIZO-2025",
+          "catalogName": "Alho fresco",
+          "sourceYear": 2025,
+          "formObserved": "dentes frescos finamente picados",
+          "sourceTaxon": "Allium sativum L.",
+          "matchingPart": true,
+          "formMatchingStatus": "reported_match_requires_context",
+          "qualityLevel": "uploaded_primary_full_text",
+          "country": "Spain",
+          "sourceType": "experimental_sensory_comparison"
+        }
+      ],
+      "additionalCrosswalkSourceIds": [
+        "BR-NATURAL-COLORANTS-2021",
+        "INT-GALICIAN-CHORIZO-2025"
+      ],
+      "catalogLinkCoverage": {
+        "hasBrazilianNameExact": false,
+        "hasInternationalNameExact": true,
+        "relatedButNotExact": true,
+        "hasAnyMappedSource": true
+      },
+      "directExperimentEvidenceApproved": false,
+      "identicalMatrixFormDoseAndProcessConfirmed": false,
+      "sensoryScore": null,
+      "operationalCompatibilityStatus": "not_evaluated",
+      "scienceValidated": false,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false
+    },
+    {
+      "catalogName": "Páprica doce",
+      "currentCoverageState": "gap_not_yet_verified",
+      "brazilianExactNameSourceIds": [],
+      "internationalRelated": [
+        {
+          "sourceId": "INT-PAPRIKA-CHORIZO-2019",
+          "catalogName": "Páprica doce",
+          "sourceYear": 2019,
+          "formObserved": "tipo de páprica e processo de secagem diferenciados, mas doçura não confirmada",
+          "sourceTaxon": null,
+          "matchingPart": true,
+          "formMatchingStatus": "reported_mismatch",
+          "qualityLevel": "publisher_bibliographic_and_institutional_manuscript",
+          "country": "Spain",
+          "sourceType": "experimental_sensory_comparison"
+        },
+        {
+          "sourceId": "INT-GALICIAN-CHORIZO-2025",
+          "catalogName": "Páprica doce",
+          "sourceYear": 2025,
+          "formObserved": "fruto maduro desidratado/moído, base constante",
+          "sourceTaxon": "Capsicum annuum L. (definição bibliográfica dos autores; identidade do lote comercial não autenticada)",
+          "matchingPart": true,
+          "formMatchingStatus": "reported_match_requires_context",
+          "qualityLevel": "uploaded_primary_full_text",
+          "country": "Spain",
+          "sourceType": "experimental_sensory_comparison"
+        }
+      ],
+      "additionalCrosswalkSourceIds": [
+        "INT-PAPRIKA-CHORIZO-2019",
+        "INT-GALICIAN-CHORIZO-2025"
+      ],
+      "catalogLinkCoverage": {
+        "hasBrazilianNameExact": false,
+        "hasInternationalNameExact": true,
+        "relatedButNotExact": true,
+        "hasAnyMappedSource": true
+      },
+      "directExperimentEvidenceApproved": false,
+      "identicalMatrixFormDoseAndProcessConfirmed": false,
+      "sensoryScore": null,
+      "operationalCompatibilityStatus": "not_evaluated",
+      "scienceValidated": false,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false
+    },
+    {
+      "catalogName": "Páprica defumada",
+      "currentCoverageState": "gap_not_yet_verified",
+      "brazilianExactNameSourceIds": [],
+      "internationalRelated": [
+        {
+          "sourceId": "INT-PAPRIKA-CHORIZO-2019",
+          "catalogName": "Páprica defumada",
+          "sourceYear": 2019,
+          "formObserved": "páprica defumada versus tipos secos ao forno/sol",
+          "sourceTaxon": null,
+          "matchingPart": true,
+          "formMatchingStatus": "undetermined",
+          "qualityLevel": "publisher_bibliographic_and_institutional_manuscript",
+          "country": "Spain",
+          "sourceType": "experimental_sensory_comparison"
+        }
+      ],
+      "additionalCrosswalkSourceIds": [
+        "INT-PAPRIKA-CHORIZO-2019"
+      ],
+      "catalogLinkCoverage": {
+        "hasBrazilianNameExact": false,
+        "hasInternationalNameExact": true,
+        "relatedButNotExact": true,
+        "hasAnyMappedSource": true
+      },
+      "directExperimentEvidenceApproved": false,
+      "identicalMatrixFormDoseAndProcessConfirmed": false,
+      "sensoryScore": null,
+      "operationalCompatibilityStatus": "not_evaluated",
+      "scienceValidated": false,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false
+    },
+    {
+      "catalogName": "Alecrim",
+      "currentCoverageState": "experimental_related_matrix_not_transferable",
+      "brazilianExactNameSourceIds": [
+        "BR-BORBA-2012",
+        "BR-AMARAL-2025",
+        "BR-PREPARACOES-2015",
+        "BR-KAWSKI-2017",
+        "BR-CLEAN-LABEL-LINGUICA-2024"
+      ],
+      "internationalRelated": [
+        {
+          "sourceId": "INT-WOJCIAK-DOLATOWSKI-2016",
+          "catalogName": "Alecrim",
+          "sourceYear": 2016,
+          "formObserved": "extrato de folhas secas",
+          "sourceTaxon": "Rosmarinus officinalis L.",
+          "matchingPart": true,
+          "formMatchingStatus": "reported_mismatch",
+          "qualityLevel": "unspecified",
+          "country": "Poland",
+          "sourceType": "experimental_sensory_comparison"
+        }
+      ],
+      "additionalCrosswalkSourceIds": [],
+      "catalogLinkCoverage": {
+        "hasBrazilianNameExact": true,
+        "hasInternationalNameExact": true,
+        "relatedButNotExact": false,
+        "hasAnyMappedSource": true
+      },
+      "directExperimentEvidenceApproved": false,
+      "identicalMatrixFormDoseAndProcessConfirmed": false,
+      "sensoryScore": null,
+      "operationalCompatibilityStatus": "not_evaluated",
+      "scienceValidated": false,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false
+    },
+    {
+      "catalogName": "Tomilho",
+      "currentCoverageState": "experimental_related_matrix_not_transferable",
+      "brazilianExactNameSourceIds": [
+        "BR-RODRIGUES-2011"
+      ],
+      "internationalRelated": [],
+      "additionalCrosswalkSourceIds": [],
+      "catalogLinkCoverage": {
+        "hasBrazilianNameExact": true,
+        "hasInternationalNameExact": false,
+        "relatedButNotExact": false,
+        "hasAnyMappedSource": true
+      },
+      "directExperimentEvidenceApproved": false,
+      "identicalMatrixFormDoseAndProcessConfirmed": false,
+      "sensoryScore": null,
+      "operationalCompatibilityStatus": "not_evaluated",
+      "scienceValidated": false,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false
+    },
+    {
+      "catalogName": "Louro",
+      "currentCoverageState": "chemical_characterization_only",
+      "brazilianExactNameSourceIds": [
+        "BR-SILVEIRA-2012-EO"
+      ],
+      "internationalRelated": [
+        {
+          "sourceId": "INT-TURKISH-BAY-SUCUK-2024",
+          "catalogName": "Louro",
+          "sourceYear": 2024,
+          "formObserved": "extratos aquosos/etanólicos concentrados de folhas secas",
+          "sourceTaxon": "Laurus nobilis L.",
+          "matchingPart": true,
+          "formMatchingStatus": "reported_mismatch",
+          "qualityLevel": "full_text_open",
+          "country": "Turkey",
+          "sourceType": "experimental_sensory_comparison"
+        }
+      ],
+      "additionalCrosswalkSourceIds": [],
+      "catalogLinkCoverage": {
+        "hasBrazilianNameExact": true,
+        "hasInternationalNameExact": true,
+        "relatedButNotExact": false,
+        "hasAnyMappedSource": true
+      },
+      "directExperimentEvidenceApproved": false,
+      "identicalMatrixFormDoseAndProcessConfirmed": false,
+      "sensoryScore": null,
+      "operationalCompatibilityStatus": "not_evaluated",
+      "scienceValidated": false,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false
+    },
+    {
+      "catalogName": "Zimbro",
+      "currentCoverageState": "chemical_characterization_only",
+      "brazilianExactNameSourceIds": [],
+      "internationalRelated": [
+        {
+          "sourceId": "INT-WOJCIAK-DOLATOWSKI-2016",
+          "catalogName": "Zimbro",
+          "sourceYear": 2016,
+          "formObserved": "extrato de gálbulos secos",
+          "sourceTaxon": "Juniperus communis L.",
+          "matchingPart": true,
+          "formMatchingStatus": "reported_mismatch",
+          "qualityLevel": "unspecified",
+          "country": "Poland",
+          "sourceType": "experimental_sensory_comparison"
+        }
+      ],
+      "additionalCrosswalkSourceIds": [],
+      "catalogLinkCoverage": {
+        "hasBrazilianNameExact": false,
+        "hasInternationalNameExact": true,
+        "relatedButNotExact": false,
+        "hasAnyMappedSource": true
+      },
+      "directExperimentEvidenceApproved": false,
+      "identicalMatrixFormDoseAndProcessConfirmed": false,
+      "sensoryScore": null,
+      "operationalCompatibilityStatus": "not_evaluated",
+      "scienceValidated": false,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false
+    },
+    {
+      "catalogName": "Coentro",
+      "currentCoverageState": "experimental_related_matrix_not_transferable",
+      "brazilianExactNameSourceIds": [
+        "BR-PREPARACOES-2015",
+        "BR-CARRARO-2012",
+        "BR-MARANGONI-MOURA-2011",
+        "BR-MARANGONI-MOURA-2011-ANTIOX"
+      ],
+      "internationalRelated": [],
+      "additionalCrosswalkSourceIds": [],
+      "catalogLinkCoverage": {
+        "hasBrazilianNameExact": true,
+        "hasInternationalNameExact": false,
+        "relatedButNotExact": false,
+        "hasAnyMappedSource": true
+      },
+      "directExperimentEvidenceApproved": false,
+      "identicalMatrixFormDoseAndProcessConfirmed": false,
+      "sensoryScore": null,
+      "operationalCompatibilityStatus": "not_evaluated",
+      "scienceValidated": false,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false
+    },
+    {
+      "catalogName": "Erva-doce",
+      "currentCoverageState": "chemical_characterization_only",
+      "brazilianExactNameSourceIds": [],
+      "internationalRelated": [
+        {
+          "sourceId": "INT-SUSTAINABLE-SALAMI-2023",
+          "catalogName": "Erva-doce",
+          "sourceYear": 2023,
+          "formObserved": "sementes de erva-doce em mistura com pimenta picante",
+          "sourceTaxon": "Foeniculum vulgare (confirmação taxonômica do lote pendente)",
+          "matchingPart": true,
+          "formMatchingStatus": "undetermined",
+          "qualityLevel": "publisher_full_text",
+          "country": "Italy",
+          "sourceType": "experimental_sensory_comparison"
+        }
+      ],
+      "additionalCrosswalkSourceIds": [],
+      "catalogLinkCoverage": {
+        "hasBrazilianNameExact": false,
+        "hasInternationalNameExact": true,
+        "relatedButNotExact": false,
+        "hasAnyMappedSource": true
+      },
+      "directExperimentEvidenceApproved": false,
+      "identicalMatrixFormDoseAndProcessConfirmed": false,
+      "sensoryScore": null,
+      "operationalCompatibilityStatus": "not_evaluated",
+      "scienceValidated": false,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false
+    },
+    {
+      "catalogName": "Cominho",
+      "currentCoverageState": "chemical_characterization_only",
+      "brazilianExactNameSourceIds": [],
+      "internationalRelated": [
+        {
+          "sourceId": "INT-GERMAN-COOKED-SPICES-2020",
+          "catalogName": "Cominho",
+          "sourceYear": 2020,
+          "formObserved": "condimento moído seco, em misturas com mostarda-preta e cebola ou pimenta-preta e levístico",
+          "sourceTaxon": "Cuminum cyminum (nome botânico não especificado no resumo)",
+          "matchingPart": false,
+          "formMatchingStatus": "undetermined",
+          "qualityLevel": "bibliographic_and_abstract",
+          "country": "Germany",
+          "sourceType": "experimental_sensory_comparison"
+        }
+      ],
+      "additionalCrosswalkSourceIds": [],
+      "catalogLinkCoverage": {
+        "hasBrazilianNameExact": false,
+        "hasInternationalNameExact": true,
+        "relatedButNotExact": false,
+        "hasAnyMappedSource": true
+      },
+      "directExperimentEvidenceApproved": false,
+      "identicalMatrixFormDoseAndProcessConfirmed": false,
+      "sensoryScore": null,
+      "operationalCompatibilityStatus": "not_evaluated",
+      "scienceValidated": false,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false
+    },
+    {
+      "catalogName": "Noz-moscada",
+      "currentCoverageState": "chemical_characterization_only",
+      "brazilianExactNameSourceIds": [],
+      "internationalRelated": [
+        {
+          "sourceId": "INT-NUTMEG-COOKED-2015",
+          "catalogName": "Noz-moscada",
+          "sourceYear": 2015,
+          "formObserved": "óleo essencial, não noz-moscada ralada/pó",
+          "sourceTaxon": "Myristica fragrans",
+          "matchingPart": false,
+          "formMatchingStatus": "reported_mismatch",
+          "qualityLevel": "publisher_abstract_only",
+          "country": null,
+          "sourceType": "experimental_sensory_comparison"
+        }
+      ],
+      "additionalCrosswalkSourceIds": [],
+      "catalogLinkCoverage": {
+        "hasBrazilianNameExact": false,
+        "hasInternationalNameExact": true,
+        "relatedButNotExact": false,
+        "hasAnyMappedSource": true
+      },
+      "directExperimentEvidenceApproved": false,
+      "identicalMatrixFormDoseAndProcessConfirmed": false,
+      "sensoryScore": null,
+      "operationalCompatibilityStatus": "not_evaluated",
+      "scienceValidated": false,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false
+    },
+    {
+      "catalogName": "Cravo",
+      "currentCoverageState": "experimental_related_matrix_not_transferable",
+      "brazilianExactNameSourceIds": [
+        "BR-BORBA-2012",
+        "BR-THESIS-2024"
+      ],
+      "internationalRelated": [],
+      "additionalCrosswalkSourceIds": [],
+      "catalogLinkCoverage": {
+        "hasBrazilianNameExact": true,
+        "hasInternationalNameExact": false,
+        "relatedButNotExact": false,
+        "hasAnyMappedSource": true
+      },
+      "directExperimentEvidenceApproved": false,
+      "identicalMatrixFormDoseAndProcessConfirmed": false,
+      "sensoryScore": null,
+      "operationalCompatibilityStatus": "not_evaluated",
+      "scienceValidated": false,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false
+    },
+    {
+      "catalogName": "Canela",
+      "currentCoverageState": "chemical_characterization_only",
+      "brazilianExactNameSourceIds": [
+        "BR-SILVEIRA-2012-EO"
+      ],
+      "internationalRelated": [],
+      "additionalCrosswalkSourceIds": [],
+      "catalogLinkCoverage": {
+        "hasBrazilianNameExact": true,
+        "hasInternationalNameExact": false,
+        "relatedButNotExact": false,
+        "hasAnyMappedSource": true
+      },
+      "directExperimentEvidenceApproved": false,
+      "identicalMatrixFormDoseAndProcessConfirmed": false,
+      "sensoryScore": null,
+      "operationalCompatibilityStatus": "not_evaluated",
+      "scienceValidated": false,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false
+    },
+    {
+      "catalogName": "Gengibre",
+      "currentCoverageState": "experimental_related_matrix_not_transferable",
+      "brazilianExactNameSourceIds": [
+        "BR-THESIS-2024",
+        "BR-PONSANO-BURGER-2020"
+      ],
+      "internationalRelated": [],
+      "additionalCrosswalkSourceIds": [],
+      "catalogLinkCoverage": {
+        "hasBrazilianNameExact": true,
+        "hasInternationalNameExact": false,
+        "relatedButNotExact": false,
+        "hasAnyMappedSource": true
+      },
+      "directExperimentEvidenceApproved": false,
+      "identicalMatrixFormDoseAndProcessConfirmed": false,
+      "sensoryScore": null,
+      "operationalCompatibilityStatus": "not_evaluated",
+      "scienceValidated": false,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false
+    },
+    {
+      "catalogName": "Orégano",
+      "currentCoverageState": "experimental_related_matrix_not_transferable",
+      "brazilianExactNameSourceIds": [
+        "BR-BORBA-2012",
+        "BR-PREPARACOES-2015",
+        "BR-BUSATTA-2007"
+      ],
+      "internationalRelated": [
+        {
+          "sourceId": "INT-GALICIAN-CHORIZO-2025",
+          "catalogName": "Orégano",
+          "sourceYear": 2025,
+          "formObserved": "material desidratado, sem especificação adicional de folha/caule no lote",
+          "sourceTaxon": "Origanum vulgare L.",
+          "matchingPart": true,
+          "formMatchingStatus": "reported_match_requires_context",
+          "qualityLevel": "uploaded_primary_full_text",
+          "country": "Spain",
+          "sourceType": "experimental_sensory_comparison"
+        }
+      ],
+      "additionalCrosswalkSourceIds": [],
+      "catalogLinkCoverage": {
+        "hasBrazilianNameExact": true,
+        "hasInternationalNameExact": true,
+        "relatedButNotExact": false,
+        "hasAnyMappedSource": true
+      },
+      "directExperimentEvidenceApproved": false,
+      "identicalMatrixFormDoseAndProcessConfirmed": false,
+      "sensoryScore": null,
+      "operationalCompatibilityStatus": "not_evaluated",
+      "scienceValidated": false,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false
+    },
+    {
+      "catalogName": "Mostarda",
+      "currentCoverageState": "gap_not_yet_verified",
+      "brazilianExactNameSourceIds": [],
+      "internationalRelated": [
+        {
+          "sourceId": "INT-GERMAN-COOKED-SPICES-2020",
+          "catalogName": "Mostarda",
+          "sourceYear": 2020,
+          "formObserved": "condimento moído seco em mistura com cebola e cominho",
+          "sourceTaxon": "mostarda-preta (Brassica nigra provável, a confirmar no texto integral)",
+          "matchingPart": false,
+          "formMatchingStatus": "undetermined",
+          "qualityLevel": "bibliographic_and_abstract",
+          "country": "Germany",
+          "sourceType": "experimental_sensory_comparison"
+        }
+      ],
+      "additionalCrosswalkSourceIds": [],
+      "catalogLinkCoverage": {
+        "hasBrazilianNameExact": false,
+        "hasInternationalNameExact": true,
+        "relatedButNotExact": false,
+        "hasAnyMappedSource": true
+      },
+      "directExperimentEvidenceApproved": false,
+      "identicalMatrixFormDoseAndProcessConfirmed": false,
+      "sensoryScore": null,
+      "operationalCompatibilityStatus": "not_evaluated",
+      "scienceValidated": false,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false
+    },
+    {
+      "catalogName": "Pimenta-da-jamaica",
+      "currentCoverageState": "experimental_related_matrix_not_transferable",
+      "brazilianExactNameSourceIds": [
+        "BR-CARRARO-2012"
+      ],
+      "internationalRelated": [],
+      "additionalCrosswalkSourceIds": [],
+      "catalogLinkCoverage": {
+        "hasBrazilianNameExact": true,
+        "hasInternationalNameExact": false,
+        "relatedButNotExact": false,
+        "hasAnyMappedSource": true
+      },
+      "directExperimentEvidenceApproved": false,
+      "identicalMatrixFormDoseAndProcessConfirmed": false,
+      "sensoryScore": null,
+      "operationalCompatibilityStatus": "not_evaluated",
+      "scienceValidated": false,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false
+    },
+    {
+      "catalogName": "Feno-grego",
+      "currentCoverageState": "gap_not_yet_verified",
+      "brazilianExactNameSourceIds": [],
+      "internationalRelated": [
+        {
+          "sourceId": "INT-FENUGREEK-EMULSION-2022",
+          "catalogName": "Feno-grego",
+          "sourceYear": 2022,
+          "formObserved": "pó de sementes",
+          "sourceTaxon": "Trigonella foenum-graecum",
+          "matchingPart": true,
+          "formMatchingStatus": "undetermined",
+          "qualityLevel": "pubmed_abstract_plus_oa_index",
+          "country": "Greece",
+          "sourceType": "chemical_characterization_only"
+        }
+      ],
+      "additionalCrosswalkSourceIds": [
+        "INT-FENUGREEK-EMULSION-2022"
+      ],
+      "catalogLinkCoverage": {
+        "hasBrazilianNameExact": false,
+        "hasInternationalNameExact": true,
+        "relatedButNotExact": true,
+        "hasAnyMappedSource": true
+      },
+      "directExperimentEvidenceApproved": false,
+      "identicalMatrixFormDoseAndProcessConfirmed": false,
+      "sensoryScore": null,
+      "operationalCompatibilityStatus": "not_evaluated",
+      "scienceValidated": false,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false
+    },
+    {
+      "catalogName": "Sálvia",
+      "currentCoverageState": "experimental_related_matrix_not_transferable",
+      "brazilianExactNameSourceIds": [
+        "BR-RODRIGUES-2011"
+      ],
+      "internationalRelated": [],
+      "additionalCrosswalkSourceIds": [],
+      "catalogLinkCoverage": {
+        "hasBrazilianNameExact": true,
+        "hasInternationalNameExact": false,
+        "relatedButNotExact": false,
+        "hasAnyMappedSource": true
+      },
+      "directExperimentEvidenceApproved": false,
+      "identicalMatrixFormDoseAndProcessConfirmed": false,
+      "sensoryScore": null,
+      "operationalCompatibilityStatus": "not_evaluated",
+      "scienceValidated": false,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false
+    },
+    {
+      "catalogName": "Pimenta-calabresa",
+      "currentCoverageState": "gap_not_yet_verified",
+      "brazilianExactNameSourceIds": [],
+      "internationalRelated": [
+        {
+          "sourceId": "INT-KOREAN-SEASONINGS-2016",
+          "catalogName": "Pimenta-calabresa",
+          "sourceYear": 2016,
+          "formObserved": "pimentas verdes/vermelhas de ardência média/alta moídas; não flocos de calabresa",
+          "sourceTaxon": "Capsicum sp. cultivar a conferir",
+          "matchingPart": true,
+          "formMatchingStatus": "reported_mismatch",
+          "qualityLevel": "full_text_and_pubmed_metadata",
+          "country": "South Korea",
+          "sourceType": "experimental_sensory_comparison"
+        },
+        {
+          "sourceId": "INT-GALICIAN-CHORIZO-2025",
+          "catalogName": "Pimenta-calabresa",
+          "sourceYear": 2025,
+          "formObserved": "páprica picante em pó, NÃO flocos de pimenta-calabresa",
+          "sourceTaxon": "Capsicum annuum L. na definição de páprica dos autores; não identificado como a categoria comercial brasileira 'pimenta-calabresa'",
+          "matchingPart": true,
+          "formMatchingStatus": "reported_mismatch",
+          "qualityLevel": "uploaded_primary_full_text",
+          "country": "Spain",
+          "sourceType": "experimental_sensory_comparison"
+        }
+      ],
+      "additionalCrosswalkSourceIds": [
+        "BR-CAPSICUM-BACCATUM-2022",
+        "INT-GALICIAN-CHORIZO-2025"
+      ],
+      "catalogLinkCoverage": {
+        "hasBrazilianNameExact": false,
+        "hasInternationalNameExact": true,
+        "relatedButNotExact": true,
+        "hasAnyMappedSource": true
+      },
+      "directExperimentEvidenceApproved": false,
+      "identicalMatrixFormDoseAndProcessConfirmed": false,
+      "sensoryScore": null,
+      "operationalCompatibilityStatus": "not_evaluated",
+      "scienceValidated": false,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false
+    },
+    {
+      "catalogName": "Casca de laranja",
+      "currentCoverageState": "gap_not_yet_verified",
+      "brazilianExactNameSourceIds": [],
+      "internationalRelated": [
+        {
+          "sourceId": "INT-ORANGE-REDUCING-2025",
+          "catalogName": "Casca de laranja",
+          "sourceYear": 2025,
+          "formObserved": "pó de extrato de casca, não casca culinária",
+          "sourceTaxon": "Citrus spp. (espécie de laranja do estudo a conferir)",
+          "matchingPart": true,
+          "formMatchingStatus": "reported_mismatch",
+          "qualityLevel": "full_text_open",
+          "country": "South Korea",
+          "sourceType": "chemical_characterization_only"
+        }
+      ],
+      "additionalCrosswalkSourceIds": [
+        "INT-ORANGE-REDUCING-2025"
+      ],
+      "catalogLinkCoverage": {
+        "hasBrazilianNameExact": false,
+        "hasInternationalNameExact": true,
+        "relatedButNotExact": true,
+        "hasAnyMappedSource": true
+      },
+      "directExperimentEvidenceApproved": false,
+      "identicalMatrixFormDoseAndProcessConfirmed": false,
+      "sensoryScore": null,
+      "operationalCompatibilityStatus": "not_evaluated",
+      "scienceValidated": false,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false
+    }
+  ],
+  "counts": {
+    "catalogEntries": 37,
+    "withAnyLiteratureLink": 33,
+    "withoutAnyLiteratureLink": 4,
+    "withBrazilianExactName": 17,
+    "withInternationalCatalogName": 21,
+    "internationalIngredientMentions": 28,
+    "studiesBrazil": 23,
+    "studiesInternational": 15,
+    "scientificallyApprovedPairings": 0
+  },
+  "unlinkedCatalogNames": [
+    "Pimenta-do-reino preta ou branca",
+    "Macis",
+    "Páprica não especificada",
+    "Pimenta não especificada"
+  ],
+  "independentStudiesNotDeduplicated": true,
+  "strictSafetyAndSensorySeparation": true,
+  "scienceValidated": false,
+  "safetyValidation": false,
+  "legalApproval": false,
+  "operationalUse": false,
+  "promotedAssociations": [],
+  "approvedDosages": [],
+  "latestResearchRound": "12A.03.02-O",
+  "taxonomyReviewPath": "data/research/spice-generic-form-resolution-12a03.json"
+}

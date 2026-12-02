@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 1,
+  "status": "research_only",
+  "safetyValidation": false,
+  "operationalUse": false,
+  "records": [
+    {
+      "id": "SILVAMAX11B-1",
+      "sourceId": "SILVA2024",
+      "doi": "10.1186/s43014-024-00253-5",
+      "matrix": "morcilla",
+      "kind": "PAH9 maximum",
+      "originalValue": 70.56,
+      "originalUnit": "µg/kg",
+      "locator": "Results and discussion: PAHs in processed meat samples",
+      "verificationStatus": "primary_text_checked",
+      "normalizedValue": null,
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "SILVAMAX11B-2",
+      "sourceId": "SILVA2024",
+      "doi": "10.1186/s43014-024-00253-5",
+      "matrix": "bacon",
+      "kind": "PAH9 maximum",
+      "originalValue": 51.24,
+      "originalUnit": "µg/kg",
+      "locator": "Results and discussion: PAHs in processed meat samples",
+      "verificationStatus": "primary_text_checked",
+      "normalizedValue": null,
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "SILVAMAX11B-3",
+      "sourceId": "SILVA2024",
+      "doi": "10.1186/s43014-024-00253-5",
+      "matrix": "ham",
+      "kind": "PAH9 mean",
+      "originalValue": 1.83,
+      "originalUnit": "µg/kg",
+      "locator": "Results and discussion: PAHs in processed meat samples",
+      "verificationStatus": "primary_text_checked",
+      "normalizedValue": null,
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "SILVAMAX11B-4",
+      "sourceId": "SILVA2024",
+      "doi": "10.1186/s43014-024-00253-5",
+      "matrix": "ham",
+      "kind": "PAH9 median",
+      "originalValue": 1.48,
+      "originalUnit": "µg/kg",
+      "locator": "Results and discussion: PAHs in processed meat samples",
+      "verificationStatus": "primary_text_checked",
+      "normalizedValue": null,
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "SILVAMAX11B-5",
+      "sourceId": "SILVA2024",
+      "doi": "10.1186/s43014-024-00253-5",
+      "matrix": "all samples",
+      "kind": "BaP maximum",
+      "originalValue": 2.44,
+      "originalUnit": "µg/kg",
+      "locator": "Results and discussion: PAHs in processed meat samples",
+      "verificationStatus": "primary_text_checked",
+      "normalizedValue": null,
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "SILVAMAX11B-6",
+      "sourceId": "SILVA2024",
+      "doi": "10.1186/s43014-024-00253-5",
+      "matrix": "all samples",
+      "kind": "PAH4 maximum",
+      "originalValue": 48.98,
+      "originalUnit": "µg/kg",
+      "locator": "Results and discussion: PAHs in processed meat samples",
+      "verificationStatus": "primary_text_checked",
+      "normalizedValue": null,
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "SILVAMAX11B-7",
+      "sourceId": "SILVA2024",
+      "doi": "10.1186/s43014-024-00253-5",
+      "matrix": "other products",
+      "kind": "derived count of samples with quantified PAH",
+      "originalValue": null,
+      "calculatedValue": 4,
+      "denominator": 7,
+      "calculation": "170-166; 205-198",
+      "originalUnit": "count",
+      "locator": "Materials and methods: Samples; Results: PAHs in processed meat samples",
+      "verificationStatus": "derived_from_primary_text",
+      "normalizedValue": null,
+      "safetyValidation": false,
+      "operationalUse": false
+    }
+  ],
+  "limitations": [
+    "Table cells not accessible in current retrieval; 108.24 excluded due to abstract/results mean-max conflict."
+  ]
+}

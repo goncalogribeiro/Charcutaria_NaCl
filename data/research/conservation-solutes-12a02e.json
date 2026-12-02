@@ -1,0 +1,228 @@
+{
+  "schemaVersion": 1,
+  "stage": "12A.02E.02",
+  "asOf": "2026-12-01",
+  "baseCommit": "eed75c2bae344f55d72a6294ec04aba55a060fac",
+  "status": "documentary_mechanisms_reviewed_not_operational",
+  "sources": [
+    {
+      "id": "FAO_MEAT_MANUAL",
+      "type": "intergovernmental_manual",
+      "title": "Manual on simple methods of meat preservation",
+      "url": "https://www.fao.org/4/x6932e/X6932E05.htm",
+      "locator": "Water activity, lines 99–130; Weight differences, lines 138–143",
+      "reviewStatus": "html_relevant_passages_read",
+      "supports": [
+        "water_activity_distinct_from_total_moisture",
+        "slow_drying_can_leave_high_aw_phase",
+        "multiple_hurdles_for_raw_ham_and_sausage"
+      ],
+      "limits": "Guia geral não valida tempos, temperaturas, sal ou condições de armazenamento de um produto brasileiro."
+    },
+    {
+      "id": "FAO_MEAT_CUTTING",
+      "type": "intergovernmental_manual",
+      "title": "Guidelines for slaughtering, meat cutting and further processing",
+      "url": "https://www.fao.org/4/t0279e/t0279e06.htm",
+      "locator": "Dry-cured meat products, salt penetration, crust formation and ventilation passages",
+      "reviewStatus": "indexed_relevant_passages",
+      "supports": [
+        "salt_diffusion_and_dehydration",
+        "non_uniform_drying_risk"
+      ],
+      "limits": "Trecho localizado pelo índice; não inferir parâmetros específicos sem reabrir o capítulo integral."
+    },
+    {
+      "id": "MANITOBA_WATER",
+      "type": "provincial_government_extension",
+      "title": "Water Content and Water Activity: Two Factors That Affect Food Safety",
+      "url": "https://www.gov.mb.ca/agriculture/food-safety/education-resources/water-content-water-activity.html",
+      "locator": "Water Content, Water Activity, Relationship, Factors that Influence Water Activity",
+      "reviewStatus": "html_relevant_passages_read",
+      "supports": [
+        "moisture_not_aw",
+        "solutes_and_drying_influence_aw",
+        "aw_temperature_dependence"
+      ],
+      "limits": "Guia estrangeiro de extensão; não transportar valores microbiológicos como limiares normativos no Brasil."
+    },
+    {
+      "id": "BETIOL_2020",
+      "type": "original_scientific_article_abstract",
+      "title": "Influence of temperature and chemical composition on water sorption isotherms for dry-cured ham",
+      "year": 2020,
+      "doi": "10.1016/j.lwt.2020.109112",
+      "url": "https://repositorio.unesp.br/entities/publication/fadaa6a5-ae5c-43be-b526-4d09f4355875",
+      "locator": "UNESP repository abstract, lines 54–57",
+      "reviewStatus": "institutional_abstract_read",
+      "supports": [
+        "salt_and_temperature_affect_sorption_isotherms",
+        "equilibrium_moisture_differs_by_composition",
+        "matrix_specific_empirical_fit"
+      ],
+      "limits": "Somente resumo institucional consultado nesta rodada; sete marcas de presunto seco, 7/17/27 °C, método gravimétrico; não extrapolar GAB ou coeficientes a outros produtos e não atribuir segurança microbiológica."
+    },
+    {
+      "id": "COMAPOSADA_2000",
+      "type": "original_scientific_article_abstract",
+      "title": "The effect of sodium chloride content and temperature on pork meat isotherms",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22061285/",
+      "locator": "PubMed indexed abstract, experimental salt and temperature factors",
+      "reviewStatus": "indexed_abstract_only",
+      "supports": [
+        "nacl_and_temperature_change_sorption",
+        "experimental_scope_matters"
+      ],
+      "limits": "Resumo indexado, artigo integral não lido; dados de isoterma não conferem segurança por dose."
+    },
+    {
+      "id": "COMAPOSADA_2007",
+      "type": "original_scientific_article_abstract",
+      "title": "Sorption isotherms of salted minced pork and of lean surface of dry-cured hams at the end of the resting period using KCl as substitute for NaCl",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22061953/",
+      "locator": "PubMed indexed abstract, partial NaCl-KCl substitutions on minced pork and ham surface",
+      "reviewStatus": "indexed_abstract_only",
+      "supports": [
+        "substitution_effect_is_matrix_and_condition_specific"
+      ],
+      "limits": "Estudo de isoterma, NÃO prova substituição segura em cura microbiológica, palatabilidade e efeitos sanitários de KCl; não formular dose."
+    },
+    {
+      "id": "FSIS_GUIDE_2023",
+      "type": "official_foreign_guideline_index",
+      "title": "FSIS Ready-to-Eat Fermented, Salt-Cured, and Dried Products Guideline",
+      "year": 2023,
+      "url": "https://fsistraining.fsis.usda.gov/pluginfile.php/34201/mod_resource/content/1/FSIS%20Ready-to-Eat%20Fermented%2C%20Salt-Cured%2C%20and%20Dried%20Products%20Guideline%20.pdf",
+      "locator": "Search-index excerpt: shelf-stability and supporting evidence sections",
+      "reviewStatus": "indexed_only_pdf_not_examined",
+      "supports": [
+        "hazard_hurdle_separation",
+        "moisture_protein_ratio_not_equivalent_aw"
+      ],
+      "limits": "PDF integral não consultado; quaisquer valores ou recomendações do texto completo exigem posterior inspeção e norma brasileira própria."
+    }
+  ],
+  "relations": [
+    {
+      "id": "02E02-R01",
+      "topic": "NaCl dissolution",
+      "claim": "Solutos dissolvidos como NaCl reduzem a atividade de água em condições pertinentes; o efeito depende da água disponível, concentração efetiva, temperatura e matriz.",
+      "sourceIds": [
+        "MANITOBA_WATER",
+        "FAO_MEAT_MANUAL"
+      ],
+      "evidence": "mechanistic_official_guides",
+      "transferability": "qualitative_only",
+      "processValidation": false
+    },
+    {
+      "id": "02E02-R02",
+      "topic": "moisture-aw non-equivalence",
+      "claim": "Dois produtos com umidade composicional semelhante podem apresentar atividades de água diferentes; não converter umidade total em aw.",
+      "sourceIds": [
+        "MANITOBA_WATER",
+        "FAO_MEAT_MANUAL"
+      ],
+      "evidence": "government_guidance",
+      "transferability": "qualitative_only",
+      "processValidation": false
+    },
+    {
+      "id": "02E02-R03",
+      "topic": "temperature and composition",
+      "claim": "Em sete presuntos curados comerciais examinados, temperatura e teor de NaCl alteraram as isotermas de sorção; maior NaCl associou-se a mais umidade de equilíbrio para a mesma aw nas temperaturas estudadas.",
+      "sourceIds": [
+        "BETIOL_2020"
+      ],
+      "evidence": "experimental_abstract_seven_hams_7_17_27C",
+      "transferability": "tested_products_only",
+      "processValidation": false
+    },
+    {
+      "id": "02E02-R04",
+      "topic": "salt diffusion and local state",
+      "claim": "Penetração não uniforme de sal e desidratação implicam que médias de concentração, teor adicionado ou medidas superficiais não caracterizam necessariamente o núcleo de peças espessas.",
+      "sourceIds": [
+        "FAO_MEAT_CUTTING",
+        "FAO_MEAT_MANUAL"
+      ],
+      "evidence": "technical_manual",
+      "transferability": "qualitative_only",
+      "processValidation": false
+    },
+    {
+      "id": "02E02-R05",
+      "topic": "drying progression",
+      "claim": "A redução de aw ao final da secagem não demonstra controle de perigos enquanto a peça passa por fase prolongada de aw elevada.",
+      "sourceIds": [
+        "FAO_MEAT_MANUAL",
+        "FSIS_GUIDE_2023"
+      ],
+      "evidence": "technical_manual_plus_indexed_guidance",
+      "transferability": "qualitative_only",
+      "processValidation": false
+    },
+    {
+      "id": "02E02-R06",
+      "topic": "KCl substitution",
+      "claim": "Estudos de isotermas com substituição de NaCl por KCl em carne suína e presunto mostram que o comportamento de sorção deve ser avaliado para substituição e matriz determinadas; não constituem validação de eficácia antimicrobiana.",
+      "sourceIds": [
+        "COMAPOSADA_2007"
+      ],
+      "evidence": "indexed_experimental_abstract",
+      "transferability": "not_operational",
+      "processValidation": false
+    },
+    {
+      "id": "02E02-R07",
+      "topic": "water phase salt",
+      "claim": "O teor de sal da receita e a concentração salina real da fase aquosa do produto não são grandezas intercambiáveis quando há difusão de solutos, remoção de água e heterogeneidade espacial.",
+      "sourceIds": [
+        "FAO_MEAT_MANUAL",
+        "FAO_MEAT_CUTTING"
+      ],
+      "evidence": "mechanistic_interpretation_from_guides",
+      "transferability": "qualitative_interpretation",
+      "processValidation": false
+    }
+  ],
+  "conditionsToRecord": [
+    "species",
+    "muscle_cut",
+    "geometry",
+    "location_core_surface",
+    "initial_moisture",
+    "measured_aw",
+    "measured_total_salt",
+    "measured_water_phase_salt_when_possible",
+    "temperature",
+    "air_relative_humidity",
+    "process_stage",
+    "sample_time",
+    "sampling_method",
+    "measurement_uncertainty"
+  ],
+  "nonEquivalences": [
+    "salt_added_does_not_equal_salt_absorbed",
+    "total_salt_does_not_equal_water_phase_salt",
+    "mass_loss_does_not_equal_water_activity",
+    "moisture_content_does_not_equal_water_activity",
+    "chamber_humidity_does_not_equal_internal_aw",
+    "equilibrium_sorption_is_not_process_lethality",
+    "KCl_sorption_similarity_is_not_microbiological_equivalence"
+  ],
+  "safetyValidation": false,
+  "legalApproval": false,
+  "operationalUse": false,
+  "awPredicted": null,
+  "shelfLifePredicted": null,
+  "validatedDosage": null,
+  "referenceLimits": null,
+  "openGaps": [
+    "Full papers and detailed methods, especially potassium substitution experiments",
+    "Brazilian product-specific applicable rules and current updates",
+    "Representative wet-basis water-phase salt measurements in actual products",
+    "Microbiological validation by product, temperature, packaging, process and consumption type",
+    "Sorption gradients and temperature effects in ovine, bovine and poultry cuts"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "status": "research_only",
+  "safetyValidation": false,
+  "operationalUse": false,
+  "records": [
+    {
+      "id": "BOTRECHECK11A-1",
+      "kind": "remote table verification",
+      "originalValue": 60,
+      "originalUnit": "matched fields",
+      "locator": "Table 4 p.12",
+      "targetBlob": "37eb3eb563f171220801816bd0b1afcb2f30eb99",
+      "sourceId": "BOTILLO2024",
+      "doi": "10.3390/foods13244089",
+      "normalizedValue": null,
+      "verificationStatus": "primary_source_rechecked",
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "BOTRECHECK11A-2",
+      "kind": "censoring definition",
+      "originalValue": "ND means below LOQ; not zero",
+      "originalUnit": null,
+      "locator": "Table 3 footnote",
+      "sourceId": "BOTILLO2024",
+      "doi": "10.3390/foods13244089",
+      "normalizedValue": null,
+      "verificationStatus": "primary_source_rechecked",
+      "safetyValidation": false,
+      "operationalUse": false
+    }
+  ]
+}

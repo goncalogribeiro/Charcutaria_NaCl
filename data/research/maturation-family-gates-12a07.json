@@ -1,0 +1,595 @@
+{
+  "schemaVersion": 1,
+  "stage": "12A.07.02",
+  "asOf": "2026-12-01",
+  "baselineCommit": "55ee5de4e4b1b40c49a740e758af4b4dca9412bd",
+  "status": "Brazil_focused_family_specific_evidence_and_instrument_gates",
+  "sources": [
+    {
+      "id": "BR_SC_DEGENHARDT_2021",
+      "citation": "Degenhardt et al. (2021)",
+      "year": 2021,
+      "country": "Brasil",
+      "geography": "Vale do Rio do Peixe, Santa Catarina",
+      "url": "https://www.mdpi.com/2304-8158/10/8/1957",
+      "design": "cross_sectional_market_samples",
+      "matrix": "salame colonial artesanal, 13 estabelecimentos",
+      "metrics": [
+        "aw",
+        "NaCl",
+        "WPS",
+        "pH",
+        "umidade",
+        "dias informados de maturação"
+      ],
+      "n": 13,
+      "sourceLocation": "Tabela 1",
+      "methodCaveat": "Cada linha corresponde a estabelecimento/produto, não a medição sucessiva do mesmo lote; havia agente de cura NO2.",
+      "conclusion": "Demonstra heterogeneidade físico-química mesmo com denominação e método nominal semelhante."
+    },
+    {
+      "id": "BR_PE_PEDROSA_2009",
+      "citation": "Pedrosa et al. (2009)",
+      "year": 2009,
+      "country": "Brasil",
+      "geography": "Petrolina, Pernambuco",
+      "url": "https://ainfo.cnptia.embrapa.br/digital/bitstream/CPATSA-2010/42059/1/OPB2620.pdf",
+      "design": "cross_sectional_three_restaurants",
+      "matrix": "manta ovina, salga e secagem regional",
+      "metrics": [
+        "aw",
+        "pH"
+      ],
+      "n": 3,
+      "sourceLocation": "Resumo e página PDF 1 conferidos visualmente",
+      "methodCaveat": "Médias reportadas; não demonstra conservação ambiente nem um processo controlado para outras mantas.",
+      "conclusion": "aw média 0,974 ± 0,001 e pH médio 6,58 ± 0,171; autores consideram produto perecível e indicam frio."
+    },
+    {
+      "id": "BR_SCI_COppa_2020",
+      "citation": "Reduction of sodium content in pork coppa (2020)",
+      "year": 2020,
+      "country": "Brasil",
+      "geography": "Brasil, conforme origem experimental da publicação",
+      "url": "https://www.scielo.br/j/sa/a/cRt57fGXSFX74LyjFB4S7Rg/",
+      "design": "experimental_product_comparison",
+      "matrix": "copa suína curada; substituição parcial de NaCl por KCl/CaCl2",
+      "metrics": [
+        "aw",
+        "NaCl",
+        "microbiologia",
+        "sensório"
+      ],
+      "n": null,
+      "sourceLocation": "Resultados e Discussão; trecho sobre contração superficial, barreira ao transporte e atividade de água",
+      "methodCaveat": "Substituição iônica e segurança não podem ser inferidas apenas pela redução de sódio; tratamentos controlados de artigo não são parâmetros de implementação.",
+      "conclusion": "Mudanças na estrutura e na concentração de sal associam-se à aw e ao transporte."
+    },
+    {
+      "id": "BR_STARTER_2019",
+      "citation": "Avaliação de diferentes culturas starters na elaboração de salame tipo italiano (2019)",
+      "year": 2019,
+      "country": "Brasil",
+      "geography": "Brasil, periódico Ciência Animal Brasileira",
+      "url": "https://www.scielo.br/j/cab/a/4dR3rZYwGTPzxT6H3BnHJGj/?lang=pt",
+      "design": "experimental_fermentation_starter_comparison",
+      "matrix": "salame tipo italiano com culturas iniciadoras e concentrações de substrato",
+      "metrics": [
+        "pH",
+        "aw",
+        "umidade",
+        "temperatura durante etapas"
+      ],
+      "n": null,
+      "sourceLocation": "Resultados e figuras 1–4 e Tabelas 2–9",
+      "methodCaveat": "A evolução de pH decorre de formulação, inoculação e substrato; não transpor a fermentação espontânea nem receita NaCl-only.",
+      "conclusion": "pH varia durante fermentação e maturação, e não pode ser substituído por monitoramento de perda de peso."
+    },
+    {
+      "id": "BR_UTFPR_2022",
+      "citation": "Alterações físicas e físico-químicas de salame tipo italiano durante o período de maturação (UTFPR, 2022)",
+      "year": 2022,
+      "country": "Brasil",
+      "geography": "UTFPR, Brasil",
+      "url": "https://riut.utfpr.edu.br/jspui/handle/1/30563",
+      "design": "academic_document_summary",
+      "matrix": "salame tipo italiano observado durante maturação",
+      "metrics": [
+        "perda de massa",
+        "umidade"
+      ],
+      "n": null,
+      "sourceLocation": "Resumo do repositório UTFPR; texto integral não conferido",
+      "methodCaveat": "38,66% de perda média e umidade final de 35,02% são observações do trabalho, NÃO meta universal nem comprovação microbiológica.",
+      "conclusion": "Relata mudança conjunta de massa e umidade, sem sustentar inferência de aw individual."
+    },
+    {
+      "id": "BR_SABADINI_2001",
+      "citation": "Sabadini et al. (2001)",
+      "year": 2001,
+      "country": "Brasil",
+      "geography": "Brasil",
+      "url": "https://new.scielo.br/j/cta/a/byfJBJFDYmpTzWJK8PqHNCJ/?ilang=pt_BR&lang=pt",
+      "design": "experiment_salted_dehydrated_beef",
+      "matrix": "carne bovina salgada desidratada",
+      "metrics": [
+        "aw",
+        "cor",
+        "salga"
+      ],
+      "n": null,
+      "sourceLocation": "Estudo já incorporado na 12A.07.01",
+      "methodCaveat": "Resultados 0,79 e 0,75 são condições particulares, não alvos de outros produtos.",
+      "conclusion": "Salga seca e úmida e temperatura alteram a aw da matriz estudada."
+    },
+    {
+      "id": "INT_LOIN_CRUST_2005",
+      "citation": "Profiles of water content, water activity and texture in crusted dry-cured loin and non-crusted dry-cured loin (2005)",
+      "year": 2005,
+      "country": "internacional",
+      "geography": "não brasileiro",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22062991/",
+      "design": "comparative_laboratory_profiles",
+      "matrix": "lombo curado com/sem crosta",
+      "metrics": [
+        "aw espacial",
+        "umidade espacial",
+        "textura"
+      ],
+      "n": null,
+      "sourceLocation": "Resumo PubMed",
+      "methodCaveat": "Perfil espacial e gradiente de tecido; não extrapolar para risco microbiológico sem ensaio de perigos e geometria.",
+      "conclusion": "A análise da distribuição centro–periferia documenta por que uma medida agregada não prova uniformidade."
+    },
+    {
+      "id": "INT_FSIS_2023",
+      "citation": "USDA-FSIS (2023)",
+      "year": 2023,
+      "country": "Estados Unidos",
+      "geography": "orientação sanitária federal EUA",
+      "url": "https://fsistraining.fsis.usda.gov/pluginfile.php/34201/mod_resource/content/1/FSIS%20Ready-to-Eat%20Fermented%2C%20Salt-Cured%2C%20and%20Dried%20Products%20Guideline%20.pdf",
+      "design": "technical_guideline",
+      "matrix": "produtos fermentados, salgados e desidratados prontos para consumo",
+      "metrics": [
+        "validação de redução de patógenos",
+        "estabilização",
+        "aw",
+        "pH"
+      ],
+      "n": null,
+      "sourceLocation": "Guia oficial USDA-FSIS de 2023",
+      "methodCaveat": "Não transpor valores regulatórios dos EUA ao Brasil.",
+      "conclusion": "Critério físico-químico final não substitui evidência de letalidade ou controles de segurança."
+    }
+  ],
+  "families": [
+    {
+      "id": "F01",
+      "name": "carne salgada e desidratada",
+      "example": "carne bovina salgada, charque",
+      "evidenceIds": [
+        "BR_SABADINI_2001"
+      ],
+      "physicochemical": "Salga e transporte simultâneo de água e NaCl; propriedades dependem de espessura, tempo e modo de salga",
+      "accessibleObservations": [
+        "massa",
+        "tempo",
+        "temperatura",
+        "geometria",
+        "condições da salga"
+      ],
+      "conditionalMeasurements": [
+        "aw",
+        "WPS",
+        "pH se aplicável",
+        "microbiologia se necessária"
+      ],
+      "unknowns": [
+        "perfil interno de NaCl",
+        "cocção/consumo",
+        "condição de estocagem"
+      ],
+      "misleadingProxy": "redução da massa não fornece aw central",
+      "validationStatus": false
+    },
+    {
+      "id": "F02",
+      "name": "músculo inteiro seco-curado",
+      "example": "copa, lombo, presunto curado",
+      "evidenceIds": [
+        "BR_SCI_COppa_2020",
+        "INT_LOIN_CRUST_2005"
+      ],
+      "physicochemical": "Difusão de sal e água, retração, gradiente centro-periferia; possível endurecimento de superfície",
+      "accessibleObservations": [
+        "massa",
+        "tempo",
+        "temperatura",
+        "UR",
+        "espessura"
+      ],
+      "conditionalMeasurements": [
+        "aw núcleo e periferia",
+        "NaCl/WPS na matriz",
+        "pH e perigos"
+      ],
+      "unknowns": [
+        "espessura do gradiente",
+        "uniformidade de cura",
+        "condições de embalagem"
+      ],
+      "misleadingProxy": "crosta não garante interior seco",
+      "validationStatus": false
+    },
+    {
+      "id": "F03",
+      "name": "salame fermentado",
+      "example": "salame italiano e colonial",
+      "evidenceIds": [
+        "BR_SC_DEGENHARDT_2021",
+        "BR_STARTER_2019",
+        "BR_UTFPR_2022",
+        "INT_FSIS_2023"
+      ],
+      "physicochemical": "Fermentação altera pH e microecologia; salga e evaporação alteram aw em ritmos distintos",
+      "accessibleObservations": [
+        "massa",
+        "tempo",
+        "temperatura",
+        "UR",
+        "diâmetro/tripa"
+      ],
+      "conditionalMeasurements": [
+        "pH em série",
+        "aw medida",
+        "WPS e microbiologia conforme perigo"
+      ],
+      "unknowns": [
+        "cultura inoculada ou espontânea",
+        "capacidade acidificante",
+        "letalidade validada"
+      ],
+      "misleadingProxy": "peso final não substitui pH, aw, patógenos",
+      "validationStatus": false
+    },
+    {
+      "id": "F04",
+      "name": "cozidos/refrigerados",
+      "example": "embutidos cozidos",
+      "evidenceIds": [
+        "INT_FSIS_2023"
+      ],
+      "physicochemical": "Tratamento térmico e resfriamento são diferentes de secagem prolongada",
+      "accessibleObservations": [
+        "tempo",
+        "temperatura ambiente",
+        "rastreio da câmara"
+      ],
+      "conditionalMeasurements": [
+        "temperatura central",
+        "registro de resfriamento",
+        "critérios microbiológicos"
+      ],
+      "unknowns": [
+        "letalidade e estabilização",
+        "embalagem e cadeia fria"
+      ],
+      "misleadingProxy": "perda de massa não demonstra letalidade térmica",
+      "validationStatus": false
+    },
+    {
+      "id": "F05",
+      "name": "aves e peças com consumo condicionado",
+      "example": "magret, aves curadas ou cozidas",
+      "evidenceIds": [
+        "INT_FSIS_2023"
+      ],
+      "physicochemical": "Geometria e perigos das aves exigem classificação por produto e cocção",
+      "accessibleObservations": [
+        "massa",
+        "tempo",
+        "geometria",
+        "temperatura"
+      ],
+      "conditionalMeasurements": [
+        "temperatura central",
+        "aw/pH se método usar secagem",
+        "microbiologia"
+      ],
+      "unknowns": [
+        "inocuidade de ave crua",
+        "classificação pronto consumo versus cocção"
+      ],
+      "misleadingProxy": "não inferir pronto para consumo pelo aspecto seco",
+      "validationStatus": false
+    },
+    {
+      "id": "F06",
+      "name": "ovina e manta regional",
+      "example": "manta ovina de Petrolina",
+      "evidenceIds": [
+        "BR_PE_PEDROSA_2009"
+      ],
+      "physicochemical": "Salga e secagem superficial não implicam desidratação efetiva suficiente nem estabilidade ambiente",
+      "accessibleObservations": [
+        "massa",
+        "tempo",
+        "temperatura",
+        "geometria"
+      ],
+      "conditionalMeasurements": [
+        "aw",
+        "pH",
+        "controle de temperatura de armazenamento"
+      ],
+      "unknowns": [
+        "perigos específicos",
+        "vida útil",
+        "necessidade de cocção"
+      ],
+      "misleadingProxy": "denominação carne seca não garante aw baixa",
+      "validationStatus": false
+    },
+    {
+      "id": "F07",
+      "name": "defumados",
+      "example": "defumação a frio ou a quente",
+      "evidenceIds": [
+        "BR_SC_DEGENHARDT_2021",
+        "INT_FSIS_2023"
+      ],
+      "physicochemical": "Deposição de fumaça e eventual secagem não equivalem a letalidade nem maturação",
+      "accessibleObservations": [
+        "tempo",
+        "ambiente de defumação",
+        "massa",
+        "origem madeira"
+      ],
+      "conditionalMeasurements": [
+        "BaP/HAP4 para estudos específicos",
+        "temperatura central em processo térmico",
+        "aw/pH por risco"
+      ],
+      "unknowns": [
+        "fumaça direta versus aromatizante",
+        "contaminantes e controle microbiano"
+      ],
+      "misleadingProxy": "cor ou odor defumado não comprovam inocuidade",
+      "validationStatus": false
+    },
+    {
+      "id": "F08",
+      "name": "frescos exigem cocção",
+      "example": "linguiça fresca",
+      "evidenceIds": [
+        "INT_FSIS_2023"
+      ],
+      "physicochemical": "Ausência de maturação não permite inferir conservação pela secagem",
+      "accessibleObservations": [
+        "tempo",
+        "temperatura de cadeia fria",
+        "rastreamento"
+      ],
+      "conditionalMeasurements": [
+        "temperatura central na cocção",
+        "controles microbiológicos"
+      ],
+      "unknowns": [
+        "validade refrigerada",
+        "instrução para consumo"
+      ],
+      "misleadingProxy": "perda de massa não é endpoint de processamento fresco",
+      "validationStatus": false
+    }
+  ],
+  "instruments": [
+    {
+      "id": "D01",
+      "name": "peso",
+      "type": "accessible",
+      "requiredFields": [
+        "mass_g",
+        "measured_at",
+        "equipment_id",
+        "lot_id"
+      ],
+      "noInference": [
+        "aw",
+        "shelf_life",
+        "ready_to_eat"
+      ]
+    },
+    {
+      "id": "D02",
+      "name": "RH da câmara",
+      "type": "accessible",
+      "requiredFields": [
+        "RH_percent",
+        "measured_at",
+        "location",
+        "instrument_id"
+      ],
+      "noInference": [
+        "aw_of_product",
+        "core_moisture"
+      ]
+    },
+    {
+      "id": "D03",
+      "name": "temperatura",
+      "type": "accessible",
+      "requiredFields": [
+        "temperature_C",
+        "measured_at",
+        "location",
+        "instrument_id"
+      ],
+      "noInference": [
+        "core_temperature_without_probe",
+        "lethality"
+      ]
+    },
+    {
+      "id": "D04",
+      "name": "geometria",
+      "type": "accessible",
+      "requiredFields": [
+        "thickness_mm",
+        "product_id",
+        "measurement_stage"
+      ],
+      "noInference": [
+        "universal_drying_time"
+      ]
+    },
+    {
+      "id": "D05",
+      "name": "aw",
+      "type": "conditional_lab_or_appropriate_meter",
+      "requiredFields": [
+        "aw_measured",
+        "sampling_position",
+        "temperature_C",
+        "instrument_id",
+        "measured_at"
+      ],
+      "noInference": [
+        "absence_of_toxins",
+        "validated_safety"
+      ]
+    },
+    {
+      "id": "D06",
+      "name": "pH",
+      "type": "conditional_meter",
+      "requiredFields": [
+        "pH_measured",
+        "sampling_position",
+        "calibration",
+        "measured_at"
+      ],
+      "noInference": [
+        "pathogen_inactivation",
+        "shelf_life"
+      ]
+    },
+    {
+      "id": "D07",
+      "name": "NaCl/WPS",
+      "type": "conditional_composition",
+      "requiredFields": [
+        "nacl_percent_measured",
+        "moisture_percent_measured",
+        "analysis_method",
+        "sample_position"
+      ],
+      "noInference": [
+        "spatial_homogeneity",
+        "compliance_from_recipe_salt"
+      ]
+    },
+    {
+      "id": "D08",
+      "name": "temperature central",
+      "type": "conditional_thermal",
+      "requiredFields": [
+        "core_temperature_C",
+        "probe_location",
+        "time",
+        "instrument_id"
+      ],
+      "noInference": [
+        "lethality_without_validated_time_temp"
+      ]
+    },
+    {
+      "id": "D09",
+      "name": "microbiologia",
+      "type": "conditional_validated_plan",
+      "requiredFields": [
+        "hazard",
+        "method",
+        "sampling_protocol",
+        "result",
+        "date"
+      ],
+      "noInference": [
+        "absence_of_other_pathogens",
+        "all_batch_safe"
+      ]
+    }
+  ],
+  "table1Reconciliation": {
+    "sourceId": "BR_SC_DEGENHARDT_2021",
+    "rowAdded": "L13",
+    "row": {
+      "sampleId": "L13",
+      "ripeningDays": 7,
+      "pH": 5.4,
+      "moisturePct": 39.06,
+      "naclPct": 4.41,
+      "wpsPct": 10.1,
+      "aw": 0.92,
+      "sourceId": "BR_SC_SALAMI_2021",
+      "locator": "Table 1, MDPI Foods 10(8),1957",
+      "isCrossSection": true,
+      "operationalUse": false
+    },
+    "completedCount": 13,
+    "nature": "cross_sectional",
+    "warning": "Do not fit maturation trajectories or derive aw from days or mass loss between different producers."
+  },
+  "specialBrazilFindings": [
+    {
+      "sourceId": "BR_PE_PEDROSA_2009",
+      "matrix": "manta ovina",
+      "sampledRestaurants": 3,
+      "awMean": 0.974,
+      "awSD": 0.001,
+      "pHMean": 6.58,
+      "pHSD": 0.171,
+      "interpretation": "perishable, other preservation including cold storage necessary as stated by authors",
+      "validatedShelfLife": null
+    },
+    {
+      "sourceId": "BR_UTFPR_2022",
+      "matrix": "salame italiano",
+      "massLossReportedPercent": 38.66,
+      "finalMoisturePercent": 35.02,
+      "interpretation": "reported experimental values, not process targets",
+      "verifiedFullText": false
+    }
+  ],
+  "exposureModel": {
+    "allowsMassLossGraph": true,
+    "allowsAwPrediction": false,
+    "allowsShelfLifePrediction": false,
+    "allowsSafeToEatBadge": false,
+    "allowsAutomaticDryingCompletion": false,
+    "requiresMeasuredDataForSafetyClaims": true
+  },
+  "guardrails": [
+    "P51_variables_are_distinct",
+    "P53_no_aw_from_mass",
+    "P54_hazard_specific_family_hurdles",
+    "P58_case_hardening_internal_gradient",
+    "Brazilian_Santa_Catarina_table1_cross_section_not_longitudinal",
+    "Pedrosa_manta_ovine_perishable_high_aw",
+    "no_universal_drying_conditions",
+    "no_universal_aw_or_moisture_endpoints",
+    "nitrite_present_in_sc_colonial_not_nacl_only",
+    "avoid_US_regulatory_transposition",
+    "no_automatic_recipe_approval"
+  ],
+  "scienceValidated": false,
+  "safetyValidation": false,
+  "legalApproval": false,
+  "operationalUse": false,
+  "approvedProcess": null,
+  "approvedWeightLoss": null,
+  "approvedAw": null,
+  "approvedPh": null,
+  "approvedShelfLife": null,
+  "validatedLethality": null,
+  "nextStage": "12A.07.03"
+}

@@ -1,0 +1,403 @@
+{
+  "schemaVersion": 1,
+  "stage": "12A.02E.06",
+  "date": "2026-12-01",
+  "baselineCommit": "cf535fb9309bbd0f2208014bc676fcc4062042b6",
+  "status": "documentary_instrumentation_protocol_not_process_validation",
+  "scope": "descriptive_tracking_and_conditional_measurement",
+  "sources": [
+    {
+      "id": "FAO_SIMPLE_QUALITY",
+      "author": "FAO",
+      "year": null,
+      "title": "Manual on simple methods of meat preservation",
+      "url": "https://www.fao.org/4/x6932e/X6932E05.htm",
+      "locator": "Chapter 5, quality control methods: weight, temperature, humidity, pH and water activity",
+      "accessLevel": "official_html_relevant_section",
+      "claim": "Massa, temperatura, UR e pH podem ser observados por métodos distintos; aw constitui medida relacionada à estabilidade",
+      "limitation": "Parâmetros e recomendações do manual não são aceitação sanitária brasileira; método de medida deve ser especificado."
+    },
+    {
+      "id": "FDA_AW_1984",
+      "author": "US FDA",
+      "year": 1984,
+      "title": "Water Activity (aw) in Foods",
+      "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/inspection-technical-guides/water-activity-aw-foods",
+      "locator": "Sections on water activity measurement, equilibration and influence of temperature",
+      "accessLevel": "official_html_relevant_section",
+      "claim": "Atividade de água exige método apropriado com equilíbrio e controle térmico; não resulta diretamente de umidade ou massa",
+      "limitation": "Guia técnico histórico, não especificação atual de instrumentos nem valores para produto cárneo particular."
+    },
+    {
+      "id": "ISO_18787_2017",
+      "author": "ISO",
+      "year": 2017,
+      "title": "Foodstuffs — Determination of water activity",
+      "url": "https://www.iso.org/standard/63379.html",
+      "locator": "Public ISO scope summary; applicability and limits",
+      "accessLevel": "official_abstract_only",
+      "claim": "Norma descreve princípios e requisitos de determinação de aw, com restrições de aplicação",
+      "limitation": "Somente escopo público; não se declara acesso integral nem procedimento conforme ISO."
+    },
+    {
+      "id": "FDA_HACCP",
+      "author": "US FDA",
+      "year": 1997,
+      "title": "HACCP Principles & Application Guidelines",
+      "url": "https://www.fda.gov/food/hazard-analysis-critical-control-point-haccp/haccp-principles-application-guidelines",
+      "locator": "Principles 4 and 6: monitoring; verification and validation distinctions",
+      "accessLevel": "official_html_relevant_section",
+      "claim": "Monitoramento, verificação e validação são funções distintas; registros e revisão não substituem suporte científico",
+      "limitation": "Orientação HACCP geral, não declaração de obrigatoriedade por produto no Brasil."
+    },
+    {
+      "id": "US_CFR_417",
+      "author": "USDA-FSIS / US Government",
+      "year": 2024,
+      "title": "9 CFR 417.4 — Validation, verification, reassessment",
+      "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title9-vol2/xhtml/CFR-2024-title9-vol2-part417.html",
+      "locator": "§417.4(a)(1), (a)(2): validação, aferição/calibração de instrumentos, observação e revisão",
+      "accessLevel": "official_US_law_HTML_selected_section",
+      "claim": "Calibração, observação e revisão de registros entram na verificação de sistemas HACCP",
+      "limitation": "Lei norte-americana, não requisito diretamente aplicável a operações brasileiras; versão 2024."
+    },
+    {
+      "id": "FAO_COLDSTORE",
+      "author": "FAO",
+      "year": null,
+      "title": "Manual on meat cold store operation and management",
+      "url": "https://www.fao.org/4/T0098E/T0098E04.htm",
+      "locator": "Sections on temperature/relative humidity and environmental effects on storage",
+      "accessLevel": "official_html_relevant_section",
+      "claim": "Condições ambientais dependem da posição, atividade e configuração da câmara",
+      "limitation": "Manual genérico de câmaras frias; não determina setpoints de charcutaria."
+    }
+  ],
+  "instruments": [
+    {
+      "id": "mass_scale",
+      "variable": "mass",
+      "unit": "g",
+      "tier": "routine_observation",
+      "instrument": "balança identificada",
+      "record": [
+        "instrument_id",
+        "tare_or_container",
+        "initial_and_current_mass",
+        "timestamp",
+        "lot_id",
+        "piece_id",
+        "instrument_status"
+      ],
+      "uncertainty": "resolução, repetibilidade, taragem e faixa",
+      "noInference": [
+        "water_activity",
+        "moisture_fraction",
+        "safety",
+        "shelf_life"
+      ],
+      "sourceIds": [
+        "FAO_SIMPLE_QUALITY"
+      ]
+    },
+    {
+      "id": "ambient_thermohygrometer",
+      "variable": "air_temperature_and_RH",
+      "unit": "°C and %UR",
+      "tier": "routine_observation",
+      "instrument": "termohigrômetro identificado e verificado",
+      "record": [
+        "instrument_id",
+        "sensor_position",
+        "timestamp",
+        "measurement",
+        "chamber_id",
+        "door_events_or_interruptions"
+      ],
+      "uncertainty": "exatidão, distribuição espacial, deriva, tempo de resposta",
+      "noInference": [
+        "core_temperature",
+        "water_activity",
+        "process_validation"
+      ],
+      "sourceIds": [
+        "FAO_SIMPLE_QUALITY",
+        "FAO_COLDSTORE"
+      ]
+    },
+    {
+      "id": "time_log",
+      "variable": "elapsed_time",
+      "unit": "date-time and interval",
+      "tier": "routine_observation",
+      "instrument": "relógio e registro com fuso definido",
+      "record": [
+        "lot_id",
+        "stage_id",
+        "start_end",
+        "interruptions",
+        "operator",
+        "timestamp_origin"
+      ],
+      "uncertainty": "sincronização e lacunas nos eventos",
+      "noInference": [
+        "time_temperature_lethality",
+        "validated_shelf_life"
+      ],
+      "sourceIds": [
+        "FDA_HACCP"
+      ]
+    },
+    {
+      "id": "geometry_record",
+      "variable": "piece_geometry",
+      "unit": "mm",
+      "tier": "routine_observation",
+      "instrument": "régua ou paquímetro identificado",
+      "record": [
+        "piece_id",
+        "anatomical_measurement_point",
+        "length_width_thickness",
+        "skin_fat_bone_notes",
+        "timestamp"
+      ],
+      "uncertainty": "compressão da peça e repetibilidade no local de leitura",
+      "noInference": [
+        "core_aw",
+        "diffusion_rate",
+        "safety"
+      ],
+      "sourceIds": [
+        "FAO_SIMPLE_QUALITY"
+      ]
+    },
+    {
+      "id": "core_probe",
+      "variable": "internal_product_temperature",
+      "unit": "°C",
+      "tier": "conditional_measurement",
+      "instrument": "termômetro de sonda apropriado e verificado",
+      "record": [
+        "probe_id",
+        "probe_position",
+        "product_location",
+        "timestamp",
+        "method",
+        "instrument_status"
+      ],
+      "uncertainty": "posicionamento, tempo de resposta, gradientes e calibração",
+      "noInference": [
+        "validated_lethality_from_single_reading"
+      ],
+      "sourceIds": [
+        "US_CFR_417",
+        "FDA_HACCP"
+      ]
+    },
+    {
+      "id": "ph_meter",
+      "variable": "product_pH",
+      "unit": "pH",
+      "tier": "conditional_measurement",
+      "instrument": "pHmetro/eletrodo para matriz ou método validado",
+      "record": [
+        "sample_id",
+        "core_surface_or_mixture",
+        "sample_preparation",
+        "measurement_temperature",
+        "calibration_or_check",
+        "timestamp"
+      ],
+      "uncertainty": "heterogeneidade, deriva do eletrodo, temperatura, preparo",
+      "noInference": [
+        "whole_process_safety",
+        "microbial_kill"
+      ],
+      "sourceIds": [
+        "FAO_SIMPLE_QUALITY",
+        "FDA_HACCP"
+      ]
+    },
+    {
+      "id": "water_activity_meter",
+      "variable": "water_activity",
+      "unit": "dimensionless",
+      "tier": "conditional_measurement",
+      "instrument": "medidor aw adequado, ou laboratório competente",
+      "record": [
+        "sample_id",
+        "core_or_surface",
+        "sample_preparation",
+        "temperature",
+        "equilibration",
+        "instrument_check",
+        "timestamp"
+      ],
+      "uncertainty": "equilíbrio térmico, preparo, deriva e variabilidade entre amostras",
+      "noInference": [
+        "derive_from_mass_loss",
+        "whole_process_safety",
+        "toxin_absence"
+      ],
+      "sourceIds": [
+        "FDA_AW_1984",
+        "ISO_18787_2017"
+      ]
+    },
+    {
+      "id": "water_phase_salt_analysis",
+      "variable": "water_phase_salt",
+      "unit": "% or g/100g water basis declared",
+      "tier": "conditional_measurement",
+      "instrument": "análise de NaCl e umidade por método apropriado",
+      "record": [
+        "sample_id",
+        "matrix_location",
+        "salt_analysis_method",
+        "water_analysis_method",
+        "basis",
+        "timestamp"
+      ],
+      "uncertainty": "amostragem, base de cálculo, heterogeneidade e método",
+      "noInference": [
+        "derive_from_nominal_salt_addition",
+        "water_activity",
+        "microbial_safety"
+      ],
+      "sourceIds": [
+        "FAO_SIMPLE_QUALITY"
+      ]
+    },
+    {
+      "id": "microbiology_lab",
+      "variable": "hazard_or_indicator",
+      "unit": "method-specific",
+      "tier": "validation_or_verification_when_required",
+      "instrument": "ensaio por laboratório competente, plano de amostragem e método declarado",
+      "record": [
+        "sample_id",
+        "target_hazard",
+        "sampling_plan",
+        "method",
+        "laboratory",
+        "result_with_units",
+        "uncertainty_or_LOD",
+        "timestamp"
+      ],
+      "uncertainty": "limites de detecção e representatividade da amostragem",
+      "noInference": [
+        "absence_of_all_hazards_from_single_negative_test"
+      ],
+      "sourceIds": [
+        "FDA_HACCP",
+        "US_CFR_417"
+      ]
+    }
+  ],
+  "decisionRules": [
+    {
+      "id": "MR-01",
+      "condition": "registro_descritivo_sem_alegacao_sanitaria",
+      "requiredKeys": [
+        "mass_scale",
+        "ambient_thermohygrometer",
+        "time_log",
+        "geometry_record"
+      ],
+      "decision": "observational_record_only",
+      "limitation": "Lista proposta de registro para pesquisa, não prescrição de CCP nem equipamento obrigatório universal."
+    },
+    {
+      "id": "MR-02",
+      "condition": "alegacao_baseada_em_aw",
+      "requiredKeys": [
+        "water_activity_meter"
+      ],
+      "decision": "block_claim_if_missing",
+      "limitation": "Exigir amostragem e método apropriados; valor pontual não prova trajetória ou toxina pré-formada."
+    },
+    {
+      "id": "MR-03",
+      "condition": "alegacao_baseada_em_pH_ou_fermentacao",
+      "requiredKeys": [
+        "ph_meter",
+        "time_log"
+      ],
+      "decision": "block_claim_if_missing",
+      "limitation": "Considerar perfil temporal e matriz; não inferir controle de perigos de pH final isolado."
+    },
+    {
+      "id": "MR-04",
+      "condition": "alegacao_de_letalidade_termica",
+      "requiredKeys": [
+        "core_probe",
+        "time_log"
+      ],
+      "decision": "block_claim_if_missing",
+      "limitation": "Dados necessários mas insuficientes: exigem validação específica tempo×temperatura×matriz×perigo."
+    },
+    {
+      "id": "MR-05",
+      "condition": "alegacao_de_sal_na_fase_aquosa",
+      "requiredKeys": [
+        "water_phase_salt_analysis"
+      ],
+      "decision": "block_claim_if_missing",
+      "limitation": "Teor de sal adicionado não substitui concentração aquosa real nem comprova inibição."
+    },
+    {
+      "id": "MR-06",
+      "condition": "alegacao_de_ausencia_de_perigo_microbiologico",
+      "requiredKeys": [
+        "microbiology_lab"
+      ],
+      "decision": "block_claim_if_missing",
+      "limitation": "Resultados negativos isolados não bastam, e nem sempre o ensaio sozinho é suficiente."
+    }
+  ],
+  "measurementTraceability": [
+    "lot_id",
+    "piece_id_or_composite_sample_id",
+    "stage",
+    "sample_core_surface_or_location",
+    "timestamp_with_timezone",
+    "instrument_id",
+    "verification_status",
+    "method",
+    "unit",
+    "result_or_null",
+    "uncertainty_or_limit",
+    "operator",
+    "deviation_or_interruption",
+    "source_and_process_version"
+  ],
+  "semanticGuards": [
+    "mass_loss_is_not_water_activity",
+    "air_RH_is_not_product_aw",
+    "product_moisture_is_not_aw",
+    "nominal_added_salt_is_not_water_phase_salt",
+    "single_endpoint_is_not_process_history",
+    "single_core_temperature_is_not_lethality_validation",
+    "negative_test_is_not_proof_of_absence",
+    "routine_tracking_is_not_HACCP_validation"
+  ],
+  "safetyValidation": false,
+  "legalApproval": false,
+  "operationalUse": false,
+  "validatedCriticalLimits": null,
+  "validatedShelfLifeDays": null,
+  "validatedTimeTemperature": null,
+  "validatedAw": null,
+  "validatedPh": null,
+  "estimatedAwFromWeightLoss": null,
+  "approvedEquipmentList": null,
+  "calibrationIntervalDays": null,
+  "requiredSamplingFrequency": null,
+  "openQuestions": [
+    "Escolher modelos de instrumentos somente após requisitos de exatidão, matriz, faixa e orçamento definidos.",
+    "Avaliar método e plano de amostragem de aw/pH nas peças espessas e em embutidos.",
+    "Definir intervalos de verificação a partir de risco, instrumentos, fabricante e requisitos legais aplicáveis.",
+    "Revisar legislação brasileira e critérios por produto na etapa 12A.02E.07.",
+    "Separar futuramente telemetria descritiva de decisão sanitária/APPCC validado."
+  ]
+}

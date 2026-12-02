@@ -1,0 +1,670 @@
+{
+  "schemaVersion": 1,
+  "stage": "12A.05.01",
+  "asOf": "2026-12-01",
+  "baselineCommit": "3fc63547a43e849abbb95e11eb645fd5c5819f37",
+  "status": "wide_wood_species_screen_and_pah_chemistry_research_only",
+  "sources": [
+    {
+      "id": "PAH_WOOD_2020",
+      "year": 2020,
+      "authors": "Estudo experimental J Agric Food Chem",
+      "url": "https://doi.org/10.1021/acs.jafc.0c04116",
+      "type": "primary_direct_smoked_pork_sausages",
+      "locator": "Resumo PubMed PMID 32786847 e texto ACS; sete madeiras, comparação PAH4 por processo",
+      "limit": "Comparação ordinal válida somente nas condições das linguiças suínas investigadas."
+    },
+    {
+      "id": "PAH_WOOD_2013",
+      "year": 2013,
+      "authors": "Hitzel, Pöhlmann, Schwägele, Speer & Jira (2013)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23561196/",
+      "type": "primary_meat_smoking",
+      "locator": "Resumo PubMed PMID 23561196: 51 experimentos; madeira de carvalho, álamo, hickory, spruce, fir, alder, beech e mistura de especiarias; álamo e hickory apresentaram HAP 35–55% inferiores à faia nas condições testadas",
+      "limit": "A conclusão do artigo é relativa ao experimento, não adequação universal de espécie nem procedimento.",
+      "title": "Polycyclic aromatic hydrocarbons (PAH) and phenolic substances in meat products smoked with different types of wood and smoking spices",
+      "doi": "10.1016/j.foodchem.2013.02.011"
+    },
+    {
+      "id": "MERLO_2020",
+      "year": 2020,
+      "authors": "Merlo e colaboradores",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32179387/",
+      "type": "primary_brazilian_smoked_bacon",
+      "locator": "Resumo: Eucalyptus citriodora e Acacia mearnsii, alterações de compostos voláteis, TBARS e conservação",
+      "limit": "Melhora de oxidação e aroma não equivale a ausência de HAPs nem validação de botulismo."
+    },
+    {
+      "id": "MERLO_2018",
+      "year": 2018,
+      "authors": "Merlo e colaboradores",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29501932/",
+      "type": "primary_brazilian_sensory",
+      "locator": "Bacon com Eucalyptus citriodora, Acacia mearnsii, Bambusa vulgaris e fumaça líquida",
+      "limit": "Painel hedônico não demonstra toxicologia ou inocuidade."
+    },
+    {
+      "id": "SILVA_2024",
+      "year": 2024,
+      "authors": "Silva e colaboradores",
+      "url": "https://link.springer.com/article/10.1186/s43014-024-00253-5",
+      "type": "primary_brazil_pah_commercial_products",
+      "locator": "PAHs em produtos cárneos secos/defumados comerciais brasileiros, dados prévios em silva-pah-brasil-11b.json",
+      "limit": "Monitoramento de mercado não identifica causalmente madeira nem é validação da fumaça de um lote."
+    },
+    {
+      "id": "CHEM_SMOKE_2014",
+      "year": 2014,
+      "authors": "Characterization of commercial liquid smoke",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3951573/",
+      "type": "primary_and_chemistry_review",
+      "locator": "Fenóis, carbonilas, ácidos e precursores lignocelulósicos",
+      "limit": "Composição química depende de matriz, condensação e tecnologia; fórmula não é receita."
+    },
+    {
+      "id": "BR_RDC725",
+      "year": 2022,
+      "authors": "Anvisa",
+      "url": "https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&numeroAto=00000725&orgao=RDC%2FDC%2FANVISA%2FMS&tipo=RDC&valorAno=2022",
+      "type": "binding_food_flavouring_regulation",
+      "locator": "Art. 6º e dispositivos relativos a aromatizantes de fumaça",
+      "limit": "Aroma de fumaça é objeto regulatório distinto da defumação direta com madeira; não aplicar limite automaticamente."
+    },
+    {
+      "id": "BR_RDC722_IN160",
+      "year": 2022,
+      "authors": "Anvisa",
+      "url": "https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&numeroAto=00000160&orgao=ANVISA%2FMS&tipo=INM&valorAno=2022",
+      "type": "binding_contaminants_regulation",
+      "locator": "IN 160/2022 anexa à RDC 722/2022; benzo(a)pireno e categorias a serem conferidos na norma consolidada",
+      "limit": "Ainda não se confirmou limite por categoria de carne defumada, nem alterações aplicáveis até 01/12/2026."
+    },
+    {
+      "id": "EU_2023_915",
+      "year": 2023,
+      "authors": "Comissão Europeia",
+      "url": "https://eur-lex.europa.eu/eli/reg/2023/915/eng",
+      "type": "foreign_contaminants_regulation",
+      "locator": "Anexo I 5.1 limites de BaP/PAH4 em alimentos defumados e derrogações geográficas específicas",
+      "limit": "Não é norma brasileira nem parâmetro operacional em charcutaria doméstica."
+    },
+    {
+      "id": "HITZEL_2012",
+      "year": 2012,
+      "authors": "Hitzel e colaboradores",
+      "url": "https://doi.org/10.5539/jfr.v1n2p45",
+      "type": "primary_meat_smoke_reviewed_in_project",
+      "locator": "Resumos de minissalame: umidade de cavacos, geração e HAP; smoking-11a-hitzel-pohlmann.json",
+      "limit": "Acesso de resumo, sem inferência de melhor madeira universal."
+    },
+    {
+      "id": "FAO_PRES",
+      "year": null,
+      "authors": "FAO",
+      "url": "https://www.fao.org/4/x6932e/X6932E02.htm",
+      "type": "technical_smoking_basics",
+      "locator": "Métodos de salga/secagem/defumação e limites de conservação",
+      "limit": "Método geral não prova controle microbiológico."
+    }
+  ],
+  "woodCandidates": [
+    {
+      "id": "W01",
+      "commonName": "Faia",
+      "botanicalIdentity": "Fagus sp.",
+      "sourceIds": [
+        "PAH_WOOD_2020",
+        "PAH_WOOD_2013"
+      ],
+      "evidenceClass": "direct_pah_comparison",
+      "limitation": "Referência comparativa de estudo 2020; não implica exposição baixa em todos os processos",
+      "candidateOnly": true,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false,
+      "approvedWood": null,
+      "measuredPah4InProject": null,
+      "validatedSmokeGeneration": null
+    },
+    {
+      "id": "W02",
+      "commonName": "Carvalho",
+      "botanicalIdentity": "Quercus sp.",
+      "sourceIds": [
+        "PAH_WOOD_2020",
+        "PAH_WOOD_2013"
+      ],
+      "evidenceClass": "direct_pah_comparison",
+      "limitation": "Semelhança com faia restrita ao ensaio 2020",
+      "candidateOnly": true,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false,
+      "approvedWood": null,
+      "measuredPah4InProject": null,
+      "validatedSmokeGeneration": null
+    },
+    {
+      "id": "W03",
+      "commonName": "Macieira",
+      "botanicalIdentity": "Malus domestica / Malus sp.",
+      "sourceIds": [
+        "PAH_WOOD_2020"
+      ],
+      "evidenceClass": "direct_pah_comparison",
+      "limitation": "No ensaio 2020 contaminou menos que faia; não prova inocuidade universal",
+      "candidateOnly": true,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false,
+      "approvedWood": null,
+      "measuredPah4InProject": null,
+      "validatedSmokeGeneration": null
+    },
+    {
+      "id": "W04",
+      "commonName": "Ameixeira",
+      "botanicalIdentity": "Prunus domestica ou Prunus sp.",
+      "sourceIds": [
+        "PAH_WOOD_2020"
+      ],
+      "evidenceClass": "direct_pah_comparison",
+      "limitation": "Maior HAP no ensaio 2020; táxon botânico exato do fornecedor não verificado",
+      "candidateOnly": true,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false,
+      "approvedWood": null,
+      "measuredPah4InProject": null,
+      "validatedSmokeGeneration": null
+    },
+    {
+      "id": "W05",
+      "commonName": "Amieiro",
+      "botanicalIdentity": "Alnus sp.",
+      "sourceIds": [
+        "PAH_WOOD_2020",
+        "PAH_WOOD_2013"
+      ],
+      "evidenceClass": "direct_pah_comparison",
+      "limitation": "HAP elevado em ensaio 2020; literatura apresenta variabilidade tecnológica",
+      "candidateOnly": true,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false,
+      "approvedWood": null,
+      "measuredPah4InProject": null,
+      "validatedSmokeGeneration": null
+    },
+    {
+      "id": "W06",
+      "commonName": "Bétula",
+      "botanicalIdentity": "Betula sp.",
+      "sourceIds": [
+        "PAH_WOOD_2020"
+      ],
+      "evidenceClass": "direct_pah_comparison",
+      "limitation": "HAP elevado em ensaio 2020; espécie do material não confirmada",
+      "candidateOnly": true,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false,
+      "approvedWood": null,
+      "measuredPah4InProject": null,
+      "validatedSmokeGeneration": null
+    },
+    {
+      "id": "W07",
+      "commonName": "Nogueira",
+      "botanicalIdentity": "Juglans sp.",
+      "sourceIds": [
+        "PAH_WOOD_2020"
+      ],
+      "evidenceClass": "direct_pah_comparison",
+      "limitation": "Resultado relativamente inferior à faia em algumas comparações; não rotular segura",
+      "candidateOnly": true,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false,
+      "approvedWood": null,
+      "measuredPah4InProject": null,
+      "validatedSmokeGeneration": null
+    },
+    {
+      "id": "W08",
+      "commonName": "Álamo/choupo",
+      "botanicalIdentity": "Populus sp.",
+      "sourceIds": [
+        "PAH_WOOD_2013"
+      ],
+      "evidenceClass": "primary_smoking_comparison",
+      "limitation": "Madeira ensaiada; composição final por condições/lote pendente",
+      "candidateOnly": true,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false,
+      "approvedWood": null,
+      "measuredPah4InProject": null,
+      "validatedSmokeGeneration": null
+    },
+    {
+      "id": "W09",
+      "commonName": "Hickory",
+      "botanicalIdentity": "Carya sp.",
+      "sourceIds": [
+        "PAH_WOOD_2013"
+      ],
+      "evidenceClass": "primary_smoking_comparison",
+      "limitation": "Madeira ensaiada; espécie comercial não determinada",
+      "candidateOnly": true,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false,
+      "approvedWood": null,
+      "measuredPah4InProject": null,
+      "validatedSmokeGeneration": null
+    },
+    {
+      "id": "W10",
+      "commonName": "Abeto-vermelho",
+      "botanicalIdentity": "Picea sp.",
+      "sourceIds": [
+        "PAH_WOOD_2013",
+        "HITZEL_2012"
+      ],
+      "evidenceClass": "research_high_uncertainty",
+      "limitation": "Conífera incluída em ensaios; não afirmar proibição universal nem aptidão alimentar",
+      "candidateOnly": true,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false,
+      "approvedWood": null,
+      "measuredPah4InProject": null,
+      "validatedSmokeGeneration": null
+    },
+    {
+      "id": "W11",
+      "commonName": "Abeto",
+      "botanicalIdentity": "Abies sp.",
+      "sourceIds": [
+        "PAH_WOOD_2013"
+      ],
+      "evidenceClass": "research_high_uncertainty",
+      "limitation": "Conífera ensaiada; composição e HAP dependem de processo, resinas/contaminantes a revisar",
+      "candidateOnly": true,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false,
+      "approvedWood": null,
+      "measuredPah4InProject": null,
+      "validatedSmokeGeneration": null
+    },
+    {
+      "id": "W12",
+      "commonName": "Eucalipto-citriodora (rótulo publicado)",
+      "botanicalIdentity": "Eucalyptus citriodora no artigo; conferir sinonímia Corymbia citriodora",
+      "sourceIds": [
+        "MERLO_2020",
+        "MERLO_2018"
+      ],
+      "evidenceClass": "brazilian_bacon_volatile_and_sensory",
+      "limitation": "Resultado de compostos voláteis, oxidação e microbiologia; não é aferição de risco global nem aprovação",
+      "candidateOnly": true,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false,
+      "approvedWood": null,
+      "measuredPah4InProject": null,
+      "validatedSmokeGeneration": null,
+      "brazilianPahPrimaryTable4": "Merlo, 2020, thesis p.37 Table 4; taxon for Eucalyptus requires source method reconciling"
+    },
+    {
+      "id": "W13",
+      "commonName": "Acácia-negra",
+      "botanicalIdentity": "Acacia mearnsii",
+      "sourceIds": [
+        "MERLO_2020",
+        "MERLO_2018"
+      ],
+      "evidenceClass": "brazilian_bacon_volatile_and_sensory",
+      "limitation": "Evidência de bacon; nenhum extrapolação para outra acácia",
+      "candidateOnly": true,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false,
+      "approvedWood": null,
+      "measuredPah4InProject": null,
+      "validatedSmokeGeneration": null,
+      "brazilianPahPrimaryTable4": "Merlo, 2020, thesis p.37 Table 4; taxon for Eucalyptus requires source method reconciling"
+    },
+    {
+      "id": "W14",
+      "commonName": "Bambu",
+      "botanicalIdentity": "Bambusa vulgaris",
+      "sourceIds": [
+        "MERLO_2018"
+      ],
+      "evidenceClass": "brazilian_bacon_sensory",
+      "limitation": "Bambu é gramínea, não madeira de árvore no sentido botânico; ensaio sensorial não atesta toxicologia",
+      "candidateOnly": true,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false,
+      "approvedWood": null,
+      "measuredPah4InProject": null,
+      "validatedSmokeGeneration": null
+    },
+    {
+      "id": "W15",
+      "commonName": "Cerejeira",
+      "botanicalIdentity": "Prunus sp. (madeira, não especiaria)",
+      "sourceIds": [],
+      "evidenceClass": "secondary_screen_only",
+      "limitation": "Uso referido em revisão, sem artigo primário de HAP com táxon confirmado nesta rodada",
+      "candidateOnly": true,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false,
+      "approvedWood": null,
+      "measuredPah4InProject": null,
+      "validatedSmokeGeneration": null
+    },
+    {
+      "id": "W16",
+      "commonName": "Pereira",
+      "botanicalIdentity": "Pyrus sp.",
+      "sourceIds": [],
+      "evidenceClass": "candidate_unverified",
+      "limitation": "Candidato de triagem, sem avaliação experimental específica conferida",
+      "candidateOnly": true,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false,
+      "approvedWood": null,
+      "measuredPah4InProject": null,
+      "validatedSmokeGeneration": null
+    },
+    {
+      "id": "W17",
+      "commonName": "Oliveira",
+      "botanicalIdentity": "Olea europaea",
+      "sourceIds": [],
+      "evidenceClass": "candidate_unverified",
+      "limitation": "Candidato de triagem, sem validação microbiológica ou HAPs",
+      "candidateOnly": true,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false,
+      "approvedWood": null,
+      "measuredPah4InProject": null,
+      "validatedSmokeGeneration": null
+    },
+    {
+      "id": "W18",
+      "commonName": "Bordo",
+      "botanicalIdentity": "Acer sp.",
+      "sourceIds": [],
+      "evidenceClass": "candidate_unverified",
+      "limitation": "Candidato de triagem; mapa de espécie e contaminantes pendente",
+      "candidateOnly": true,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false,
+      "approvedWood": null,
+      "measuredPah4InProject": null,
+      "validatedSmokeGeneration": null
+    },
+    {
+      "id": "W19",
+      "commonName": "Goiabeira",
+      "botanicalIdentity": "Psidium guajava",
+      "sourceIds": [],
+      "evidenceClass": "candidate_unverified",
+      "limitation": "Possibilidade botânica brasileira: ausência de estudo primário de segurança para defumação cárnea conferido",
+      "candidateOnly": true,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false,
+      "approvedWood": null,
+      "measuredPah4InProject": null,
+      "validatedSmokeGeneration": null
+    },
+    {
+      "id": "W20",
+      "commonName": "Jabuticabeira",
+      "botanicalIdentity": "Plinia sp.",
+      "sourceIds": [],
+      "evidenceClass": "candidate_unverified",
+      "limitation": "Plinia agrupa táxons; uso culinário não implica queima segura",
+      "candidateOnly": true,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false,
+      "approvedWood": null,
+      "measuredPah4InProject": null,
+      "validatedSmokeGeneration": null
+    },
+    {
+      "id": "W21",
+      "commonName": "Algaroba",
+      "botanicalIdentity": "Prosopis sp.",
+      "sourceIds": [],
+      "evidenceClass": "candidate_unverified",
+      "limitation": "Designação ampla, verificar espécie, origem e contaminantes",
+      "candidateOnly": true,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false,
+      "approvedWood": null,
+      "measuredPah4InProject": null,
+      "validatedSmokeGeneration": null
+    },
+    {
+      "id": "W22",
+      "commonName": "Laranjeira",
+      "botanicalIdentity": "Citrus sp.",
+      "sourceIds": [],
+      "evidenceClass": "candidate_unverified",
+      "limitation": "Espécie, resíduos agrícolas e composição de fumaça devem ser caracterizados",
+      "candidateOnly": true,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false,
+      "approvedWood": null,
+      "measuredPah4InProject": null,
+      "validatedSmokeGeneration": null
+    },
+    {
+      "id": "W23",
+      "commonName": "Acácia-mangium",
+      "botanicalIdentity": "Acacia mangium",
+      "sourceIds": [],
+      "evidenceClass": "Brazilian_primary_bacon_PAH_thesis_Table4",
+      "limitation": "Tese Merlo (2020) Tabela 4: medição pontual em bacon, sem validação geral da madeira ou do processo",
+      "candidateOnly": true,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false,
+      "approvedWood": null,
+      "measuredPah4InProject": null,
+      "validatedSmokeGeneration": null
+    },
+    {
+      "id": "W24",
+      "commonName": "Bracatinga",
+      "botanicalIdentity": "Mimosa scabrella",
+      "sourceIds": [],
+      "evidenceClass": "Brazilian_primary_bacon_PAH_thesis_Table4",
+      "limitation": "Tese Merlo (2020) Tabela 4: medição pontual em bacon, sem validação geral da madeira ou do processo",
+      "candidateOnly": true,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false,
+      "approvedWood": null,
+      "measuredPah4InProject": null,
+      "validatedSmokeGeneration": null
+    }
+  ],
+  "dimensions": [
+    {
+      "id": "D01",
+      "variable": "identidade botânica e material",
+      "factors": [
+        "taxon e sinonímia",
+        "tronco/galho/casca",
+        "cavaco/serragem",
+        "origem sustentável",
+        "umidade e lote"
+      ],
+      "evidence": [
+        "identificação botânica",
+        "rastreabilidade de fornecedor"
+      ],
+      "risk": "nome popular, resinas e contaminantes não equivalem entre espécies"
+    },
+    {
+      "id": "D02",
+      "variable": "precursores da fumaça",
+      "factors": [
+        "lignina",
+        "celulose",
+        "hemicelulose",
+        "extrativos"
+      ],
+      "evidence": [
+        "perfil químico da madeira",
+        "medição de fenóis/carbonilas/ácidos"
+      ],
+      "risk": "fenóis aromáticos não demonstram ausência de HAP"
+    },
+    {
+      "id": "D03",
+      "variable": "geração da fumaça",
+      "factors": [
+        "temperatura da fonte",
+        "oxigênio",
+        "pirólise/combustão",
+        "umidade do combustível"
+      ],
+      "evidence": [
+        "sistema de geração e histórico"
+      ],
+      "risk": "temperatura da fonte não é temperatura do alimento"
+    },
+    {
+      "id": "D04",
+      "variable": "exposição do alimento",
+      "factors": [
+        "distância da fonte",
+        "fluxo de ar",
+        "gordura e gotejamento",
+        "geometria",
+        "tempo"
+      ],
+      "evidence": [
+        "equipamento e amostragem de alimento"
+      ],
+      "risk": "posição do alimento altera deposição e perigos"
+    },
+    {
+      "id": "D05",
+      "variable": "HAP e indicadores",
+      "factors": [
+        "BaP",
+        "BaA",
+        "BbF",
+        "criseno",
+        "PAH4",
+        "LOD e LOQ"
+      ],
+      "evidence": [
+        "método de análise e dados por matriz"
+      ],
+      "risk": "BaP isolado não substitui PAH4; sinal de fenol não equivale a HAP"
+    },
+    {
+      "id": "D06",
+      "variable": "condições microbiológicas",
+      "factors": [
+        "frio/quente",
+        "letalidade térmica distinta",
+        "tempo sem barreira",
+        "resfriamento posterior"
+      ],
+      "evidence": [
+        "validação do processo completo"
+      ],
+      "risk": "defumação fria não tem letalidade presumida; quente requer curva e letalidade"
+    },
+    {
+      "id": "D07",
+      "variable": "contaminação da madeira",
+      "factors": [
+        "tratamento químico",
+        "pintura/verniz",
+        "cola",
+        "agrotóxicos",
+        "fungos",
+        "metais"
+      ],
+      "evidence": [
+        "origem, tratamento e documentação do lote"
+      ],
+      "risk": "madeira de descarte ou tratada não é equivalente a matéria-prima alimentar"
+    },
+    {
+      "id": "D08",
+      "variable": "legislação e método",
+      "factors": [
+        "defumação direta versus aroma de fumaça",
+        "RDC 725/2022",
+        "IN 160/2022",
+        "RTIQ"
+      ],
+      "evidence": [
+        "função e dispositivo jurídico pertinente"
+      ],
+      "risk": "limite legal de aromatizante não deve ser transferido à defumação direta"
+    }
+  ],
+  "priorProjectArtifacts": [
+    "data/research/smoking-09k.json",
+    "data/research/smoking-11a-hitzel-pohlmann.json",
+    "data/research/merlo-woods-11b.json",
+    "data/research/merlo-pah-validation-11b.json",
+    "data/research/silva-pah-brasil-11b.json",
+    "data/research/silva-pah-extent-11b.json"
+  ],
+  "evidenceGuards": [
+    "wood_name_not_food_safety",
+    "smoking_cold_not_lethality",
+    "smoking_hot_not_automatically_validated_lethality",
+    "HAP4_and_BaP_separate_measurands",
+    "phenols_not_equivalent_to_antimicrobial_validation",
+    "direct_smoke_not_liquid_smoke_regulation",
+    "Brazilian_aroma_limit_not_direct_smoking_limit",
+    "experiments_not_recipe",
+    "no_wood_promoted_before_all_screened"
+  ],
+  "scienceValidated": false,
+  "safetyValidation": false,
+  "legalApproval": false,
+  "operationalUse": false,
+  "approvedWood": null,
+  "validatedPah4": null,
+  "validatedBap": null,
+  "validatedTemperature": null,
+  "validatedSmokeTime": null,
+  "validatedLethality": null,
+  "validatedShelfLife": null,
+  "approvedSmokeProcedure": null,
+  "regulatoryComplianceConcluded": null,
+  "nextStage": "12A.05.02",
+  "openQuestions": [
+    "Auditar os 22 candidatos sem assumir identificação de espécie nos artigos que usam nomes de madeira comerciais.",
+    "Separar dados diretos por espécie de triagem sem medições e literatura genérica.",
+    "Comparar os métodos originais de HAP entre matrizes, temperaturas da fonte e carne, umidade da madeira e fluxo.",
+    "Confirmar enquadramento brasileiro de HAP em carne versus aromatizantes de fumaça; consolidar alterações até 2026.",
+    "Expandir evidência para espécies brasileiras apenas quando pesquisa primária sustentar, sem declarar madeira atóxica por reputação."
+  ]
+}

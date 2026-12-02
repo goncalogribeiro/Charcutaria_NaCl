@@ -1,0 +1,1371 @@
+{
+  "schemaVersion": 1,
+  "stage": "10E",
+  "status": "research_only",
+  "sources": [
+    {
+      "id": "PAT2020",
+      "doi": "10.3390/foods9020206"
+    }
+  ],
+  "limitations": [
+    "Published aggregates, raw supplement absent.",
+    "Baseline measured only in control.",
+    "C. sporogenes surrogate; no toxin validation.",
+    "No recipe safety inference."
+  ],
+  "records": [
+    {
+      "id": "M0-0",
+      "sourceId": "PAT2020",
+      "locator": "Table 1 p7",
+      "claim": "Clostridium sporogenes",
+      "conditions": {
+        "group": "control",
+        "stage": "after smoking",
+        "n": 3
+      },
+      "originalValue": 2.13,
+      "sd": 0.21,
+      "originalUnit": "log CFU/g",
+      "qualifier": null,
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false
+    },
+    {
+      "id": "M0-1",
+      "sourceId": "PAT2020",
+      "locator": "Table 1 p7",
+      "claim": "Clostridium sporogenes",
+      "conditions": {
+        "group": "nitrite",
+        "stage": "after smoking",
+        "n": 3
+      },
+      "originalValue": 1.62,
+      "sd": 0.28,
+      "originalUnit": "log CFU/g",
+      "qualifier": null,
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false
+    },
+    {
+      "id": "M0-2",
+      "sourceId": "PAT2020",
+      "locator": "Table 1 p7",
+      "claim": "Clostridium sporogenes",
+      "conditions": {
+        "group": "nitrate",
+        "stage": "after smoking",
+        "n": 3
+      },
+      "originalValue": 1.84,
+      "sd": 0.06,
+      "originalUnit": "log CFU/g",
+      "qualifier": null,
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false
+    },
+    {
+      "id": "M0-3",
+      "sourceId": "PAT2020",
+      "locator": "Table 1 p7",
+      "claim": "Clostridium sporogenes",
+      "conditions": {
+        "group": "nitrite+nitrate",
+        "stage": "after smoking",
+        "n": 3
+      },
+      "originalValue": 1.65,
+      "sd": 0.16,
+      "originalUnit": "log CFU/g",
+      "qualifier": null,
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false
+    },
+    {
+      "id": "M0-4",
+      "sourceId": "PAT2020",
+      "locator": "Table 1 p7",
+      "claim": "Clostridium sporogenes",
+      "conditions": {
+        "group": "wine",
+        "stage": "after smoking",
+        "n": 3
+      },
+      "originalValue": 1.7,
+      "sd": 0.66,
+      "originalUnit": "log CFU/g",
+      "qualifier": null,
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false
+    },
+    {
+      "id": "M0-5",
+      "sourceId": "PAT2020",
+      "locator": "Table 1 p7",
+      "claim": "Clostridium sporogenes",
+      "conditions": {
+        "group": "wine+garlic",
+        "stage": "after smoking",
+        "n": 3
+      },
+      "originalValue": 1.72,
+      "sd": 0.12,
+      "originalUnit": "log CFU/g",
+      "qualifier": null,
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false
+    },
+    {
+      "id": "M1-0",
+      "sourceId": "PAT2020",
+      "locator": "Table 1 p7",
+      "claim": "Clostridium sporogenes",
+      "conditions": {
+        "group": "control",
+        "stage": "7 days drying",
+        "n": 3
+      },
+      "originalValue": 1.66,
+      "sd": 0.31,
+      "originalUnit": "log CFU/g",
+      "qualifier": null,
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false
+    },
+    {
+      "id": "M1-1",
+      "sourceId": "PAT2020",
+      "locator": "Table 1 p7",
+      "claim": "Clostridium sporogenes",
+      "conditions": {
+        "group": "nitrite",
+        "stage": "7 days drying",
+        "n": 3
+      },
+      "originalValue": 1.36,
+      "sd": 0.44,
+      "originalUnit": "log CFU/g",
+      "qualifier": null,
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false
+    },
+    {
+      "id": "M1-2",
+      "sourceId": "PAT2020",
+      "locator": "Table 1 p7",
+      "claim": "Clostridium sporogenes",
+      "conditions": {
+        "group": "nitrate",
+        "stage": "7 days drying",
+        "n": 3
+      },
+      "originalValue": 1.68,
+      "sd": 0.03,
+      "originalUnit": "log CFU/g",
+      "qualifier": null,
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false
+    },
+    {
+      "id": "M1-3",
+      "sourceId": "PAT2020",
+      "locator": "Table 1 p7",
+      "claim": "Clostridium sporogenes",
+      "conditions": {
+        "group": "nitrite+nitrate",
+        "stage": "7 days drying",
+        "n": 3
+      },
+      "originalValue": 1.38,
+      "sd": 0.44,
+      "originalUnit": "log CFU/g",
+      "qualifier": null,
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false
+    },
+    {
+      "id": "M1-4",
+      "sourceId": "PAT2020",
+      "locator": "Table 1 p7",
+      "claim": "Clostridium sporogenes",
+      "conditions": {
+        "group": "wine",
+        "stage": "7 days drying",
+        "n": 3
+      },
+      "originalValue": 1.86,
+      "sd": 0.2,
+      "originalUnit": "log CFU/g",
+      "qualifier": null,
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false
+    },
+    {
+      "id": "M1-5",
+      "sourceId": "PAT2020",
+      "locator": "Table 1 p7",
+      "claim": "Clostridium sporogenes",
+      "conditions": {
+        "group": "wine+garlic",
+        "stage": "7 days drying",
+        "n": 3
+      },
+      "originalValue": 1.81,
+      "sd": 0.23,
+      "originalUnit": "log CFU/g",
+      "qualifier": null,
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false
+    },
+    {
+      "id": "M2-0",
+      "sourceId": "PAT2020",
+      "locator": "Table 1 p7",
+      "claim": "Clostridium sporogenes",
+      "conditions": {
+        "group": "control",
+        "stage": "15 days drying",
+        "n": 3
+      },
+      "originalValue": 0.31,
+      "sd": 0.12,
+      "originalUnit": "log CFU/g",
+      "qualifier": null,
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false
+    },
+    {
+      "id": "M2-1",
+      "sourceId": "PAT2020",
+      "locator": "Table 1 p7",
+      "claim": "Clostridium sporogenes",
+      "conditions": {
+        "group": "nitrite",
+        "stage": "15 days drying",
+        "n": 3
+      },
+      "originalValue": null,
+      "sd": null,
+      "originalUnit": "log CFU/g",
+      "qualifier": "below detection limit",
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false
+    },
+    {
+      "id": "M2-2",
+      "sourceId": "PAT2020",
+      "locator": "Table 1 p7",
+      "claim": "Clostridium sporogenes",
+      "conditions": {
+        "group": "nitrate",
+        "stage": "15 days drying",
+        "n": 3
+      },
+      "originalValue": null,
+      "sd": null,
+      "originalUnit": "log CFU/g",
+      "qualifier": "below detection limit",
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false
+    },
+    {
+      "id": "M2-3",
+      "sourceId": "PAT2020",
+      "locator": "Table 1 p7",
+      "claim": "Clostridium sporogenes",
+      "conditions": {
+        "group": "nitrite+nitrate",
+        "stage": "15 days drying",
+        "n": 3
+      },
+      "originalValue": null,
+      "sd": null,
+      "originalUnit": "log CFU/g",
+      "qualifier": "below detection limit",
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false
+    },
+    {
+      "id": "M2-4",
+      "sourceId": "PAT2020",
+      "locator": "Table 1 p7",
+      "claim": "Clostridium sporogenes",
+      "conditions": {
+        "group": "wine",
+        "stage": "15 days drying",
+        "n": 3
+      },
+      "originalValue": null,
+      "sd": null,
+      "originalUnit": "log CFU/g",
+      "qualifier": "below detection limit",
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false
+    },
+    {
+      "id": "M2-5",
+      "sourceId": "PAT2020",
+      "locator": "Table 1 p7",
+      "claim": "Clostridium sporogenes",
+      "conditions": {
+        "group": "wine+garlic",
+        "stage": "15 days drying",
+        "n": 3
+      },
+      "originalValue": null,
+      "sd": null,
+      "originalUnit": "log CFU/g",
+      "qualifier": "below detection limit",
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false
+    },
+    {
+      "id": "M3-0",
+      "sourceId": "PAT2020",
+      "locator": "Table 1 p7",
+      "claim": "Clostridium sporogenes",
+      "conditions": {
+        "group": "control",
+        "stage": "30 days drying",
+        "n": 3
+      },
+      "originalValue": 0.19,
+      "sd": 0.32,
+      "originalUnit": "log CFU/g",
+      "qualifier": null,
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false
+    },
+    {
+      "id": "M3-1",
+      "sourceId": "PAT2020",
+      "locator": "Table 1 p7",
+      "claim": "Clostridium sporogenes",
+      "conditions": {
+        "group": "nitrite",
+        "stage": "30 days drying",
+        "n": 3
+      },
+      "originalValue": null,
+      "sd": null,
+      "originalUnit": "log CFU/g",
+      "qualifier": "below detection limit",
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false
+    },
+    {
+      "id": "M3-2",
+      "sourceId": "PAT2020",
+      "locator": "Table 1 p7",
+      "claim": "Clostridium sporogenes",
+      "conditions": {
+        "group": "nitrate",
+        "stage": "30 days drying",
+        "n": 3
+      },
+      "originalValue": null,
+      "sd": null,
+      "originalUnit": "log CFU/g",
+      "qualifier": "below detection limit",
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false
+    },
+    {
+      "id": "M3-3",
+      "sourceId": "PAT2020",
+      "locator": "Table 1 p7",
+      "claim": "Clostridium sporogenes",
+      "conditions": {
+        "group": "nitrite+nitrate",
+        "stage": "30 days drying",
+        "n": 3
+      },
+      "originalValue": null,
+      "sd": null,
+      "originalUnit": "log CFU/g",
+      "qualifier": "below detection limit",
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false
+    },
+    {
+      "id": "M3-4",
+      "sourceId": "PAT2020",
+      "locator": "Table 1 p7",
+      "claim": "Clostridium sporogenes",
+      "conditions": {
+        "group": "wine",
+        "stage": "30 days drying",
+        "n": 3
+      },
+      "originalValue": null,
+      "sd": null,
+      "originalUnit": "log CFU/g",
+      "qualifier": "below detection limit",
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false
+    },
+    {
+      "id": "M3-5",
+      "sourceId": "PAT2020",
+      "locator": "Table 1 p7",
+      "claim": "Clostridium sporogenes",
+      "conditions": {
+        "group": "wine+garlic",
+        "stage": "30 days drying",
+        "n": 3
+      },
+      "originalValue": null,
+      "sd": null,
+      "originalUnit": "log CFU/g",
+      "qualifier": "below detection limit",
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false
+    },
+    {
+      "id": "M4-0",
+      "sourceId": "PAT2020",
+      "locator": "Table 1 p7",
+      "claim": "Salmonella",
+      "conditions": {
+        "group": "control",
+        "stage": "after smoking",
+        "n": 3
+      },
+      "originalValue": 8.04,
+      "sd": 0.17,
+      "originalUnit": "log CFU/g",
+      "qualifier": null,
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false
+    },
+    {
+      "id": "M4-1",
+      "sourceId": "PAT2020",
+      "locator": "Table 1 p7",
+      "claim": "Salmonella",
+      "conditions": {
+        "group": "nitrite",
+        "stage": "after smoking",
+        "n": 3
+      },
+      "originalValue": 7.12,
+      "sd": 0.05,
+      "originalUnit": "log CFU/g",
+      "qualifier": null,
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false
+    },
+    {
+      "id": "M4-2",
+      "sourceId": "PAT2020",
+      "locator": "Table 1 p7",
+      "claim": "Salmonella",
+      "conditions": {
+        "group": "nitrate",
+        "stage": "after smoking",
+        "n": 3
+      },
+      "originalValue": 6.7,
+      "sd": 0.04,
+      "originalUnit": "log CFU/g",
+      "qualifier": null,
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false
+    },
+    {
+      "id": "M4-3",
+      "sourceId": "PAT2020",
+      "locator": "Table 1 p7",
+      "claim": "Salmonella",
+      "conditions": {
+        "group": "nitrite+nitrate",
+        "stage": "after smoking",
+        "n": 3
+      },
+      "originalValue": 7.04,
+      "sd": 0.19,
+      "originalUnit": "log CFU/g",
+      "qualifier": null,
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false
+    },
+    {
+      "id": "M4-4",
+      "sourceId": "PAT2020",
+      "locator": "Table 1 p7",
+      "claim": "Salmonella",
+      "conditions": {
+        "group": "wine",
+        "stage": "after smoking",
+        "n": 3
+      },
+      "originalValue": 6.18,
+      "sd": 0.16,
+      "originalUnit": "log CFU/g",
+      "qualifier": null,
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false
+    },
+    {
+      "id": "M4-5",
+      "sourceId": "PAT2020",
+      "locator": "Table 1 p7",
+      "claim": "Salmonella",
+      "conditions": {
+        "group": "wine+garlic",
+        "stage": "after smoking",
+        "n": 3
+      },
+      "originalValue": 5.78,
+      "sd": 0.23,
+      "originalUnit": "log CFU/g",
+      "qualifier": null,
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false
+    },
+    {
+      "id": "M5-0",
+      "sourceId": "PAT2020",
+      "locator": "Table 1 p7",
+      "claim": "Salmonella",
+      "conditions": {
+        "group": "control",
+        "stage": "7 days drying",
+        "n": 3
+      },
+      "originalValue": 5.36,
+      "sd": 0.49,
+      "originalUnit": "log CFU/g",
+      "qualifier": null,
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false
+    },
+    {
+      "id": "M5-1",
+      "sourceId": "PAT2020",
+      "locator": "Table 1 p7",
+      "claim": "Salmonella",
+      "conditions": {
+        "group": "nitrite",
+        "stage": "7 days drying",
+        "n": 3
+      },
+      "originalValue": 4.71,
+      "sd": 0.19,
+      "originalUnit": "log CFU/g",
+      "qualifier": null,
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false
+    },
+    {
+      "id": "M5-2",
+      "sourceId": "PAT2020",
+      "locator": "Table 1 p7",
+      "claim": "Salmonella",
+      "conditions": {
+        "group": "nitrate",
+        "stage": "7 days drying",
+        "n": 3
+      },
+      "originalValue": 4.19,
+      "sd": 0.19,
+      "originalUnit": "log CFU/g",
+      "qualifier": null,
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false
+    },
+    {
+      "id": "M5-3",
+      "sourceId": "PAT2020",
+      "locator": "Table 1 p7",
+      "claim": "Salmonella",
+      "conditions": {
+        "group": "nitrite+nitrate",
+        "stage": "7 days drying",
+        "n": 3
+      },
+      "originalValue": 4.33,
+      "sd": 0.57,
+      "originalUnit": "log CFU/g",
+      "qualifier": null,
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false
+    },
+    {
+      "id": "M5-4",
+      "sourceId": "PAT2020",
+      "locator": "Table 1 p7",
+      "claim": "Salmonella",
+      "conditions": {
+        "group": "wine",
+        "stage": "7 days drying",
+        "n": 3
+      },
+      "originalValue": 3.99,
+      "sd": 0.09,
+      "originalUnit": "log CFU/g",
+      "qualifier": null,
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false
+    },
+    {
+      "id": "M5-5",
+      "sourceId": "PAT2020",
+      "locator": "Table 1 p7",
+      "claim": "Salmonella",
+      "conditions": {
+        "group": "wine+garlic",
+        "stage": "7 days drying",
+        "n": 3
+      },
+      "originalValue": 3.91,
+      "sd": 0.19,
+      "originalUnit": "log CFU/g",
+      "qualifier": null,
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false
+    },
+    {
+      "id": "M6-0",
+      "sourceId": "PAT2020",
+      "locator": "Table 1 p7",
+      "claim": "Salmonella",
+      "conditions": {
+        "group": "control",
+        "stage": "15 days drying",
+        "n": 3
+      },
+      "originalValue": 3.44,
+      "sd": 0.44,
+      "originalUnit": "log CFU/g",
+      "qualifier": null,
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false
+    },
+    {
+      "id": "M6-1",
+      "sourceId": "PAT2020",
+      "locator": "Table 1 p7",
+      "claim": "Salmonella",
+      "conditions": {
+        "group": "nitrite",
+        "stage": "15 days drying",
+        "n": 3
+      },
+      "originalValue": 2.71,
+      "sd": 0.19,
+      "originalUnit": "log CFU/g",
+      "qualifier": null,
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false
+    },
+    {
+      "id": "M6-2",
+      "sourceId": "PAT2020",
+      "locator": "Table 1 p7",
+      "claim": "Salmonella",
+      "conditions": {
+        "group": "nitrate",
+        "stage": "15 days drying",
+        "n": 3
+      },
+      "originalValue": 2.19,
+      "sd": 0.19,
+      "originalUnit": "log CFU/g",
+      "qualifier": null,
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false
+    },
+    {
+      "id": "M6-3",
+      "sourceId": "PAT2020",
+      "locator": "Table 1 p7",
+      "claim": "Salmonella",
+      "conditions": {
+        "group": "nitrite+nitrate",
+        "stage": "15 days drying",
+        "n": 3
+      },
+      "originalValue": 2.33,
+      "sd": 0.57,
+      "originalUnit": "log CFU/g",
+      "qualifier": null,
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false
+    },
+    {
+      "id": "M6-4",
+      "sourceId": "PAT2020",
+      "locator": "Table 1 p7",
+      "claim": "Salmonella",
+      "conditions": {
+        "group": "wine",
+        "stage": "15 days drying",
+        "n": 3
+      },
+      "originalValue": 1.96,
+      "sd": 0.1,
+      "originalUnit": "log CFU/g",
+      "qualifier": null,
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false
+    },
+    {
+      "id": "M6-5",
+      "sourceId": "PAT2020",
+      "locator": "Table 1 p7",
+      "claim": "Salmonella",
+      "conditions": {
+        "group": "wine+garlic",
+        "stage": "15 days drying",
+        "n": 3
+      },
+      "originalValue": 1.85,
+      "sd": 0.35,
+      "originalUnit": "log CFU/g",
+      "qualifier": null,
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false
+    },
+    {
+      "id": "M7-0",
+      "sourceId": "PAT2020",
+      "locator": "Table 1 p7",
+      "claim": "Salmonella",
+      "conditions": {
+        "group": "control",
+        "stage": "30 days drying",
+        "n": 3
+      },
+      "originalValue": 2.39,
+      "sd": 0.21,
+      "originalUnit": "log CFU/g",
+      "qualifier": null,
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false
+    },
+    {
+      "id": "M7-1",
+      "sourceId": "PAT2020",
+      "locator": "Table 1 p7",
+      "claim": "Salmonella",
+      "conditions": {
+        "group": "nitrite",
+        "stage": "30 days drying",
+        "n": 3
+      },
+      "originalValue": 0.63,
+      "sd": 0.55,
+      "originalUnit": "log CFU/g",
+      "qualifier": null,
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false
+    },
+    {
+      "id": "M7-2",
+      "sourceId": "PAT2020",
+      "locator": "Table 1 p7",
+      "claim": "Salmonella",
+      "conditions": {
+        "group": "nitrate",
+        "stage": "30 days drying",
+        "n": 3
+      },
+      "originalValue": 0.77,
+      "sd": 0.68,
+      "originalUnit": "log CFU/g",
+      "qualifier": null,
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false
+    },
+    {
+      "id": "M7-3",
+      "sourceId": "PAT2020",
+      "locator": "Table 1 p7",
+      "claim": "Salmonella",
+      "conditions": {
+        "group": "nitrite+nitrate",
+        "stage": "30 days drying",
+        "n": 3
+      },
+      "originalValue": 0.49,
+      "sd": 0.85,
+      "originalUnit": "log CFU/g",
+      "qualifier": null,
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false
+    },
+    {
+      "id": "M7-4",
+      "sourceId": "PAT2020",
+      "locator": "Table 1 p7",
+      "claim": "Salmonella",
+      "conditions": {
+        "group": "wine",
+        "stage": "30 days drying",
+        "n": 3
+      },
+      "originalValue": 0.33,
+      "sd": 0.58,
+      "originalUnit": "log CFU/g",
+      "qualifier": null,
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false
+    },
+    {
+      "id": "M7-5",
+      "sourceId": "PAT2020",
+      "locator": "Table 1 p7",
+      "claim": "Salmonella",
+      "conditions": {
+        "group": "wine+garlic",
+        "stage": "30 days drying",
+        "n": 3
+      },
+      "originalValue": 0.33,
+      "sd": 0.58,
+      "originalUnit": "log CFU/g",
+      "qualifier": null,
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false
+    },
+    {
+      "id": "B0",
+      "sourceId": "PAT2020",
+      "locator": "Table 1 p7",
+      "claim": "Clostridium sporogenes",
+      "conditions": {
+        "group": "control",
+        "stage": "mixture",
+        "n": 3
+      },
+      "originalValue": 3.52,
+      "sd": 0.16,
+      "originalUnit": "log CFU/g",
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false
+    },
+    {
+      "id": "B1",
+      "sourceId": "PAT2020",
+      "locator": "Table 1 p7",
+      "claim": "Salmonella",
+      "conditions": {
+        "group": "control",
+        "stage": "mixture",
+        "n": 3
+      },
+      "originalValue": 6.79,
+      "sd": 0.41,
+      "originalUnit": "log CFU/g",
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false
+    },
+    {
+      "id": "E0-0",
+      "sourceId": "PAT2020",
+      "locator": "Table 2",
+      "claim": "L*",
+      "conditions": {
+        "group": "control"
+      },
+      "originalValue": 43.36,
+      "sd": 0.4,
+      "originalUnit": "CIELAB",
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false
+    },
+    {
+      "id": "E0-1",
+      "sourceId": "PAT2020",
+      "locator": "Table 2",
+      "claim": "L*",
+      "conditions": {
+        "group": "nitrite"
+      },
+      "originalValue": 45.04,
+      "sd": 0.11,
+      "originalUnit": "CIELAB",
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false
+    },
+    {
+      "id": "E0-2",
+      "sourceId": "PAT2020",
+      "locator": "Table 2",
+      "claim": "L*",
+      "conditions": {
+        "group": "nitrate"
+      },
+      "originalValue": 44.12,
+      "sd": 0.96,
+      "originalUnit": "CIELAB",
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false
+    },
+    {
+      "id": "E0-3",
+      "sourceId": "PAT2020",
+      "locator": "Table 2",
+      "claim": "L*",
+      "conditions": {
+        "group": "nitrite+nitrate"
+      },
+      "originalValue": 46.79,
+      "sd": 1.04,
+      "originalUnit": "CIELAB",
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false
+    },
+    {
+      "id": "E0-4",
+      "sourceId": "PAT2020",
+      "locator": "Table 2",
+      "claim": "L*",
+      "conditions": {
+        "group": "wine"
+      },
+      "originalValue": 45.75,
+      "sd": 1.27,
+      "originalUnit": "CIELAB",
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false
+    },
+    {
+      "id": "E0-5",
+      "sourceId": "PAT2020",
+      "locator": "Table 2",
+      "claim": "L*",
+      "conditions": {
+        "group": "wine+garlic"
+      },
+      "originalValue": 45.59,
+      "sd": 1.21,
+      "originalUnit": "CIELAB",
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false
+    },
+    {
+      "id": "E1-0",
+      "sourceId": "PAT2020",
+      "locator": "Table 2",
+      "claim": "a*",
+      "conditions": {
+        "group": "control"
+      },
+      "originalValue": 11.94,
+      "sd": 0.61,
+      "originalUnit": "CIELAB",
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false
+    },
+    {
+      "id": "E1-1",
+      "sourceId": "PAT2020",
+      "locator": "Table 2",
+      "claim": "a*",
+      "conditions": {
+        "group": "nitrite"
+      },
+      "originalValue": 17.59,
+      "sd": 0.51,
+      "originalUnit": "CIELAB",
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false
+    },
+    {
+      "id": "E1-2",
+      "sourceId": "PAT2020",
+      "locator": "Table 2",
+      "claim": "a*",
+      "conditions": {
+        "group": "nitrate"
+      },
+      "originalValue": 15.92,
+      "sd": 0.56,
+      "originalUnit": "CIELAB",
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false
+    },
+    {
+      "id": "E1-3",
+      "sourceId": "PAT2020",
+      "locator": "Table 2",
+      "claim": "a*",
+      "conditions": {
+        "group": "nitrite+nitrate"
+      },
+      "originalValue": 14.87,
+      "sd": 0.35,
+      "originalUnit": "CIELAB",
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false
+    },
+    {
+      "id": "E1-4",
+      "sourceId": "PAT2020",
+      "locator": "Table 2",
+      "claim": "a*",
+      "conditions": {
+        "group": "wine"
+      },
+      "originalValue": 13.08,
+      "sd": 0.34,
+      "originalUnit": "CIELAB",
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false
+    },
+    {
+      "id": "E1-5",
+      "sourceId": "PAT2020",
+      "locator": "Table 2",
+      "claim": "a*",
+      "conditions": {
+        "group": "wine+garlic"
+      },
+      "originalValue": 13.74,
+      "sd": 0.3,
+      "originalUnit": "CIELAB",
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false
+    },
+    {
+      "id": "E2-0",
+      "sourceId": "PAT2020",
+      "locator": "Table 2",
+      "claim": "b*",
+      "conditions": {
+        "group": "control"
+      },
+      "originalValue": 18.55,
+      "sd": 0.22,
+      "originalUnit": "CIELAB",
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false
+    },
+    {
+      "id": "E2-1",
+      "sourceId": "PAT2020",
+      "locator": "Table 2",
+      "claim": "b*",
+      "conditions": {
+        "group": "nitrite"
+      },
+      "originalValue": 19.71,
+      "sd": 0.26,
+      "originalUnit": "CIELAB",
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false
+    },
+    {
+      "id": "E2-2",
+      "sourceId": "PAT2020",
+      "locator": "Table 2",
+      "claim": "b*",
+      "conditions": {
+        "group": "nitrate"
+      },
+      "originalValue": 19.53,
+      "sd": 0.85,
+      "originalUnit": "CIELAB",
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false
+    },
+    {
+      "id": "E2-3",
+      "sourceId": "PAT2020",
+      "locator": "Table 2",
+      "claim": "b*",
+      "conditions": {
+        "group": "nitrite+nitrate"
+      },
+      "originalValue": 20.31,
+      "sd": 0.36,
+      "originalUnit": "CIELAB",
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false
+    },
+    {
+      "id": "E2-4",
+      "sourceId": "PAT2020",
+      "locator": "Table 2",
+      "claim": "b*",
+      "conditions": {
+        "group": "wine"
+      },
+      "originalValue": 18.29,
+      "sd": 0.35,
+      "originalUnit": "CIELAB",
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false
+    },
+    {
+      "id": "E2-5",
+      "sourceId": "PAT2020",
+      "locator": "Table 2",
+      "claim": "b*",
+      "conditions": {
+        "group": "wine+garlic"
+      },
+      "originalValue": 24.04,
+      "sd": 0.35,
+      "originalUnit": "CIELAB",
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false
+    },
+    {
+      "id": "E3-0",
+      "sourceId": "PAT2020",
+      "locator": "Table 5",
+      "claim": "hedonic",
+      "conditions": {
+        "group": "control"
+      },
+      "originalValue": 5.32,
+      "sd": 1.64,
+      "originalUnit": "9-point scale",
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false
+    },
+    {
+      "id": "E3-1",
+      "sourceId": "PAT2020",
+      "locator": "Table 5",
+      "claim": "hedonic",
+      "conditions": {
+        "group": "nitrite"
+      },
+      "originalValue": 5.22,
+      "sd": 1.7,
+      "originalUnit": "9-point scale",
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false
+    },
+    {
+      "id": "E3-2",
+      "sourceId": "PAT2020",
+      "locator": "Table 5",
+      "claim": "hedonic",
+      "conditions": {
+        "group": "nitrate"
+      },
+      "originalValue": 5.46,
+      "sd": 1.48,
+      "originalUnit": "9-point scale",
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false
+    },
+    {
+      "id": "E3-3",
+      "sourceId": "PAT2020",
+      "locator": "Table 5",
+      "claim": "hedonic",
+      "conditions": {
+        "group": "nitrite+nitrate"
+      },
+      "originalValue": 5.67,
+      "sd": 1.37,
+      "originalUnit": "9-point scale",
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false
+    },
+    {
+      "id": "E3-4",
+      "sourceId": "PAT2020",
+      "locator": "Table 5",
+      "claim": "hedonic",
+      "conditions": {
+        "group": "wine"
+      },
+      "originalValue": 5.88,
+      "sd": 1.53,
+      "originalUnit": "9-point scale",
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false
+    },
+    {
+      "id": "E3-5",
+      "sourceId": "PAT2020",
+      "locator": "Table 5",
+      "claim": "hedonic",
+      "conditions": {
+        "group": "wine+garlic"
+      },
+      "originalValue": 5.95,
+      "sd": 1.57,
+      "originalUnit": "9-point scale",
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false
+    },
+    {
+      "id": "E4-0",
+      "sourceId": "PAT2020",
+      "locator": "Table 5",
+      "claim": "consumption",
+      "conditions": {
+        "group": "control"
+      },
+      "originalValue": 32.9,
+      "sd": null,
+      "originalUnit": "%",
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false
+    },
+    {
+      "id": "E4-1",
+      "sourceId": "PAT2020",
+      "locator": "Table 5",
+      "claim": "consumption",
+      "conditions": {
+        "group": "nitrite"
+      },
+      "originalValue": 34.1,
+      "sd": null,
+      "originalUnit": "%",
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false
+    },
+    {
+      "id": "E4-2",
+      "sourceId": "PAT2020",
+      "locator": "Table 5",
+      "claim": "consumption",
+      "conditions": {
+        "group": "nitrate"
+      },
+      "originalValue": 31.7,
+      "sd": null,
+      "originalUnit": "%",
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false
+    },
+    {
+      "id": "E4-3",
+      "sourceId": "PAT2020",
+      "locator": "Table 5",
+      "claim": "consumption",
+      "conditions": {
+        "group": "nitrite+nitrate"
+      },
+      "originalValue": 41.5,
+      "sd": null,
+      "originalUnit": "%",
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false
+    },
+    {
+      "id": "E4-4",
+      "sourceId": "PAT2020",
+      "locator": "Table 5",
+      "claim": "consumption",
+      "conditions": {
+        "group": "wine"
+      },
+      "originalValue": 39,
+      "sd": null,
+      "originalUnit": "%",
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false
+    },
+    {
+      "id": "E4-5",
+      "sourceId": "PAT2020",
+      "locator": "Table 5",
+      "claim": "consumption",
+      "conditions": {
+        "group": "wine+garlic"
+      },
+      "originalValue": 39,
+      "sd": null,
+      "originalUnit": "%",
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false
+    },
+    {
+      "id": "E5-0",
+      "sourceId": "PAT2020",
+      "locator": "Table 5",
+      "claim": "purchase",
+      "conditions": {
+        "group": "control"
+      },
+      "originalValue": 20.7,
+      "sd": null,
+      "originalUnit": "%",
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false
+    },
+    {
+      "id": "E5-1",
+      "sourceId": "PAT2020",
+      "locator": "Table 5",
+      "claim": "purchase",
+      "conditions": {
+        "group": "nitrite"
+      },
+      "originalValue": 13.4,
+      "sd": null,
+      "originalUnit": "%",
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false
+    },
+    {
+      "id": "E5-2",
+      "sourceId": "PAT2020",
+      "locator": "Table 5",
+      "claim": "purchase",
+      "conditions": {
+        "group": "nitrate"
+      },
+      "originalValue": 14.6,
+      "sd": null,
+      "originalUnit": "%",
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false
+    },
+    {
+      "id": "E5-3",
+      "sourceId": "PAT2020",
+      "locator": "Table 5",
+      "claim": "purchase",
+      "conditions": {
+        "group": "nitrite+nitrate"
+      },
+      "originalValue": 24.4,
+      "sd": null,
+      "originalUnit": "%",
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false
+    },
+    {
+      "id": "E5-4",
+      "sourceId": "PAT2020",
+      "locator": "Table 5",
+      "claim": "purchase",
+      "conditions": {
+        "group": "wine"
+      },
+      "originalValue": 20.7,
+      "sd": null,
+      "originalUnit": "%",
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false
+    },
+    {
+      "id": "E5-5",
+      "sourceId": "PAT2020",
+      "locator": "Table 5",
+      "claim": "purchase",
+      "conditions": {
+        "group": "wine+garlic"
+      },
+      "originalValue": 35.4,
+      "sd": null,
+      "originalUnit": "%",
+      "verificationStatus": "tabela_conferida",
+      "safetyValidation": false
+    }
+  ]
+}

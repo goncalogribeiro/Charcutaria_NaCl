@@ -1,0 +1,733 @@
+{
+  "schemaVersion": 1,
+  "stage": "12A.03.02",
+  "status": "research_only",
+  "searchDate": "2026-12-01",
+  "scope": "targeted_literature_screening_12a03m_not_exhaustive",
+  "sources": [
+    {
+      "id": "INT-WOJCIAK-DOLATOWSKI-2016",
+      "author": "Wójciak, K. M.; Dolatowski, Z. J.",
+      "year": 2016,
+      "title": "Evaluation of natural preservatives in combination with acid whey for use in fermented sausage",
+      "doi": "10.1590/0103-9016-2015-0087",
+      "url": "https://www.scielo.br/j/sa/a/s5HyfGswZxh9CzJN6kSQWWQ/?lang=en",
+      "country": "Poland",
+      "publicationVenue": "Scientia Agricola (Brazil)",
+      "researchInstitution": "University of Life Sciences in Lublin, Poland",
+      "matrix": "embutido fermentado modelo",
+      "ingredientIdentities": [
+        {
+          "catalogName": "Mostarda em semente",
+          "studiedTaxon": "Sinapis alba L.",
+          "studiedForm": "extrato etanólico de sementes secas",
+          "matchingPart": true,
+          "matchingCommercialForm": false
+        },
+        {
+          "catalogName": "Zimbro",
+          "studiedTaxon": "Juniperus communis L.",
+          "studiedForm": "extrato de gálbulos secos",
+          "matchingPart": true,
+          "matchingCommercialForm": false
+        },
+        {
+          "catalogName": "Alecrim",
+          "studiedTaxon": "Rosmarinus officinalis L.",
+          "studiedForm": "extrato de folhas secas",
+          "matchingPart": true,
+          "matchingCommercialForm": false
+        }
+      ],
+      "evidenceType": "experimental_sensory_comparison",
+      "sensoryMethod": "avaliação de odor rançoso, sabor e qualidade global em embutido fermentado com soro ácido",
+      "findings": "Em algumas condições, extratos de mostarda e alecrim reduziram notas de ranço em relação ao controle.",
+      "locator": "Abstract; Materials and Methods; Results, Figura 2; identificação das afiliações",
+      "limits": "Experimento polonês apesar de publicado em periódico brasileiro. Soro ácido compõe o sistema de conservação. Extratos não equivalem a especiarias integrais e resultados não validam conservação com NaCl exclusivo.",
+      "countryValidatedAgainstAffiliation": true,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false,
+      "scienceValidated": false
+    },
+    {
+      "id": "INT-GOK-CAGLAR-TOMAR-2021",
+      "author": "Gök, V.; Çağlar, M. Y.; Tomar, O.",
+      "year": 2021,
+      "title": "Comparison of chemical properties, antioxidant capacity, and phenolic acids of autoclaved and unautoclaved ground mustard seeds",
+      "doi": "10.1590/fst.09020",
+      "url": "https://www.scielo.br/j/cta/a/SqwSGPQVyspQmH7jsMbktCr/?format=html&lang=en&ilang=en",
+      "country": "Turkey",
+      "publicationVenue": "Food Science and Technology (Campinas, Brazil)",
+      "matrix": "sementes de mostarda moídas; sem produto cárneo",
+      "ingredientIdentities": [
+        {
+          "catalogName": "Mostarda em semente",
+          "studiedTaxon": "Sinapis alba, Brassica nigra e Brassica juncea",
+          "studiedForm": "sementes moídas, autoclavadas ou não",
+          "matchingPart": true,
+          "matchingCommercialForm": null
+        }
+      ],
+      "evidenceType": "chemical_characterization_only",
+      "sensoryMethod": null,
+      "findings": "Perfil fenólico e capacidade antioxidante dependem da espécie e do processamento; não houve avaliação sensorial cárnea.",
+      "locator": "Resumo; Material and methods; Tables 1–3",
+      "limits": "Não é evidência brasileira por local da publicação, não é ensaio sensorial e não fornece eficácia sanitária em carne.",
+      "countryValidatedAgainstAffiliation": true,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false,
+      "scienceValidated": false
+    },
+    {
+      "id": "INT-MUSTARD-DEODORIZED-2013",
+      "author": "Li, S.; Aliani, M.; Holley, R. A.",
+      "year": 2013,
+      "title": "Sensory evaluation of dry-fermented sausage containing ground deodorized yellow mustard",
+      "doi": "10.1111/1750-3841.12252",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24025044/",
+      "country": "Canada",
+      "publicationVenue": "Journal of Food Science",
+      "researchInstitution": null,
+      "matrix": "embutido seco fermentado",
+      "ingredientIdentities": [
+        {
+          "catalogName": "Mostarda em semente",
+          "studiedTaxon": "Sinapis alba — atribuição taxonômica a conferir no texto integral",
+          "studiedForm": "mostarda amarela moída e desodorizada",
+          "matchingPart": true,
+          "matchingCommercialForm": false
+        }
+      ],
+      "evidenceType": "experimental_sensory_comparison",
+      "sensoryMethod": "Consumer acceptability of uncooked dry-fermented sausages containing ground deodorized yellow mustard; 2013 PubMed abstract",
+      "findings": "Sensory detection and potential reduction in consumer acceptance were reported at mustard levels associated with E. coli O157:H7 control within the original study; no quantitative extrapolation from abstract.",
+      "locator": "PubMed abstract",
+      "limits": "País de execução, autoria completa e DOI pendentes; espécie não deduzida da denominação comercial e não aplicar dosagens publicadas.",
+      "countryValidatedAgainstAffiliation": true,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false,
+      "scienceValidated": false,
+      "verificationStatus": "pubmed_full_bibliography_and_abstract_not_full_text",
+      "evidenceProvenance": {
+        "level": "bibliographic_and_abstract",
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/24025044/",
+          "https://ift.onlinelibrary.wiley.com/doi/10.1111/1750-3841.12252"
+        ],
+        "noFullTextClaim": true,
+        "institution": "University of Manitoba, Winnipeg, Canada"
+      }
+    },
+    {
+      "id": "INT-FENUGREEK-EMULSION-2022",
+      "author": "Frangopoulos, T.",
+      "year": 2022,
+      "title": "Incorporation of Trigonella foenum-graecum seed powder in meat emulsion systems with olive oil: effects on physicochemical, texture, and color characteristics",
+      "doi": "10.1007/s13197-021-05220-3",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9046502/",
+      "country": "Greece",
+      "publicationVenue": null,
+      "researchInstitution": null,
+      "matrix": "sistema de emulsão de carne com azeite",
+      "ingredientIdentities": [
+        {
+          "catalogName": "Feno-grego",
+          "studiedTaxon": "Trigonella foenum-graecum",
+          "studiedForm": "pó de sementes",
+          "matchingPart": true,
+          "matchingCommercialForm": null
+        }
+      ],
+      "evidenceType": "chemical_characterization_only",
+      "sensoryMethod": null,
+      "findings": "Estudo tecnológico de emulsão cárnea com azeite, pó de sementes de feno-grego e substituição de amido; propriedades físico-químicas, textura e cor, sem evidência de harmonização hedônica de basturma.",
+      "locator": "Abstract; estudo original PMC9046502",
+      "limits": "Não transferir propriedades tecnológicas de emulsão para crosta de basturma; país/DOI pendentes; não aprovação sanitária.",
+      "countryValidatedAgainstAffiliation": true,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false,
+      "scienceValidated": false,
+      "verificationStatus": "pubmed_author_doi_affiliation_and_open_abstract_checked",
+      "evidenceProvenance": {
+        "level": "pubmed_abstract_plus_oa_index",
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/35531411/",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC9046502/"
+        ],
+        "institution": "International Hellenic University and Aristotle University of Thessaloniki, Greece",
+        "noFullTextClaim": true
+      }
+    },
+    {
+      "id": "INT-PAPRIKA-CHORIZO-2019",
+      "author": "Pereira, C.; Córdoba, M. G.; Aranda, E.; Hernández, A.; Velázquez, R.; Bartolomé, T.; Martín, A.",
+      "year": 2019,
+      "title": "Type of paprika as a critical quality factor in Iberian chorizo sausage manufacture",
+      "doi": "10.1080/19476337.2019.1668861",
+      "url": "https://www.tandfonline.com/doi/full/10.1080/19476337.2019.1668861",
+      "country": "Spain",
+      "publicationVenue": "CyTA - Journal of Food",
+      "researchInstitution": null,
+      "matrix": "chorizo ibérico",
+      "ingredientIdentities": [
+        {
+          "catalogName": "Páprica defumada",
+          "studiedTaxon": null,
+          "studiedForm": "páprica defumada versus tipos secos ao forno/sol",
+          "matchingPart": true,
+          "matchingCommercialForm": null
+        },
+        {
+          "catalogName": "Páprica doce",
+          "studiedTaxon": null,
+          "studiedForm": "tipo de páprica e processo de secagem diferenciados, mas doçura não confirmada",
+          "matchingPart": true,
+          "matchingCommercialForm": false
+        }
+      ],
+      "evidenceType": "experimental_sensory_comparison",
+      "sensoryMethod": "descritores de sabor e aceitabilidade; texto integral inacessível nesta rodada",
+      "findings": "Resumo indexado reporta maior avaliação de atributos de aroma/sabor de cura e páprica para chorizo elaborado com páprica defumada.",
+      "locator": "Publisher abstract/indexed excerpt; full text blocked",
+      "limits": "Sem leitura integral; espécie/cultivar, condimentos concorrentes, país de execução e delineamento pendentes. Chorizo não equivale a chouriço brasileiro cadastrado sem conferência de processo.",
+      "countryValidatedAgainstAffiliation": true,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false,
+      "scienceValidated": false,
+      "verificationStatus": "institutional_manuscript_and_publisher_bibliography_crosschecked",
+      "evidenceProvenance": {
+        "level": "publisher_bibliographic_and_institutional_manuscript",
+        "sources": [
+          "https://dehesa.unex.es/bitstreams/63ff2ef9-6d09-4252-bc70-be74b765e60c/download",
+          "https://www.tandfonline.com/doi/full/10.1080/19476337.2019.1668861"
+        ],
+        "institution": "University of Extremadura, Badajoz, Spain",
+        "smokeOvenSunDryingCompared": true
+      }
+    },
+    {
+      "id": "INT-ORANGE-REDUCING-2025",
+      "author": null,
+      "year": 2025,
+      "title": "Citrus Peel Extract Powders as Reducing Agents for Naturally Cured Pork Sausages: Effects on Cured Color Development",
+      "doi": "10.3390/foods14081397",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12027098/",
+      "country": "South Korea",
+      "publicationVenue": null,
+      "researchInstitution": null,
+      "matrix": "linguiça suína curada com pó vegetal pré-convertido fornecedor de nitrito",
+      "ingredientIdentities": [
+        {
+          "catalogName": "Casca de laranja",
+          "studiedTaxon": "Citrus spp. (espécie de laranja do estudo a conferir)",
+          "studiedForm": "pó de extrato de casca, não casca culinária",
+          "matchingPart": true,
+          "matchingCommercialForm": false
+        }
+      ],
+      "evidenceType": "chemical_characterization_only",
+      "sensoryMethod": null,
+      "findings": "Avalia pós de extratos cítricos na formação de cor curada na presença de fonte vegetal pré-convertida de nitrito.",
+      "locator": "Abstract; full text PMC12027098",
+      "limits": "A presença de fonte vegetal de nitrito impede classificar como NaCl exclusivo; não demonstrar sinergia olfativa ou aprovação de dosagem; país e autoria pendentes.",
+      "countryValidatedAgainstAffiliation": true,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false,
+      "scienceValidated": false,
+      "verificationStatus": "open_full_text_methods_and_affiliation_checked",
+      "evidenceProvenance": {
+        "level": "full_text_open",
+        "sources": [
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC12027098/",
+          "https://www.mdpi.com/2304-8158/14/8/1397"
+        ],
+        "curingNitriteSource": "preconverted Chinese cabbage powder (PCCP)",
+        "noNaClOnlyClaim": true
+      }
+    },
+    {
+      "id": "INT-SUSTAINABLE-SALAMI-2023",
+      "author": "Freschi, P.; Braghieri, A.; Pacelli, C.; Langella, E.; Riviezzi, A. M.; Paolino, R.; Cosentino, C.",
+      "year": 2023,
+      "title": "Sensory Profile and Consumer Liking of Sustainable Salamis Differing in Wild Boar Meat and Seasoning Ingredients Addition",
+      "doi": "10.3390/foods12051089",
+      "url": "https://www.mdpi.com/2304-8158/12/5/1089",
+      "country": "Italy",
+      "publicationVenue": "Foods",
+      "researchInstitution": "Università della Basilicata; execução em Basilicata, Itália",
+      "matrix": "salame cacciatore com javali e suíno em proporções distintas",
+      "ingredientIdentities": [
+        {
+          "catalogName": "Erva-doce",
+          "studiedTaxon": "Foeniculum vulgare (confirmação taxonômica do lote pendente)",
+          "studiedForm": "sementes de erva-doce em mistura com pimenta picante",
+          "matchingPart": true,
+          "matchingCommercialForm": null
+        },
+        {
+          "catalogName": "Pimenta-do-reino",
+          "studiedTaxon": "Piper nigrum",
+          "studiedForm": "pimenta-preta em formulações comparativas",
+          "matchingPart": true,
+          "matchingCommercialForm": null
+        },
+        {
+          "catalogName": "Alho fresco",
+          "studiedTaxon": "Allium sativum (identificação do material no método)",
+          "studiedForm": "dentes de alho macerados em vinho, não alho fresco diretamente adicionado",
+          "matchingPart": true,
+          "matchingCommercialForm": false
+        }
+      ],
+      "evidenceType": "experimental_sensory_comparison",
+      "sensoryMethod": "10 lotes × 3 repetições, análise descritiva com 10 provadores treinados, teste hedônico com 78 consumidores; ANOVA e PCA",
+      "findings": "Salames com pimenta picante e sementes de erva-doce tiveram maior aceitação nos atributos avaliados; aqueles com pimenta-preta isolada obtiveram notas menores naquele conjunto. Matriz e combinações diferiram e consumidores eram da Basilicata.",
+      "locator": "Resumo; 2.1–2.3; 3.2–3.3; Tabelas 4–5; 4 Discussion",
+      "limits": "A maior aceitação de uma combinação NÃO identifica sinergia, pois os fatores temperos e matérias-primas/processo foram combinados. Javali fora do catálogo e preferências culturalmente específicas. Não extrapolar a salame bovino/ovino ou liberação sanitária.",
+      "countryValidatedAgainstAffiliation": true,
+      "verificationStatus": "full_text_reviewed",
+      "scienceValidated": false,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false,
+      "evidenceProvenance": {
+        "level": "publisher_full_text",
+        "sources": [
+          "https://www.mdpi.com/2304-8158/12/5/1089"
+        ],
+        "experimentalMix": "wild boar/pork with 10 treatments; fennel and chili compared to others",
+        "containsNitrite": true
+      }
+    },
+    {
+      "id": "INT-KOREAN-SEASONINGS-2016",
+      "author": "Kim, Y.-S.; Cho, S.-H.; Kim, J.-H.; Hoa, V.-B.",
+      "year": 2016,
+      "title": "Beneficial Effects of Traditional Seasonings on Quality Characteristics of Fermented Sausages",
+      "doi": "10.5713/ajas.15.0738",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4932572/",
+      "country": "South Korea",
+      "publicationVenue": "Asian-Australasian Journal of Animal Sciences",
+      "researchInstitution": "National Institute of Animal Science, Wanju, Republic of Korea",
+      "matrix": "embutido fermentado modelo em seis tratamentos",
+      "ingredientIdentities": [
+        {
+          "catalogName": "Alho fresco",
+          "studiedTaxon": "Allium sativum",
+          "studiedForm": "alho fresco moído (tabela de tratamentos)",
+          "matchingPart": true,
+          "matchingCommercialForm": null
+        },
+        {
+          "catalogName": "Pimenta-calabresa",
+          "studiedTaxon": "Capsicum sp. cultivar a conferir",
+          "studiedForm": "pimentas verdes/vermelhas de ardência média/alta moídas; não flocos de calabresa",
+          "matchingPart": true,
+          "matchingCommercialForm": false
+        }
+      ],
+      "evidenceType": "experimental_sensory_comparison",
+      "sensoryMethod": "seis tratamentos, controle e cinco temperos independentes (1% cada, nível experimental), Tabela 6 compara aroma, gosto, cor e aceitação; método e escala a revisar",
+      "findings": "No sistema testado, alho moído e algumas formulações com pimenta apresentaram atributos sensoriais superiores ao controle, sem prova de combinação sinérgica; os tratamentos não constituem receitas operacionais.",
+      "locator": "Abstract; Materials and Methods; Results: Effect on sensory traits, Table 6",
+      "limits": "Não comparar diretamente tempero coreano com pimenta-calabresa comercial brasileira; cultivar, ingrediente e forma divergem. Nitrito e pH/aw do estudo não podem ser substituídos por NaCl; não importar níveis experimentais como doses recomendadas.",
+      "countryValidatedAgainstAffiliation": true,
+      "verificationStatus": "full_text_reviewed",
+      "scienceValidated": false,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false,
+      "evidenceProvenance": {
+        "level": "full_text_and_pubmed_metadata",
+        "sources": [
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC4932572/",
+          "https://pubmed.ncbi.nlm.nih.gov/26954136/"
+        ],
+        "experimentalLevelNotRecommended": true
+      }
+    },
+    {
+      "id": "INT-GALICIAN-CHORIZO-2025",
+      "author": "Rodríguez-González, M.; Purriños, L.; Martínez, S.; Carballo, J.",
+      "year": 2025,
+      "title": "Spices affect the biochemical events taking place during the manufacture of Galician chorizo sausage",
+      "doi": "10.1016/j.lwt.2025.117322",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0023643825000064",
+      "country": "Spain",
+      "publicationVenue": "LWT - Food Science and Technology",
+      "researchInstitution": "Universidade de Vigo (Ourense) e Centro Tecnológico de la Carne de Galicia (Ourense), Espanha; conforme afiliações impressas no artigo.",
+      "matrix": "chouriço galego fermentado/maturado",
+      "ingredientIdentities": [
+        {
+          "catalogName": "Páprica doce",
+          "studiedTaxon": "Capsicum annuum L. (definição bibliográfica dos autores; identidade do lote comercial não autenticada)",
+          "studiedForm": "fruto maduro desidratado/moído, base constante",
+          "matchingPart": true,
+          "matchingCommercialForm": true
+        },
+        {
+          "catalogName": "Alho",
+          "studiedTaxon": "Allium sativum L.",
+          "studiedForm": "dentes frescos finamente picados",
+          "matchingPart": true,
+          "matchingCommercialForm": true
+        },
+        {
+          "catalogName": "Alho fresco",
+          "studiedTaxon": "Allium sativum L.",
+          "studiedForm": "dentes frescos finamente picados",
+          "matchingPart": true,
+          "matchingCommercialForm": true
+        },
+        {
+          "catalogName": "Orégano",
+          "studiedTaxon": "Origanum vulgare L.",
+          "studiedForm": "material desidratado, sem especificação adicional de folha/caule no lote",
+          "matchingPart": true,
+          "matchingCommercialForm": true
+        },
+        {
+          "catalogName": "Pimenta-calabresa",
+          "studiedTaxon": "Capsicum annuum L. na definição de páprica dos autores; não identificado como a categoria comercial brasileira 'pimenta-calabresa'",
+          "studiedForm": "páprica picante em pó, NÃO flocos de pimenta-calabresa",
+          "matchingPart": true,
+          "matchingCommercialForm": false
+        }
+      ],
+      "evidenceType": "experimental_sensory_comparison",
+      "sensoryMethod": "Cinco formulações em três replicações de produção, amostragens aos dias 0,2,5,9,14,21,30; quinze julgadores treinados avaliaram 8 atributos em escala 0–9 após 30 dias; ANOVA GLM para tempo, formulação e interação tempo×formulação, pós-teste Duncan 5%.",
+      "findings": "C e E (com alho) obtiveram pH menor que A,B,D no dia 30 e maiores escores para sabor/aroma, coesão/dureza. Alho aumentou aminoácidos livres, lipólise e proteólise observadas; diferenças entre tratamentos em índices de peróxido e TBA NÃO significativas ao final. Interação tempo×formula não estabelece sinergia entre temperos.",
+      "locator": "PDF do usuário pp. 1-9: Tab. 1 p.2; métodos pp.2-3; Fig. 1 e parágrafos p.3-4; Fig. 4 pp.5-6; Fig. 5 p.7; Fig. 6 p.8; conclusões p.9.",
+      "limits": "Estudo realizado em chorizo suíno galego, sem prova de eficácia em bovinos, ovinos ou aves. Delineamento não é fatorial completo para estimar interação entre alho, orégano e páprica picante; E é pacote de três ingredientes adicionais. A enumeração da receita no artigo não é uma aprovação de segurança: nenhum desafio Clostridium botulinum/vida útil foi conduzido, e pH/aw só caracterizam o experimento. A fórmula declara NaCl, porém não valida segurança de processo NaCl exclusivo nem permite extrapolar doses.",
+      "countryValidatedAgainstAffiliation": true,
+      "verificationStatus": "uploaded_primary_pdf_all_11_pages_read",
+      "scienceValidated": false,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false,
+      "evidenceProvenance": {
+        "level": "uploaded_primary_full_text",
+        "sources": [
+          "user_uploaded_pdf:1-s2.0-S0023643825000064-main.pdf",
+          "https://doi.org/10.1016/j.lwt.2025.117322"
+        ],
+        "sha256": "2224415ade28ff6dd2bf224b5ec624f29ef37d20a9fe17b066cdde0bd2133b75",
+        "bytes": 3282169,
+        "pages": 11,
+        "publisherFullTextRead": true,
+        "universityDOI": "10.1016/j.lwt.2025.117322",
+        "pageRanges": [
+          "p1 bibliografia/resumo",
+          "p2 formulações/tabela 1",
+          "p3 métodos sensoriais e pH",
+          "p4-p7 medidas físico-químicas",
+          "p8-p9 sensorial/conclusões"
+        ],
+        "sourceProvidedByUser": true
+      },
+      "primaryExtractionId": "INT-GALICIAN-CHORIZO-2025-EXTRACT"
+    },
+    {
+      "id": "INT-TURKISH-BAY-SUCUK-2024",
+      "author": null,
+      "year": 2024,
+      "title": "Incorporating bay leaf extract (Laurus nobilis L.) and determining the quality attributes of Turkish fermented sausage (sucuk)",
+      "doi": "10.1002/fsn3.3929",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11016401/",
+      "country": "Turkey",
+      "publicationVenue": "Food Science & Nutrition",
+      "researchInstitution": "Cukurova University, Adana, Turkey",
+      "matrix": "sucuk fermentado bovino",
+      "ingredientIdentities": [
+        {
+          "catalogName": "Louro",
+          "studiedTaxon": "Laurus nobilis L.",
+          "studiedForm": "extratos aquosos/etanólicos concentrados de folhas secas",
+          "matchingPart": true,
+          "matchingCommercialForm": false
+        }
+      ],
+      "evidenceType": "experimental_sensory_comparison",
+      "sensoryMethod": "Avaliação sensorial de diferentes extratos de louro em sucuk fermentado, controle e comparador antioxidante; conferir tamanho painel no método.",
+      "findings": "Extratos de louro geraram atributos sensoriais globalmente similares a controle/comparador no experimento; resultados antioxidantes e aminas biogênicas dependem do tratamento e tempo, não comprovam proteção contra botulismo.",
+      "locator": "Texto PMC Materials and methods; 3.7 TBARS; 3.8 sensory characteristics; Conclusions",
+      "limits": "Extrato não equivale a folha culinária desidratada. Produto fermentado bovino com agentes de cura/processos específicos; não valida NaCl exclusivo. Estudos sobre aminas biogênicas não demonstram segurança microbiológica global.",
+      "countryValidatedAgainstAffiliation": true,
+      "verificationStatus": "pmc_full_text_read",
+      "evidenceProvenance": {
+        "level": "full_text_open",
+        "sources": [
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC11016401/"
+        ]
+      },
+      "scienceValidated": false,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false
+    },
+    {
+      "id": "INT-GERMAN-COOKED-SPICES-2020",
+      "author": "Huynh, D. B. T.; Krickmeier, J.; Schnaeckel, W.",
+      "year": 2020,
+      "title": "Effects of treatment temperatures on redox potential and sensory evaluation of different spices and herbs applied to cooked pork sausages",
+      "doi": "10.1002/jsfa.10316",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32031675/",
+      "country": "Germany",
+      "publicationVenue": "Journal of the Science of Food and Agriculture",
+      "researchInstitution": "Anhalt University of Applied Sciences, Bernburg, Germany",
+      "matrix": "linguiças suínas cozidas a 78 °C",
+      "ingredientIdentities": [
+        {
+          "catalogName": "Cominho",
+          "studiedTaxon": "Cuminum cyminum (nome botânico não especificado no resumo)",
+          "studiedForm": "condimento moído seco, em misturas com mostarda-preta e cebola ou pimenta-preta e levístico",
+          "matchingPart": null,
+          "matchingCommercialForm": null
+        },
+        {
+          "catalogName": "Mostarda",
+          "studiedTaxon": "mostarda-preta (Brassica nigra provável, a confirmar no texto integral)",
+          "studiedForm": "condimento moído seco em mistura com cebola e cominho",
+          "matchingPart": null,
+          "matchingCommercialForm": null
+        },
+        {
+          "catalogName": "Pimenta-do-reino",
+          "studiedTaxon": "Piper nigrum; forma preta",
+          "studiedForm": "pimenta moída em misturas com melissa e salsa ou cominho e levístico",
+          "matchingPart": true,
+          "matchingCommercialForm": null
+        },
+        {
+          "catalogName": "Cebola",
+          "studiedTaxon": "Allium cepa",
+          "studiedForm": "cebola desidratada moída",
+          "matchingPart": true,
+          "matchingCommercialForm": null
+        }
+      ],
+      "evidenceType": "experimental_sensory_comparison",
+      "sensoryMethod": "Quatro misturas de especiarias em linguiça cozida, avaliação sensorial; apenas resumo PubMed consultado.",
+      "findings": "Misturas em maior concentração experimental foram percebidas com aroma e sabor mais intensos e tiveram maior avaliação global. O desenho de misturas não identifica efeitos de cada ingrediente ou sinergia.",
+      "locator": "PubMed Abstract e afiliações; PMID 32031675",
+      "limits": "Dois ou três componentes por mistura, forma e espécie dependentes da formulação; não estimar efeito isolado de cominho/mostarda; nenhuma dose é recomendação e não se extrapola a maturados.",
+      "countryValidatedAgainstAffiliation": true,
+      "verificationStatus": "pubmed_bibliography_and_abstract_not_full_text",
+      "evidenceProvenance": {
+        "level": "bibliographic_and_abstract",
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/32031675/"
+        ],
+        "noFullTextClaim": true
+      },
+      "scienceValidated": false,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false
+    },
+    {
+      "id": "INT-NUTMEG-COOKED-2015",
+      "author": null,
+      "year": 2015,
+      "title": "Effect of nutmeg (Myristica fragrans) essential oil on the oxidative and microbial stability of cooked sausage during refrigerated storage",
+      "doi": null,
+      "url": "https://www.sciencedirect.com/science/article/pii/S0956713515000870",
+      "country": null,
+      "publicationVenue": "Food Control",
+      "researchInstitution": null,
+      "matrix": "linguiça cozida refrigerada",
+      "ingredientIdentities": [
+        {
+          "catalogName": "Noz-moscada",
+          "studiedTaxon": "Myristica fragrans",
+          "studiedForm": "óleo essencial, não noz-moscada ralada/pó",
+          "matchingPart": null,
+          "matchingCommercialForm": false
+        }
+      ],
+      "evidenceType": "experimental_sensory_comparison",
+      "sensoryMethod": "Avaliações sensoriais publicadas no resumo editorial para produtos armazenados até 60 dias; método integral não conferido.",
+      "findings": "Resultados editoriais associam óleo essencial de noz-moscada a mudanças na qualidade sensorial ao longo do armazenamento; magnitude e segurança requerem texto integral.",
+      "locator": "Resumo editorial, sem leitura da tabela experimental",
+      "limits": "Óleo essencial não equivale a noz seca; ensaio de linguiça cozida refrigerada não prova segurança de embutido seco ou substituição de nitrito.",
+      "countryValidatedAgainstAffiliation": false,
+      "verificationStatus": "publisher_abstract_only",
+      "evidenceProvenance": {
+        "level": "publisher_abstract_only",
+        "sources": [
+          "https://www.sciencedirect.com/science/article/pii/S0956713515000870"
+        ],
+        "noFullTextClaim": true
+      },
+      "scienceValidated": false,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false
+    },
+    {
+      "id": "INT-IRAN-ANISE-CHICKEN-2021",
+      "author": "Fathi-Achachlouei, B.; Babolanimogadam, N.; Zahedi, Y.",
+      "year": 2021,
+      "title": "Influence of anise (Pimpinella anisum L.) essential oil on the microbial, chemical, and sensory properties of chicken fillets wrapped with gelatin film",
+      "doi": "10.1177/1082013220935224",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32611207/",
+      "country": "Iran",
+      "publicationVenue": "Food Science and Technology International",
+      "researchInstitution": "University of Mohaghegh Ardabili / University of Tehran, Iran",
+      "matrix": "filés de frango refrigerados em filmes ativos de gelatina",
+      "ingredientIdentities": [
+        {
+          "catalogName": "Anis",
+          "studiedTaxon": "Pimpinella anisum L.",
+          "studiedForm": "óleo essencial de fruto incorporado ao filme de gelatina; não fruto seco adicionado diretamente",
+          "matchingPart": null,
+          "matchingCommercialForm": false
+        }
+      ],
+      "evidenceType": "experimental_sensory_comparison",
+      "sensoryMethod": "Ensaios sensoriais e microbiológicos em filés refrigerados; método detalhado da avaliação sensorial pendente.",
+      "findings": "O resumo relata diferenças de contagens de microrganismos e índices físico-químicos por tratamento com filme ativo, sem sustentação para efeitos de anis no perfil aromático de embutido.",
+      "locator": "PubMed PMID 32611207: autores, afiliações, DOI, resumo e desenho de embalagem ativa",
+      "limits": "Filme ativo e óleo essencial ≠ fruto de anis no interior da massa; filé refrigerado ≠ salame fermentado; alterações de microrganismos analisados não comprovam controle de C. botulinum. Ano 2021 é da edição; publicação eletrônica em 2020.",
+      "countryValidatedAgainstAffiliation": true,
+      "verificationStatus": "pubmed_bibliography_and_abstract_not_full_text",
+      "evidenceProvenance": {
+        "level": "pubmed_abstract_and_bibliography",
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/32611207/"
+        ],
+        "noFullTextClaim": true
+      },
+      "scienceValidated": false,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false
+    },
+    {
+      "id": "INT-SERBIA-CARAWAY-2022",
+      "author": "Tomović, V.; Šojić, B.; Savanović, J.; Kocić-Tanackov, S.; Pavlić, B.; Jokanović, M.; Đorđević, V.; Parunović, N.; Martinović, A.; Vujadinović, D.",
+      "year": 2022,
+      "title": "Caraway (Carum carvi L.) essential oil improves quality of dry-fermented sausages produced with different levels of sodium nitrite",
+      "doi": "10.1111/jfpp.15786",
+      "url": "https://onlinelibrary.wiley.com/doi/10.1111/jfpp.15786",
+      "country": "Serbia",
+      "publicationVenue": "Journal of Food Processing and Preservation",
+      "researchInstitution": "University of Novi Sad, Serbia, with collaborative authorship; place of actual manufacture to verify",
+      "matrix": "embutidos fermentados secos de diferentes teores de gordura e nitrito",
+      "ingredientIdentities": [
+        {
+          "catalogName": "Alcaravia",
+          "studiedTaxon": "Carum carvi L.",
+          "studiedForm": "óleo essencial de alcaravia, não fruto inteiro/moído",
+          "matchingPart": null,
+          "matchingCommercialForm": false
+        }
+      ],
+      "evidenceType": "experimental_sensory_comparison",
+      "sensoryMethod": "Avaliação de características sensoriais, microbiológicas e físico-químicas em 288 unidades; literatura editorial com resumo, sem detalhe de painel verificado.",
+      "findings": "Óleo essencial produziu mudanças em odor, sabor, cor/textura. Tratamento mais concentrado produziu sabor atípico; a conclusão de substituição antioxidante de nitrito não comprova segurança contra botulismo.",
+      "locator": "Wiley editora: resumo, afiliações, dados bibliográficos, data online 26/07/2021 e DOI; ano do volume 2022",
+      "limits": "Misturas com níveis distintos de nitrito, inclusive sem adição; ausência de nitrito adicionado não prova inocuidade. Quantidades experimentais não são recomendações, óleo essencial ≠ fruto de alcaravia. País inferido de afiliação sérvia, execução na unidade não verificada.",
+      "countryValidatedAgainstAffiliation": true,
+      "verificationStatus": "publisher_abstract_methods_scope_checked_full_text_pending",
+      "evidenceProvenance": {
+        "level": "publisher_abstract_and_bibliography",
+        "sources": [
+          "https://onlinelibrary.wiley.com/doi/10.1111/jfpp.15786"
+        ],
+        "noFullTextClaim": true
+      },
+      "scienceValidated": false,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false
+    },
+    {
+      "id": "INT-TURKEY-TARRAGON-2019",
+      "author": "Kirkin, C.; Inbat, S. M.; Nikolov, D.; Yildirim, S.",
+      "year": 2019,
+      "title": "Effects of tarragon essential oil on some characteristics of frankfurter type sausages",
+      "doi": "10.3934/agrfood.2019.2.244",
+      "url": "https://www.aimspress.com/article/doi/10.3934/agrfood.2019.2.244",
+      "country": "Turkey",
+      "publicationVenue": "AIMS Agriculture and Food",
+      "researchInstitution": "Istanbul Technical University, Turkey; afiliações editoriais a conferir por autor",
+      "matrix": "salsicha tipo frankfurter cozida",
+      "ingredientIdentities": [
+        {
+          "catalogName": "Estragão",
+          "studiedTaxon": "Artemisia dracunculus L.",
+          "studiedForm": "óleo essencial de folhas frescas obtido por hidrodestilação, não folhas secas/frescas culinárias",
+          "matchingPart": true,
+          "matchingCommercialForm": false
+        }
+      ],
+      "evidenceType": "experimental_sensory_comparison",
+      "sensoryMethod": "Teste hedônico de odor, cor, sabor, picância, dureza e aceitação, comparando frankfurter controle e óleo de estragão; dados completos não transcritos.",
+      "findings": "Artigo mede respostas sensoriais ao óleo de estragão em frankfurter; o método não demonstra equivalência do óleo com erva culinária nem conservação sem nitrito.",
+      "locator": "Página AIMS revista: título, autores, resumo e seção sensorial; DOI, ano e páginas 244–250",
+      "limits": "Frankenfurter térmica ≠ produto seco fermentado; óleo essencial concentrado e potencial estragol exigem avaliação específica; nenhum efeito operacional, legal ou de segurança foi validado.",
+      "countryValidatedAgainstAffiliation": true,
+      "verificationStatus": "publisher_html_abstract_and_metadata_checked",
+      "evidenceProvenance": {
+        "level": "publisher_html_abstract_and_metadata",
+        "sources": [
+          "https://www.aimspress.com/article/doi/10.3934/agrfood.2019.2.244"
+        ],
+        "noFullTextClaim": true
+      },
+      "scienceValidated": false,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false
+    }
+  ],
+  "sourceCount": 15,
+  "countryRule": "publication_venue_country_does_not_determine_research_origin",
+  "promotedAssociations": [],
+  "approvedDosages": [],
+  "scienceValidated": false,
+  "safetyValidation": false,
+  "legalApproval": false,
+  "operationalUse": false,
+  "metadataAudit": {
+    "stage": "12A.03.02-N",
+    "date": "2026-12-02",
+    "fullyVerifiableDOIs": [
+      "INT-MUSTARD-DEODORIZED-2013",
+      "INT-ORANGE-REDUCING-2025",
+      "INT-KOREAN-SEASONINGS-2016"
+    ],
+    "countriesValidated": [
+      "INT-ORANGE-REDUCING-2025",
+      "INT-PAPRIKA-CHORIZO-2019"
+    ],
+    "openManuscriptSupportsPaprika": true,
+    "recordCountUnchanged": true,
+    "exhaustive": false,
+    "newlyResolvedBibliographies": [
+      "INT-MUSTARD-DEODORIZED-2013",
+      "INT-FENUGREEK-EMULSION-2022"
+    ],
+    "verifiedByPubMed": true,
+    "remainingUnverifiedOriginIds": [
+      "INT-NUTMEG-COOKED-2015"
+    ],
+    "resolvedInstitutionalRecord": "INT-GALICIAN-CHORIZO-2025",
+    "articleFullTextsRemaining": [
+      "INT-MUSTARD-DEODORIZED-2013"
+    ],
+    "uploadedPdfReviewedSource": "INT-GALICIAN-CHORIZO-2025",
+    "newInternationalStudies": [
+      "INT-IRAN-ANISE-CHICKEN-2021",
+      "INT-SERBIA-CARAWAY-2022",
+      "INT-TURKEY-TARRAGON-2019"
+    ]
+  }
+}
