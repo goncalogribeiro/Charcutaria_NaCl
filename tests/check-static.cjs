@@ -845,3 +845,28 @@ assert.ok(fs.readFileSync('docs/MARCO-12A-05.md','utf8').includes('12A.07.01'));
 console.log('12A.05.03: 9 legal sources, 7 gates, direct smoke versus flavouring distinguished');
 
 }
+
+
+// 12A.07.01 documentary physics and native Brazilian evidence only; no operational target.
+{
+const dry07=JSON.parse(fs.readFileSync('data/research/maturation-drying-12a07.json','utf8'));
+assert.equal(dry07.stage,'12A.07.01');assert.equal(dry07.sources.length,7);
+assert.equal(dry07.variables.length,11);assert.equal(dry07.mechanisms.length,5);assert.equal(dry07.gates.length,7);
+assert.equal(dry07.brazilEvidence.productionSites,13);
+assert.equal(dry07.brazilEvidence.tableRowsTranscribed,12);
+assert.equal(dry07.brazilEvidence.tableRows.length,12);
+assert.equal(dry07.brazilEvidence.hasTimeSeries,false);
+assert.equal(dry07.brazilEvidence.canDeriveAwFromWeightLoss,false);
+const sourceIds07=new Set(dry07.sources.map(x=>x.id));assert.equal(sourceIds07.size,7);
+for(const x of dry07.sources)assert.ok(x.url.startsWith('https://')&&x.locator&&x.limitations);
+for(const m of dry07.mechanisms){assert.ok(m.drivers.length&&m.effect&&m.failure);for(const id of m.sources)assert.ok(sourceIds07.has(id));}
+for(const x of dry07.brazilEvidence.tableRows){assert.ok(x.aw>0&&x.aw<=1&&x.sourceId==='BR_SC_SALAMI_2021');assert.equal(x.operationalUse,false);assert.equal(x.isCrossSection,true);}
+assert.equal(new Set(dry07.brazilEvidence.tableRows.map(x=>x.sampleId)).size,12);
+for(const x of dry07.brasilSaltStudy.reportedEndAwByCondition)assert.ok(x.aw>0&&x.aw<=1);
+for(const k of ['scienceValidated','safetyValidation','legalApproval','operationalUse'])assert.equal(dry07[k],false);
+for(const k of ['approvedProcess','approvedAw','approvedHumidity','approvedTemperature','approvedTime','approvedWeightLoss','approvedShelfLife','validatedModel'])assert.equal(dry07[k],null);
+assert.ok(dry07.guardrails.includes('P53_no_aw_prediction_from_massloss'));
+assert.ok(fs.readFileSync('docs/AUDITORIA-12A-07-01.md','utf8').includes('Não é série longitudinal'));
+assert.ok(fs.readFileSync('docs/MARCO-12A-07.md','utf8').includes('12A.07.02'));
+console.log('12A.07.01: 7 sources, 11 variables, 5 mechanisms, 7 gates, 12 cross-sectional samples, no approvals');
+}
