@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "stage": "12A.07.08",
+  "asOf": "2026-12-01",
+  "baselineCommit": "5af8b8f5a801cd89827819e353271d0d5d2b44fe",
+  "scope": "timestamp_calendar_and_spatial_sample_validation",
+  "previousRuns": [
+    {
+      "number": 594,
+      "result": "success"
+    },
+    {
+      "number": 595,
+      "result": "success"
+    }
+  ],
+  "rules": [
+    "real_calendar_date_required",
+    "leap_year_validated",
+    "offset_range_validated",
+    "aw_product_not_ambient",
+    "aw_ph_moisture_salt_require_sample_position",
+    "duplicate_instant_guards_preserved"
+  ],
+  "prototypeOnly": true,
+  "mainAppModified": false,
+  "pwaModified": false,
+  "persistenceEnabled": false,
+  "scienceValidated": false,
+  "safetyValidation": false,
+  "legalApproval": false,
+  "operationalUse": false,
+  "autoRelease": false,
+  "approvedAw": null,
+  "approvedWeightLoss": null,
+  "approvedShelfLife": null,
+  "remainingRisks": [
+    "date_time_not_instrument_authenticated",
+    "sampling_position_self_reported",
+    "no_screenreader_field_test",
+    "no_sanitary_validation"
+  ]
+}

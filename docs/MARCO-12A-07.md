@@ -29,3 +29,6 @@ Após aprovação dos workflows #590 e #591 da correção do pH, foi identificad
 
 ### 12A.07.07 — Reconciliação de duplicidades temporais (01/12/2026)
 Aprovados #592/#593. Registrada [AUDITORIA-12A-07-07.md](AUDITORIA-12A-07-07.md), com rejeição de pesagens duplicadas no mesmo instante absoluto (mesmo que horários estejam em fusos distintos) e rejeição de dados que contradizem a massa inicial; testes de regressão em `tests/check-maturation-prototype.cjs`. Protótipo isolado, sem persistência, integração ou aprovação de segurança alimentar.
+
+### 12A.07.08 — Calendário real e posição de amostragem (01/12/2026)
+Os workflows #594/#595 passaram. [AUDITORIA-12A-07-08.md](AUDITORIA-12A-07-08.md): corrigida a aceitação de datas calendáricas impossíveis e restringidos dados de aw, pH, umidade, NaCl, WPS e temperatura central sem posição de amostra. Mantidas rejeição de duplicidade de pesagem, identidade por peça e ausência de inferência sanitária. Protótipo permanece isolado.

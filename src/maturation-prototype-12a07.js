@@ -9,7 +9,19 @@ const provenance=Object.freeze(['manual','instrument','laboratory','third_party'
 const positions=Object.freeze(['ambient','surface','core','whole_sample','not_applicable','unknown']);
 const qualifiers=Object.freeze(['numeric','not_detected','less_than_loq','not_measured']);
 const finitePositive=n=>typeof n==='number'&&Number.isFinite(n)&&n>0;
-const realDate=s=>typeof s==='string'&&/^\d{4}-\d\d-\d\dT\d\d:\d\d:\d\d(?:\.\d+)?(?:Z|[+-]\d\d:\d\d)$/.test(s)&&Number.isFinite(Date.parse(s));
+function realDate(s){
+if(typeof s!=='string')return false;
+const found=/^(\d{4})-(\d\d)-(\d\d)T(\d\d):(\d\d):(\d\d)(?:\.\d+)?(Z|([+-])(\d\d):(\d\d))$/.exec(s);
+if(!found||!Number.isFinite(Date.parse(s)))return false;
+const year=Number(found[1]),month=Number(found[2]),day=Number(found[3]);
+const hour=Number(found[4]),minute=Number(found[5]),second=Number(found[6]);
+if(year<1970||month<1||month>12||day<1||day>31||hour>23||minute>59||second>59)return false;
+const leap=(year%4===0&&year%100!==0)||year%400===0;
+const monthLength=[31,leap?29:28,31,30,31,30,31,31,30,31,30,31][month-1];
+if(day>monthLength)return false;
+if(found[7]!=='Z'){const oh=Number(found[9]),om=Number(found[10]);if(oh>14||om>59||(oh===14&&om!==0))return false;}
+return true;
+}
 const nonblank=s=>typeof s==='string'&&s.trim().length>0&&s.length<=160;
 function percentLoss(initialMassG,currentMassG){
 if(!finitePositive(initialMassG)||!finitePositive(currentMassG)||currentMassG>initialMassG)return null;
@@ -34,6 +46,8 @@ if(['air_RH_percent','moisture_percent','nacl_percent','water_phase_salt_percent
 if(row.parameter==='pH'&&(v<0||v>14))return false;
 if(row.parameter==='air_velocity_m_s'&&v<0)return false;
 if(row.parameter==='microbiological_result')return false; // resultado microbiológico exige representação própria
+if(['aw','pH','moisture_percent','nacl_percent','water_phase_salt_percent','core_temperature_C'].includes(row.parameter)&&['unknown','not_applicable'].includes(row.samplingPosition))return false;
+if(row.parameter==='aw'&&row.samplingPosition==='ambient')return false;
 if(row.recordSource==='manual'&&['aw','pH','moisture_percent','nacl_percent','water_phase_salt_percent'].includes(row.parameter))return false;
 return true;
 }
@@ -72,7 +86,7 @@ if(!measured('water_phase_salt_percent'))gaps.push('Sal na fase aquosa não medi
 if(!measured('core_temperature_C'))gaps.push('Temperatura do núcleo não medida: tratamento térmico não verificado, quando aplicável');
 return {batchId:input.batchId,pieceId:input.pieceId||null,productFamilyId:input.productFamilyId,readingsCount:readings.length,lossPercent:loss,measurementGaps:gaps,reviewState:'não verificado — uso operacional bloqueado',statuses:{...statuses}};
 }
-const api=Object.freeze({stage:'12A.07.07',percentLoss,validateRow,buildReport,forbiddenComputedFields:forbidden,statuses});
+const api=Object.freeze({stage:'12A.07.08',percentLoss,validateRow,buildReport,forbiddenComputedFields:forbidden,statuses});
 if(typeof module!=='undefined'&&module.exports)module.exports=api;
 if(global&&typeof global==='object')global.CharcutariaMaturationPrototype=api;
 })(typeof window!=='undefined'?window:null);

@@ -991,3 +991,17 @@ execFileSync(process.execPath,['tests/check-maturation-prototype.cjs'],{stdio:'i
 assert.ok(fs.readFileSync('docs/AUDITORIA-12A-07-07.md','utf8').includes('fuso'));
 console.log('12A.07.07: duplicate absolute timestamps rejected and safety gates retained');
 }
+
+
+// 12A.07.08: real calendar dates and sample position; no operational approval.
+{
+const z=JSON.parse(fs.readFileSync('data/research/maturation-sample-timestamp-audit-12a07.json','utf8'));
+assert.equal(z.stage,'12A.07.08');assert.equal(z.rules.length,6);
+assert.equal(z.prototypeOnly,true);
+for(const k of ['mainAppModified','pwaModified','persistenceEnabled','scienceValidated','safetyValidation','legalApproval','operationalUse','autoRelease'])assert.equal(z[k],false);
+for(const k of ['approvedAw','approvedWeightLoss','approvedShelfLife'])assert.equal(z[k],null);
+assert.ok(fs.readFileSync('src/maturation-prototype-12a07.js','utf8').includes('monthLength'));
+execFileSync(process.execPath,['tests/check-maturation-prototype.cjs'],{stdio:'inherit'});
+assert.ok(fs.readFileSync('docs/AUDITORIA-12A-07-08.md','utf8').includes('posição de amostragem'));
+console.log('12A.07.08: impossible date and unlocated analytic sampling gates verified');
+}

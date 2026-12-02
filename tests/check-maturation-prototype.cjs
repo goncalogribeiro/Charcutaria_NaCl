@@ -1,7 +1,7 @@
 const assert=require('node:assert/strict');const p=require('../src/maturation-prototype-12a07.js');
 const row=(parameter,value,at='2026-12-01T10:00:00-03:00',extra={})=>({pieceId:'PECA-001',parameter,value,unit:parameter==='mass_g'?'g':['aw','pH'].includes(parameter)?'adimensional':'%',recordSource:'manual',samplingPosition:'whole_sample',instrumentId:'BAL-01',method:'pesagem observada',detectionQualifier:'numeric',measuredAt:at,...extra});
 const report=(measurements,extra={})=>p.buildReport({batchId:'EXEMPLO-001',productFamilyId:'F03',pieceId:'PECA-001',initialMassG:1000,initialMeasuredAt:'2026-12-01T09:00:00-03:00',initialInstrumentId:'BAL-01',initialMethod:'pesagem inicial declarada',measurements,...extra});
-assert.equal(p.stage,'12A.07.07');
+assert.equal(p.stage,'12A.07.08');
 assert.equal(p.percentLoss(1000,700),30);assert.equal(p.percentLoss(1000,1000),0);
 for(const v of [0,-10,1001,NaN,Infinity,'700',null])assert.equal(p.percentLoss(1000,v),null);
 assert.equal(p.percentLoss(1000,700.5),29.95);
@@ -53,4 +53,16 @@ assert.throws(()=>report([row('mass_g',700,'2026-12-01T10:00:00-03:00'),row('mas
 assert.throws(()=>report([row('mass_g',700,'2026-12-01T09:00:00-03:00')]));
 assert.equal(report([row('mass_g',1000,'2026-12-01T09:00:00-03:00')]).lossPercent,0);
 assert.equal(report([row('mass_g',900,'2026-12-01T10:00:00-03:00'),row('mass_g',800,'2026-12-01T11:00:00-03:00')]).lossPercent,20);
-console.log('12A.07.07: rastreabilidade, cronologia, entradas inválidas, acessibilidade semântica e gates negativos verificados');
+
+assert.equal(p.validateRow(row('mass_g',700,'2026-02-30T10:00:00-03:00')),false);
+assert.equal(p.validateRow(row('mass_g',700,'2026-02-29T10:00:00-03:00')),false);
+assert.equal(p.validateRow(row('mass_g',700,'2024-02-29T10:00:00-03:00')),true);
+assert.equal(p.validateRow(row('mass_g',700,'2026-12-01T25:00:00-03:00')),false);
+assert.equal(p.validateRow(row('mass_g',700,'2026-12-01T10:00:00+15:00')),false);
+assert.equal(p.validateRow(row('aw',0.9,undefined,{recordSource:'instrument',samplingPosition:'unknown',method:'aw direta'})),false);
+assert.equal(p.validateRow(row('aw',0.9,undefined,{recordSource:'instrument',samplingPosition:'ambient',method:'aw direta'})),false);
+assert.equal(p.validateRow(row('aw',0.9,undefined,{recordSource:'instrument',samplingPosition:'core',method:'aw direta',instrumentId:'AW-01'})),true);
+assert.equal(p.validateRow(row('pH',6.1,undefined,{recordSource:'instrument',samplingPosition:'unknown'})),false);
+assert.equal(p.validateRow(row('pH',6.1,undefined,{recordSource:'instrument',samplingPosition:'core'})),true);
+assert.throws(()=>report([row('mass_g',700)],{initialMeasuredAt:'2026-02-30T09:00:00-03:00'}));
+console.log('12A.07.08: rastreabilidade, cronologia, entradas inválidas, acessibilidade semântica e gates negativos verificados');
