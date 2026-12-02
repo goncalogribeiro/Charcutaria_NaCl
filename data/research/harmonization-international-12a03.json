@@ -569,9 +569,126 @@
       "safetyValidation": false,
       "legalApproval": false,
       "operationalUse": false
+    },
+    {
+      "id": "INT-IRAN-ANISE-CHICKEN-2021",
+      "author": "Fathi-Achachlouei, B.; Babolanimogadam, N.; Zahedi, Y.",
+      "year": 2021,
+      "title": "Influence of anise (Pimpinella anisum L.) essential oil on the microbial, chemical, and sensory properties of chicken fillets wrapped with gelatin film",
+      "doi": "10.1177/1082013220935224",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32611207/",
+      "country": "Iran",
+      "publicationVenue": "Food Science and Technology International",
+      "researchInstitution": "University of Mohaghegh Ardabili / University of Tehran, Iran",
+      "matrix": "filés de frango refrigerados em filmes ativos de gelatina",
+      "ingredientIdentities": [
+        {
+          "catalogName": "Anis",
+          "studiedTaxon": "Pimpinella anisum L.",
+          "studiedForm": "óleo essencial de fruto incorporado ao filme de gelatina; não fruto seco adicionado diretamente",
+          "matchingPart": null,
+          "matchingCommercialForm": false
+        }
+      ],
+      "evidenceType": "experimental_sensory_comparison",
+      "sensoryMethod": "Ensaios sensoriais e microbiológicos em filés refrigerados; método detalhado da avaliação sensorial pendente.",
+      "findings": "O resumo relata diferenças de contagens de microrganismos e índices físico-químicos por tratamento com filme ativo, sem sustentação para efeitos de anis no perfil aromático de embutido.",
+      "locator": "PubMed PMID 32611207: autores, afiliações, DOI, resumo e desenho de embalagem ativa",
+      "limits": "Filme ativo e óleo essencial ≠ fruto de anis no interior da massa; filé refrigerado ≠ salame fermentado; alterações de microrganismos analisados não comprovam controle de C. botulinum. Ano 2021 é da edição; publicação eletrônica em 2020.",
+      "countryValidatedAgainstAffiliation": true,
+      "verificationStatus": "pubmed_bibliography_and_abstract_not_full_text",
+      "evidenceProvenance": {
+        "level": "pubmed_abstract_and_bibliography",
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/32611207/"
+        ],
+        "noFullTextClaim": true
+      },
+      "scienceValidated": false,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false
+    },
+    {
+      "id": "INT-SERBIA-CARAWAY-2022",
+      "author": "Tomović, V.; Šojić, B.; Savanović, J.; Kocić-Tanackov, S.; Pavlić, B.; Jokanović, M.; Đorđević, V.; Parunović, N.; Martinović, A.; Vujadinović, D.",
+      "year": 2022,
+      "title": "Caraway (Carum carvi L.) essential oil improves quality of dry-fermented sausages produced with different levels of sodium nitrite",
+      "doi": "10.1111/jfpp.15786",
+      "url": "https://onlinelibrary.wiley.com/doi/10.1111/jfpp.15786",
+      "country": "Serbia",
+      "publicationVenue": "Journal of Food Processing and Preservation",
+      "researchInstitution": "University of Novi Sad, Serbia, with collaborative authorship; place of actual manufacture to verify",
+      "matrix": "embutidos fermentados secos de diferentes teores de gordura e nitrito",
+      "ingredientIdentities": [
+        {
+          "catalogName": "Alcaravia",
+          "studiedTaxon": "Carum carvi L.",
+          "studiedForm": "óleo essencial de alcaravia, não fruto inteiro/moído",
+          "matchingPart": null,
+          "matchingCommercialForm": false
+        }
+      ],
+      "evidenceType": "experimental_sensory_comparison",
+      "sensoryMethod": "Avaliação de características sensoriais, microbiológicas e físico-químicas em 288 unidades; literatura editorial com resumo, sem detalhe de painel verificado.",
+      "findings": "Óleo essencial produziu mudanças em odor, sabor, cor/textura. Tratamento mais concentrado produziu sabor atípico; a conclusão de substituição antioxidante de nitrito não comprova segurança contra botulismo.",
+      "locator": "Wiley editora: resumo, afiliações, dados bibliográficos, data online 26/07/2021 e DOI; ano do volume 2022",
+      "limits": "Misturas com níveis distintos de nitrito, inclusive sem adição; ausência de nitrito adicionado não prova inocuidade. Quantidades experimentais não são recomendações, óleo essencial ≠ fruto de alcaravia. País inferido de afiliação sérvia, execução na unidade não verificada.",
+      "countryValidatedAgainstAffiliation": true,
+      "verificationStatus": "publisher_abstract_methods_scope_checked_full_text_pending",
+      "evidenceProvenance": {
+        "level": "publisher_abstract_and_bibliography",
+        "sources": [
+          "https://onlinelibrary.wiley.com/doi/10.1111/jfpp.15786"
+        ],
+        "noFullTextClaim": true
+      },
+      "scienceValidated": false,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false
+    },
+    {
+      "id": "INT-TURKEY-TARRAGON-2019",
+      "author": "Kirkin, C.; Inbat, S. M.; Nikolov, D.; Yildirim, S.",
+      "year": 2019,
+      "title": "Effects of tarragon essential oil on some characteristics of frankfurter type sausages",
+      "doi": "10.3934/agrfood.2019.2.244",
+      "url": "https://www.aimspress.com/article/doi/10.3934/agrfood.2019.2.244",
+      "country": "Turkey",
+      "publicationVenue": "AIMS Agriculture and Food",
+      "researchInstitution": "Istanbul Technical University, Turkey; afiliações editoriais a conferir por autor",
+      "matrix": "salsicha tipo frankfurter cozida",
+      "ingredientIdentities": [
+        {
+          "catalogName": "Estragão",
+          "studiedTaxon": "Artemisia dracunculus L.",
+          "studiedForm": "óleo essencial de folhas frescas obtido por hidrodestilação, não folhas secas/frescas culinárias",
+          "matchingPart": true,
+          "matchingCommercialForm": false
+        }
+      ],
+      "evidenceType": "experimental_sensory_comparison",
+      "sensoryMethod": "Teste hedônico de odor, cor, sabor, picância, dureza e aceitação, comparando frankfurter controle e óleo de estragão; dados completos não transcritos.",
+      "findings": "Artigo mede respostas sensoriais ao óleo de estragão em frankfurter; o método não demonstra equivalência do óleo com erva culinária nem conservação sem nitrito.",
+      "locator": "Página AIMS revista: título, autores, resumo e seção sensorial; DOI, ano e páginas 244–250",
+      "limits": "Frankenfurter térmica ≠ produto seco fermentado; óleo essencial concentrado e potencial estragol exigem avaliação específica; nenhum efeito operacional, legal ou de segurança foi validado.",
+      "countryValidatedAgainstAffiliation": true,
+      "verificationStatus": "publisher_html_abstract_and_metadata_checked",
+      "evidenceProvenance": {
+        "level": "publisher_html_abstract_and_metadata",
+        "sources": [
+          "https://www.aimspress.com/article/doi/10.3934/agrfood.2019.2.244"
+        ],
+        "noFullTextClaim": true
+      },
+      "scienceValidated": false,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false
     }
   ],
-  "sourceCount": 12,
+  "sourceCount": 15,
   "countryRule": "publication_venue_country_does_not_determine_research_origin",
   "promotedAssociations": [],
   "approvedDosages": [],
@@ -580,7 +697,7 @@
   "legalApproval": false,
   "operationalUse": false,
   "metadataAudit": {
-    "stage": "12A.03.02-M",
+    "stage": "12A.03.02-N",
     "date": "2026-12-02",
     "fullyVerifiableDOIs": [
       "INT-MUSTARD-DEODORIZED-2013",
@@ -608,9 +725,9 @@
     ],
     "uploadedPdfReviewedSource": "INT-GALICIAN-CHORIZO-2025",
     "newInternationalStudies": [
-      "INT-TURKISH-BAY-SUCUK-2024",
-      "INT-GERMAN-COOKED-SPICES-2020",
-      "INT-NUTMEG-COOKED-2015"
+      "INT-IRAN-ANISE-CHICKEN-2021",
+      "INT-SERBIA-CARAWAY-2022",
+      "INT-TURKEY-TARRAGON-2019"
     ]
   }
 }

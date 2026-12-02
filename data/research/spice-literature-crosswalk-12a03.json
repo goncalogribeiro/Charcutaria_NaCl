@@ -160,13 +160,26 @@
       "catalogName": "Anis",
       "currentCoverageState": "chemical_characterization_only",
       "brazilianExactNameSourceIds": [],
-      "internationalRelated": [],
+      "internationalRelated": [
+        {
+          "sourceId": "INT-IRAN-ANISE-CHICKEN-2021",
+          "catalogName": "Anis",
+          "sourceYear": 2021,
+          "formObserved": "óleo essencial de fruto incorporado ao filme de gelatina; não fruto seco adicionado diretamente",
+          "sourceTaxon": "Pimpinella anisum L.",
+          "matchingPart": false,
+          "formMatchingStatus": "reported_mismatch",
+          "qualityLevel": "pubmed_abstract_and_bibliography",
+          "country": "Iran",
+          "sourceType": "experimental_sensory_comparison"
+        }
+      ],
       "additionalCrosswalkSourceIds": [],
       "catalogLinkCoverage": {
         "hasBrazilianNameExact": false,
-        "hasInternationalNameExact": false,
+        "hasInternationalNameExact": true,
         "relatedButNotExact": false,
-        "hasAnyMappedSource": false
+        "hasAnyMappedSource": true
       },
       "directExperimentEvidenceApproved": false,
       "identicalMatrixFormDoseAndProcessConfirmed": false,
@@ -181,13 +194,26 @@
       "catalogName": "Alcaravia",
       "currentCoverageState": "chemical_characterization_only",
       "brazilianExactNameSourceIds": [],
-      "internationalRelated": [],
+      "internationalRelated": [
+        {
+          "sourceId": "INT-SERBIA-CARAWAY-2022",
+          "catalogName": "Alcaravia",
+          "sourceYear": 2022,
+          "formObserved": "óleo essencial de alcaravia, não fruto inteiro/moído",
+          "sourceTaxon": "Carum carvi L.",
+          "matchingPart": false,
+          "formMatchingStatus": "reported_mismatch",
+          "qualityLevel": "publisher_abstract_and_bibliography",
+          "country": "Serbia",
+          "sourceType": "experimental_sensory_comparison"
+        }
+      ],
       "additionalCrosswalkSourceIds": [],
       "catalogLinkCoverage": {
         "hasBrazilianNameExact": false,
-        "hasInternationalNameExact": false,
+        "hasInternationalNameExact": true,
         "relatedButNotExact": false,
-        "hasAnyMappedSource": false
+        "hasAnyMappedSource": true
       },
       "directExperimentEvidenceApproved": false,
       "identicalMatrixFormDoseAndProcessConfirmed": false,
@@ -246,13 +272,26 @@
       "catalogName": "Estragão",
       "currentCoverageState": "chemical_characterization_only",
       "brazilianExactNameSourceIds": [],
-      "internationalRelated": [],
+      "internationalRelated": [
+        {
+          "sourceId": "INT-TURKEY-TARRAGON-2019",
+          "catalogName": "Estragão",
+          "sourceYear": 2019,
+          "formObserved": "óleo essencial de folhas frescas obtido por hidrodestilação, não folhas secas/frescas culinárias",
+          "sourceTaxon": "Artemisia dracunculus L.",
+          "matchingPart": true,
+          "formMatchingStatus": "reported_mismatch",
+          "qualityLevel": "publisher_html_abstract_and_metadata",
+          "country": "Turkey",
+          "sourceType": "experimental_sensory_comparison"
+        }
+      ],
       "additionalCrosswalkSourceIds": [],
       "catalogLinkCoverage": {
         "hasBrazilianNameExact": false,
-        "hasInternationalNameExact": false,
+        "hasInternationalNameExact": true,
         "relatedButNotExact": false,
-        "hasAnyMappedSource": false
+        "hasAnyMappedSource": true
       },
       "directExperimentEvidenceApproved": false,
       "identicalMatrixFormDoseAndProcessConfirmed": false,
@@ -1180,21 +1219,18 @@
   ],
   "counts": {
     "catalogEntries": 37,
-    "withAnyLiteratureLink": 30,
-    "withoutAnyLiteratureLink": 7,
+    "withAnyLiteratureLink": 33,
+    "withoutAnyLiteratureLink": 4,
     "withBrazilianExactName": 17,
-    "withInternationalCatalogName": 18,
-    "internationalIngredientMentions": 25,
+    "withInternationalCatalogName": 21,
+    "internationalIngredientMentions": 28,
     "studiesBrazil": 23,
-    "studiesInternational": 12,
+    "studiesInternational": 15,
     "scientificallyApprovedPairings": 0
   },
   "unlinkedCatalogNames": [
     "Pimenta-do-reino preta ou branca",
-    "Anis",
-    "Alcaravia",
     "Macis",
-    "Estragão",
     "Páprica não especificada",
     "Pimenta não especificada"
   ],
@@ -1206,5 +1242,5 @@
   "operationalUse": false,
   "promotedAssociations": [],
   "approvedDosages": [],
-  "latestResearchRound": "12A.03.02-M"
+  "latestResearchRound": "12A.03.02-N"
 }
