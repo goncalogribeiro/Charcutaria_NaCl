@@ -1044,3 +1044,6 @@ execFileSync(process.execPath,['tests/check-spice-targeted-round-12a03.cjs'],{st
 
 // 12A.03.02-N: anise, caraway and tarragon research without form equivalence or operational promotion.
 execFileSync(process.execPath,['tests/check-spice-anise-caraway-tarragon-12a03.cjs'],{stdio:'inherit'});
+
+// 12A.03.02-O: unresolved botanical form vs direct literary evidence distinctions.
+execFileSync(process.execPath,['tests/check-spice-generic-form-resolution-12a03.cjs'],{stdio:'inherit'});

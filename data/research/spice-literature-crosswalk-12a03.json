@@ -32,7 +32,17 @@
       "scienceValidated": false,
       "safetyValidation": false,
       "legalApproval": false,
-      "operationalUse": false
+      "operationalUse": false,
+      "taxonomicResolutionStatus": "disjunction_requires_form_resolution",
+      "relatedCandidateSourceIds": [
+        "INT-SUSTAINABLE-SALAMI-2023",
+        "INT-GERMAN-COOKED-SPICES-2020"
+      ],
+      "relatedCandidateCatalogNames": [
+        "Pimenta-do-reino",
+        "Pimenta-branca"
+      ],
+      "relatedCandidateIsExperimentalEvidence": false
     },
     {
       "catalogName": "Semente de aipo",
@@ -243,7 +253,15 @@
       "scienceValidated": false,
       "safetyValidation": false,
       "legalApproval": false,
-      "operationalUse": false
+      "operationalUse": false,
+      "taxonomicResolutionStatus": "distinct_plant_part_no_direct_meat_experiment",
+      "relatedCandidateSourceIds": [
+        "INT-NUTMEG-COOKED-2015"
+      ],
+      "relatedCandidateCatalogNames": [
+        "Noz-moscada"
+      ],
+      "relatedCandidateIsExperimentalEvidence": false
     },
     {
       "catalogName": "Manjerona",
@@ -381,7 +399,17 @@
       "scienceValidated": false,
       "safetyValidation": false,
       "legalApproval": false,
-      "operationalUse": false
+      "operationalUse": false,
+      "taxonomicResolutionStatus": "underspecified_capsicum_processing",
+      "relatedCandidateSourceIds": [
+        "INT-GALICIAN-CHORIZO-2025",
+        "INT-PAPRIKA-CHORIZO-2019"
+      ],
+      "relatedCandidateCatalogNames": [
+        "Páprica doce",
+        "Páprica defumada"
+      ],
+      "relatedCandidateIsExperimentalEvidence": false
     },
     {
       "catalogName": "Pimenta não especificada",
@@ -402,7 +430,18 @@
       "scienceValidated": false,
       "safetyValidation": false,
       "legalApproval": false,
-      "operationalUse": false
+      "operationalUse": false,
+      "taxonomicResolutionStatus": "unresolved_multiple_botanical_families",
+      "relatedCandidateSourceIds": [
+        "INT-KOREAN-SEASONINGS-2016",
+        "INT-GALICIAN-CHORIZO-2025"
+      ],
+      "relatedCandidateCatalogNames": [
+        "Pimenta-do-reino",
+        "Pimenta-calabresa",
+        "Pimenta-branca"
+      ],
+      "relatedCandidateIsExperimentalEvidence": false
     },
     {
       "catalogName": "Pimenta-do-reino",
@@ -1242,5 +1281,6 @@
   "operationalUse": false,
   "promotedAssociations": [],
   "approvedDosages": [],
-  "latestResearchRound": "12A.03.02-N"
+  "latestResearchRound": "12A.03.02-O",
+  "taxonomyReviewPath": "data/research/spice-generic-form-resolution-12a03.json"
 }
