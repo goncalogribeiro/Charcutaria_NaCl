@@ -822,3 +822,23 @@ assert.equal(smokeBR.nonBrazilianStudyPublishedInBrazil.BrazilianPrimaryEvidence
 assert.ok(smokeBR.deduplicationRules.some(x=>x.includes('overlapping')));
 assert.ok(fs.readFileSync('docs/AUDITORIA-12A-05-02D.md','utf8').includes('Não somar 22+205+49'));
 console.log('12A.05.02D: 20 Brazilian references, four observational summaries, no sample double-counting');
+
+
+// 12A.05.03: strict difference between direct-smoke wood and flavouring additive limits.
+const reg05=JSON.parse(fs.readFileSync('data/research/smoking-regulatory-brazil-12a05.json','utf8'));
+assert.equal(reg05.stage,'12A.05.03');assert.equal(reg05.sources.length,9);assert.equal(reg05.decisions.length,7);
+const legalSourceIds=new Set(reg05.sources.map(x=>x.id));assert.equal(legalSourceIds.size,9);
+for(const s of reg05.sources)assert.ok(s.url.startsWith('https://')&&s.locator&&s.access&&s.status&&s.limits);
+for(const x of reg05.decisions){assert.ok(x.question&&x.answer&&x.applicableSourceIds.length&&x.outcome);for(const id of x.applicableSourceIds)assert.ok(legalSourceIds.has(id));}
+assert.equal(reg05.observations.riispoaArticle,289);
+assert.equal(reg05.observations.flavouringBapTransferMax,0.03);
+assert.equal(reg05.observations.meatSmokeBaPLimitInAnnexIII,null);
+assert.equal(reg05.observations.meatSmokePAH4LimitInAnnexIII,null);
+assert.equal(reg05.observations.amendment463Annex,'II — mycotoxins');
+assert.equal(reg05.observations.foreignLimitsAppliedToBrazil,false);
+for(const k of ['scienceValidated','safetyValidation','legalApproval','operationalUse'])assert.equal(reg05[k],false);
+for(const k of ['validatedPAH4','validatedBaP','approvedWood','approvedSmokeProcess','legalProductSpecificCompliance','approvedShelfLife'])assert.equal(reg05[k],null);
+assert.ok(reg05.guardrails.includes('RDC725_flavouring_rule_not_direct_smoking_rule'));
+assert.ok(fs.readFileSync('docs/AUDITORIA-12A-05-03.md','utf8').includes('IN 463/2026'));
+assert.ok(fs.readFileSync('docs/MARCO-12A-05.md','utf8').includes('12A.07.01'));
+console.log('12A.05.03: 9 legal sources, 7 gates, direct smoke versus flavouring distinguished');
