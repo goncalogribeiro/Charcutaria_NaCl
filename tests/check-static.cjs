@@ -895,3 +895,30 @@ assert.equal(prior.brazilEvidence.hasTimeSeries,false);
 assert.ok(fs.readFileSync('docs/AUDITORIA-12A-07-02.md','utf8').includes('L13'));
 console.log('12A.07.02: 8 families, 9 instruments, 8 sources, 13 Brazilian sites, no process approvals');
 }
+
+
+// 12A.07.03 documentary monitoring schema; never infer food safety from proxies.
+{
+const spec07=JSON.parse(fs.readFileSync('data/research/maturation-monitoring-spec-12a07.json','utf8'));
+const families=JSON.parse(fs.readFileSync('data/research/maturation-family-gates-12a07.json','utf8'));
+assert.equal(spec07.stage,'12A.07.03');assert.equal(spec07.type,'batch_tracking_schema_design');
+assert.equal(spec07.documents.length,3);assert.deepEqual(spec07.documents.map(d=>d.kind),['batch','event','measurement']);
+assert.equal(spec07.supportsFamilies.length,8);for(const id of spec07.supportsFamilies)assert.ok(families.families.some(f=>f.id===id));
+assert.equal(spec07.premises.length,10);
+const kinds=new Set(spec07.documents.map(d=>d.kind));assert.equal(kinds.size,3);
+for(const d of spec07.documents){const names=new Set(d.fields.map(f=>f.name));assert.equal(names.size,d.fields.length);for(const f of d.fields)assert.ok(f.type&&f.notes);}
+assert.equal(spec07.calculations.length,2);for(const calc of spec07.calculations){assert.equal(calc.mayClaimSafety,false);assert.equal(calc.mayEstimateAw,false);assert.equal(calc.mayRecommendReady,false);}
+assert.equal(spec07.missingMeasurements.length,5);
+assert.equal(spec07.forbiddenComputedFields.length,9);
+assert.ok(spec07.forbiddenComputedFields.includes('safeToEat'));
+assert.ok(spec07.forbiddenComputedFields.includes('predictedAw'));
+assert.ok(spec07.forbiddenComputedFields.includes('validatedShelfLife'));
+for(const m of spec07.missingMeasurements){assert.ok(m.display&&m.neverPopulateFrom.length);assert.equal(m.unknownReason,'not_measured');}
+for(const key of ['scienceValidated','safetyValidation','legalApproval','operationalUse','recipeApproved'])assert.equal(spec07.statuses[key],false);
+for(const key of ['approvedDryingTime','approvedTemperature','approvedRH','approvedAw','approvedPh','approvedWeightLoss','approvedShelfLife'])assert.equal(spec07.statuses[key],null);
+assert.equal(spec07.safetyPolicy.defaultState,'not_verified');
+for(const key of ['autoRelease','allowBatchStatusReady','canInferSafetyFromMassLoss','canInferSafetyFromAwAlone','canPredictExpiry'])assert.equal(spec07.safetyPolicy[key],false);
+assert.ok(fs.readFileSync('docs/AUDITORIA-12A-07-03.md','utf8').includes('perda_massa_%'));
+assert.ok(fs.readFileSync('docs/MARCO-12A-07.md','utf8').includes('12A.07.03'));
+console.log('12A.07.03: nonoperational monitoring contract, 3 entities, 5 missing measures, 9 forbidden fields');
+}
