@@ -1047,3 +1047,6 @@ execFileSync(process.execPath,['tests/check-spice-anise-caraway-tarragon-12a03.c
 
 // 12A.03.02-O: unresolved botanical form vs direct literary evidence distinctions.
 execFileSync(process.execPath,['tests/check-spice-generic-form-resolution-12a03.cjs'],{stdio:'inherit'});
+
+// 12A.03.03-A: source-wise review taxonomy (not quantitative harmonization approval).
+execFileSync(process.execPath,['tests/check-harmonization-evidence-rubric-12a03.cjs'],{stdio:'inherit'});
