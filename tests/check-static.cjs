@@ -1008,3 +1008,6 @@ console.log('12A.07.08: impossible date and unlocated analytic sampling gates ve
 
 // 12A.03.01–02: run documentary crosswalk and Brazilian-literature screening guards in CI.
 for (const p of ['tests/check-harmonization-inventory.cjs','tests/check-harmonization-sources.cjs']) execFileSync(process.execPath,[p],{stdio:'inherit'});
+
+// 12A.03.02-C: independently verify complete 37-spice documentary matrix.
+require('node:child_process').execFileSync(process.execPath,['tests/check-spice-coverage-12a03.cjs'],{stdio:'inherit'});

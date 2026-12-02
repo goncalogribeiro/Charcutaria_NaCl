@@ -28,7 +28,10 @@
     "otherCatalogMeatGroupsStillToReview": [],
     "internationalSearchCompleted": false,
     "uploadedProjectPdfsSystematicallyReviewed": false,
-    "coverageNote": "Presença de ao menos um estudo contextual por grupo; não é cobertura exaustiva de condimentos, espécies, processos ou produtos."
+    "coverageNote": "Presença de ao menos um estudo contextual por grupo; não é cobertura exaustiva de condimentos, espécies, processos ou produtos.",
+    "directProductMatrixStudiesFound": true,
+    "directProductMatrixStudiesSafeToPromote": 0,
+    "quarantinedTreatmentConflicts": 1
   },
   "evidenceRecords": [
     {
@@ -370,6 +373,71 @@
       "legalApproval": false,
       "operationalUse": false,
       "synergyValidated": false
+    },
+    {
+      "id": "BR-MARANGONI-MOURA-2011",
+      "author": "Marangoni, C.; Moura, N. F.",
+      "year": 2011,
+      "title": "Sensory profile of Italian salami with coriander (Coriandrum sativum L.) essential oil",
+      "doi": "10.1590/S0101-20612011000100016",
+      "url": "https://new.scielo.br/j/cta/a/WPSRcxFCsKrWwKFP4hGdjVn/?ilang=pt_BR&lang=en",
+      "country": "Brazil",
+      "matrix": "salame tipo italiano maturado",
+      "form": "óleo essencial de coentro; não fruto integral",
+      "ingredients": [
+        "Coentro"
+      ],
+      "additionalPlants": [],
+      "evidenceType": "experimental_sensory_comparison",
+      "sensoryMethod": "análise descritiva quantitativa (ADQ); 12 julgadores treinados; 12 descritores; escala não estruturada de 10 cm; ANOVA/Tukey/PCA",
+      "findings": "O estudo relata menor odor/sabor rançoso no tratamento com óleo de coentro; descrição e contraste em salame específico.",
+      "locator": "Resumo; 2.1; 2.4–2.8; 3.3–3.4; Tabela 1",
+      "limits": "INCONSISTÊNCIA INTRADOCUMENTAL: resumo identifica como T3 o salame com óleo de coentro, enquanto seção 2.1 define T2=coentro e T3=BHT e 3.3 descreve T2=coentro. Não transcrever valores numéricos de tratamento nem dose como operacionais sem resolver o conflito. Óleo essencial não equivale a fruto moído ou fresco; não prova sinergia ou inocuidade.",
+      "productIds": [
+        "suina-salame"
+      ],
+      "directCatalogProductEvidence": false,
+      "verificationStatus": "primary_full_text_reviewed_with_treatment_conflict",
+      "sourceConflict": {
+        "status": "quarantined_treatment_mapping",
+        "abstract": "coentro=T3",
+        "methods": "coentro=T2; BHT=T3",
+        "results": "coentro=T2",
+        "resolved": false
+      },
+      "scienceValidated": false,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false,
+      "synergyValidated": false
+    },
+    {
+      "id": "BR-BUSATTA-2007",
+      "author": "Busatta, C.; Mossi, A. J.; Rodrigues, M. R. A.; Cansian, R. L.; Oliveira, J. V.",
+      "year": 2007,
+      "title": "Evaluation of Origanum vulgare essential oil as antimicrobial agent in sausage",
+      "doi": "10.1590/S1517-83822007000400006",
+      "url": "https://new.scielo.br/j/bjm/a/4ydfrHj4y5hZFrDQnFCHq8n/?ilang=pt_BR&lang=en",
+      "country": "Brazil",
+      "matrix": "linguiça fresca",
+      "form": "óleo essencial de Origanum vulgare, concentração experimental específica",
+      "ingredients": [
+        "Orégano"
+      ],
+      "additionalPlants": [],
+      "evidenceType": "experimental_sensory_comparison",
+      "sensoryMethod": "análise sensorial de diferença do controle; ensaio E. coli distinto",
+      "findings": "Amostra B (menor concentração experimental, metade da CIM mais alta) não diferiu do padrão na aceitação; concentrações maiores produziram diferenças sensoriais; atividade bacteriostática em ensaio específico.",
+      "locator": "Resumo; Resultados: Sensory analysis, Tabela 5; avaliação de E. coli",
+      "limits": "Não é orégano integral e não é salame. Ensaio E. coli não substitui desafio contra C. botulinum, pesquisa de aw/pH ou validação de controle de patógenos aplicável a produtos secos; nenhum parâmetro de processo fica autorizado.",
+      "productIds": [],
+      "directCatalogProductEvidence": false,
+      "verificationStatus": "primary_full_text_reviewed",
+      "scienceValidated": false,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false,
+      "synergyValidated": false
     }
   ],
   "excludedExtrapolations": [
@@ -386,7 +454,7 @@
   "legalApproval": false,
   "operationalUse": false,
   "scienceValidated": false,
-  "nextAction": "Completar cobertura dos 37 condimentos e pesquisa internacional; verificar autoria, DOI e textos integrais; sintetizar somente associações diretamente testadas.",
+  "nextAction": "Completar pesquisa por todos os 37 condimentos, resolver discrepância intradocumental de T2/T3 em Marangoni & Moura 2011, verificar textos integrais restantes e trabalhos internacionais; não promover resultados.",
   "searchRounds": [
     {
       "id": "BR-ROUND-01",
@@ -395,6 +463,10 @@
     {
       "id": "BR-ROUND-02",
       "description": "Expansão para matrizes bovina e ovina; leitura direcionada de estudos SciELO, sem inferir harmonização de espécies"
+    },
+    {
+      "id": "BR-ROUND-03",
+      "description": "Textos integrais originais SciELO: salame com óleo de coentro e linguiça fresca com óleo de orégano; discrepância T2/T3 em quarentena."
     }
   ]
 }
