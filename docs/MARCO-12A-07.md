@@ -20,3 +20,6 @@ Registrados [AUDITORIA-12A-07-03.md](AUDITORIA-12A-07-03.md) e `data/research/ma
 
 ### 12A.07.04 — Protótipo demonstrativo isolado (01/12/2026)
 [Auditoria técnica](AUDITORIA-12A-07-04.md) e [protótipo HTML](../prototypes/maturation-12a07.html): recurso **não integrado** à aplicação principal, sem armazenamento de dados e sem aprovação sanitária, destinado à visualização descritiva de pesagens hipotéticas. Novo módulo `src/maturation-prototype-12a07.js`, testes `tests/check-maturation-prototype.cjs` e contrato `data/research/maturation-prototype-12a07.json`. Próximo gate **12A.07.05**: revisar semântica, acessibilidade, comportamento de campos ausentes e ausência de inferência antes de pensar em integração. Branch `main` e PR Draft preservados.
+
+### 12A.07.05 — Auditoria de rastreabilidade e acessibilidade (01/12/2026)
+Registrada [AUDITORIA-12A-07-05.md](AUDITORIA-12A-07-05.md) e `data/research/maturation-prototype-audit-12a07.json`: seis problemas de rastreabilidade, ordenação temporal, valores inválidos, qualificadores analíticos, rótulos e avisos corrigidos **somente no protótipo isolado**. Ampliados testes unitários e negativos. Não houve integração, persistência, implantação de funcionalidade no `index.html`, nem autorização de uso em alimentos. Revisão por leitor de tela real e por identificação de peça permanece pendente.

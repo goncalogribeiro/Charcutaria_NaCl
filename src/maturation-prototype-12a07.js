@@ -1,47 +1,67 @@
-/* 12A.07.04 — Protótipo isolado. Não concede segurança sanitária, validade ou prontidão para consumo. */
+/* 12A.07.05: protótipo documental isolado, sem liberação sanitária. */
 (function(global){
-  'use strict';
-  const statuses=Object.freeze({scienceValidated:false,safetyValidation:false,legalApproval:false,operationalUse:false,recipeApproved:false});
-  const forbidden=Object.freeze(['predictedAw','predictedPh','validatedShelfLife','safeToEat','automatedDryingCompletion','microbiologicalSafety','legalCompliance','botulismControl','validatedLethality']);
-  const units=Object.freeze({mass_g:'g',air_temperature_C:'°C',air_RH_percent:'%',thickness_mm:'mm',aw:'adimensional',pH:'adimensional',water_phase_salt_percent:'%',core_temperature_C:'°C'});
-  const finitePositive=n=>typeof n==='number'&&Number.isFinite(n)&&n>0;
-  function percentLoss(initialMassG,currentMassG){
-    if(!finitePositive(initialMassG)||!finitePositive(currentMassG))return null;
-    if(currentMassG>initialMassG)return null; // ganho de massa é evento válido, mas não tratar como "perda"
-    return Math.round((initialMassG-currentMassG)/initialMassG*10000)/100;
-  }
-  function validateRow(row){
-    if(!row||typeof row!=='object')return false;
-    if(!Object.prototype.hasOwnProperty.call(units,row.parameter))return false;
-    if(row.value!==null&&!(typeof row.value==='number'&&Number.isFinite(row.value)))return false;
-    if(row.value!==null){
-      if(['mass_g','thickness_mm'].includes(row.parameter)&&row.value<=0)return false;
-      if(row.parameter==='aw'&&(row.value<=0||row.value>1))return false;
-      if(row.parameter==='air_RH_percent'&&(row.value<0||row.value>100))return false;
-    }
-    if(row.parameter==='aw'&&row.value!==null&&(!row.samplingPosition||!row.method||!row.instrumentId))return false;
-    return true;
-  }
-  function buildReport(input){
-    if(!input||typeof input!=='object')throw new TypeError('Informe dados documentais do lote');
-    if(!/^[A-Za-z0-9._-]{1,80}$/.test(String(input.batchId||'')))throw new TypeError('Identificador inválido');
-    if(!/^F0[1-8]$/.test(String(input.productFamilyId||'')))throw new TypeError('Família não reconhecida');
-    const readings=Array.isArray(input.measurements)?input.measurements.slice():[];
-    if(readings.length>500)throw new RangeError('Excesso de medições na visualização');
-    if(!readings.every(validateRow))throw new TypeError('Medição inválida ou sem rastreabilidade');
-    const initial=finitePositive(input.initialMassG)?input.initialMassG:null;
-    const actual=readings.filter(x=>x.parameter==='mass_g'&&x.value!==null&&x.recordSource!=='inferred');
-    const last=actual.length?actual[actual.length-1]:null;
-    const loss=initial!==null&&last?percentLoss(initial,last.value):null;
-    const measured=p=>readings.some(x=>x.parameter===p&&x.value!==null&&x.recordSource!=='inferred');
-    const missing=[];
-    if(!measured('aw'))missing.push('aw não medida: avaliação desta barreira pendente');
-    if(!measured('pH'))missing.push('pH não medido: acidificação não verificada');
-    if(!measured('water_phase_salt_percent'))missing.push('Sal na fase aquosa não medido: composição pendente');
-    if(!measured('core_temperature_C'))missing.push('Temperatura do núcleo não medida: tratamento térmico não verificado quando aplicável');
-    return {batchId:input.batchId,productFamilyId:input.productFamilyId,readingsCount:readings.length,lossPercent:loss,measurementGaps:missing,reviewState:'não verificado — uso operacional bloqueado',statuses:{...statuses}};
-  }
-  const api=Object.freeze({stage:'12A.07.04',percentLoss,validateRow,buildReport,forbiddenComputedFields:forbidden,statuses});
-  if(typeof module!=='undefined'&&module.exports)module.exports=api;
-  if(global&&typeof global==='object')global.CharcutariaMaturationPrototype=api;
+'use strict';
+const statuses=Object.freeze({scienceValidated:false,safetyValidation:false,legalApproval:false,operationalUse:false,recipeApproved:false});
+const forbidden=Object.freeze(['predictedAw','predictedPh','validatedShelfLife','safeToEat','automatedDryingCompletion','microbiologicalSafety','legalCompliance','botulismControl','validatedLethality']);
+const families=Object.freeze(['F01','F02','F03','F04','F05','F06','F07','F08']);
+const units=Object.freeze({mass_g:'g',air_temperature_C:'°C',air_RH_percent:'%',air_velocity_m_s:'m/s',thickness_mm:'mm',aw:'adimensional',pH:'adimensional',moisture_percent:'%',nacl_percent:'%',water_phase_salt_percent:'%',core_temperature_C:'°C',microbiological_result:'qualitativo'});
+const provenance=Object.freeze(['manual','instrument','laboratory','third_party']);
+const positions=Object.freeze(['ambient','surface','core','whole_sample','not_applicable','unknown']);
+const qualifiers=Object.freeze(['numeric','not_detected','less_than_loq','not_measured']);
+const finitePositive=n=>typeof n==='number'&&Number.isFinite(n)&&n>0;
+const realDate=s=>typeof s==='string'&&/^\d{4}-\d\d-\d\dT\d\d:\d\d:\d\d(?:\.\d+)?(?:Z|[+-]\d\d:\d\d)$/.test(s)&&Number.isFinite(Date.parse(s));
+const nonblank=s=>typeof s==='string'&&s.trim().length>0&&s.length<=160;
+function percentLoss(initialMassG,currentMassG){
+if(!finitePositive(initialMassG)||!finitePositive(currentMassG)||currentMassG>initialMassG)return null;
+return Math.round((initialMassG-currentMassG)/initialMassG*10000)/100;
+}
+function validateRow(row){
+if(!row||typeof row!=='object'||Array.isArray(row))return false;
+if(!Object.prototype.hasOwnProperty.call(units,row.parameter))return false;
+if(!provenance.includes(row.recordSource)||!realDate(row.measuredAt))return false;
+if(!positions.includes(row.samplingPosition)||!nonblank(row.instrumentId)||!nonblank(row.method))return false;
+if(row.unit!==units[row.parameter])return false;
+const q=row.detectionQualifier;
+if(!qualifiers.includes(q))return false;
+if(q==='numeric'&&!(typeof row.value==='number'&&Number.isFinite(row.value)))return false;
+if(q!=='numeric'&&row.value!==null)return false;
+if(q==='not_measured')return false; // ausência representada como lacuna, não como medição
+if(q!=='numeric')return row.parameter==='microbiological_result'; // não converter ND ou <LOQ em número
+const v=row.value;
+if(['mass_g','thickness_mm'].includes(row.parameter)&&v<=0)return false;
+if(row.parameter==='aw'&&(v<=0||v>1))return false;
+if(['air_RH_percent','moisture_percent','nacl_percent','water_phase_salt_percent'].includes(row.parameter)&&(v<0||v>100))return false;
+if(row.parameter==='pH'&&(v<0||v>14))return false;
+if(row.parameter==='air_velocity_m_s'&&v<0)return false;
+if(row.parameter==='microbiological_result')return false; // resultado microbiológico exige representação própria
+if(row.recordSource==='manual'&&['aw','pH','moisture_percent','nacl_percent','water_phase_salt_percent'].includes(row.parameter))return false;
+return true;
+}
+function buildReport(input){
+if(!input||typeof input!=='object'||Array.isArray(input))throw new TypeError('Informe dados documentais do lote');
+if(typeof input.batchId!=='string'||!/^[A-Za-z0-9._-]{1,80}$/.test(input.batchId))throw new TypeError('Identificador de lote inválido');
+if(!families.includes(input.productFamilyId))throw new TypeError('Família documental não reconhecida');
+if(input.initialMassG!==null&&input.initialMassG!==undefined&&!finitePositive(input.initialMassG))throw new TypeError('Massa inicial inválida');
+if(input.startedAt!==null&&input.startedAt!==undefined&&!realDate(input.startedAt))throw new TypeError('Data inicial inválida');
+if(input.measurements!==undefined&&!Array.isArray(input.measurements))throw new TypeError('Medições devem ser lista');
+const readings=(input.measurements||[]).slice();
+if(readings.length>500)throw new RangeError('Excesso de medições');
+if(!readings.every(validateRow))throw new TypeError('Medição inválida ou sem rastreabilidade');
+const massReadings=readings.filter(x=>x.parameter==='mass_g'&&x.detectionQualifier==='numeric');
+massReadings.sort((a,b)=>Date.parse(a.measuredAt)-Date.parse(b.measuredAt));
+if(input.startedAt&&massReadings.some(x=>Date.parse(x.measuredAt)<Date.parse(input.startedAt)))throw new TypeError('Pesagem anterior ao início do lote');
+const last=massReadings.length?massReadings[massReadings.length-1]:null;
+const initial=input.initialMassG===undefined?null:input.initialMassG;
+const loss=initial!==null&&last?percentLoss(initial,last.value):null;
+const measured=p=>readings.some(x=>x.parameter===p&&x.detectionQualifier==='numeric');
+const gaps=[];
+if(!measured('aw'))gaps.push('aw não medida: barreira não verificada');
+if(!measured('pH'))gaps.push('pH não medido: barreira não verificada');
+if(!measured('water_phase_salt_percent'))gaps.push('Sal na fase aquosa não medido: composição não verificada');
+if(!measured('core_temperature_C'))gaps.push('Temperatura do núcleo não medida: tratamento térmico não verificado, quando aplicável');
+return {batchId:input.batchId,productFamilyId:input.productFamilyId,readingsCount:readings.length,lossPercent:loss,measurementGaps:gaps,reviewState:'não verificado — uso operacional bloqueado',statuses:{...statuses}};
+}
+const api=Object.freeze({stage:'12A.07.05',percentLoss,validateRow,buildReport,forbiddenComputedFields:forbidden,statuses});
+if(typeof module!=='undefined'&&module.exports)module.exports=api;
+if(global&&typeof global==='object')global.CharcutariaMaturationPrototype=api;
 })(typeof window!=='undefined'?window:null);

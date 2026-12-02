@@ -942,3 +942,22 @@ execFileSync(process.execPath,['tests/check-maturation-prototype.cjs'],{stdio:'i
 assert.ok(fs.readFileSync('docs/AUDITORIA-12A-07-04.md','utf8').includes('não operacional'));
 console.log('12A.07.04 isolated prototype guardrails passed');
 }
+
+
+// 12A.07.05 review: tests of provenance/chronology and isolated frontend guarantees.
+{
+const meta=JSON.parse(fs.readFileSync('data/research/maturation-prototype-audit-12a07.json','utf8'));
+assert.equal(meta.stage,'12A.07.05');assert.equal(meta.findings.length,6);
+for(const f of meta.findings)assert.equal(f.fixed,true);
+for(const key of ['noMainAppModification','noPwaModification','noPersistence'])assert.equal(meta[key],true);
+for(const key of ['autoRelease','scienceValidated','safetyValidation','legalApproval','operationalUse','recipeApproved'])assert.equal(meta[key],false);
+assert.equal(meta.approvedAw,null);assert.equal(meta.approvedShelfLife,null);
+const page=fs.readFileSync('prototypes/maturation-12a07.html','utf8');
+for(const id of ['measuredAt','instrument','initial','current','batch','family'])assert.ok(page.includes('for="'+id+'"')&&page.includes('id="'+id+'"'));
+assert.ok(page.includes('role="note"')&&page.includes('aria-live="polite"'));
+assert.ok(!page.includes('localStorage')&&!page.includes('indexedDB')&&!page.includes('role="alert"'));
+execFileSync(process.execPath,['--check','src/maturation-prototype-12a07.js'],{stdio:'inherit'});
+execFileSync(process.execPath,['tests/check-maturation-prototype.cjs'],{stdio:'inherit'});
+assert.ok(fs.readFileSync('docs/AUDITORIA-12A-07-05.md','utf8').includes('cronológica'));
+console.log('12A.07.05: six defects addressed, provenance and chronology tests, no operational integration');
+}

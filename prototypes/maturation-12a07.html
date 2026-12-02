@@ -1,19 +1,47 @@
 <!doctype html>
-<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Protótipo documental de maturação — Charcutaria Científica</title>
-<style>body{max-width:760px;margin:auto;padding:24px;font:16px system-ui,sans-serif;line-height:1.55;color:#24332e;background:#f8f7f2}main{background:white;padding:24px;border:1px solid #ddd;border-radius:14px}label{display:block;margin:12px 0}input,select,button{font:inherit;padding:9px;border:1px solid #aaa;border-radius:6px;box-sizing:border-box;max-width:100%}button{background:#244c3d;color:white;cursor:pointer}table{border-collapse:collapse;width:100%;margin:16px 0}td,th{border-bottom:1px solid #ddd;padding:9px;text-align:left}.warning{border-left:4px solid #795e23;background:#faf5e6;padding:12px}.mono{font-family:ui-monospace,monospace}.muted{color:#4d5d55}output{display:block;white-space:pre-wrap}</style>
-</head><body><main>
-<h1>Acompanhamento documental da maturação</h1>
-<p class="warning" role="alert"><strong>Protótipo de pesquisa — não operacional.</strong> Não comprova segurança alimentar, não calcula atividade de água, não define prazo de validade e não indica que um alimento esteja pronto para consumo. Os registros permanecem nesta página durante a sessão e <strong>não são armazenados</strong>.</p>
+<html lang="pt-BR">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Protótipo de pesquisa — acompanhamento gravimétrico</title>
+<style>
+body{max-width:760px;margin:0 auto;padding:1.5rem;font:1rem/1.55 system-ui,sans-serif;color:#24332e;background:#f8f7f2}
+main{background:#fff;padding:1.5rem;border:1px solid #d5d5d5;border-radius:14px}
+label{display:block;margin:1rem 0}input,select,button{font:inherit;padding:.6rem;border:1px solid #747474;border-radius:6px;max-width:100%;box-sizing:border-box}
+button{background:#244c3d;color:#fff;cursor:pointer}button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #a56c12;outline-offset:3px}
+.warning{border-left:4px solid #806020;background:#faf5e6;padding:1rem}output{display:block;white-space:pre-wrap;overflow-wrap:anywhere}
+@media(max-width:520px){body{padding:.5rem}main{padding:1rem}}
+</style></head><body><main>
+<h1>Acompanhamento documental de maturação</h1>
+<p class="warning" role="note"><strong>Protótipo de pesquisa — não operacional.</strong> Não valida segurança alimentar, não prevê atividade de água (aw), não estabelece validade nem determina se um alimento está pronto para consumo. Os valores introduzidos são apenas demonstrativos; <strong>não são armazenados</strong>.</p>
 <form id="record">
-<label>Identificador de exemplo do lote <input id="batch" required pattern="[A-Za-z0-9._-]{1,80}" value="EXEMPLO-001"></label>
-<label>Família documental <select id="family"><option value="F01">F01 · Carne salgada desidratada</option><option value="F02">F02 · Músculo inteiro curado</option><option value="F03">F03 · Salame fermentado</option><option value="F04">F04 · Cozidos refrigerados</option><option value="F05">F05 · Aves</option><option value="F06">F06 · Manta ovina</option><option value="F07">F07 · Defumados</option><option value="F08">F08 · Frescos que exigem cocção</option></select></label>
-<label>Massa inicial medida (g; opcional) <input id="initial" type="number" step="any" min="0.01" placeholder="Sem medição"></label>
-<label>Massa atual medida (g; opcional) <input id="current" type="number" step="any" min="0.01" placeholder="Sem medição"></label>
-<button type="submit">Visualizar histórico descritivo</button>
+<label for="batch">Identificador de exemplo de lote</label><input id="batch" name="batch" required maxlength="80" pattern="[A-Za-z0-9._-]{1,80}" value="EXEMPLO-001">
+<label for="family">Família tecnológica</label><select id="family" name="family"><option value="F01">F01 — Carne salgada desidratada</option><option value="F02">F02 — Músculo inteiro curado</option><option value="F03">F03 — Salame fermentado</option><option value="F04">F04 — Cozidos refrigerados</option><option value="F05">F05 — Aves</option><option value="F06">F06 — Manta ovina</option><option value="F07">F07 — Defumados</option><option value="F08">F08 — Frescos destinados à cocção</option></select>
+<label for="initial">Massa inicial medida (g; opcional)</label><input id="initial" name="initial" type="number" step="any" min="0.01" placeholder="Não medida">
+<label for="current">Massa atual medida (g; opcional)</label><input id="current" name="current" type="number" step="any" min="0.01" placeholder="Não medida">
+<label for="measuredAt">Data e hora da pesagem atual (obrigatória quando houver massa atual)</label><input id="measuredAt" name="measuredAt" type="datetime-local">
+<label for="instrument">Identificação do instrumento de pesagem (obrigatória quando houver massa atual)</label><input id="instrument" name="instrument" maxlength="160" placeholder="Identificação da balança">
+<button type="submit">Gerar relatório descritivo</button>
 </form>
-<h2>Relatório descritivo</h2><output id="report" role="status" aria-live="polite">Nenhuma medição registrada. Todas as barreiras permanecem não verificadas.</output>
-<p class="muted">O cálculo gravimétrico é exibido somente com ambas as massas medidas, válidas e pertencentes à mesma peça. A diferença de massa não é uma medição de umidade ou aw. Para avaliar barreiras é necessária instrumentação específica, amostragem, contexto e validação por risco (P51–P60).</p>
+<h2>Relatório descritivo</h2><output id="report" role="status" aria-live="polite">Sem pesagens conferidas. Todas as barreiras sanitárias permanecem não verificadas.</output>
+<p>Nenhum relatório representa liberação do lote. A ausência de atividade de água, pH, temperatura central ou composição analítica significa <strong>não verificado</strong>, e não valor igual a zero.</p>
 </main><script src="../src/maturation-prototype-12a07.js"></script><script>
-(function(){'use strict';const form=document.getElementById('record'),out=document.getElementById('report'),api=window.CharcutariaMaturationPrototype;form.addEventListener('submit',function(e){e.preventDefault();const initial=document.getElementById('initial'),current=document.getElementById('current');const hasInitial=initial.value.trim()!=='',hasCurrent=current.value.trim()!=='';const measurements=hasCurrent?[{parameter:'mass_g',value:Number(current.value),recordSource:'manual',samplingPosition:'whole_sample',instrumentId:null,method:'pesagem declarada'}]:[];try{const report=api.buildReport({batchId:document.getElementById('batch').value,productFamilyId:document.getElementById('family').value,initialMassG:hasInitial?Number(initial.value):null,measurements});out.textContent=['Lote demonstrativo: '+report.batchId,'Variação gravimétrica observada: '+(report.lossPercent===null?'não calculável':report.lossPercent.toLocaleString('pt-BR')+'%'),'Barreiras sem medição:',...report.measurementGaps.map(x=>'• '+x),'Estado: '+report.reviewState].join('\n');}catch(err){out.textContent='Dados inconsistentes: '+err.message+'. Nenhum estado de segurança foi calculado.';}});})();
+(function(){'use strict';
+const form=document.getElementById('record'),out=document.getElementById('report'),api=window.CharcutariaMaturationPrototype;
+form.addEventListener('submit',function(e){
+e.preventDefault();
+const initial=document.getElementById('initial'),current=document.getElementById('current'),timestamp=document.getElementById('measuredAt'),instrument=document.getElementById('instrument');
+const hasInitial=initial.value.trim()!=='',hasCurrent=current.value.trim()!=='';
+try{
+if(hasCurrent&&(!timestamp.value||!instrument.value.trim()))throw new TypeError('Registre data, hora e instrumento da pesagem');
+let readings=[];
+if(hasCurrent){
+const localValue=timestamp.value;
+const zonedTime=new Date(localValue);
+if(!Number.isFinite(zonedTime.getTime()))throw new TypeError('Data inválida');
+readings=[{parameter:'mass_g',value:Number(current.value),unit:'g',recordSource:'manual',samplingPosition:'whole_sample',instrumentId:instrument.value.trim(),method:'pesagem manual declarada',detectionQualifier:'numeric',measuredAt:zonedTime.toISOString()}];
+}
+const report=api.buildReport({batchId:document.getElementById('batch').value,productFamilyId:document.getElementById('family').value,initialMassG:hasInitial?Number(initial.value):null,measurements:readings});
+out.textContent=['Identificador demonstrativo: '+report.batchId,'Perda de massa observada: '+(report.lossPercent===null?'não calculável':report.lossPercent.toLocaleString('pt-BR')+'%'),'Medições ausentes ou não verificadas:',...report.measurementGaps.map(x=>'• '+x),'Estado: '+report.reviewState].join('\n');
+}catch(error){out.textContent='Dados inconsistentes: '+error.message+'. Nenhuma liberação sanitária foi calculada.';}
+});
+})();
 </script></body></html>
