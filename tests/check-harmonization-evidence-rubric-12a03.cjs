@@ -5,8 +5,8 @@ const b=JSON.parse(fs.readFileSync('data/research/harmonization-sources-12a03.js
 const i=JSON.parse(fs.readFileSync('data/research/harmonization-international-12a03.json','utf8'));
 const g=JSON.parse(fs.readFileSync('data/research/harmonization-sensory-evidence-gates-12a03.json','utf8'));
 const refs=[...b.evidenceRecords.map(x=>x.id),...i.sources.map(x=>x.id)];
-assert.ok(['12A.03.03-A','12A.03.03-B'].includes(r.stage));
-assert.ok(['methodology_draft_only','individual_outcome_separation_partial_review_not_approved'].includes(r.status));assert.equal(r.records.length,refs.length);assert.equal(r.counts.sourceRecords,refs.length);
+assert.ok(['12A.03.03-A','12A.03.03-B','12A.03.03-C'].includes(r.stage));
+assert.ok(['methodology_draft_only','individual_outcome_separation_partial_review_not_approved','source_specific_primary_method_review_partial_nonoperational'].includes(r.status));assert.equal(r.records.length,refs.length);assert.equal(r.counts.sourceRecords,refs.length);
 assert.deepEqual(r.records.map(x=>x.sourceId),refs);assert.equal(new Set(refs).size,refs.length);
 assert.equal(r.counts.brazilianRecords,b.evidenceRecords.length);assert.equal(r.counts.internationalRecords,i.sources.length);
 assert.equal(r.counts.approvedComparisons,0);assert.equal(r.counts.independentSourceReplicationsDemonstrated,0);

@@ -1053,3 +1053,6 @@ execFileSync(process.execPath,['tests/check-harmonization-evidence-rubric-12a03.
 
 // 12A.03.03-B: separate trained profile, consumer hedonic, CATA and physicochemical endpoints.
 execFileSync(process.execPath,['tests/check-harmonization-outcome-separation-12a03.cjs'],{stdio:'inherit'});
+
+// 12A.03.03-C: three original Brazilian methods verified without recipe/safety promotion.
+execFileSync(process.execPath,['tests/check-harmonization-primary-methods-12a03.cjs'],{stdio:'inherit'});

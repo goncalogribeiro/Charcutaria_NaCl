@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "stage": "12A.03.03-B",
-  "status": "individual_outcome_separation_partial_review_not_approved",
+  "stage": "12A.03.03-C",
+  "status": "source_specific_primary_method_review_partial_nonoperational",
   "baselineCommit": "763a7c5f6269b0bee575de805fee620bb42cdfad",
   "scope": "37-spice catalog; 38 research records (not independent experiment count)",
   "evidenceSources": {
@@ -537,13 +537,42 @@
       "legalApproval": false,
       "operationalUse": false,
       "methodSeparation": {
-        "status": "requires_article_specific_method_extraction",
-        "methods": [],
-        "description": "O método resumido não estabelece classe e independência de desfechos; texto integral e tabelas devem ser conferidos.",
-        "reviewBasis": "existing_registry_only",
+        "status": "primary_full_text_method_outcome_review",
+        "methods": [
+          {
+            "kind": "difference_from_control",
+            "panelists": 30,
+            "endpoint": "avaliação global em relação ao controle",
+            "outcomeVerifiedInCatalog": true
+          }
+        ],
+        "experimentalDesign": {
+          "kind": "difference_from_control",
+          "panelists": 30,
+          "panelPopulation": "estudantes de pós-graduação, recrutamento local",
+          "scalePoints": 9,
+          "anchors": {
+            "1": "extremamente pior que o controle",
+            "5": "igual ao controle",
+            "9": "extremamente melhor que o controle"
+          },
+          "outcomes": [
+            "avaliação global em relação ao controle"
+          ],
+          "statisticalTest": "ANOVA e Dunnett, 95% de confiança",
+          "experimentalMatrix": "linguiça fresca refrigerada com óleo essencial de Origanum vulgare",
+          "independentConsumerPopulationSample": false
+        },
+        "description": "Método de diferença do controle não mede liking absoluto em escala hedônica. A amostra B, menor concentração investigada, não diferiu significativamente do controle; demais tratamentos apresentaram diferenças no contexto observado. Ensaio bacteriostático sobre bactérias aeróbias/E. coli não avalia C. botulinum.",
+        "studyContext": "linguiça fresca refrigerada com óleo essencial de Origanum vulgare",
+        "sourceLocator": "Materials and Methods > Sensory analysis; Results and discussion > Sensory analysis; Table 5",
+        "sourceUrl": "https://www.scielo.br/j/bjm/a/4ydfrHj4y5hZFrDQnFCHq8n/?format=html&lang=en",
+        "reviewBasis": "primary_publisher_html_methods_and_results_reopened_2026-12-02",
         "hedonicConsumerInference": false,
         "descriptiveNotHedonic": false,
-        "synergyConfirmed": false
+        "synergyConfirmed": false,
+        "foodSafetyClaimValidated": false,
+        "curingWarning": "Produto fresco refrigerado, sem estudo de segurança de charcutaria curada; óleo essencial não equivale a orégano desidratado."
       }
     },
     {
@@ -570,13 +599,47 @@
       "legalApproval": false,
       "operationalUse": false,
       "methodSeparation": {
-        "status": "requires_article_specific_method_extraction",
-        "methods": [],
-        "description": "O método resumido não estabelece classe e independência de desfechos; texto integral e tabelas devem ser conferidos.",
-        "reviewBasis": "existing_registry_only",
+        "status": "primary_full_text_method_outcome_review",
+        "methods": [
+          {
+            "kind": "ranking_preference_and_multiple_comparison",
+            "panelists": 30,
+            "endpoint": "aparência; odor; sabor; textura; conjunto de atributos",
+            "outcomeVerifiedInCatalog": true
+          }
+        ],
+        "experimentalDesign": {
+          "kind": "ranking_preference_and_multiple_comparison",
+          "panelists": 30,
+          "panelPopulation": "provadores recrutados por questionário; não alegar representatividade populacional",
+          "replicatedBatchesPerTreatment": 4,
+          "samplingDaysSensory": [
+            12,
+            18,
+            24,
+            30
+          ],
+          "outcomes": [
+            "aparência",
+            "odor",
+            "sabor",
+            "textura",
+            "conjunto de atributos"
+          ],
+          "statisticalTest": "qui-quadrado para comparação por tempo de maturação",
+          "experimentalMatrix": "salame colonial suíno fermentado e maturado",
+          "independentConsumerPopulationSample": false
+        },
+        "description": "Preferência ordenada não equivale à intensidade descritiva. Nos tempos iniciais, controle recebeu mais preferência em alguns atributos; aos 30 dias sem diferenças sensoriais entre tratamentos. Quatro lotes/tto não equivalem a independência de avaliações repetidas no tempo.",
+        "studyContext": "salame colonial suíno fermentado e maturado",
+        "sourceLocator": "Materials and Methods > Preparation of salamis, Sensory analysis, Statistical analysis; Results > Table 2",
+        "sourceUrl": "https://www.scielo.br/j/cr/a/7VGfdcrw44mvr7DNYvXHRRQ/?lang=en",
+        "reviewBasis": "primary_publisher_html_methods_and_results_reopened_2026-12-02",
         "hedonicConsumerInference": false,
         "descriptiveNotHedonic": false,
-        "synergyConfirmed": false
+        "synergyConfirmed": false,
+        "foodSafetyClaimValidated": false,
+        "curingWarning": "Controle contém sal de cura; tratamento com alecrim ainda usa sal de cura reduzido; tratamento alecrim+aipo utiliza extratos com nitrato/nitrito. Não classificar como cura sem nitrito/nitrato."
       }
     },
     {
@@ -637,13 +700,44 @@
       "legalApproval": false,
       "operationalUse": false,
       "methodSeparation": {
-        "status": "requires_article_specific_method_extraction",
-        "methods": [],
-        "description": "O método resumido não estabelece classe e independência de desfechos; texto integral e tabelas devem ser conferidos.",
-        "reviewBasis": "existing_registry_only",
-        "hedonicConsumerInference": false,
+        "status": "primary_full_text_method_outcome_review",
+        "methods": [
+          {
+            "kind": "untrained_panel_hedonic_acceptance",
+            "panelists": 60,
+            "endpoint": "sabor; textura; cor; aroma; aceitação global",
+            "outcomeVerifiedInCatalog": true
+          }
+        ],
+        "experimentalDesign": {
+          "kind": "untrained_panel_hedonic_acceptance",
+          "panelists": 60,
+          "panelPopulation": "avaliadores não treinados; amostra do experimento sem demonstração de representatividade nacional",
+          "outcomes": [
+            "sabor",
+            "textura",
+            "cor",
+            "aroma",
+            "aceitação global"
+          ],
+          "experimentalMatrix": "salsicha tipo frankfurter de carne de frango, cozida",
+          "treatments": [
+            "vitamina C livre",
+            "vitamina C encapsulada por spray chilling",
+            "controle sem vitamina C"
+          ],
+          "independentConsumerPopulationSample": false
+        },
+        "description": "O ensaio compara apresentações da vitamina C. Alho desidratado e cebola permaneceram ingredientes de base sem contraste isolado; a ausência de diferença significativa entre tratamentos não é evidência de harmonização do alho ou cebola.",
+        "studyContext": "salsicha tipo frankfurter de carne de frango, cozida",
+        "sourceLocator": "Resumo e seção 2 (análise sensorial) e resultados/conclusão; texto HTML SciELO",
+        "sourceUrl": "https://www.scielo.br/j/bjft/a/Yqn5HbrtK7zSVwFfQH85Vhw/?lang=pt",
+        "reviewBasis": "primary_publisher_html_methods_and_results_reopened_2026-12-02",
+        "hedonicConsumerInference": true,
         "descriptiveNotHedonic": false,
-        "synergyConfirmed": false
+        "synergyConfirmed": false,
+        "foodSafetyClaimValidated": false,
+        "curingWarning": "Não valida segurança de salsicha fora das condições do estudo, nem dose de especiarias, nem substituição de agentes de cura."
       }
     },
     {
@@ -1581,10 +1675,12 @@
     },
     "approvedComparisons": 0,
     "independentSourceReplicationsDemonstrated": 0,
-    "recordedOutcomeSplits": 9,
-    "pendingIndividualMethodReview": 29,
+    "recordedOutcomeSplits": 12,
+    "pendingIndividualMethodReview": 26,
     "consumerHedonicSourceProfiles": 3,
-    "trainedDescriptiveSourceProfiles": 2
+    "trainedDescriptiveSourceProfiles": 2,
+    "primaryPublisherMethodReviewsThisRound": 3,
+    "primaryFullTextMethodProfilesToDate": 3
   },
   "analysisNotes": [
     "Os níveis não constituem ranking numérico ou pesos arbitrários para harmonização.",
@@ -1594,7 +1690,8 @@
     "Dois artigos de Marangoni e Moura (2011) vinculados não são replicações independentes.",
     "Composição química de um óleo, OAV ou atividade in vitro não demonstra preferência nem segurança de carne curada.",
     "Nenhum campo do catálogo operacional é alterado.",
-    "12A.03.03-B: nove fontes tiveram seus desfechos declarados separados; os demais 29 permanecem exigindo extração individual de artigos/tabelas. O status é triagem metodológica, não auditoria experimental exaustiva."
+    "12A.03.03-B: nove fontes tiveram seus desfechos declarados separados; os demais 29 permanecem exigindo extração individual de artigos/tabelas. O status é triagem metodológica, não auditoria experimental exaustiva.",
+    "12A.03.03-C: fontes primárias SciELO de Busatta et al. 2007, Kawski et al. 2017, Matos Junior et al. 2015 reabertas em HTML; diferença do controle ≠ hedônico absoluto, preferência ordenada ≠ perfil, vitamina C ≠ ingrediente condimentar isolado."
   ],
   "scienceValidated": false,
   "safetyValidation": false,
