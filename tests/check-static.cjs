@@ -922,3 +922,23 @@ assert.ok(fs.readFileSync('docs/AUDITORIA-12A-07-03.md','utf8').includes('perda_
 assert.ok(fs.readFileSync('docs/MARCO-12A-07.md','utf8').includes('12A.07.03'));
 console.log('12A.07.03: nonoperational monitoring contract, 3 entities, 5 missing measures, 9 forbidden fields');
 }
+
+
+// 12A.07.04 isolated prototype; main app and PWA remain unmodified.
+{
+const proto=JSON.parse(fs.readFileSync('data/research/maturation-prototype-12a07.json','utf8'));
+assert.equal(proto.stage,'12A.07.04');assert.equal(proto.mainAppModified,false);assert.equal(proto.pwaAssetsModified,false);
+assert.equal(proto.persistentStorage,false);assert.equal(proto.batchStorageIntegration,false);
+for(const key of ['scienceValidated','safetyValidation','legalApproval','operationalUse','recipeApproved'])assert.equal(proto[key],false);
+for(const key of ['approvedAw','approvedWeightLoss','approvedProcess','approvedShelfLife'])assert.equal(proto[key],null);
+assert.deepEqual(proto.forbiddenComputedFields,JSON.parse(fs.readFileSync('data/research/maturation-monitoring-spec-12a07.json')).forbiddenComputedFields);
+assert.equal(proto.requiredMeasurementGaps.length,4);
+const markup=fs.readFileSync('prototypes/maturation-12a07.html','utf8');
+assert.ok(markup.includes('Protótipo de pesquisa — não operacional'));
+assert.ok(markup.includes('../src/maturation-prototype-12a07.js'));
+assert.ok(!markup.includes('localStorage')&&!markup.includes('indexedDB')&&!markup.includes('safeToEat'));
+execFileSync(process.execPath,['--check','src/maturation-prototype-12a07.js'],{stdio:'inherit'});
+execFileSync(process.execPath,['tests/check-maturation-prototype.cjs'],{stdio:'inherit'});
+assert.ok(fs.readFileSync('docs/AUDITORIA-12A-07-04.md','utf8').includes('não operacional'));
+console.log('12A.07.04 isolated prototype guardrails passed');
+}

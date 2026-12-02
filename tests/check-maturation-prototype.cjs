@@ -1,0 +1,16 @@
+const assert=require('node:assert/strict');const p=require('../src/maturation-prototype-12a07.js');
+assert.equal(p.stage,'12A.07.04');
+assert.equal(p.percentLoss(1000,700),30);assert.equal(p.percentLoss(1000,1000),0);
+assert.equal(p.percentLoss(1000,1100),null);assert.equal(p.percentLoss(0,700),null);assert.equal(p.percentLoss(1000,-2),null);
+assert.equal(p.validateRow({parameter:'aw',value:0.91}),false);
+assert.equal(p.validateRow({parameter:'aw',value:0.91,samplingPosition:'core',method:'medição real',instrumentId:'EQ-01'}),true);
+assert.equal(p.validateRow({parameter:'aw',value:1.2,samplingPosition:'core',method:'x',instrumentId:'EQ'}),false);
+assert.equal(p.validateRow({parameter:'air_RH_percent',value:101}),false);
+assert.equal(p.validateRow({parameter:'mass_g',value:800}),true);
+const x=p.buildReport({batchId:'EXEMPLO-001',productFamilyId:'F03',initialMassG:1000,measurements:[{parameter:'mass_g',value:700,recordSource:'manual'}]});
+assert.equal(x.lossPercent,30);assert.equal(x.measurementGaps.length,4);assert.equal(x.statuses.safetyValidation,false);assert.equal(x.statuses.legalApproval,false);assert.equal(x.statuses.operationalUse,false);
+for(const key of p.forbiddenComputedFields)assert.equal(Object.hasOwn(x,key),false);
+assert.equal(p.buildReport({batchId:'X',productFamilyId:'F01',initialMassG:null,measurements:[]}).lossPercent,null);
+assert.throws(()=>p.buildReport({batchId:'X',productFamilyId:'F00'}));
+assert.throws(()=>p.buildReport({batchId:'X',productFamilyId:'F01',measurements:[{parameter:'aw',value:0.88}]}));
+console.log('12A.07.04 protótipo: testes unitários e gates negativos aprovados');

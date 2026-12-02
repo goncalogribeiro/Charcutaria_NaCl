@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "stage": "12A.07.04",
+  "date": "2026-12-01",
+  "baselineCommit": "4fd44d9f24f3f9ea079b06a09548db4268be5779",
+  "scope": "isolated_non_operational_descriptive_prototype",
+  "files": [
+    "src/maturation-prototype-12a07.js",
+    "prototypes/maturation-12a07.html",
+    "tests/check-maturation-prototype.cjs"
+  ],
+  "mainAppModified": false,
+  "pwaAssetsModified": false,
+  "persistentStorage": false,
+  "batchStorageIntegration": false,
+  "allowedComputedValues": [
+    "observed_mass_loss_percent_when_two_valid_measured_masses"
+  ],
+  "forbiddenComputedFields": [
+    "predictedAw",
+    "predictedPh",
+    "validatedShelfLife",
+    "safeToEat",
+    "automatedDryingCompletion",
+    "microbiologicalSafety",
+    "legalCompliance",
+    "botulismControl",
+    "validatedLethality"
+  ],
+  "requiredMeasurementGaps": [
+    "aw",
+    "pH",
+    "water_phase_salt_percent",
+    "core_temperature_C"
+  ],
+  "scienceValidated": false,
+  "safetyValidation": false,
+  "legalApproval": false,
+  "operationalUse": false,
+  "recipeApproved": false,
+  "approvedAw": null,
+  "approvedWeightLoss": null,
+  "approvedProcess": null,
+  "approvedShelfLife": null,
+  "nextStage": "12A.07.05_scientific_review_before_integration"
+}
