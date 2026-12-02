@@ -361,51 +361,77 @@
       "url": "https://www.sciencedirect.com/science/article/pii/S0023643825000064",
       "country": "Spain",
       "publicationVenue": "LWT - Food Science and Technology",
-      "researchInstitution": "Universidade de Vigo, Espanha; Universidade da Extremadura (repositório conectado), confirmação de outras afiliações individuais pendente",
+      "researchInstitution": "Universidade de Vigo (Ourense) e Centro Tecnológico de la Carne de Galicia (Ourense), Espanha; conforme afiliações impressas no artigo.",
       "matrix": "chouriço galego fermentado/maturado",
       "ingredientIdentities": [
         {
           "catalogName": "Páprica doce",
-          "studiedTaxon": "Capsicum spp. a conferir",
-          "studiedForm": "páprica doce base",
+          "studiedTaxon": "Capsicum annuum L. (definição bibliográfica dos autores; identidade do lote comercial não autenticada)",
+          "studiedForm": "fruto maduro desidratado/moído, base constante",
           "matchingPart": true,
-          "matchingCommercialForm": null
+          "matchingCommercialForm": true
         },
         {
           "catalogName": "Alho",
-          "studiedTaxon": "Allium sativum",
-          "studiedForm": "alho adicional ao tratamento com páprica doce",
+          "studiedTaxon": "Allium sativum L.",
+          "studiedForm": "dentes frescos finamente picados",
           "matchingPart": true,
-          "matchingCommercialForm": null
+          "matchingCommercialForm": true
+        },
+        {
+          "catalogName": "Alho fresco",
+          "studiedTaxon": "Allium sativum L.",
+          "studiedForm": "dentes frescos finamente picados",
+          "matchingPart": true,
+          "matchingCommercialForm": true
         },
         {
           "catalogName": "Orégano",
-          "studiedTaxon": "Origanum vulgare a conferir",
-          "studiedForm": "orégano adicional ao tratamento com páprica doce",
+          "studiedTaxon": "Origanum vulgare L.",
+          "studiedForm": "material desidratado, sem especificação adicional de folha/caule no lote",
           "matchingPart": true,
-          "matchingCommercialForm": null
+          "matchingCommercialForm": true
+        },
+        {
+          "catalogName": "Pimenta-calabresa",
+          "studiedTaxon": "Capsicum annuum L. na definição de páprica dos autores; não identificado como a categoria comercial brasileira 'pimenta-calabresa'",
+          "studiedForm": "páprica picante em pó, NÃO flocos de pimenta-calabresa",
+          "matchingPart": true,
+          "matchingCommercialForm": false
         }
       ],
       "evidenceType": "experimental_sensory_comparison",
-      "sensoryMethod": "cinco grupos de formulação em triplicata (resumo indexado); métodos e resultados completos não acessados",
-      "findings": "Resumo indexado relata comparações de páprica doce isolada, páprica doce + picante, + alho, + orégano e combinação com os três; sem diferenças nos indicadores de oxidação referidos no resumo.",
-      "locator": "Universidade de Vigo portal: quatro autores, LWT v216, DOI; resumo indexado editor com cinco tratamentos em triplicata",
-      "limits": "Origem espanhola/autoria/DOI corroborados por registro institucional, MAS texto integral metodológico ainda não conferido; não há validação de efeitos sensoriais ou sinergia quantitativa, nem segurança de cura.",
+      "sensoryMethod": "Cinco formulações em três replicações de produção, amostragens aos dias 0,2,5,9,14,21,30; quinze julgadores treinados avaliaram 8 atributos em escala 0–9 após 30 dias; ANOVA GLM para tempo, formulação e interação tempo×formulação, pós-teste Duncan 5%.",
+      "findings": "C e E (com alho) obtiveram pH menor que A,B,D no dia 30 e maiores escores para sabor/aroma, coesão/dureza. Alho aumentou aminoácidos livres, lipólise e proteólise observadas; diferenças entre tratamentos em índices de peróxido e TBA NÃO significativas ao final. Interação tempo×formula não estabelece sinergia entre temperos.",
+      "locator": "PDF do usuário pp. 1-9: Tab. 1 p.2; métodos pp.2-3; Fig. 1 e parágrafos p.3-4; Fig. 4 pp.5-6; Fig. 5 p.7; Fig. 6 p.8; conclusões p.9.",
+      "limits": "Estudo realizado em chorizo suíno galego, sem prova de eficácia em bovinos, ovinos ou aves. Delineamento não é fatorial completo para estimar interação entre alho, orégano e páprica picante; E é pacote de três ingredientes adicionais. A enumeração da receita no artigo não é uma aprovação de segurança: nenhum desafio Clostridium botulinum/vida útil foi conduzido, e pH/aw só caracterizam o experimento. A fórmula declara NaCl, porém não valida segurança de processo NaCl exclusivo nem permite extrapolar doses.",
       "countryValidatedAgainstAffiliation": true,
-      "verificationStatus": "university_bibliography_and_publisher_abstract_checked_full_text_not_reviewed",
+      "verificationStatus": "uploaded_primary_pdf_all_11_pages_read",
       "scienceValidated": false,
       "safetyValidation": false,
       "legalApproval": false,
       "operationalUse": false,
       "evidenceProvenance": {
-        "level": "institutional_bibliography_and_publisher_abstract",
+        "level": "uploaded_primary_full_text",
         "sources": [
-          "https://portalcientifico.uvigo.gal/documentos/6796b41fc8fe9e4224769227",
-          "https://www.sciencedirect.com/science/article/pii/S0023643825000064"
+          "user_uploaded_pdf:1-s2.0-S0023643825000064-main.pdf",
+          "https://doi.org/10.1016/j.lwt.2025.117322"
         ],
-        "publisherFullTextRead": false,
-        "universityDOI": "10.1016/j.lwt.2025.117322"
-      }
+        "sha256": "2224415ade28ff6dd2bf224b5ec624f29ef37d20a9fe17b066cdde0bd2133b75",
+        "bytes": 3282169,
+        "pages": 11,
+        "publisherFullTextRead": true,
+        "universityDOI": "10.1016/j.lwt.2025.117322",
+        "pageRanges": [
+          "p1 bibliografia/resumo",
+          "p2 formulações/tabela 1",
+          "p3 métodos sensoriais e pH",
+          "p4-p7 medidas físico-químicas",
+          "p8-p9 sensorial/conclusões"
+        ],
+        "sourceProvidedByUser": true
+      },
+      "primaryExtractionId": "INT-GALICIAN-CHORIZO-2025-EXTRACT"
     }
   ],
   "sourceCount": 9,
@@ -417,7 +443,7 @@
   "legalApproval": false,
   "operationalUse": false,
   "metadataAudit": {
-    "stage": "12A.03.02-I",
+    "stage": "12A.03.02-J",
     "date": "2026-12-02",
     "fullyVerifiableDOIs": [
       "INT-MUSTARD-DEODORIZED-2013",
@@ -439,8 +465,8 @@
     "remainingUnverifiedOriginIds": [],
     "resolvedInstitutionalRecord": "INT-GALICIAN-CHORIZO-2025",
     "articleFullTextsRemaining": [
-      "INT-GALICIAN-CHORIZO-2025",
       "INT-MUSTARD-DEODORIZED-2013"
-    ]
+    ],
+    "uploadedPdfReviewedSource": "INT-GALICIAN-CHORIZO-2025"
   }
 }

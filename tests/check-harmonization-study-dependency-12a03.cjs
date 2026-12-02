@@ -12,8 +12,8 @@ assert.equal(d.studyPair.methodsMapping.T3,'BHT');
 assert.equal(d.studyPair.independentReplications,0);assert.equal(d.studyPair.sensorySynergyDemonstrated,false);
 const g=intl.sources.find(x=>x.id===d.galicianStudy.sourceId);assert.ok(g);
 assert.equal(g.doi,'10.1016/j.lwt.2025.117322');assert.equal(g.country,'Spain');
-assert.equal(g.countryValidatedAgainstAffiliation,true);assert.equal(g.evidenceProvenance.publisherFullTextRead,false);
-assert.equal(d.galicianStudy.fullTextReviewed,false);assert.equal(d.galicianStudy.metadataVerified,true);
+assert.equal(g.countryValidatedAgainstAffiliation,true);assert.equal(g.evidenceProvenance.publisherFullTextRead,true);
+assert.equal(d.galicianStudy.fullTextReviewed,true);assert.equal(d.galicianStudy.metadataVerified,true);
 assert.equal(intl.metadataAudit.remainingUnverifiedOriginIds.length,0);
 for(const x of [d,intl]){for(const k of ['scienceValidated','safetyValidation','legalApproval','operationalUse'])assert.equal(x[k],false);assert.deepEqual(x.promotedAssociations,[]);assert.deepEqual(x.approvedDosages,[]);}
 console.log('12A.03.02-I: T2/T3 resolved without inflating replications; university Galician bibliography checked');

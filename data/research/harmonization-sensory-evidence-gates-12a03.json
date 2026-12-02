@@ -86,7 +86,7 @@
   "legalApproval": false,
   "operationalUse": false,
   "reviewStatus": {
-    "stage": "12A.03.02-I",
+    "stage": "12A.03.02-J",
     "sourceIntegrityRule": "A DOI/affiliation can be promoted only with a directly accessible bibliographic record; abstracts remain abstracts.",
     "confirmedPrimarySources": [
       "INT-ORANGE-REDUCING-2025",
@@ -94,11 +94,13 @@
       "INT-KOREAN-SEASONINGS-2016"
     ],
     "pendingFullText": [
-      "INT-MUSTARD-DEODORIZED-2013",
-      "INT-GALICIAN-CHORIZO-2025"
+      "INT-MUSTARD-DEODORIZED-2013"
     ],
     "operationalApprovals": 0,
     "resolvedTreatmentMapping": "BR-MARANGONI-MOURA-2011",
-    "nonIndependentCompanion": "BR-MARANGONI-MOURA-2011-ANTIOX"
+    "nonIndependentCompanion": "BR-MARANGONI-MOURA-2011-ANTIOX",
+    "fullTextReceivedFromUser": [
+      "INT-GALICIAN-CHORIZO-2025"
+    ]
   }
 }

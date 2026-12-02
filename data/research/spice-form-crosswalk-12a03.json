@@ -17,20 +17,22 @@
     {
       "spice": "Pimenta-calabresa",
       "sourceIds": [
-        "BR-CAPSICUM-BACCATUM-2022"
+        "BR-CAPSICUM-BACCATUM-2022",
+        "INT-GALICIAN-CHORIZO-2025"
       ],
-      "status": "related_capsicum_taxon_but_aqueous_extract_not_flakes",
+      "status": "hot_paprika_powder_not_calabresa_flakes",
       "transferable": false,
-      "reason": "Extrato aquoso de Capsicum baccatum var. pendulum difere de flocos comerciais e espécie do produto não está confirmada."
+      "reason": "Páprica picante em pó, não flocos de pimenta-calabresa comercial brasileira; a forma não é transferível."
     },
     {
       "spice": "Alho fresco",
       "sourceIds": [
-        "BR-NATURAL-COLORANTS-2021"
+        "BR-NATURAL-COLORANTS-2021",
+        "INT-GALICIAN-CHORIZO-2025"
       ],
-      "status": "garlic_in_base_formula_not_independent_factor",
+      "status": "fresh_garlic_independent_addition_in_pork_galician_chorizo_context",
       "transferable": false,
-      "reason": "Alho constante na fórmula com fatores corantes/nitrito, sem contraste de alho isolado e forma fresca não confirmada."
+      "reason": "A→C isola a adição de alho fresco sobre base de páprica doce; C e E mostram maior qualidade/intensidade de sabor e aroma; não extrapolar matriz nem liberar receita."
     },
     {
       "spice": "Mostarda em semente",
@@ -62,11 +64,12 @@
     {
       "spice": "Páprica doce",
       "sourceIds": [
-        "INT-PAPRIKA-CHORIZO-2019"
+        "INT-PAPRIKA-CHORIZO-2019",
+        "INT-GALICIAN-CHORIZO-2025"
       ],
-      "status": "unconfirmed_sweet_paprika_identity",
+      "status": "full_text_related_form_process_without_separate_sweet_paprika_factor",
       "transferable": false,
-      "reason": "Processos de secagem comparados, mas doçura/pimentão e espécie não demonstrados."
+      "reason": "Páprica doce constante em todos os cinco lotes; ausência de contraste sem páprica doce, logo efeito causal da páprica doce não identificável."
     },
     {
       "spice": "Casca de laranja",

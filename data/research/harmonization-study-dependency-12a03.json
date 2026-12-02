@@ -31,8 +31,10 @@
       "Carballo, J."
     ],
     "metadataVerified": true,
-    "fullTextReviewed": false,
-    "synergyDemonstrated": false
+    "fullTextReviewed": true,
+    "synergyDemonstrated": false,
+    "primarySourceSha256": "2224415ade28ff6dd2bf224b5ec624f29ef37d20a9fe17b066cdde0bd2133b75",
+    "extractionPath": "data/research/galician-chorizo-primary-extraction-12a03.json"
   },
   "promotedAssociations": [],
   "approvedDosages": [],

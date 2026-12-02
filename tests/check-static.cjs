@@ -1029,3 +1029,6 @@ execFileSync(process.execPath,['tests/check-harmonization-mustard-fenugreek-12a0
 
 // 12A.03.02-I: paired studies, abstract correction, and institutional bibliographic provenance.
 execFileSync(process.execPath,['tests/check-harmonization-study-dependency-12a03.cjs'],{stdio:'inherit'});
+
+// 12A.03.02-J: verified original Galician chorizo PDF, treatment/replication and safety gates.
+execFileSync(process.execPath,['tests/check-galician-primary-pdf-12a03.cjs'],{stdio:'inherit'});

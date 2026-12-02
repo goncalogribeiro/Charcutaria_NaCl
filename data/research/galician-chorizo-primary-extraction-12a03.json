@@ -1,0 +1,202 @@
+{
+  "schemaVersion": 1,
+  "stage": "12A.03.02-J",
+  "status": "primary_source_read_research_only",
+  "studyId": "INT-GALICIAN-CHORIZO-2025",
+  "source": {
+    "filename": "1-s2.0-S0023643825000064-main.pdf",
+    "sha256": "2224415ade28ff6dd2bf224b5ec624f29ef37d20a9fe17b066cdde0bd2133b75",
+    "bytes": 3282169,
+    "pages": 11,
+    "doi": "10.1016/j.lwt.2025.117322",
+    "authors": "Rodríguez-González, M.; Purriños, L.; Martínez, S.; Carballo, J.",
+    "year": 2025,
+    "uploadProvidedByUser": true,
+    "fullTextRead": true
+  },
+  "design": {
+    "speciesMatrix": "suína: pernil/paleta e gordura dorsal (denominação inglesa do artigo: lean shoulder / pork back fat)",
+    "replicatesPerBatch": 3,
+    "samplingDays": [
+      0,
+      2,
+      5,
+      9,
+      14,
+      21,
+      30
+    ],
+    "maturationDays": 30,
+    "panelists": 15,
+    "panelistType": "treinados (pessoal de instituições associadas)",
+    "panelScaleMin": 0,
+    "panelScaleMax": 9,
+    "measuredAttributes": [
+      "cor",
+      "dureza",
+      "coesão",
+      "suculência",
+      "intensidade de sabor",
+      "qualidade de sabor",
+      "intensidade de aroma",
+      "qualidade de aroma"
+    ],
+    "statistics": "GLM ANOVA; Duncan p<0.05; Pearson correlations",
+    "batches": [
+      {
+        "id": "A",
+        "spices": [
+          "Páprica doce"
+        ],
+        "description": "referência: páprica doce"
+      },
+      {
+        "id": "B",
+        "spices": [
+          "Páprica doce",
+          "Páprica picante"
+        ],
+        "description": "páprica picante adicionada"
+      },
+      {
+        "id": "C",
+        "spices": [
+          "Páprica doce",
+          "Alho fresco"
+        ],
+        "description": "alho fresco adicionado"
+      },
+      {
+        "id": "D",
+        "spices": [
+          "Páprica doce",
+          "Orégano"
+        ],
+        "description": "orégano desidratado adicionado"
+      },
+      {
+        "id": "E",
+        "spices": [
+          "Páprica doce",
+          "Páprica picante",
+          "Alho fresco",
+          "Orégano"
+        ],
+        "description": "três ingredientes adicionais conjuntamente"
+      }
+    ],
+    "baselineConstantsAsReported": {
+      "leanPorkPct": 80,
+      "backFatPct": 20,
+      "sweetPaprika_g_per_kg": 22,
+      "salt_g_per_kg": 15,
+      "water_mL_per_kg": 40
+    },
+    "additionalExperimentalSpicesAsReported": {
+      "hotPaprika_g_per_kg": 3,
+      "freshGarlic_g_per_kg": 4,
+      "dryOregano_g_per_kg": 1
+    },
+    "processAsReported": {
+      "rest": "24 h a 4°C antes de embutir",
+      "initial": "9 d a 6°C e 80% UR",
+      "ripening": "21 d a 12°C e 75% UR"
+    },
+    "experimentalValuesNotRecommendedDoses": true,
+    "notOperationalRecipe": true
+  },
+  "results": {
+    "pH_21d_by_batch": {
+      "A": 5.84,
+      "B": 5.73,
+      "C": 5.55,
+      "D": 5.64,
+      "E": 5.38
+    },
+    "pH_30d_by_batch": {
+      "A": 5.96,
+      "B": 5.95,
+      "C": 5.86,
+      "D": 5.93,
+      "E": 5.76
+    },
+    "pHComparison": "No dia 30, C e E significativamente menores que A,B,D (P<0.05)",
+    "freeAminoAcids_30d_mg_per_100g_total_solids": {
+      "B": 1020.83,
+      "E": 1495.72
+    },
+    "freeFattyAcids_30d_mg_per_100g_fat": {
+      "A": 1410.92,
+      "B": 1324.36,
+      "C": 1534.36,
+      "D": 1418.82,
+      "E": 1827.7
+    },
+    "peroxide_30d_meq_O2_per_kg_fat": {
+      "A": 6.47,
+      "B": 7.06,
+      "C": 6.22,
+      "D": 7.05,
+      "E": 6.76
+    },
+    "TBA_30d_mg_malondialdehyde_per_kg": {
+      "A": 0.74,
+      "B": 0.77,
+      "C": 0.78,
+      "D": 0.71,
+      "E": 0.78
+    },
+    "sensory": "Amostras C e E (com alho) receberam notas significativamente maiores em sabor, aroma, coesão e dureza em comparações descritas na seção 3.4 (P<0.05). Escala mista de intensidade/qualidade com painel treinado, não preferência representativa de consumidores.",
+    "lipidOxidation": "Não foram observadas diferenças significativas entre as cinco formulações no dia 30, para índices de peróxido e TBA (P>0.05).",
+    "lipolysisProteolysis": "Nos tratamentos com alho, especialmente C/E, maiores concentrações de aminoácidos livres e ácidos graxos livres; hipótese de estímulo microbiano carece de caracterização microbiológica independente.",
+    "aw": "Medida pelo instrumento; gráfico Fig.1 p.4 mostra queda ao longo dos 30d. Valores precisos por tratamento não extraídos sem tabela integral.",
+    "interactionLimitation": "A interação estatística ANOVA tempo×formula não equivale a interação/sinergia alho×orégano×páprica; desenho A/B/C/D/E não possui todas combinações fatoriais."
+  },
+  "citations": [
+    {
+      "claim": "tratamentos e doses experimentais",
+      "page": 2,
+      "section": "2.1-2.2, Table 1"
+    },
+    {
+      "claim": "pH dia21/dia30, métodos e painel",
+      "page": 3,
+      "section": "2.6, 3.1"
+    },
+    {
+      "claim": "proteólise e aminoácidos livres",
+      "page": 6,
+      "section": "3.2"
+    },
+    {
+      "claim": "oxidação e lipólise",
+      "page": 7,
+      "section": "3.3"
+    },
+    {
+      "claim": "sensorial",
+      "page": 8,
+      "section": "3.4, Figure 6"
+    },
+    {
+      "claim": "limitações mecanísticas e conclusões",
+      "page": 9,
+      "section": "Conclusions"
+    }
+  ],
+  "provenanceWarnings": [
+    "Não confundir fórmulas experimentais com protocolo seguro, legal ou validado.",
+    "Não inferir aw de perda de peso nem concluir controle de botulismo por aw e pH descriptivos.",
+    "Não alegar antioxidante para doses testadas: TBA/peróxidos sem diferença significativa.",
+    "Não inferir sinergia sensorial dos ingredientes de fórmula E.",
+    "Não substituir orégano desidratado/ alho fresco por óleo essencial ou extrato nas alegações.",
+    "Não fazer dupla contagem de observações longitudinais como 21 replicações independentes.",
+    "Não inferir ausência de nitrito/nitrato de composição de ingredientes (não analisado como desfecho)."
+  ],
+  "promotedAssociations": [],
+  "approvedDosages": [],
+  "scienceValidated": false,
+  "safetyValidation": false,
+  "legalApproval": false,
+  "operationalUse": false
+}
