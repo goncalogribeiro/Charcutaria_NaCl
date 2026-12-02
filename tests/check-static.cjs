@@ -1020,3 +1020,6 @@ execFileSync(process.execPath,['tests/check-spice-form-crosswalk-12a03.cjs'],{st
 
 // 12A.03.02-F: distinguish sensory profile, hedonic preference, interactions, volatiles and safety.
 execFileSync(process.execPath,['tests/check-harmonization-sensory-gates-12a03.cjs'],{stdio:'inherit'});
+
+// 12A.03.02-G: bibliographic verification with country, document type and curing guards.
+execFileSync(process.execPath,['tests/check-harmonization-bibliography-12a03.cjs'],{stdio:'inherit'});

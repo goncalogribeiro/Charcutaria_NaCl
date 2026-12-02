@@ -1,0 +1,21 @@
+'use strict';
+const fs=require('node:fs'),assert=require('node:assert/strict');
+const i=JSON.parse(fs.readFileSync('data/research/harmonization-international-12a03.json','utf8'));
+const g=JSON.parse(fs.readFileSync('data/research/harmonization-sensory-evidence-gates-12a03.json','utf8'));
+const by=id=>{const x=i.sources.find(s=>s.id===id);assert.ok(x,id);return x;};
+const dois=[['INT-MUSTARD-DEODORIZED-2013','10.1111/1750-3841.12252'],['INT-ORANGE-REDUCING-2025','10.3390/foods14081397'],['INT-KOREAN-SEASONINGS-2016','10.5713/ajas.15.0738'],['INT-PAPRIKA-CHORIZO-2019','10.1080/19476337.2019.1668861'],['INT-SUSTAINABLE-SALAMI-2023','10.3390/foods12051089']];
+for(const [id,doi] of dois)assert.equal(by(id).doi,doi);
+assert.equal(i.sourceCount,i.sources.length);
+assert.equal(i.metadataAudit.exhaustive,false);
+const mustard=by('INT-MUSTARD-DEODORIZED-2013');
+assert.equal(mustard.country,null);assert.equal(mustard.countryValidatedAgainstAffiliation,false);assert.equal(mustard.evidenceProvenance.noFullTextClaim,true);
+const citrus=by('INT-ORANGE-REDUCING-2025');
+assert.equal(citrus.country,'South Korea');assert.equal(citrus.countryValidatedAgainstAffiliation,true);assert.equal(citrus.evidenceProvenance.noNaClOnlyClaim,true);
+const paprika=by('INT-PAPRIKA-CHORIZO-2019');assert.equal(paprika.country,'Spain');assert.equal(paprika.countryValidatedAgainstAffiliation,true);assert.equal(paprika.evidenceProvenance.institution,'University of Extremadura, Badajoz, Spain');
+assert.ok(by('INT-SUSTAINABLE-SALAMI-2023').author.startsWith('Freschi'));
+assert.equal(by('INT-SUSTAINABLE-SALAMI-2023').evidenceProvenance.containsNitrite,true);
+for(const r of i.sources){for(const k of ['scienceValidated','safetyValidation','legalApproval','operationalUse'])assert.equal(r[k],false);if(r.countryValidatedAgainstAffiliation===true)assert.ok(r.country!==null);else assert.equal(r.country,null);}
+for(const k of ['scienceValidated','safetyValidation','legalApproval','operationalUse'])assert.equal(i[k],false);
+assert.deepEqual(i.promotedAssociations,[]);assert.deepEqual(i.approvedDosages,[]);
+assert.equal(g.reviewStatus.operationalApprovals,0);
+console.log('12A.03.02-G: bibliographic DOI, scientific country, type of extraction and curing guards passed');

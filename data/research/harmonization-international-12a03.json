@@ -85,7 +85,7 @@
       "author": null,
       "year": 2013,
       "title": "Sensory evaluation of dry-fermented sausage containing ground deodorized yellow mustard",
-      "doi": null,
+      "doi": "10.1111/1750-3841.12252",
       "url": "https://pubmed.ncbi.nlm.nih.gov/24025044/",
       "country": null,
       "publicationVenue": "Journal of Food Science",
@@ -109,7 +109,16 @@
       "safetyValidation": false,
       "legalApproval": false,
       "operationalUse": false,
-      "scienceValidated": false
+      "scienceValidated": false,
+      "verificationStatus": "pubmed_publisher_abstract_bibliography_checked",
+      "evidenceProvenance": {
+        "level": "bibliographic_and_abstract",
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/24025044/",
+          "https://ift.onlinelibrary.wiley.com/doi/10.1111/1750-3841.12252"
+        ],
+        "noFullTextClaim": true
+      }
     },
     {
       "id": "INT-FENUGREEK-EMULSION-2022",
@@ -144,12 +153,12 @@
     },
     {
       "id": "INT-PAPRIKA-CHORIZO-2019",
-      "author": null,
+      "author": "Pereira, C.; Córdoba, M. G.; Aranda, E.; Hernández, A.; Velázquez, R.; Bartolomé, T.; Martín, A.",
       "year": 2019,
       "title": "Type of paprika as a critical quality factor in Iberian chorizo sausage manufacture",
       "doi": "10.1080/19476337.2019.1668861",
       "url": "https://www.tandfonline.com/doi/full/10.1080/19476337.2019.1668861",
-      "country": null,
+      "country": "Spain",
       "publicationVenue": "CyTA - Journal of Food",
       "researchInstitution": null,
       "matrix": "chorizo ibérico",
@@ -174,20 +183,30 @@
       "findings": "Resumo indexado reporta maior avaliação de atributos de aroma/sabor de cura e páprica para chorizo elaborado com páprica defumada.",
       "locator": "Publisher abstract/indexed excerpt; full text blocked",
       "limits": "Sem leitura integral; espécie/cultivar, condimentos concorrentes, país de execução e delineamento pendentes. Chorizo não equivale a chouriço brasileiro cadastrado sem conferência de processo.",
-      "countryValidatedAgainstAffiliation": false,
+      "countryValidatedAgainstAffiliation": true,
       "safetyValidation": false,
       "legalApproval": false,
       "operationalUse": false,
-      "scienceValidated": false
+      "scienceValidated": false,
+      "verificationStatus": "institutional_manuscript_and_publisher_bibliography_crosschecked",
+      "evidenceProvenance": {
+        "level": "publisher_bibliographic_and_institutional_manuscript",
+        "sources": [
+          "https://dehesa.unex.es/bitstreams/63ff2ef9-6d09-4252-bc70-be74b765e60c/download",
+          "https://www.tandfonline.com/doi/full/10.1080/19476337.2019.1668861"
+        ],
+        "institution": "University of Extremadura, Badajoz, Spain",
+        "smokeOvenSunDryingCompared": true
+      }
     },
     {
       "id": "INT-ORANGE-REDUCING-2025",
       "author": null,
       "year": 2025,
       "title": "Citrus Peel Extract Powders as Reducing Agents for Naturally Cured Pork Sausages: Effects on Cured Color Development",
-      "doi": null,
+      "doi": "10.3390/foods14081397",
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12027098/",
-      "country": null,
+      "country": "South Korea",
       "publicationVenue": null,
       "researchInstitution": null,
       "matrix": "linguiça suína curada com pó vegetal pré-convertido fornecedor de nitrito",
@@ -205,15 +224,25 @@
       "findings": "Avalia pós de extratos cítricos na formação de cor curada na presença de fonte vegetal pré-convertida de nitrito.",
       "locator": "Abstract; full text PMC12027098",
       "limits": "A presença de fonte vegetal de nitrito impede classificar como NaCl exclusivo; não demonstrar sinergia olfativa ou aprovação de dosagem; país e autoria pendentes.",
-      "countryValidatedAgainstAffiliation": false,
+      "countryValidatedAgainstAffiliation": true,
       "safetyValidation": false,
       "legalApproval": false,
       "operationalUse": false,
-      "scienceValidated": false
+      "scienceValidated": false,
+      "verificationStatus": "open_full_text_methods_and_affiliation_checked",
+      "evidenceProvenance": {
+        "level": "full_text_open",
+        "sources": [
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC12027098/",
+          "https://www.mdpi.com/2304-8158/14/8/1397"
+        ],
+        "curingNitriteSource": "preconverted Chinese cabbage powder (PCCP)",
+        "noNaClOnlyClaim": true
+      }
     },
     {
       "id": "INT-SUSTAINABLE-SALAMI-2023",
-      "author": "Autoria completa a conferir na primeira página",
+      "author": "Freschi, P.; Braghieri, A.; Pacelli, C.; Langella, E.; Riviezzi, A. M.; Paolino, R.; Cosentino, C.",
       "year": 2023,
       "title": "Sensory Profile and Consumer Liking of Sustainable Salamis Differing in Wild Boar Meat and Seasoning Ingredients Addition",
       "doi": "10.3390/foods12051089",
@@ -255,14 +284,22 @@
       "scienceValidated": false,
       "safetyValidation": false,
       "legalApproval": false,
-      "operationalUse": false
+      "operationalUse": false,
+      "evidenceProvenance": {
+        "level": "publisher_full_text",
+        "sources": [
+          "https://www.mdpi.com/2304-8158/12/5/1089"
+        ],
+        "experimentalMix": "wild boar/pork with 10 treatments; fennel and chili compared to others",
+        "containsNitrite": true
+      }
     },
     {
       "id": "INT-KOREAN-SEASONINGS-2016",
       "author": "Kim, Y.-S.; Cho, S.-H.; Kim, J.-H.; Hoa, V.-B.",
       "year": 2016,
       "title": "Beneficial Effects of Traditional Seasonings on Quality Characteristics of Fermented Sausages",
-      "doi": null,
+      "doi": "10.5713/ajas.15.0738",
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4932572/",
       "country": "South Korea",
       "publicationVenue": "Asian-Australasian Journal of Animal Sciences",
@@ -294,7 +331,15 @@
       "scienceValidated": false,
       "safetyValidation": false,
       "legalApproval": false,
-      "operationalUse": false
+      "operationalUse": false,
+      "evidenceProvenance": {
+        "level": "full_text_and_pubmed_metadata",
+        "sources": [
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC4932572/",
+          "https://pubmed.ncbi.nlm.nih.gov/26954136/"
+        ],
+        "experimentalLevelNotRecommended": true
+      }
     },
     {
       "id": "INT-GALICIAN-CHORIZO-2025",
@@ -350,5 +395,21 @@
   "scienceValidated": false,
   "safetyValidation": false,
   "legalApproval": false,
-  "operationalUse": false
+  "operationalUse": false,
+  "metadataAudit": {
+    "stage": "12A.03.02-G",
+    "date": "2026-12-01",
+    "fullyVerifiableDOIs": [
+      "INT-MUSTARD-DEODORIZED-2013",
+      "INT-ORANGE-REDUCING-2025",
+      "INT-KOREAN-SEASONINGS-2016"
+    ],
+    "countriesValidated": [
+      "INT-ORANGE-REDUCING-2025",
+      "INT-PAPRIKA-CHORIZO-2019"
+    ],
+    "openManuscriptSupportsPaprika": true,
+    "recordCountUnchanged": true,
+    "exhaustive": false
+  }
 }

@@ -84,5 +84,19 @@
   "scienceValidated": false,
   "safetyValidation": false,
   "legalApproval": false,
-  "operationalUse": false
+  "operationalUse": false,
+  "reviewStatus": {
+    "stage": "12A.03.02-G",
+    "sourceIntegrityRule": "A DOI/affiliation can be promoted only with a directly accessible bibliographic record; abstracts remain abstracts.",
+    "confirmedPrimarySources": [
+      "INT-ORANGE-REDUCING-2025",
+      "INT-SUSTAINABLE-SALAMI-2023",
+      "INT-KOREAN-SEASONINGS-2016"
+    ],
+    "pendingFullText": [
+      "INT-MUSTARD-DEODORIZED-2013",
+      "INT-GALICIAN-CHORIZO-2025"
+    ],
+    "operationalApprovals": 0
+  }
 }
