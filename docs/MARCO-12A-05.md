@@ -15,3 +15,6 @@ A identificação botânica não comprova adequação ao alimento; espécie lenh
 
 
 12A.05.02A: comparação inicial S1 registrada em [AUDITORIA-12A-05-02A.md](AUDITORIA-12A-05-02A.md). Próxima: 12A.05.02B; comparação completa ainda pendente.
+
+### Incremento 12A.05.02B (01/12/2026)
+Registrado [AUDITORIA-12A-05-02B.md](AUDITORIA-12A-05-02B.md) e `data/research/smoking-studies-evidence-12a05.json` com sete estudos por desenho, nove fontes de apoio, cinco descritores de fenóis, 22 vínculos de cobertura e correção de atribuição bibliográfica Hitzel (2013) versus Pöhlmann (2013). **12A.05.02C** permanece pendente para S2–S6 e comparação integral; **12A.05.03** para direito e risco brasileiro. Nenhuma aprovação de combustível ou processo.

@@ -770,3 +770,24 @@ assert.equal(smokeComp.experiment.rows.length,7);
 for(const k of ['scienceValidated','safetyValidation','legalApproval','operationalUse'])assert.equal(smokeComp[k],false);
 for(const k of ['approvedWood','approvedProcess','validatedPah4'])assert.equal(smokeComp[k],null);
 for(const x of smokeComp.experiment.rows){assert.ok(woods05.woodCandidates.some(w=>w.id===x.woodId));assert.equal(x.operationalUse,false);assert.equal(x.n,3);assert.ok(x.pah4Mean>=x.bapMean&&x.pah4SD>=0);}
+
+
+// 12A.05.02B: bibliographic correction and limited evidence must not imply fuel approval.
+const smokeB=JSON.parse(fs.readFileSync('data/research/smoking-studies-evidence-12a05.json','utf8'));
+assert.equal(smokeB.stage,'12A.05.02B');
+assert.equal(smokeB.sources.length,9);assert.equal(smokeB.studySummaries.length,7);
+assert.equal(smokeB.odourDescriptors.length,5);assert.equal(smokeB.woodEvidenceCoverage.length,22);
+for(const k of ['scienceValidated','safetyValidation','legalApproval','operationalUse'])assert.equal(smokeB[k],false);
+for(const k of ['approvedWood','approvedProcess','validatedPah4','validatedSensoryIntensity','validatedSmokeTime','validatedSmokeTemperature','validatedShelfLife'])assert.equal(smokeB[k],null);
+const sourceB=new Set(smokeB.sources.map(x=>x.id));assert.equal(sourceB.size,9);
+for(const s of smokeB.sources)assert.ok(s.url.startsWith('https://')&&s.access&&s.limit);
+for(const x of smokeB.studySummaries){assert.ok(sourceB.has(x.sourceId)&&x.matrix&&x.variables.length&&x.outcomes.length&&x.notComparableTo.length);assert.equal(x.safetyValidation,false);}
+for(const x of smokeB.odourDescriptors){assert.ok(x.compound&&x.plainDescriptors.length&&x.certainty);assert.equal(x.measuredInProject,null);for(const ref of x.sourceIds)assert.ok(sourceB.has(ref));}
+const allWoodIds=new Set(woods05.woodCandidates.map(x=>x.id));assert.equal(allWoodIds.size,22);
+for(const x of smokeB.woodEvidenceCoverage){assert.ok(allWoodIds.has(x.woodId));assert.equal(x.validatedUse,false);assert.equal(x.knownPAH4ForOtherProducts,null);assert.equal(x.sensoryIntensity,null);}
+assert.equal(new Set(smokeB.woodEvidenceCoverage.map(x=>x.woodId)).size,22);
+assert.ok(smokeB.unretrievedSupplementaryTables.includes('S6'));
+assert.equal(woods05.sources.find(x=>x.id==='PAH_WOOD_2013').authors,'Hitzel, Pöhlmann, Schwägele, Speer & Jira (2013)');
+assert.ok(fs.readFileSync('docs/AUDITORIA-12A-05-02B.md','utf8').includes('35–55%'));
+assert.ok(fs.readFileSync('docs/MARCO-12A-05.md','utf8').includes('12A.05.02C'));
+console.log('12A.05.02B: corrected author, 7 distinct studies, 22 audited woods, 5 sensory descriptors, no approvals');

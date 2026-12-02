@@ -17,11 +17,13 @@
     {
       "id": "PAH_WOOD_2013",
       "year": 2013,
-      "authors": "Pöhlmann e colaboradores",
+      "authors": "Hitzel, Pöhlmann, Schwägele, Speer & Jira (2013)",
       "url": "https://pubmed.ncbi.nlm.nih.gov/23561196/",
       "type": "primary_meat_smoking",
-      "locator": "51 experimentos, madeiras de carvalho, álamo, hickory, abeto, abeto-vermelho, amieiro e faia; bagas de zimbro são aditivo à fumaça, não madeira de zimbro",
-      "limit": "Resultados de experimentos de fumar carnes, sem certificação universal por espécie."
+      "locator": "Resumo PubMed PMID 23561196: 51 experimentos; madeira de carvalho, álamo, hickory, spruce, fir, alder, beech e mistura de especiarias; álamo e hickory apresentaram HAP 35–55% inferiores à faia nas condições testadas",
+      "limit": "A conclusão do artigo é relativa ao experimento, não adequação universal de espécie nem procedimento.",
+      "title": "Polycyclic aromatic hydrocarbons (PAH) and phenolic substances in meat products smoked with different types of wood and smoking spices",
+      "doi": "10.1016/j.foodchem.2013.02.011"
     },
     {
       "id": "MERLO_2020",
