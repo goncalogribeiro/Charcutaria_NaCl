@@ -647,6 +647,36 @@
       "legalApproval": false,
       "operationalUse": false,
       "synergyValidated": false
+    },
+    {
+      "id": "BR-ALMEIDA-2024-VOLATILES",
+      "author": "Almeida, M. A.; Fadda, S. G.; Sentandreu Vicente, M. A.; Montes Villanueva, N. D.; Pinto, J. S. S.; Contreras Castillo, C. J.",
+      "year": 2024,
+      "title": "Study of the volatile compounds of dry fermented sausage with salt reduction and its relationship with sensory acceptance",
+      "doi": "10.1186/s43014-024-00236-6",
+      "url": "https://link.springer.com/article/10.1186/s43014-024-00236-6",
+      "country": "Brazil",
+      "matrix": "salame tipo italiano fermentado, seis tratamentos de sais cloretos",
+      "form": "substituição parcial de NaCl por KCl e CaCl2; especiarias não isoladas como fatores",
+      "ingredients": [],
+      "additionalPlants": [],
+      "evidenceType": "process_matrix_confounder",
+      "sensoryMethod": "consumidores potenciais, seis amostras monádicas, quadrado latino, 5 min entre amostras; ANOVA de três vias",
+      "findings": "Relação observacional entre razão de aldeídos (hexanal/3-metilbutanal) e aceitação de salame com diferentes proporções de sais. Estudo desenvolvido na ESALQ/USP, com colaboradores internacionais.",
+      "locator": "Abstract; Materials and methods (Salamis, sensory analysis, statistical analysis); Affiliations/Contributions",
+      "limits": "Não é experimento de especiaria isolada. O marcador volátil proposto é contextual e não define aceitação universal. KCl/CaCl2 não reproduzem fórmula NaCl exclusiva; nenhum limiar de aw, pH, conservação ou validação de perigo extrapolável.",
+      "productIds": [
+        "suina-salame"
+      ],
+      "directCatalogProductEvidence": false,
+      "sourceType": "peer_reviewed_salt_matrix_study",
+      "verificationStatus": "publisher_html_full_text_checked",
+      "researchLocationConfirmed": "Piracicaba, São Paulo, Brasil",
+      "scienceValidated": false,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false,
+      "synergyValidated": false
     }
   ],
   "excludedExtrapolations": [
@@ -663,7 +693,7 @@
   "legalApproval": false,
   "operationalUse": false,
   "scienceValidated": false,
-  "nextAction": "Conferir autores e DOI ausentes, ampliar leitura integral sobre pápricas, mostardas, alhos, cítricos e feno-grego, e completar busca internacional com recorte sistemático sem prometer exaustividade.",
+  "nextAction": "Revisar por texto integral as 37 especiarias; atribuir evidência estrangeira por espécie e forma, completar metadados dos seis registros internacionais prévios; não inferir sinergia ou segurança por presença de voláteis.",
   "searchRounds": [
     {
       "id": "BR-ROUND-01",
@@ -684,6 +714,10 @@
     {
       "id": "BR-ROUND-05",
       "description": "Pesquisa dirigida de extrato de Capsicum baccatum em linguiça; extrato fermentado de aipo/nitrito; condimentos constantes em linguiça com corantes. Estudos de formas não equivalentes mantidos sem promoção."
+    },
+    {
+      "id": "BR-ROUND-06",
+      "description": "Almeida et al. (2024), salame e voláteis, com método e origem brasileira confirmados; estudo de matriz/sais, não de especiaria isolada."
     }
   ]
 }

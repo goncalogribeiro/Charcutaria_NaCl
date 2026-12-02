@@ -1017,3 +1017,6 @@ execFileSync(process.execPath,['tests/check-spice-gap-reconciliation-12a03.cjs']
 
 // 12A.03.02-E: verify form/taxon crosswalk and indirect-plant-nitrite protection.
 execFileSync(process.execPath,['tests/check-spice-form-crosswalk-12a03.cjs'],{stdio:'inherit'});
+
+// 12A.03.02-F: distinguish sensory profile, hedonic preference, interactions, volatiles and safety.
+execFileSync(process.execPath,['tests/check-harmonization-sensory-gates-12a03.cjs'],{stdio:'inherit'});

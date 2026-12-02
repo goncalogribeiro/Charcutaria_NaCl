@@ -3,7 +3,7 @@
   "stage": "12A.03.02",
   "status": "research_only",
   "searchDate": "2026-12-01",
-  "scope": "targeted_international_screening_not_exhaustive",
+  "scope": "extended_targeted_international_primary_study_screening_not_exhaustive",
   "sources": [
     {
       "id": "INT-WOJCIAK-DOLATOWSKI-2016",
@@ -210,9 +210,140 @@
       "legalApproval": false,
       "operationalUse": false,
       "scienceValidated": false
+    },
+    {
+      "id": "INT-SUSTAINABLE-SALAMI-2023",
+      "author": "Autoria completa a conferir na primeira página",
+      "year": 2023,
+      "title": "Sensory Profile and Consumer Liking of Sustainable Salamis Differing in Wild Boar Meat and Seasoning Ingredients Addition",
+      "doi": "10.3390/foods12051089",
+      "url": "https://www.mdpi.com/2304-8158/12/5/1089",
+      "country": "Italy",
+      "publicationVenue": "Foods",
+      "researchInstitution": "Università della Basilicata; execução em Basilicata, Itália",
+      "matrix": "salame cacciatore com javali e suíno em proporções distintas",
+      "ingredientIdentities": [
+        {
+          "catalogName": "Erva-doce",
+          "studiedTaxon": "Foeniculum vulgare (confirmação taxonômica do lote pendente)",
+          "studiedForm": "sementes de erva-doce em mistura com pimenta picante",
+          "matchingPart": true,
+          "matchingCommercialForm": null
+        },
+        {
+          "catalogName": "Pimenta-do-reino",
+          "studiedTaxon": "Piper nigrum",
+          "studiedForm": "pimenta-preta em formulações comparativas",
+          "matchingPart": true,
+          "matchingCommercialForm": null
+        },
+        {
+          "catalogName": "Alho fresco",
+          "studiedTaxon": "Allium sativum (identificação do material no método)",
+          "studiedForm": "dentes de alho macerados em vinho, não alho fresco diretamente adicionado",
+          "matchingPart": true,
+          "matchingCommercialForm": false
+        }
+      ],
+      "evidenceType": "experimental_sensory_comparison",
+      "sensoryMethod": "10 lotes × 3 repetições, análise descritiva com 10 provadores treinados, teste hedônico com 78 consumidores; ANOVA e PCA",
+      "findings": "Salames com pimenta picante e sementes de erva-doce tiveram maior aceitação nos atributos avaliados; aqueles com pimenta-preta isolada obtiveram notas menores naquele conjunto. Matriz e combinações diferiram e consumidores eram da Basilicata.",
+      "locator": "Resumo; 2.1–2.3; 3.2–3.3; Tabelas 4–5; 4 Discussion",
+      "limits": "A maior aceitação de uma combinação NÃO identifica sinergia, pois os fatores temperos e matérias-primas/processo foram combinados. Javali fora do catálogo e preferências culturalmente específicas. Não extrapolar a salame bovino/ovino ou liberação sanitária.",
+      "countryValidatedAgainstAffiliation": true,
+      "verificationStatus": "full_text_reviewed",
+      "scienceValidated": false,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false
+    },
+    {
+      "id": "INT-KOREAN-SEASONINGS-2016",
+      "author": "Kim, Y.-S.; Cho, S.-H.; Kim, J.-H.; Hoa, V.-B.",
+      "year": 2016,
+      "title": "Beneficial Effects of Traditional Seasonings on Quality Characteristics of Fermented Sausages",
+      "doi": null,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4932572/",
+      "country": "South Korea",
+      "publicationVenue": "Asian-Australasian Journal of Animal Sciences",
+      "researchInstitution": "National Institute of Animal Science, Wanju, Republic of Korea",
+      "matrix": "embutido fermentado modelo em seis tratamentos",
+      "ingredientIdentities": [
+        {
+          "catalogName": "Alho fresco",
+          "studiedTaxon": "Allium sativum",
+          "studiedForm": "alho fresco moído (tabela de tratamentos)",
+          "matchingPart": true,
+          "matchingCommercialForm": null
+        },
+        {
+          "catalogName": "Pimenta-calabresa",
+          "studiedTaxon": "Capsicum sp. cultivar a conferir",
+          "studiedForm": "pimentas verdes/vermelhas de ardência média/alta moídas; não flocos de calabresa",
+          "matchingPart": true,
+          "matchingCommercialForm": false
+        }
+      ],
+      "evidenceType": "experimental_sensory_comparison",
+      "sensoryMethod": "seis tratamentos, controle e cinco temperos independentes (1% cada, nível experimental), Tabela 6 compara aroma, gosto, cor e aceitação; método e escala a revisar",
+      "findings": "No sistema testado, alho moído e algumas formulações com pimenta apresentaram atributos sensoriais superiores ao controle, sem prova de combinação sinérgica; os tratamentos não constituem receitas operacionais.",
+      "locator": "Abstract; Materials and Methods; Results: Effect on sensory traits, Table 6",
+      "limits": "Não comparar diretamente tempero coreano com pimenta-calabresa comercial brasileira; cultivar, ingrediente e forma divergem. Nitrito e pH/aw do estudo não podem ser substituídos por NaCl; não importar níveis experimentais como doses recomendadas.",
+      "countryValidatedAgainstAffiliation": true,
+      "verificationStatus": "full_text_reviewed",
+      "scienceValidated": false,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false
+    },
+    {
+      "id": "INT-GALICIAN-CHORIZO-2025",
+      "author": null,
+      "year": 2025,
+      "title": "Spices affect the biochemical events taking place during the manufacture of Galician chorizo sausage",
+      "doi": null,
+      "url": "https://www.sciencedirect.com/science/article/pii/S0023643825000064",
+      "country": null,
+      "publicationVenue": "LWT - Food Science and Technology",
+      "researchInstitution": null,
+      "matrix": "chouriço galego fermentado/maturado",
+      "ingredientIdentities": [
+        {
+          "catalogName": "Páprica doce",
+          "studiedTaxon": "Capsicum spp. a conferir",
+          "studiedForm": "páprica doce base",
+          "matchingPart": true,
+          "matchingCommercialForm": null
+        },
+        {
+          "catalogName": "Alho",
+          "studiedTaxon": "Allium sativum",
+          "studiedForm": "alho adicional ao tratamento com páprica doce",
+          "matchingPart": true,
+          "matchingCommercialForm": null
+        },
+        {
+          "catalogName": "Orégano",
+          "studiedTaxon": "Origanum vulgare a conferir",
+          "studiedForm": "orégano adicional ao tratamento com páprica doce",
+          "matchingPart": true,
+          "matchingCommercialForm": null
+        }
+      ],
+      "evidenceType": "experimental_sensory_comparison",
+      "sensoryMethod": "cinco grupos de formulação em triplicata (resumo indexado); métodos e resultados completos não acessados",
+      "findings": "Resumo indexado relata comparações de páprica doce isolada, páprica doce + picante, + alho, + orégano e combinação com os três; sem diferenças nos indicadores de oxidação referidos no resumo.",
+      "locator": "Publisher abstract/search indexing only; full text blocked by 403",
+      "limits": "Desenho de formulações não é automaticamente fatorial completo; não calcular sinergia; resultados sensoriais quantitativos, identidade e país de pesquisa não verificados. Sem inferência de segurança.",
+      "countryValidatedAgainstAffiliation": false,
+      "verificationStatus": "publisher_abstract_only_full_text_blocked",
+      "scienceValidated": false,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false
     }
   ],
-  "sourceCount": 6,
+  "sourceCount": 9,
   "countryRule": "publication_venue_country_does_not_determine_research_origin",
   "promotedAssociations": [],
   "approvedDosages": [],
