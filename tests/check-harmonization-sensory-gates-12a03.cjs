@@ -12,7 +12,8 @@ for(const id of ['INT-SUSTAINABLE-SALAMI-2023','INT-KOREAN-SEASONINGS-2016','INT
 assert.equal(i.sourceCount,i.sources.length);
 assert.ok(i.sources.length>=9);
 assert.equal(i.sources.find(x=>x.id==='INT-GALICIAN-CHORIZO-2025').country,'Spain');
-assert.equal(i.sources.find(x=>x.id==='INT-GALICIAN-CHORIZO-2025').verificationStatus,'university_bibliography_and_publisher_abstract_checked_full_text_not_reviewed');
+assert.equal(i.sources.find(x=>x.id==='INT-GALICIAN-CHORIZO-2025').verificationStatus,'uploaded_primary_pdf_all_11_pages_read');
+assert.equal(i.sources.find(x=>x.id==='INT-GALICIAN-CHORIZO-2025').evidenceProvenance.publisherFullTextRead,true);
 for(const s of i.sources)for(const part of s.ingredientIdentities)assert.ok(ids.has(part.catalogName),'unknown spice '+part.catalogName);
 const al=b.evidenceRecords.find(x=>x.id==='BR-ALMEIDA-2024-VOLATILES');assert.ok(al);assert.deepEqual(al.ingredients,[]);assert.equal(al.directCatalogProductEvidence,false);
 for(const x of [g,i]){for(const k of ['scienceValidated','safetyValidation','legalApproval','operationalUse'])assert.equal(x[k],false);assert.deepEqual(x.promotedAssociations,[]);assert.deepEqual(x.approvedDosages,[]);}

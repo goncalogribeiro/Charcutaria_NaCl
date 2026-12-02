@@ -15,7 +15,7 @@
     "fullTextRead": true
   },
   "design": {
-    "speciesMatrix": "suína: pernil/paleta e gordura dorsal (denominação inglesa do artigo: lean shoulder / pork back fat)",
+    "speciesMatrix": "suína: carne magra de paleta e gordura dorsal (termos originais: lean shoulder / pork back fat)",
     "replicatesPerBatch": 3,
     "samplingDays": [
       0,
