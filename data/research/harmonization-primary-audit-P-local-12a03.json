@@ -1,0 +1,84 @@
+{
+  "stage": "12A.03.03-P",
+  "records": [
+    {
+      "sourceId": "BR-BUSATTA-2007",
+      "sourceUrl": "https://www.scielo.br/j/bjm/a/4ydfrHj4y5hZFrDQnFCHq8n/",
+      "additionalSourceUrl": "https://www.academia.edu/5764773/Evaluation_of_Origanum_vulgare_essential_oil_as_antimicrobial_agent_in_sausage",
+      "sourceLocator": "Sensory analysis; Table 5 (article copy); chemical composition",
+      "details": {
+        "panelSize": 30,
+        "panelRecruitment": "graduate students",
+        "method": "difference from control",
+        "scale": [
+          1,
+          9
+        ],
+        "anchors": {
+          "1": "extremely worse",
+          "5": "equal",
+          "9": "extremely better"
+        },
+        "statistics": "ANOVA and Dunnett",
+        "means": [
+          5.58,
+          4.18,
+          3.08,
+          2.58,
+          1.98
+        ],
+        "groups": [
+          "a",
+          "ab",
+          "b",
+          "bc",
+          "c"
+        ],
+        "treatments": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E"
+        ],
+        "chromatographicAreaPercent": {
+          "terpinen-4-ol": 21.43,
+          "gamma-terpinene": 12.32,
+          "carvacrol": 11.67,
+          "thymol": 9.45
+        },
+        "limitations": "Not consumer hedonic; grouping convention requires caution; no transfer to dried herb."
+      },
+      "sourceSpecificSensoryReviewComplete": false,
+      "safetyValidation": false,
+      "synergyConfirmed": false,
+      "approvedDosages": []
+    },
+    {
+      "sourceId": "BR-MATOS-2015",
+      "sourceUrl": "https://www.scielo.br/scielo.php?pid=S1981-67232015000400322&script=sci_arttext",
+      "sourceLocator": "Table 2",
+      "details": {
+        "constantIngredients": [
+          "NaCl",
+          "curing salt",
+          "white pepper powder",
+          "onion",
+          "dehydrated garlic"
+        ],
+        "experimentalFactor": "vitamin C form or absence",
+        "allTreatmentsCured": true,
+        "individualSpiceInference": false
+      },
+      "sourceSpecificSensoryReviewComplete": false,
+      "safetyValidation": false,
+      "synergyConfirmed": false,
+      "approvedDosages": []
+    }
+  ],
+  "pending": [
+    "Kawski Table 2 numeric cells not retrieved",
+    "Brazilian metadata consolidation",
+    "international audit"
+  ]
+}

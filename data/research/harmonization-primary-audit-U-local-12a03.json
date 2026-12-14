@@ -1,0 +1,114 @@
+{
+  "stage": "12A.03.03-U",
+  "records": [
+    {
+      "sourceId": "INT-ORANGE-REDUCING-2025",
+      "author": "Bae et al. (2025)",
+      "doi": "10.3390/foods14081397",
+      "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12027098/",
+      "sourceLocator": "abstract",
+      "details": {
+        "scope": "abstract",
+        "nitriteSource": "pre-converted Chinese cabbage powder",
+        "residualNitritePpmCitrusGroups": [
+          53.91,
+          54.98
+        ],
+        "residualNitritePpmAscorbateGroups": [
+          29.88,
+          34.16
+        ],
+        "curedPigmentDifferenceSignificant": false,
+        "sensoryEvidence": "not established by abstract",
+        "interpretation": "reducing agent alternative, not nitrite replacement"
+      },
+      "sourceSpecificSensoryReviewComplete": false,
+      "safetyValidation": false,
+      "synergyConfirmed": false,
+      "approvedDosages": []
+    },
+    {
+      "sourceId": "INT-NUTMEG-COOKED-2015",
+      "author": "Šojić et al. (2015)",
+      "doi": "10.1016/j.foodcont.2015.02.007",
+      "sourceUrl": "https://www.sciencedirect.com/science/article/pii/S0956713515000870",
+      "sourceLocator": "abstract and selected excerpts",
+      "details": {
+        "scope": "abstract and selected excerpts",
+        "groups": [
+          "control",
+          "NO1",
+          "NO2"
+        ],
+        "TBARSFinalMgMDAkg": [
+          1.53,
+          1.21,
+          0.95
+        ],
+        "aromaDay45": [
+          4.07,
+          4.21,
+          4.39
+        ],
+        "aromaDay60": [
+          3.25,
+          3.92,
+          4.28
+        ],
+        "panelSize": null,
+        "scale": null,
+        "interpretation": "aroma during storage, not general consumer preference"
+      },
+      "sourceSpecificSensoryReviewComplete": false,
+      "safetyValidation": false,
+      "synergyConfirmed": false,
+      "approvedDosages": []
+    },
+    {
+      "sourceId": "INT-IRAN-ANISE-CHICKEN-2021",
+      "author": "Fathi-Achachlouei et al. (2021)",
+      "doi": "10.1177/1082013220935224",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/32611207/",
+      "sourceLocator": "abstract",
+      "details": {
+        "scope": "abstract",
+        "taxon": "Pimpinella anisum L.",
+        "form": "essential oil in gelatin film",
+        "panelSize": null,
+        "scale": null,
+        "peroxideControl": 5.7,
+        "peroxideHighestTreatment": 6.35,
+        "discrepancy": "abstract claims decrease of chemical parameters but peroxide increases numerically; verify full text",
+        "interpretation": "active packaging, not direct seasoning"
+      },
+      "sourceSpecificSensoryReviewComplete": false,
+      "safetyValidation": false,
+      "synergyConfirmed": false,
+      "approvedDosages": []
+    },
+    {
+      "sourceId": "INT-TURKEY-TARRAGON-2019",
+      "author": "Kirkin et al. (2019)",
+      "doi": "10.3934/agrfood.2019.2.244",
+      "sourceUrl": "https://www.aimspress.com/article/doi/10.3934/agrfood.2019.2.244",
+      "sourceLocator": "abstract",
+      "details": {
+        "scope": "abstract",
+        "form": "hydrodistilled fresh leaf essential oil",
+        "methods": [
+          "hedonic",
+          "triangle"
+        ],
+        "panelSize": null,
+        "scale": null,
+        "result": "higher spiciness; lower flavor and overall acceptance than control; triangle significant",
+        "interpretation": "negative sensory evidence limited to tested oil formulation"
+      },
+      "sourceSpecificSensoryReviewComplete": false,
+      "safetyValidation": false,
+      "synergyConfirmed": false,
+      "approvedDosages": []
+    }
+  ],
+  "promotedAssociations": []
+}

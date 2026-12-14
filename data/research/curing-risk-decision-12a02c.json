@@ -1,0 +1,653 @@
+{
+  "schemaVersion": 1,
+  "stage": "12A.02C.03",
+  "asOf": "2026-12-01",
+  "baselineCommit": "404d7a6fe90e510cf240bf6bf4f78d68e3e1e720",
+  "status": "first_pass_documentary_risk_matrix_no_formulation_authority",
+  "scope": "hypotheses_and_blocking_questions_only",
+  "sources": [
+    {
+      "id": "BR_MAPA_IN92",
+      "author": "MAPA",
+      "year": 2020,
+      "title": "IN 92/2020, charque, carne salgada curada dessecada e miúdos",
+      "url": "https://www.gov.br/agricultura/pt-br/assuntos/inspecao/produtos-animal/legislacao/IN922020RTCharqueCarneSalgadaMidoSalgado.pdf",
+      "locator": "arts. 2º, 4º, 14 e 16, reexaminados no dossiê 02C.02",
+      "access": "official_PDF_selected_articles_reviewed_in_prior_phase",
+      "limit": "RTIQ por identidade, não comprova método de produção ou dose; alterações posteriores a confirmar."
+    },
+    {
+      "id": "BR_MAPA_IN22",
+      "author": "MAPA",
+      "year": 2000,
+      "title": "IN 22/2000, copa, presuntos crus e salames",
+      "url": "https://www.gov.br/agricultura/pt-br/assuntos/inspecao/produtos-animal/legislacao/IN222000RTsalamesalaminhocopaprescrupresparmalingcolpepperoni.pdf/@@download/file",
+      "locator": "Anexos I, III, IV e V, com ressalvas documentadas em 02C.02",
+      "access": "official_PDF_selected_annexes_reviewed_in_prior_phase",
+      "limit": "Não extrapolar requisitos entre copa, presunto cru, Parma e salame."
+    },
+    {
+      "id": "BR_ANVISA_IN211",
+      "author": "Anvisa",
+      "year": 2023,
+      "title": "IN 211/2023, aditivos autorizados por categorias",
+      "url": "https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&cod_menu=9431&cod_modulo=310&link=S&numeroAto=00000211&orgao=DC%2FANVISA%2FMS&seqAto=000&tipo=INM&valorAno=2023",
+      "locator": "Anexo III classes 08.2.1.2 e 08.2.2.1, INS 249–252; consulta por categoria",
+      "access": "official_HTML_selected_sections_and_search_index",
+      "limit": "Alterações e vigência por produto ainda não inteiramente reconciliadas; limites não são doses de formulação."
+    },
+    {
+      "id": "BR_ANVISA_RDC778",
+      "author": "Anvisa",
+      "year": 2023,
+      "title": "RDC 778/2023, condições gerais para aditivos",
+      "url": "https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&codTipo=&cod_menu=1696&cod_modulo=134&desItem=&desItemFim=&numeroAto=00000778&orgao=RDC%2FDC%2FANVISA%2FMS&pesquisa=true&seqAto=000&tipo=RDC&valorAno=2023",
+      "locator": "disposições gerais, condições de emprego de aditivos",
+      "access": "official_HTML_relevant_sections",
+      "limit": "Presença em lista não representa obrigação universal, eficiência ou aceite individual."
+    },
+    {
+      "id": "US_FSIS_GUIDE",
+      "author": "USDA-FSIS",
+      "year": 2023,
+      "title": "Ready-to-Eat Fermented, Salt-Cured, and Dried Products Guideline",
+      "url": "https://fsistraining.fsis.usda.gov/pluginfile.php/34201/mod_resource/content/1/FSIS%20Ready-to-Eat%20Fermented%2C%20Salt-Cured%2C%20and%20Dried%20Products%20Guideline%20.pdf",
+      "locator": "guia integral como referência; pp. selecionadas inspecionadas visualmente em 02E.03 e 02C.01, sem leitura integral nesta rodada",
+      "access": "official_PDF_previous_visual_and_text_selected_sections",
+      "limit": "Critérios de validação EUA não transferidos automaticamente para produtos ou legislação brasileiros."
+    },
+    {
+      "id": "FAO_PRESERVATION",
+      "author": "FAO",
+      "year": null,
+      "title": "Manual on simple methods of meat preservation",
+      "url": "https://www.fao.org/4/x6932e/X6932E02.htm",
+      "locator": "trechos secagem e cura: combinação de nitrito com baixa temperatura e/ou baixa aw",
+      "access": "official_HTML_excerpt_read",
+      "limit": "Tecnologia geral, não ensaio de formulação nem demonstração de segurança de processo."
+    },
+    {
+      "id": "FAO_QUALITY",
+      "author": "FAO",
+      "year": null,
+      "title": "Manual on simple methods of meat preservation, quality and storage",
+      "url": "https://www.fao.org/4/x6932e/X6932E05.htm",
+      "locator": "seção qualidade: históricos de processo, aw, pH, sal e ingredientes de cura",
+      "access": "official_HTML_excerpt_read",
+      "limit": "Não derivar um critério suficiente de uma medida ao final."
+    },
+    {
+      "id": "CFIA_2020",
+      "author": "Canadian Food Inspection Agency",
+      "year": 2020,
+      "title": "Preventive control recommendations for manufacturing fermented and dried meat products",
+      "url": "https://inspection.canada.ca/en/food-safety-industry/preventive-control-plans/controls-food/meat/fermented-and-dried",
+      "locator": "seções de fermentação, prevenção de botulismo e estabilidade",
+      "access": "official_HTML_relevant_sections",
+      "limit": "Parâmetros quantitativos canadenses não são prescrições brasileiras ou prova de validação."
+    },
+    {
+      "id": "FSIS_FEDERAL_REGISTER_2023",
+      "author": "USDA-FSIS",
+      "year": 2023,
+      "title": "Availability of FSIS Ready-to-Eat Fermented, Salt-Cured, and Dried Products Guideline",
+      "url": "https://www.federalregister.gov/documents/2023/05/05/2023-09614/availability-of-fsis-ready-to-eat-fermented-salt-cured-and-dried-products-guideline",
+      "locator": "publicação de 05/05/2023, discussão sobre sensibilidade diferente de patógenos a fermentação/secagem",
+      "access": "official_US_publication_search_excerpt",
+      "limit": "Comparação de patógenos não fornece letalidade para produto particular."
+    }
+  ],
+  "strategies": [
+    {
+      "id": "C0",
+      "description": "Estratégia de cura não validada para a variante; somente registro documental",
+      "containsIntentionallyAddedNitriteOrNitrate": null,
+      "isFormulation": false,
+      "evidenceStatus": "unvalidated",
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false
+    },
+    {
+      "id": "C1",
+      "description": "Candidato NaCl sem nitrito/nitrato intencional, somente quando identidade permitir e controle de perigos for demonstrado",
+      "containsIntentionallyAddedNitriteOrNitrate": false,
+      "isFormulation": false,
+      "evidenceStatus": "candidate_not_validated",
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false
+    },
+    {
+      "id": "C2",
+      "description": "Candidato de cura convencional com nitrito e/ou nitrato, isolados ou em combinação, condicionado ao RTIQ, Anvisa e comprovação de segurança.",
+      "containsIntentionallyAddedNitriteOrNitrate": true,
+      "isFormulation": false,
+      "evidenceStatus": "candidate_not_validated",
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false
+    },
+    {
+      "id": "C3",
+      "description": "Candidato de cura indireta via fonte vegetal de nitrato/nitrito; não é ausência de agentes de cura, exige conversão, análise e conformidade própria.",
+      "containsIntentionallyAddedNitriteOrNitrate": true,
+      "isFormulation": false,
+      "evidenceStatus": "candidate_not_validated",
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false
+    },
+    {
+      "id": "C4",
+      "description": "Candidato baseado em outras barreiras de conservação (isoladas ou combinadas com cura), com evidência específica por processo/perigo; não dispensa agente obrigatório em RTIQ.",
+      "containsIntentionallyAddedNitriteOrNitrate": null,
+      "isFormulation": false,
+      "evidenceStatus": "candidate_not_validated",
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false
+    }
+  ],
+  "hazards": [
+    {
+      "id": "H-BOT",
+      "name": "Clostridium botulinum, esporos e neurotoxina",
+      "events": [
+        "spore_survival",
+        "outgrowth",
+        "toxinogenesis"
+      ],
+      "barriers": [
+        "curing_agents_where_legally_justified",
+        "water_activity",
+        "water_phase_salt",
+        "pH",
+        "time_temperature",
+        "packaging"
+      ],
+      "sources": [
+        "US_FSIS_GUIDE",
+        "CFIA_2020",
+        "FAO_PRESERVATION"
+      ],
+      "blockingQuestion": "Há comprovação para ausência de toxinogênese durante toda a trajetória, inclusive com embalagem de baixo oxigênio?",
+      "limitation": "Condição final inibitória não atesta ausência de toxina produzida anteriormente."
+    },
+    {
+      "id": "H-STA",
+      "name": "Staphylococcus aureus e enterotoxina",
+      "events": [
+        "growth",
+        "enterotoxin_formation",
+        "toxin_persistence"
+      ],
+      "barriers": [
+        "hygiene",
+        "time_temperature",
+        "acidification_trajectory",
+        "water_activity"
+      ],
+      "sources": [
+        "US_FSIS_GUIDE",
+        "FAO_QUALITY"
+      ],
+      "blockingQuestion": "Condições iniciais e cinética de acidificação/secagem evitam produção de enterotoxina?",
+      "limitation": "A inativação posterior de células não garante destruição de enterotoxina pré-formada."
+    },
+    {
+      "id": "H-SAL",
+      "name": "Salmonella spp.",
+      "events": [
+        "survival",
+        "insufficient_lethality"
+      ],
+      "barriers": [
+        "validated_lethality",
+        "process_history",
+        "postprocess_hygiene"
+      ],
+      "sources": [
+        "US_FSIS_GUIDE",
+        "FSIS_FEDERAL_REGISTER_2023"
+      ],
+      "blockingQuestion": "A redução necessária foi demonstrada por fonte e parâmetros para a matriz e a geometria reais?",
+      "limitation": "Secagem e salga não são automaticamente tratamento letal."
+    },
+    {
+      "id": "H-STEC",
+      "name": "Escherichia coli STEC",
+      "events": [
+        "survival",
+        "insufficient_lethality"
+      ],
+      "barriers": [
+        "validated_lethality",
+        "supplier_hazard_control",
+        "process_history"
+      ],
+      "sources": [
+        "US_FSIS_GUIDE",
+        "FSIS_FEDERAL_REGISTER_2023"
+      ],
+      "blockingQuestion": "O suporte científico é específico para carne bovina, produto moído e tolerância de STEC?",
+      "limitation": "Controle de Salmonella não comprova automaticamente redução equivalente de STEC."
+    },
+    {
+      "id": "H-LIS",
+      "name": "Listeria monocytogenes",
+      "events": [
+        "survival",
+        "recontamination",
+        "growth_during_storage"
+      ],
+      "barriers": [
+        "process_lethality",
+        "hygiene",
+        "packaging",
+        "refrigeration_where_required"
+      ],
+      "sources": [
+        "US_FSIS_GUIDE",
+        "FSIS_FEDERAL_REGISTER_2023"
+      ],
+      "blockingQuestion": "A prevenção de recontaminação após a última etapa letal e o armazenamento estão demonstrados?",
+      "limitation": "Vácuo e refrigeração não esterilizam."
+    },
+    {
+      "id": "H-CP",
+      "name": "Clostridium perfringens",
+      "events": [
+        "spore_survival",
+        "outgrowth_during_cooling_or_stabilization"
+      ],
+      "barriers": [
+        "validated_cooling",
+        "time_temperature",
+        "hygiene"
+      ],
+      "sources": [
+        "US_FSIS_GUIDE"
+      ],
+      "blockingQuestion": "Há histórico de estabilização validado em produto que recebe calor?",
+      "limitation": "Temperatura final isolada não valida estabilização."
+    },
+    {
+      "id": "H-TRI",
+      "name": "Trichinella spp. quando aplicável",
+      "events": [
+        "parasite_survival"
+      ],
+      "barriers": [
+        "verified_origin",
+        "validated_parasite_inactivation",
+        "cooking_if_required"
+      ],
+      "sources": [
+        "US_FSIS_GUIDE"
+      ],
+      "blockingQuestion": "Origem e tratamento legal/científico específico para o parasita foram comprovados?",
+      "limitation": "Não deduzir inativação por uma salga ou secagem genérica."
+    }
+  ],
+  "variants": [
+    {
+      "id": "V-CHARQUE",
+      "identity": "charque",
+      "species": "bovina/outra espécie legalmente declarada",
+      "structure": "peça ou corte",
+      "consumerUse": "cocção e uso devem ser verificados para a variante",
+      "rtiq": "IN 92/2020 arts. 2º e 4º",
+      "curingLegalPosition": "not_mandatory_in_ingredient_list",
+      "candidateStrategies": [
+        "C1",
+        "C4"
+      ],
+      "hazardIds": [
+        "H-SAL",
+        "H-STEC",
+        "H-STA",
+        "H-BOT"
+      ],
+      "specificGates": [
+        "distinção de carne salgada curada dessecada",
+        "difusão salina e atividade de água medidas quando a alegação depender",
+        "controle da cadeia de origem, secagem e embalagem"
+      ],
+      "sources": [
+        "BR_MAPA_IN92",
+        "BR_ANVISA_IN211",
+        "FAO_PRESERVATION",
+        "US_FSIS_GUIDE"
+      ],
+      "notes": "C2 é apenas hipótese a verificar legalmente; a presença em lista de aditivos não autoriza uso em charque automaticamente. C2/C3 são cenários separados de pesquisa, sem autorização presumida pelo RTIQ.",
+      "separatelyInvestigatedAlternatives": [
+        "C2",
+        "C3"
+      ]
+    },
+    {
+      "id": "V-JERKED",
+      "identity": "carne salgada curada dessecada / jerked beef se bovina",
+      "species": "bovina/outra legalmente admitida",
+      "structure": "peça ou corte",
+      "consumerUse": "condição real a verificar",
+      "rtiq": "IN 92/2020 arts. 14 e 16",
+      "curingLegalPosition": "curing_agents_mandatory_for_identity",
+      "candidateStrategies": [
+        "C2"
+      ],
+      "hazardIds": [
+        "H-BOT",
+        "H-STA",
+        "H-SAL",
+        "H-STEC"
+      ],
+      "specificGates": [
+        "agente de cura previsto no RTIQ",
+        "composição efetiva e função INS",
+        "sal na fase aquosa e histórico de temperatura/aw",
+        "ausência de dose legal aprovada por analogia"
+      ],
+      "sources": [
+        "BR_MAPA_IN92",
+        "BR_ANVISA_IN211",
+        "US_FSIS_GUIDE"
+      ],
+      "notes": "C1 não é alternativa automaticamente conforme para a identidade legal; C4 envolvendo vegetal permanece condicionada a classificação regulatória própria. C3 não supre automaticamente exigência legal de agente de cura; C4 é complementar ou depende de autorização expressa.",
+      "separatelyInvestigatedAlternatives": [
+        "C3",
+        "C4"
+      ]
+    },
+    {
+      "id": "V-COPA",
+      "identity": "copa",
+      "species": "suína",
+      "structure": "músculo inteiro",
+      "consumerUse": "RTE somente com processo validado",
+      "rtiq": "IN 22/2000 anexo I 4.1.1",
+      "curingLegalPosition": "nitrite_or_nitrate_mandatory_for_identity",
+      "candidateStrategies": [
+        "C2"
+      ],
+      "hazardIds": [
+        "H-BOT",
+        "H-STA",
+        "H-SAL",
+        "H-LIS"
+      ],
+      "specificGates": [
+        "agente de cura do RTIQ",
+        "difusão do sal e agente na seção central",
+        "letalidade e prevenção de contaminação posterior"
+      ],
+      "sources": [
+        "BR_MAPA_IN22",
+        "BR_ANVISA_IN211",
+        "US_FSIS_GUIDE"
+      ],
+      "notes": "C1 sem nitrito/nitrato intencional não é automaticamente compatível com denominação copa. C3 não supre automaticamente exigência legal de agente de cura; C4 é complementar ou depende de autorização expressa.",
+      "separatelyInvestigatedAlternatives": [
+        "C3",
+        "C4"
+      ]
+    },
+    {
+      "id": "V-SALAME",
+      "identity": "salame",
+      "species": "suína/bovina conforme variante",
+      "structure": "moída/embutida",
+      "consumerUse": "RTE somente com processo validado",
+      "rtiq": "IN 22/2000 anexo V 4.1.1 e alterações",
+      "curingLegalPosition": "nitrite_or_nitrate_mandatory_for_identity",
+      "candidateStrategies": [
+        "C2"
+      ],
+      "hazardIds": [
+        "H-BOT",
+        "H-STA",
+        "H-SAL",
+        "H-STEC",
+        "H-LIS"
+      ],
+      "specificGates": [
+        "agente de cura e categoria Anvisa",
+        "fermentação e trajetória de pH",
+        "culturas e nitrato quando aplicáveis",
+        "uniformidade do embutido",
+        "letalidade específica para Salmonella e STEC onde pertinente"
+      ],
+      "sources": [
+        "BR_MAPA_IN22",
+        "BR_ANVISA_IN211",
+        "CFIA_2020",
+        "US_FSIS_GUIDE"
+      ],
+      "notes": "Nitrato requer mecanismo de redução pertinente; não atribuir letalidade ao pH final isoladamente. C3 não supre automaticamente exigência legal de agente de cura; C4 é complementar ou depende de autorização expressa.",
+      "separatelyInvestigatedAlternatives": [
+        "C3",
+        "C4"
+      ]
+    },
+    {
+      "id": "V-PARMA",
+      "identity": "presunto tipo Parma",
+      "species": "suína",
+      "structure": "pernil inteiro",
+      "consumerUse": "RTE somente com processo validado",
+      "rtiq": "IN 22/2000 anexo III 4.1.1–4.1.2",
+      "curingLegalPosition": "nitrite_nitrate_optional_in_identity",
+      "candidateStrategies": [
+        "C1",
+        "C2",
+        "C4"
+      ],
+      "hazardIds": [
+        "H-BOT",
+        "H-STA",
+        "H-SAL",
+        "H-LIS"
+      ],
+      "specificGates": [
+        "processo histórico e distribuição centro-superfície",
+        "condições de identidade e agentes opcionais",
+        "medição de aw se segurança depender dela"
+      ],
+      "sources": [
+        "BR_MAPA_IN22",
+        "FAO_PRESERVATION",
+        "US_FSIS_GUIDE"
+      ],
+      "notes": "A opcionalidade no RTIQ não equivale a comprovação de segurança com NaCl exclusivo. C3 exige revisão específica de cura indireta, não é autorização.",
+      "separatelyInvestigatedAlternatives": [
+        "C3"
+      ]
+    },
+    {
+      "id": "V-PRESUNTO-CRU",
+      "identity": "presunto cru",
+      "species": "suína",
+      "structure": "pernil inteiro ou corte",
+      "consumerUse": "RTE somente com processo validado",
+      "rtiq": "IN 22/2000 anexo IV 2.1 e 4.1",
+      "curingLegalPosition": "not_listed_as_mandatory",
+      "candidateStrategies": [
+        "C1",
+        "C2",
+        "C4"
+      ],
+      "hazardIds": [
+        "H-BOT",
+        "H-STA",
+        "H-SAL",
+        "H-LIS"
+      ],
+      "specificGates": [
+        "classificação curado/não curado",
+        "necessidade de barreira anti-botulínica específica",
+        "higiene de superfícies expostas"
+      ],
+      "sources": [
+        "BR_MAPA_IN22",
+        "BR_ANVISA_IN211",
+        "US_FSIS_GUIDE"
+      ],
+      "notes": "Não importar obrigatoriedade de salame ou copa; avaliar RTIQ integral. C3 exige revisão específica de cura indireta, não é autorização.",
+      "separatelyInvestigatedAlternatives": [
+        "C3"
+      ]
+    },
+    {
+      "id": "V-OVINOS",
+      "identity": "manta ovina / Pinnekjøtt",
+      "species": "ovina",
+      "structure": "inteira/costelas com osso",
+      "consumerUse": "Pinnekjøtt exige dessalga e cocção; manta requer avaliação de perecibilidade",
+      "rtiq": null,
+      "curingLegalPosition": "no_specific_brazilian_identity_equivalence_verified",
+      "candidateStrategies": [
+        "C1",
+        "C4"
+      ],
+      "hazardIds": [
+        "H-STA",
+        "H-SAL",
+        "H-BOT",
+        "H-LIS"
+      ],
+      "specificGates": [
+        "enquadramento legal brasileiro",
+        "origem",
+        "cocção quando necessária",
+        "armazenamento e perecibilidade"
+      ],
+      "sources": [
+        "BR_ANVISA_RDC778",
+        "FAO_QUALITY",
+        "US_FSIS_GUIDE"
+      ],
+      "notes": "Candidatos de comparação; não atribuir identidade RTIQ, segurança ambiente ou cura dispensável. Classes C2/C3 ficam em triagem de adequação tecnológica/legal, sem proposta de formulação.",
+      "separatelyInvestigatedAlternatives": [
+        "C2",
+        "C3"
+      ]
+    },
+    {
+      "id": "V-AVES",
+      "identity": "magret / peito de ave com pele e gordura",
+      "species": "aves",
+      "structure": "músculo com pele e gordura",
+      "consumerUse": "desconhecida por variante",
+      "rtiq": null,
+      "curingLegalPosition": "no_specific_brazilian_identity_equivalence_verified",
+      "candidateStrategies": [
+        "C1",
+        "C4"
+      ],
+      "hazardIds": [
+        "H-SAL",
+        "H-LIS",
+        "H-BOT"
+      ],
+      "specificGates": [
+        "enquadramento legal",
+        "difusão e geometria com pele/gordura",
+        "embalagem sob oxigênio reduzido",
+        "letalidade/condição de consumo"
+      ],
+      "sources": [
+        "BR_ANVISA_RDC778",
+        "US_FSIS_GUIDE"
+      ],
+      "notes": "Não transplantar dados de presunto suíno ou presumir RTE. Classes C2/C3 ficam em triagem de adequação tecnológica/legal, sem proposta de formulação.",
+      "separatelyInvestigatedAlternatives": [
+        "C2",
+        "C3"
+      ]
+    }
+  ],
+  "globalGates": [
+    {
+      "id": "G01",
+      "name": "identidade e competência legal",
+      "criterion": "denominação, RTIQ, INS e categoria legal aplicáveis e vigentes",
+      "failingResult": "block_operational_claim"
+    },
+    {
+      "id": "G02",
+      "name": "classificação técnica",
+      "criterion": "espécie, corte, peça inteira/moída, preparado RTE versus cocção",
+      "failingResult": "block_operational_claim"
+    },
+    {
+      "id": "G03",
+      "name": "perigo microbiológico",
+      "criterion": "controle de crescimento, sobrevivência, toxinogênese e/ou letalidade por patógeno e fase",
+      "failingResult": "block_operational_claim"
+    },
+    {
+      "id": "G04",
+      "name": "medições e histórico",
+      "criterion": "amostragem, aw/pH/sal aquoso quando relevantes e trajetória tempo-temperatura",
+      "failingResult": "block_operational_claim"
+    },
+    {
+      "id": "G05",
+      "name": "agente de cura",
+      "criterion": "identidade química, concentração, composição do produto comercial e condições de uso",
+      "failingResult": "block_operational_claim"
+    },
+    {
+      "id": "G06",
+      "name": "embalagem e recontaminação",
+      "criterion": "atmosfera, duração, exposição, higiene, cadeia fria e distribuição",
+      "failingResult": "block_operational_claim"
+    },
+    {
+      "id": "G07",
+      "name": "toxicológico e exposição",
+      "criterion": "nitrito/nitrato, formação potencial de N-nitrosos e método analítico apropriado",
+      "failingResult": "block_operational_claim"
+    }
+  ],
+  "misinterpretationGuards": [
+    "C0_not_nitrite_free_authorization",
+    "C1_candidate_not_safe_NaCl_only",
+    "C2_to_C4_not_dosing_instructions",
+    "optional_RTIQ_not_automatically_safe_without_nitrite",
+    "mandatory_RTIQ_not_sufficient_for_microbiological_validation",
+    "absence_of_growth_not_spore_destruction",
+    "aw_final_not_whole_process_history",
+    "US_or_Canada_limit_not_Brazilian_legal_rule",
+    "vegetable_nitrate_not_nitrite_free_cure",
+    "RTE_different_from_requires_cooking",
+    "C2_conventional_nitrite_or_nitrate_including_combinations",
+    "C3_vegetable_indirect_not_nitrite_free",
+    "C4_other_hurdles_not_permit_omission_of_mandatory_agent"
+  ],
+  "safetyValidation": false,
+  "scienceValidated": false,
+  "legalApproval": false,
+  "operationalUse": false,
+  "approvedRecipe": null,
+  "validatedDose": null,
+  "validatedShelfLife": null,
+  "validatedCriticalLimits": null,
+  "validatedAw": null,
+  "validatedPh": null,
+  "legalProductMapping": null,
+  "approvedCuringStrategy": null,
+  "productSpecificHazardValidation": null,
+  "openQuestions": [
+    "Vincular futuramente variantes reais e 29 produtos históricos/13 candidatos sem alterar o catálogo de pesquisa documental.",
+    "Auditar integralmente disposições vigentes de INS 249–252, inclusive alterações da IN 211/2023.",
+    "Avaliar ensaios científicos específicos de letalidade e de inibição de C. botulinum para cada matriz e histórico.",
+    "Avaliar critérios necessários à caracterização RTE/necessita cocção e riscos de recontaminação por embalagem.",
+    "Abrir 12A.02D com revisão ampla de fontes vegetais, não implantar isoladamente espécies sem análise comparativa.",
+    "Não elaborar orientação operacional até que sejam sanadas as lacunas de equipamento, registro e validação."
+  ],
+  "taxonomySource": "docs/MARCO-ESCOPO-CURA-2026-12-01.md — P34–P50, taxonomia C0–C4",
+  "taxonomyReconciledAt": "2026-12-01",
+  "taxonomyCorrection": "C2 cobre nitrito/nitrato convencional; C3 é cura vegetal indireta; C4 outras barreiras, conforme marco aprovado. Revisão 02C.03 inicial continha divergência de classificação."
+}

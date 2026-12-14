@@ -1,0 +1,28 @@
+'use strict';
+const fs=require('node:fs'),assert=require('node:assert/strict');
+const x=JSON.parse(fs.readFileSync('data/research/galician-chorizo-factorial-estimability-12a03.json','utf8'));
+const pdf=JSON.parse(fs.readFileSync('data/research/galician-chorizo-primary-extraction-12a03.json','utf8'));
+const gates=JSON.parse(fs.readFileSync('data/research/harmonization-sensory-evidence-gates-12a03.json','utf8'));
+const keys=a=>a.join('');
+assert.equal(x.stage,'12A.03.03');assert.equal(x.status,'methodology_preparation_only_not_gate_approved');
+assert.equal(x.sourceSha256,pdf.source.sha256);assert.equal(x.sourcePDFRead,true);
+assert.deepEqual(x.factors,['hotPaprikaPowder','freshGarlicMinced','dehydratedOregano']);
+assert.equal(x.completeFactorialCellCount,8);assert.equal(x.observedCellCount,5);assert.equal(x.missingCellCount,3);
+const observed=x.observedCells.map(y=>keys(y.factors));const missing=x.missingCells.map(y=>keys(y.factors));
+assert.deepEqual(observed,['000','100','010','001','111']);assert.deepEqual(missing,['110','101','011']);
+assert.equal(new Set([...observed,...missing]).size,8);
+const columns=x.fullFactorialDesignMatrixColumns;
+assert.deepEqual(columns,['intercept','H','G','O','HG','HO','GO','HGO']);
+const vectors=x.observedCells.map(({factors:[h,g,o]})=>[1,h,g,o,h*g,h*o,g*o,h*g*o]);
+function rank(arr){const a=arr.map(r=>r.slice());let row=0;for(let col=0;col<a[0].length&&row<a.length;col++){let pivot=row;while(pivot<a.length&&Math.abs(a[pivot][col])<1e-9)pivot++;if(pivot===a.length)continue;[a[row],a[pivot]]=[a[pivot],a[row]];const v=a[row][col];for(let j=col;j<a[0].length;j++)a[row][j]/=v;for(let i=0;i<a.length;i++)if(i!==row){const factor=a[i][col];for(let j=col;j<a[0].length;j++)a[i][j]-=factor*a[row][j];}row++;}return row;}
+assert.equal(rank(vectors),5);assert.ok(rank(vectors)<columns.length);
+assert.equal(x.nonEstimableInteractionParameters.length,4);
+assert.equal(x.qualifyingIndependentBatchReplicatesPerObservedCell,3);
+assert.ok(x.identifiableDescriptiveContrasts.every(c=>c.estimable===true));
+assert.equal(x.results,undefined);
+assert.equal(pdf.results.synergyIdentifiableFromDesign,false);
+for(const k of ['scienceValidated','safetyValidation','legalApproval','operationalUse'])assert.equal(x[k],false);
+assert.equal(x.experimentalDosesApproved,false);assert.equal(x.operationalRecipeApproved,false);
+assert.deepEqual(x.promotedAssociations,[]);assert.deepEqual(x.approvedDosages,[]);
+assert.equal(gates.reviewStatus.inferredSynergyApproved,false);
+console.log('12A.03.02-K: 5/8 treatment cells, design rank 5/8 and no factorial synergy/operational approval');

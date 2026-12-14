@@ -1,0 +1,684 @@
+{
+  "schemaVersion": 1,
+  "sourceCommit": "f22aba253223206cf6ae6d2b57aab31f0f95553e",
+  "status": "field_selection_draft_not_operational",
+  "sources": [
+    {
+      "id": "MAPA1988-CUTS",
+      "url": "https://www.gov.br/agricultura/pt-br/assuntos/inspecao/produtos-animal/legislacao/Por051988padronizacortesbovinos.pdf",
+      "locator": "PDF p.25",
+      "scope": "text and page image verified; historical anatomical reference, legal currency not established"
+    },
+    {
+      "id": "CFIA-BEEF",
+      "url": "https://inspection.canada.ca/en/food-labels/labelling/industry/meat-and-poultry-products/meat-cuts/beef",
+      "locator": "4.3–4.5",
+      "scope": "HTML definitions read"
+    },
+    {
+      "id": "LAMB-BLANKET",
+      "url": "https://new.scielo.br/j/cta/a/qW94qws6bvXTWJNHnzyszBN/?ilang=pt_BR&lang=en",
+      "locator": "Introduction; §2",
+      "scope": "relevant HTML paragraphs read"
+    },
+    {
+      "id": "BILTONG-PETIT",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24334054/",
+      "locator": "abstract indexed",
+      "scope": "beef, kudu and springbok; not sheep"
+    }
+  ],
+  "additionalMaterialCandidates": [
+    {
+      "id": "bovina-lagarto",
+      "groupId": "bovina",
+      "name": "Lagarto",
+      "muscle": "semitendinoso",
+      "region": "quarto traseiro",
+      "aliases": [
+        "posta-branca",
+        "tatu",
+        "lagarto-redondo"
+      ],
+      "sourceId": "MAPA1988-CUTS",
+      "locator": "PDF p.25",
+      "status": "documentary_anatomy_verified",
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "bovina-plate",
+      "groupId": "bovina",
+      "name": "Plate",
+      "region": "região ventral das costelas do quarto dianteiro",
+      "sourceId": "CFIA-BEEF",
+      "locator": "4.3–4.5",
+      "status": "foreign_cut_definition_no_br_equivalence",
+      "safetyValidation": false,
+      "operationalUse": false
+    }
+  ],
+  "additionalProductCandidates": [
+    {
+      "name": "Manta ovina salgada",
+      "sourceId": "LAMB-BLANKET",
+      "locator": "Introduction; §2",
+      "status": "scope_candidate_not_biltong_equivalent",
+      "safetyValidation": false,
+      "operationalUse": false,
+      "groupId": "ovina"
+    },
+    {
+      "name": "Pinnekjøtt",
+      "sourceId": "OVINE-REVIEW2020",
+      "locator": "Foods 2020, PDF pp. 2–3 §2.1, costelas/lateral ovina",
+      "status": "identity_candidate_not_selected; anatomia distinta de pernil; sem validação NaCl",
+      "safetyValidation": false,
+      "operationalUse": false,
+      "groupId": "ovina"
+    },
+    {
+      "name": "Kaddid ou Gueddid ovino",
+      "sourceId": "OVINE-REVIEW2020",
+      "locator": "Foods 2020, PDF p. 3 §2.1, Magrebe",
+      "status": "identity_candidate_not_selected; necessita confirmação de formulação específica",
+      "safetyValidation": false,
+      "operationalUse": false,
+      "groupId": "ovina"
+    },
+    {
+      "name": "Skerpikjøt",
+      "sourceId": "OVINE-REVIEW2020",
+      "locator": "Foods 2020, PDF p. 3 §2.1, Ilhas Faroé",
+      "status": "identity_candidate_not_selected; fermentação e secagem pelo vento; não presumir NaCl",
+      "safetyValidation": false,
+      "operationalUse": false,
+      "groupId": "ovina"
+    },
+    {
+      "name": "Ræstkjøt",
+      "sourceId": "OVINE-REVIEW2020",
+      "locator": "Foods 2020, PDF p. 3 §2.1, Ilhas Faroé",
+      "status": "identity_candidate_not_selected; carne ovina semisseca; requer distinção da variante",
+      "safetyValidation": false,
+      "operationalUse": false,
+      "groupId": "ovina"
+    },
+    {
+      "name": "Pastırma ovina",
+      "sourceId": "OVINE-REVIEW2020",
+      "locator": "Foods 2020, PDF p. 3 §2.1, variantes de ovinos no Egito",
+      "status": "identity_candidate_not_selected; revisão descreve nitrito/nitrato em pastrami tradicional",
+      "safetyValidation": false,
+      "operationalUse": false,
+      "groupId": "ovina"
+    },
+    {
+      "name": "Sucuk ovino",
+      "sourceId": "OVINE-REVIEW2020",
+      "locator": "Foods 2020, PDF p. 4 §2.2, embutidos fermentados",
+      "status": "identity_candidate_not_selected; revisão descreve formulações com possível nitrito/nitrato",
+      "safetyValidation": false,
+      "operationalUse": false,
+      "groupId": "ovina"
+    },
+    {
+      "name": "Jamón Serrano ETG",
+      "groupId": "suina",
+      "sourceId": "MAPA-ES-SERRANO-ETG",
+      "sourceUrl": "https://www.mapa.gob.es/es/alimentacion/temas/calidad-diferenciada/etg/jamonserrano",
+      "locator": "Ministerio de Agricultura de España, ETG Jamón Serrano: Método de elaboración, salazón y tratamiento con sales nitrificantes",
+      "status": "identity_candidate_not_selected; ETG protegido; sal nitrificante declarado na especificação; incompatibilidade com NaCl como único agente de cura na variante documentada",
+      "safetyValidation": false,
+      "operationalUse": false,
+      "sourceType": "official_spanish_specification_html",
+      "documentaryQualification": "A especificação ETG exige sais nitrificantes; não afirmar que TODOS os presuntos serranos genéricos os contêm."
+    },
+    {
+      "name": "Bündnerfleisch IGP",
+      "groupId": "bovina",
+      "sourceId": "CH-BLW-BUENDNERFLEISCH-SPEC2017",
+      "sourceUrl": "https://www.blw.admin.ch/dam/de/sd-web/bQV8MdCpOgk8/B%C3%BCndnerfleisch%20Pflichtenheft.pdf",
+      "locator": "BLW Suíça, Pflichtenheft Bündnerfleisch GGA (alterado 25/10/2017), PDF p. 2, arts. 7–8: Salz-Pökelstoff-Mischung habitual; frase 'bloss Salz und Gewürze' permite alternativa com condição de segurança; art. 8 sem fumaça",
+      "status": "identity_candidate_not_selected; BLW art. 8 EXPRESSAMENTE permite apenas sal e especiarias se segurança e especificações finais forem demonstradas; NaCl compatível na identidade sob condição, mas segurança/tecnologia não validadas",
+      "safetyValidation": false,
+      "operationalUse": false,
+      "sourceType": "official_protected_specification_pdf_visual_reviewed",
+      "documentaryQualification": "INGREDIENT-ONLY COMPATIBLE CONDITIONAL; produção NaCl somente se segurança comprovada. Nenhum processo aprovado neste projeto."
+    },
+    {
+      "name": "Magret de canard séché",
+      "groupId": "aves",
+      "sourceId": "LE-GAULOIS-MAGRET-SECHE",
+      "sourceUrl": "https://www.legaulois.fr/produits/magret-de-canard-seche",
+      "locator": "Le Gaulois, Fiche produit Magret de Canard Séché, seção ingrédients; nitrite de sodium e érythorbate de sodium",
+      "status": "identity_candidate_not_selected; produto derivado distinto da matéria-prima Magret; variante comercial declara nitrito de sódio, fora do escopo NaCl exclusivo",
+      "safetyValidation": false,
+      "operationalUse": false,
+      "sourceType": "manufacturer_ingredient_declaration",
+      "documentaryQualification": "Le Gaulois declara nitrito para SUA formulação, mas Label Rouge francês LA19/02 art. PM38 lista sal e sal nitritado como ingredientes permitidos; não prova obrigatoriedade universal de nitrito.",
+      "secondarySourceUrl": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-24a8ca6e-d62c-42a2-aa0b-0fea5c51ffc2/telechargement",
+      "secondaryLocator": "Label Rouge LA19/02 2019, PDF p. 18, PM38, PM41: permitidos sal/sel nitrité; aw produto não é validação de processo NaCl"
+    },
+    {
+      "name": "Istarski pršut / Istrski pršut DOP",
+      "groupId": "suina",
+      "sourceId": "EU-ISTARSKI-PRST2015",
+      "sourceUrl": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32015R1840",
+      "secondarySourceUrl": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=oj%3AJOC_2015_186_R",
+      "sourceType": "official_eu_registration_plus_published_specification_excerpt",
+      "locator": "Regulamento de Execução (UE) 2015/1840 art. 1: registo DOP; publicação OJ C 186/2015 documento único §3.2, pernil suíno sem pele e gordura subcutânea, sal marinho e especiarias, secagem sem defumação",
+      "status": "identity_candidate_not_selected; sal marinho e especiarias descritos na variante DOP; possível encaixe documental em NaCl, sem comprovação de segurança ou autorização brasileira",
+      "documentaryQualification": "Não igualar a Parma, Serrano ou presunto suíno genérico; proteção geográfica da denominação; pesquisar texto integral da especificação",
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "name": "Drniški pršut IGP",
+      "groupId": "suina",
+      "sourceId": "EU-DRNISKI-PRSUT2015",
+      "sourceUrl": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=oj%3AJOC_2015_241_R_0005",
+      "sourceType": "official_eu_application_excerpt_not_full_spec",
+      "locator": "OJ C 241 de 23/07/2015, publicação do pedido de IGP, §3.2: pernil suíno, salga marinha grossa, prensagem, defumação fria e secagem",
+      "status": "identity_candidate_not_selected; variante com defumação distinta de Istarski; status atual, composição integral e eventual agentes de cura precisam de revisão antes de promoção",
+      "documentaryQualification": "Não assumir que publicação do pedido, isoladamente, prova registro definitivo; não estabelecer equivalência entre métodos nem segurança",
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "name": "Presunto histórico de peito de ganso",
+      "groupId": "aves",
+      "sourceId": "UW-SEPHARDIC-GOOSE2014",
+      "sourceUrl": "https://jewishstudies.washington.edu/converso-cookbook/jewish-ham-cured-duck-goose/",
+      "sourceType": "university_culinary_history_not_safety_study",
+      "locator": "Ana Gómez-Bravo, The Converso Cookbook (2014), histórico de presunto de pato ou ganso e cura de peito, artigo integral; não estudo microbiológico",
+      "status": "identity_candidate_not_selected; gênero histórico com sal de cozinha documentado; sem validação sanitária, parâmetros de cura ou equivalência à identidade europeia Magret",
+      "documentaryQualification": "Separar espécie ganso e pato, distinguir corte, sem receita automatizada; técnica histórica não aprova maturação doméstica",
+      "safetyValidation": false,
+      "operationalUse": false
+    }
+  ],
+  "records": [
+    {
+      "id": "suina-bacon",
+      "legacyCutId": "suina-barriga",
+      "identityReference": {
+        "path": "data/inventory/meat-product-identity-12b.json",
+        "id": "suina-bacon",
+        "reviewStatus": "full_reproduction_reviewed"
+      },
+      "displayPolicy": "documentary_note_subject_to_scope",
+      "ingredientCompatibility": "incompatible_with_br_identity",
+      "legalApproval": false,
+      "safetyValidation": false,
+      "operationalUse": false,
+      "alternativeMaterialCandidates": [],
+      "qualification": "Preserve historical association; no automatic substitution."
+    },
+    {
+      "id": "suina-prosciutto-di-parma",
+      "legacyCutId": "suina-pernil",
+      "identityReference": {
+        "path": "data/inventory/meat-product-identity-12b.json",
+        "id": "suina-prosciutto-di-parma",
+        "reviewStatus": "pdf_relevant_passages_reviewed"
+      },
+      "displayPolicy": "documentary_note_subject_to_scope",
+      "ingredientCompatibility": "ingredient_basis_compatible_not_safety",
+      "legalApproval": false,
+      "safetyValidation": false,
+      "operationalUse": false,
+      "alternativeMaterialCandidates": [],
+      "qualification": "Preserve historical association; no automatic substitution."
+    },
+    {
+      "id": "suina-pancetta",
+      "legacyCutId": "suina-barriga",
+      "identityReference": {
+        "path": "data/inventory/meat-product-identity-12b.json",
+        "id": "suina-pancetta",
+        "reviewStatus": "pdf_relevant_passages_reviewed"
+      },
+      "displayPolicy": "documentary_note_subject_to_scope",
+      "ingredientCompatibility": "undetermined",
+      "legalApproval": false,
+      "safetyValidation": false,
+      "operationalUse": false,
+      "alternativeMaterialCandidates": [],
+      "qualification": "Preserve historical association; no automatic substitution."
+    },
+    {
+      "id": "suina-guanciale",
+      "legacyCutId": "suina-papada",
+      "identityReference": {
+        "path": "data/inventory/meat-product-identity-12b.json",
+        "id": "suina-guanciale",
+        "reviewStatus": "html_relevant_passages_reviewed"
+      },
+      "displayPolicy": "documentary_note_subject_to_scope",
+      "ingredientCompatibility": "undetermined",
+      "legalApproval": false,
+      "safetyValidation": false,
+      "operationalUse": false,
+      "alternativeMaterialCandidates": [],
+      "qualification": "Preserve historical association; no automatic substitution."
+    },
+    {
+      "id": "suina-coppa",
+      "legacyCutId": "suina-sobrepaleta",
+      "identityReference": {
+        "path": "data/inventory/meat-product-identity-12b.json",
+        "id": "suina-coppa",
+        "reviewStatus": "pdf_relevant_passages_reviewed"
+      },
+      "displayPolicy": "documentary_note_subject_to_scope",
+      "ingredientCompatibility": "incompatible_with_br_identity",
+      "legalApproval": false,
+      "safetyValidation": false,
+      "operationalUse": false,
+      "alternativeMaterialCandidates": [],
+      "qualification": "Preserve historical association; no automatic substitution."
+    },
+    {
+      "id": "suina-lonza",
+      "legacyCutId": "suina-lombo",
+      "identityReference": {
+        "path": "data/inventory/meat-product-identity-12b.json",
+        "id": "suina-lonza",
+        "reviewStatus": "pdf_relevant_passages_reviewed"
+      },
+      "displayPolicy": "documentary_note_subject_to_scope",
+      "ingredientCompatibility": "undetermined",
+      "legalApproval": false,
+      "safetyValidation": false,
+      "operationalUse": false,
+      "alternativeMaterialCandidates": [],
+      "qualification": "Preserve historical association; no automatic substitution."
+    },
+    {
+      "id": "suina-lardo",
+      "legacyCutId": "suina-toucinho",
+      "identityReference": {
+        "path": "data/inventory/meat-product-identity-12b.json",
+        "id": "suina-lardo",
+        "reviewStatus": "indexed_partial"
+      },
+      "displayPolicy": "documentary_note_subject_to_scope",
+      "ingredientCompatibility": "undetermined",
+      "legalApproval": false,
+      "safetyValidation": false,
+      "operationalUse": false,
+      "alternativeMaterialCandidates": [],
+      "qualification": "Preserve historical association; no automatic substitution."
+    },
+    {
+      "id": "suina-chourico",
+      "legacyCutId": "suina-paleta",
+      "identityReference": {
+        "path": "data/inventory/meat-product-identity-12b.json",
+        "id": "suina-chourico",
+        "reviewStatus": "pdf_relevant_passages_reviewed"
+      },
+      "displayPolicy": "documentary_note_subject_to_scope",
+      "ingredientCompatibility": "undetermined",
+      "legalApproval": false,
+      "safetyValidation": false,
+      "operationalUse": false,
+      "alternativeMaterialCandidates": [],
+      "qualification": "Preserve historical association; no automatic substitution."
+    },
+    {
+      "id": "suina-salame",
+      "legacyCutId": "suina-paleta-e-gordura",
+      "identityReference": {
+        "path": "data/inventory/meat-product-identity-12b.json",
+        "id": "suina-salame",
+        "reviewStatus": "pdf_relevant_passages_reviewed"
+      },
+      "displayPolicy": "documentary_note_subject_to_scope",
+      "ingredientCompatibility": "incompatible_with_br_identity",
+      "legalApproval": false,
+      "safetyValidation": false,
+      "operationalUse": false,
+      "alternativeMaterialCandidates": [],
+      "qualification": "Preserve historical association; no automatic substitution."
+    },
+    {
+      "id": "suina-speck",
+      "legacyCutId": "suina-pernil",
+      "identityReference": {
+        "path": "data/inventory/meat-product-identity-12b.json",
+        "id": "suina-speck",
+        "reviewStatus": "html_relevant_passages_reviewed"
+      },
+      "displayPolicy": "documentary_note_subject_to_scope",
+      "ingredientCompatibility": "undetermined",
+      "legalApproval": false,
+      "safetyValidation": false,
+      "operationalUse": false,
+      "alternativeMaterialCandidates": [],
+      "qualification": "Preserve historical association; no automatic substitution."
+    },
+    {
+      "id": "bovina-pastrami",
+      "legacyCutId": "bovina-peito",
+      "identityReference": {
+        "path": "data/inventory/meat-product-identity-12b.json",
+        "id": "bovina-pastrami",
+        "reviewStatus": "pdf_relevant_passages_reviewed"
+      },
+      "displayPolicy": "documentary_note_subject_to_scope",
+      "ingredientCompatibility": "undetermined",
+      "legalApproval": false,
+      "safetyValidation": false,
+      "operationalUse": false,
+      "alternativeMaterialCandidates": [
+        "bovina-plate"
+      ],
+      "qualification": "Preserve historical association; no automatic substitution."
+    },
+    {
+      "id": "bovina-bresaola",
+      "legacyCutId": "bovina-coxao-mole",
+      "identityReference": {
+        "path": "data/inventory/meat-product-identity-12b.json",
+        "id": "bovina-bresaola",
+        "reviewStatus": "pdf_relevant_passages_reviewed"
+      },
+      "displayPolicy": "documentary_note_subject_to_scope",
+      "ingredientCompatibility": "undetermined",
+      "legalApproval": false,
+      "safetyValidation": false,
+      "operationalUse": false,
+      "alternativeMaterialCandidates": [
+        "bovina-lagarto"
+      ],
+      "qualification": "Preserve historical association; no automatic substitution."
+    },
+    {
+      "id": "bovina-biltong",
+      "legacyCutId": "bovina-coxao-duro",
+      "identityReference": {
+        "path": "data/inventory/meat-product-identity-12b.json",
+        "id": "bovina-biltong",
+        "reviewStatus": "pdf_relevant_passages_reviewed"
+      },
+      "displayPolicy": "documentary_note_subject_to_scope",
+      "ingredientCompatibility": "undetermined",
+      "legalApproval": false,
+      "safetyValidation": false,
+      "operationalUse": false,
+      "alternativeMaterialCandidates": [],
+      "qualification": "Preserve historical association; no automatic substitution."
+    },
+    {
+      "id": "bovina-jerky",
+      "legacyCutId": "bovina-patinho",
+      "identityReference": {
+        "path": "data/inventory/meat-product-identity-12b.json",
+        "id": "bovina-jerky",
+        "reviewStatus": "pdf_relevant_passages_reviewed"
+      },
+      "displayPolicy": "documentary_note_subject_to_scope",
+      "ingredientCompatibility": "undetermined",
+      "legalApproval": false,
+      "safetyValidation": false,
+      "operationalUse": false,
+      "alternativeMaterialCandidates": [],
+      "qualification": "Preserve historical association; no automatic substitution."
+    },
+    {
+      "id": "bovina-charque",
+      "legacyCutId": "bovina-manta",
+      "identityReference": {
+        "path": "data/inventory/meat-product-identity-12b.json",
+        "id": "bovina-charque",
+        "reviewStatus": "html_relevant_passages_reviewed"
+      },
+      "displayPolicy": "documentary_note_subject_to_scope",
+      "ingredientCompatibility": "ingredient_basis_compatible_not_safety",
+      "legalApproval": false,
+      "safetyValidation": false,
+      "operationalUse": false,
+      "alternativeMaterialCandidates": [],
+      "qualification": "Preserve historical association; no automatic substitution."
+    },
+    {
+      "id": "bovina-carne-de-sol",
+      "legacyCutId": "bovina-coxao-mole",
+      "identityReference": {
+        "path": "data/inventory/meat-product-identity-12b.json",
+        "id": "bovina-carne-de-sol",
+        "reviewStatus": "html_relevant_passages_reviewed"
+      },
+      "displayPolicy": "documentary_note_subject_to_scope",
+      "ingredientCompatibility": "undetermined",
+      "legalApproval": false,
+      "safetyValidation": false,
+      "operationalUse": false,
+      "alternativeMaterialCandidates": [],
+      "qualification": "Preserve historical association; no automatic substitution."
+    },
+    {
+      "id": "bovina-basturma",
+      "legacyCutId": "bovina-coxao-mole",
+      "identityReference": {
+        "path": "data/inventory/meat-product-identity-12b.json",
+        "id": "bovina-basturma",
+        "reviewStatus": "pdf_relevant_passages_reviewed"
+      },
+      "displayPolicy": "documentary_note_subject_to_scope",
+      "ingredientCompatibility": "undetermined",
+      "legalApproval": false,
+      "safetyValidation": false,
+      "operationalUse": false,
+      "alternativeMaterialCandidates": [
+        "bovina-lagarto"
+      ],
+      "qualification": "Preserve historical association; no automatic substitution."
+    },
+    {
+      "id": "bovina-cecina",
+      "legacyCutId": "bovina-coxao-duro",
+      "identityReference": {
+        "path": "data/inventory/meat-product-identity-12b.json",
+        "id": "bovina-cecina",
+        "reviewStatus": "indexed_partial"
+      },
+      "displayPolicy": "documentary_note_subject_to_scope",
+      "ingredientCompatibility": "undetermined",
+      "legalApproval": false,
+      "safetyValidation": false,
+      "operationalUse": false,
+      "alternativeMaterialCandidates": [],
+      "qualification": "Preserve historical association; no automatic substitution."
+    },
+    {
+      "id": "bovina-corned-beef",
+      "legacyCutId": "bovina-peito",
+      "identityReference": {
+        "path": "data/inventory/meat-product-identity-12b.json",
+        "id": "bovina-corned-beef",
+        "reviewStatus": "html_relevant_passages_reviewed"
+      },
+      "displayPolicy": "documentary_note_subject_to_scope",
+      "ingredientCompatibility": "undetermined",
+      "legalApproval": false,
+      "safetyValidation": false,
+      "operationalUse": false,
+      "alternativeMaterialCandidates": [],
+      "qualification": "Preserve historical association; no automatic substitution."
+    },
+    {
+      "id": "ovina-fenalar",
+      "legacyCutId": "ovina-pernil",
+      "identityReference": {
+        "path": "data/inventory/meat-product-identity-12b.json",
+        "id": "ovina-fenalar",
+        "reviewStatus": "pdf_relevant_passages_reviewed"
+      },
+      "displayPolicy": "documentary_note_subject_to_scope",
+      "ingredientCompatibility": "undetermined",
+      "legalApproval": false,
+      "safetyValidation": false,
+      "operationalUse": false,
+      "alternativeMaterialCandidates": [],
+      "qualification": "Preserve historical association; no automatic substitution."
+    },
+    {
+      "id": "ovina-presunto-ovino",
+      "legacyCutId": "ovina-pernil",
+      "identityReference": {
+        "path": "data/inventory/meat-product-identity-12b.json",
+        "id": "ovina-presunto-ovino",
+        "reviewStatus": "pdf_relevant_passages_reviewed"
+      },
+      "displayPolicy": "documentary_note_subject_to_scope",
+      "ingredientCompatibility": "undetermined",
+      "legalApproval": false,
+      "safetyValidation": false,
+      "operationalUse": false,
+      "alternativeMaterialCandidates": [],
+      "qualification": "Preserve historical association; no automatic substitution."
+    },
+    {
+      "id": "ovina-paleta-defumada",
+      "legacyCutId": "ovina-paleta",
+      "identityReference": {
+        "path": "data/inventory/meat-product-identity-12b.json",
+        "id": "ovina-paleta-defumada",
+        "reviewStatus": "pdf_relevant_passages_reviewed"
+      },
+      "displayPolicy": "documentary_note_subject_to_scope",
+      "ingredientCompatibility": "undetermined",
+      "legalApproval": false,
+      "safetyValidation": false,
+      "operationalUse": false,
+      "alternativeMaterialCandidates": [],
+      "qualification": "Preserve historical association; no automatic substitution."
+    },
+    {
+      "id": "ovina-charque-ovino",
+      "legacyCutId": "ovina-pernil",
+      "identityReference": {
+        "path": "data/inventory/meat-product-identity-12b.json",
+        "id": "ovina-charque-ovino",
+        "reviewStatus": "html_relevant_passages_reviewed"
+      },
+      "displayPolicy": "documentary_note_subject_to_scope",
+      "ingredientCompatibility": "ingredient_basis_compatible_not_safety",
+      "legalApproval": false,
+      "safetyValidation": false,
+      "operationalUse": false,
+      "alternativeMaterialCandidates": [],
+      "qualification": "Preserve historical association; no automatic substitution."
+    },
+    {
+      "id": "ovina-biltong-ovino",
+      "legacyCutId": "ovina-pernil",
+      "identityReference": {
+        "path": "data/inventory/meat-product-identity-12b.json",
+        "id": "ovina-biltong-ovino",
+        "reviewStatus": "related_source_only"
+      },
+      "displayPolicy": "legacy_experimental_or_generic_with_gap",
+      "ingredientCompatibility": "undetermined",
+      "legalApproval": false,
+      "safetyValidation": false,
+      "operationalUse": false,
+      "alternativeMaterialCandidates": [],
+      "qualification": "No specific sheep biltong evidence recovered in this search; do not transfer bovine data."
+    },
+    {
+      "id": "aves-magret-de-pato",
+      "legacyCutId": "aves-peito",
+      "identityReference": {
+        "path": "data/inventory/meat-product-identity-12b.json",
+        "id": "aves-magret-de-pato",
+        "reviewStatus": "pdf_relevant_passages_reviewed"
+      },
+      "displayPolicy": "documentary_note_subject_to_scope",
+      "ingredientCompatibility": "undetermined",
+      "legalApproval": false,
+      "safetyValidation": false,
+      "operationalUse": false,
+      "alternativeMaterialCandidates": [],
+      "qualification": "Preserve historical association; no automatic substitution."
+    },
+    {
+      "id": "aves-peru-defumado",
+      "legacyCutId": "aves-peito",
+      "identityReference": {
+        "path": "data/inventory/meat-product-identity-12b.json",
+        "id": "aves-peru-defumado",
+        "reviewStatus": "pdf_relevant_passages_reviewed"
+      },
+      "displayPolicy": "documentary_note_subject_to_scope",
+      "ingredientCompatibility": "undetermined",
+      "legalApproval": false,
+      "safetyValidation": false,
+      "operationalUse": false,
+      "alternativeMaterialCandidates": [],
+      "qualification": "Distinguish whole bird from breast, cooking from smoking; no process authorization."
+    },
+    {
+      "id": "aves-pastrami-de-peru",
+      "legacyCutId": "aves-peito",
+      "identityReference": {
+        "path": "data/inventory/meat-product-identity-12b.json",
+        "id": "aves-pastrami-de-peru",
+        "reviewStatus": "pdf_relevant_passages_reviewed"
+      },
+      "displayPolicy": "documentary_note_subject_to_scope",
+      "ingredientCompatibility": "undetermined",
+      "legalApproval": false,
+      "safetyValidation": false,
+      "operationalUse": false,
+      "alternativeMaterialCandidates": [],
+      "qualification": "Preserve historical association; no automatic substitution."
+    },
+    {
+      "id": "aves-frango-defumado",
+      "legacyCutId": "aves-peito",
+      "identityReference": {
+        "path": "data/inventory/meat-product-identity-12b.json",
+        "id": "aves-frango-defumado",
+        "reviewStatus": "related_source_only"
+      },
+      "displayPolicy": "legacy_experimental_or_generic_with_gap",
+      "ingredientCompatibility": "undetermined",
+      "legalApproval": false,
+      "safetyValidation": false,
+      "operationalUse": false,
+      "alternativeMaterialCandidates": [],
+      "qualification": "Distinguish whole bird from breast, cooking from smoking; no process authorization."
+    },
+    {
+      "id": "aves-jerky-de-aves",
+      "legacyCutId": "aves-peito",
+      "identityReference": {
+        "path": "data/inventory/meat-product-identity-12b.json",
+        "id": "aves-jerky-de-aves",
+        "reviewStatus": "pdf_relevant_passages_reviewed"
+      },
+      "displayPolicy": "documentary_note_subject_to_scope",
+      "ingredientCompatibility": "undetermined",
+      "legalApproval": false,
+      "safetyValidation": false,
+      "operationalUse": false,
+      "alternativeMaterialCandidates": [],
+      "qualification": "Preserve historical association; no automatic substitution."
+    }
+  ],
+  "limitations": [
+    "Prior product source-review statuses carried forward, not independently reverified here.",
+    "Alternative materials remain candidates; historical product evidence and protected designation conditions must be reviewed before promotion.",
+    "No numerical safety thresholds or recipes selected.",
+    "Classificações de identidade e compatibilidade reconciliadas do catálogo SSOT; cortes legados e seleção automática não alterados.",
+    "Candidatos ovinos da revisão Foods 2020 em quarentena documental; não expandir catálogo selecionável antes da auditoria 12A.02B.11-E.",
+    "Peito de peru defumado qualificado por variante USDA 2025; frango defumado mantido como related_source_only por ausência de estudo específico da identidade do peito. Nenhuma substituição automática dos cortes legados.",
+    "Auditoria 12A.02B.11-E: candidatos Jamón Serrano ETG, Bündnerfleisch IGP e Magret séché incorporados somente como identidades em quarentena; especificações/rotulagens não validam NaCl exclusivo nem autorização brasileira.",
+    "12A.02B.11-E incremento 2: BLW art. 8 admite sal e especiarias sem agentes de cura sob condição de segurança comprovada; corrigida interpretação anterior. Candidatos ainda em quarentena; Label Rouge magret permite sal e sal nitritado, não obriga nitrito para toda a identidade.",
+    "Auditoria de abrangência: candidatos classificados explicitamente em quatro grupos; contagem 3 suínos, 1 bovino, 7 ovinos, 2 aves, 13 total. Categorias documentais não determinam elegibilidade operacional."
+  ]
+}

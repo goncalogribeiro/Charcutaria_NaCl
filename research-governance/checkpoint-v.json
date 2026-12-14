@@ -1,0 +1,632 @@
+{
+  "source": "harmonization-global-reconciliation-V-local-12a03.json",
+  "sha256": "57ebce84311c4157634fa411c7c86557a402591acb4942a2656a6fe953b68ebf",
+  "counts": {
+    "records": 38,
+    "brazilian": 23,
+    "international": 15,
+    "auditOccurrences": 48,
+    "metadataChanges": 13
+  },
+  "records": [
+    {
+      "sourceId": "BR-RODRIGUES-2011",
+      "pointer": "/records/0",
+      "auditHistory": [
+        {
+          "file": "harmonization-primary-audit-N-local-12a03.json",
+          "index": 0,
+          "sha256": "421268959ab8d3d7f2e2cfee7879dc34cc77e7db5c6a5a4b91461985ab64f82b"
+        }
+      ]
+    },
+    {
+      "sourceId": "BR-BORBA-2012",
+      "pointer": "/records/1",
+      "auditHistory": [
+        {
+          "file": "harmonization-primary-audit-G-local-12a03.json",
+          "index": 4,
+          "sha256": "dfb3c904f6099e49cbce7387eb589a805414feb8465a4f56e6aac84d59c19610"
+        },
+        {
+          "file": "harmonization-primary-audit-O-local-12a03.json",
+          "index": 1,
+          "sha256": "80fc9ad182bc36073e7ab2acdec6e58ccd8ada449e95a0db65742a0a528b4258"
+        }
+      ]
+    },
+    {
+      "sourceId": "BR-AMARAL-2025",
+      "pointer": "/records/2",
+      "auditHistory": [
+        {
+          "file": "harmonization-primary-audit-H-local-12a03.json",
+          "index": 0,
+          "sha256": "42aa838ffe4a3a1ee4eabfd3e633060d8e2c7ffd57294b5556a15c6ef0d84ba3"
+        }
+      ]
+    },
+    {
+      "sourceId": "BR-BONACINA-2020",
+      "pointer": "/records/3",
+      "auditHistory": [
+        {
+          "file": "harmonization-primary-audit-N-local-12a03.json",
+          "index": 1,
+          "sha256": "421268959ab8d3d7f2e2cfee7879dc34cc77e7db5c6a5a4b91461985ab64f82b"
+        },
+        {
+          "file": "harmonization-primary-audit-O-local-12a03.json",
+          "index": 3,
+          "sha256": "80fc9ad182bc36073e7ab2acdec6e58ccd8ada449e95a0db65742a0a528b4258"
+        }
+      ]
+    },
+    {
+      "sourceId": "BR-THESIS-2024",
+      "pointer": "/records/4",
+      "auditHistory": [
+        {
+          "file": "harmonization-primary-audit-J-local-12a03.json",
+          "index": 0,
+          "sha256": "e3a7b0ab47f2da578e4425910157561a5a925b4ab5e9339771301632b0163564"
+        },
+        {
+          "file": "harmonization-primary-audit-K-local-12a03.json",
+          "index": 0,
+          "sha256": "39f7ec584798cc9b503a8724aa5a5c623b971fc659ae5ec67fc2df6035f90afa"
+        }
+      ]
+    },
+    {
+      "sourceId": "BR-PREPARACOES-2015",
+      "pointer": "/records/5",
+      "auditHistory": [
+        {
+          "file": "harmonization-primary-audit-H-local-12a03.json",
+          "index": 1,
+          "sha256": "42aa838ffe4a3a1ee4eabfd3e633060d8e2c7ffd57294b5556a15c6ef0d84ba3"
+        }
+      ]
+    },
+    {
+      "sourceId": "BR-EMBRAPA-2002",
+      "pointer": "/records/6",
+      "auditHistory": [
+        {
+          "file": "harmonization-primary-audit-I-local-12a03.json",
+          "index": 0,
+          "sha256": "c8d9d75291be4af4d5de417ebedd0f65d8b11545bab669fcf83c2ac75e3f5d31"
+        }
+      ]
+    },
+    {
+      "sourceId": "BR-PONSANO-BURGER-2020",
+      "pointer": "/records/7",
+      "auditHistory": [
+        {
+          "file": "harmonization-primary-audit-G-local-12a03.json",
+          "index": 1,
+          "sha256": "dfb3c904f6099e49cbce7387eb589a805414feb8465a4f56e6aac84d59c19610"
+        }
+      ]
+    },
+    {
+      "sourceId": "BR-CARVALHO-2013",
+      "pointer": "/records/8",
+      "auditHistory": [
+        {
+          "file": "harmonization-primary-audit-H-local-12a03.json",
+          "index": 2,
+          "sha256": "42aa838ffe4a3a1ee4eabfd3e633060d8e2c7ffd57294b5556a15c6ef0d84ba3"
+        }
+      ]
+    },
+    {
+      "sourceId": "BR-CARRARO-2012",
+      "pointer": "/records/9",
+      "auditHistory": [
+        {
+          "file": "harmonization-primary-audit-G-local-12a03.json",
+          "index": 3,
+          "sha256": "dfb3c904f6099e49cbce7387eb589a805414feb8465a4f56e6aac84d59c19610"
+        }
+      ]
+    },
+    {
+      "sourceId": "BR-FRANCOIS-2009",
+      "pointer": "/records/10",
+      "auditHistory": [
+        {
+          "file": "harmonization-primary-audit-H-local-12a03.json",
+          "index": 3,
+          "sha256": "42aa838ffe4a3a1ee4eabfd3e633060d8e2c7ffd57294b5556a15c6ef0d84ba3"
+        }
+      ]
+    },
+    {
+      "sourceId": "BR-PELEGRINI-2008",
+      "pointer": "/records/11",
+      "auditHistory": [
+        {
+          "file": "harmonization-primary-audit-H-local-12a03.json",
+          "index": 4,
+          "sha256": "42aa838ffe4a3a1ee4eabfd3e633060d8e2c7ffd57294b5556a15c6ef0d84ba3"
+        }
+      ]
+    },
+    {
+      "sourceId": "BR-MARANGONI-MOURA-2011",
+      "pointer": "/records/12",
+      "auditHistory": [
+        {
+          "file": "harmonization-primary-audit-N-local-12a03.json",
+          "index": 2,
+          "sha256": "421268959ab8d3d7f2e2cfee7879dc34cc77e7db5c6a5a4b91461985ab64f82b"
+        }
+      ]
+    },
+    {
+      "sourceId": "BR-BUSATTA-2007",
+      "pointer": "/records/13",
+      "auditHistory": [
+        {
+          "file": "harmonization-audit-F-local-12a03.json",
+          "index": 2,
+          "sha256": "e96f440cba7ef2d8e151d91b702970a9670bb3b126398cdb74e8a75b186c132b"
+        },
+        {
+          "file": "harmonization-primary-audit-P-local-12a03.json",
+          "index": 0,
+          "sha256": "a121292b212c478b09845959095a10f2bbaa47555a25987cde1f86aaae74a194"
+        }
+      ]
+    },
+    {
+      "sourceId": "BR-KAWSKI-2017",
+      "pointer": "/records/14",
+      "auditHistory": [
+        {
+          "file": "harmonization-audit-F-local-12a03.json",
+          "index": 0,
+          "sha256": "e96f440cba7ef2d8e151d91b702970a9670bb3b126398cdb74e8a75b186c132b"
+        },
+        {
+          "file": "harmonization-primary-audit-O-local-12a03.json",
+          "index": 0,
+          "sha256": "80fc9ad182bc36073e7ab2acdec6e58ccd8ada449e95a0db65742a0a528b4258"
+        }
+      ]
+    },
+    {
+      "sourceId": "BR-BORTOLOTTO-2018",
+      "pointer": "/records/15",
+      "auditHistory": [
+        {
+          "file": "harmonization-primary-audit-J-local-12a03.json",
+          "index": 3,
+          "sha256": "e3a7b0ab47f2da578e4425910157561a5a925b4ab5e9339771301632b0163564"
+        },
+        {
+          "file": "harmonization-primary-audit-L-local-12a03.json",
+          "index": 0,
+          "sha256": "1fd50f827930b195858bed4f2e9b237a6ac69600ad0b9de11e994e71a96dc281"
+        }
+      ]
+    },
+    {
+      "sourceId": "BR-MATOS-2015",
+      "pointer": "/records/16",
+      "auditHistory": [
+        {
+          "file": "harmonization-audit-F-local-12a03.json",
+          "index": 1,
+          "sha256": "e96f440cba7ef2d8e151d91b702970a9670bb3b126398cdb74e8a75b186c132b"
+        },
+        {
+          "file": "harmonization-primary-audit-O-local-12a03.json",
+          "index": 2,
+          "sha256": "80fc9ad182bc36073e7ab2acdec6e58ccd8ada449e95a0db65742a0a528b4258"
+        },
+        {
+          "file": "harmonization-primary-audit-P-local-12a03.json",
+          "index": 1,
+          "sha256": "a121292b212c478b09845959095a10f2bbaa47555a25987cde1f86aaae74a194"
+        }
+      ]
+    },
+    {
+      "sourceId": "BR-CAPSICUM-BACCATUM-2022",
+      "pointer": "/records/17",
+      "auditHistory": [
+        {
+          "file": "harmonization-primary-audit-J-local-12a03.json",
+          "index": 1,
+          "sha256": "e3a7b0ab47f2da578e4425910157561a5a925b4ab5e9339771301632b0163564"
+        }
+      ]
+    },
+    {
+      "sourceId": "BR-CLEAN-LABEL-LINGUICA-2024",
+      "pointer": "/records/18",
+      "auditHistory": [
+        {
+          "file": "harmonization-primary-audit-G-local-12a03.json",
+          "index": 2,
+          "sha256": "dfb3c904f6099e49cbce7387eb589a805414feb8465a4f56e6aac84d59c19610"
+        }
+      ]
+    },
+    {
+      "sourceId": "BR-NATURAL-COLORANTS-2021",
+      "pointer": "/records/19",
+      "auditHistory": [
+        {
+          "file": "harmonization-primary-audit-J-local-12a03.json",
+          "index": 2,
+          "sha256": "e3a7b0ab47f2da578e4425910157561a5a925b4ab5e9339771301632b0163564"
+        }
+      ]
+    },
+    {
+      "sourceId": "BR-ALMEIDA-2024-VOLATILES",
+      "pointer": "/records/20",
+      "auditHistory": [
+        {
+          "file": "harmonization-primary-audit-G-local-12a03.json",
+          "index": 0,
+          "sha256": "dfb3c904f6099e49cbce7387eb589a805414feb8465a4f56e6aac84d59c19610"
+        }
+      ]
+    },
+    {
+      "sourceId": "BR-MARANGONI-MOURA-2011-ANTIOX",
+      "pointer": "/records/21",
+      "auditHistory": [
+        {
+          "file": "harmonization-primary-audit-N-local-12a03.json",
+          "index": 3,
+          "sha256": "421268959ab8d3d7f2e2cfee7879dc34cc77e7db5c6a5a4b91461985ab64f82b"
+        }
+      ]
+    },
+    {
+      "sourceId": "BR-SILVEIRA-2012-EO",
+      "pointer": "/records/22",
+      "auditHistory": [
+        {
+          "file": "harmonization-primary-audit-I-local-12a03.json",
+          "index": 1,
+          "sha256": "c8d9d75291be4af4d5de417ebedd0f65d8b11545bab669fcf83c2ac75e3f5d31"
+        }
+      ]
+    },
+    {
+      "sourceId": "INT-WOJCIAK-DOLATOWSKI-2016",
+      "pointer": "/records/23",
+      "auditHistory": [
+        {
+          "file": "harmonization-primary-audit-T-local-12a03.json",
+          "index": 0,
+          "sha256": "97c563c3d4839394d2ee8e617a781e3ba63fbc25f9d1a9bd2e70895ca1a8b418"
+        }
+      ]
+    },
+    {
+      "sourceId": "INT-GOK-CAGLAR-TOMAR-2021",
+      "pointer": "/records/24",
+      "auditHistory": [
+        {
+          "file": "harmonization-primary-audit-T-local-12a03.json",
+          "index": 1,
+          "sha256": "97c563c3d4839394d2ee8e617a781e3ba63fbc25f9d1a9bd2e70895ca1a8b418"
+        }
+      ]
+    },
+    {
+      "sourceId": "INT-MUSTARD-DEODORIZED-2013",
+      "pointer": "/records/25",
+      "auditHistory": [
+        {
+          "file": "harmonization-primary-audit-R-local-12a03.json",
+          "index": 2,
+          "sha256": "ef736b323d093d7dcd7089c052d0497b21a23e6a03b5eb2a1e24281aa699156a"
+        }
+      ]
+    },
+    {
+      "sourceId": "INT-FENUGREEK-EMULSION-2022",
+      "pointer": "/records/26",
+      "auditHistory": [
+        {
+          "file": "harmonization-primary-audit-T-local-12a03.json",
+          "index": 2,
+          "sha256": "97c563c3d4839394d2ee8e617a781e3ba63fbc25f9d1a9bd2e70895ca1a8b418"
+        }
+      ]
+    },
+    {
+      "sourceId": "INT-PAPRIKA-CHORIZO-2019",
+      "pointer": "/records/27",
+      "auditHistory": [
+        {
+          "file": "harmonization-primary-audit-R-local-12a03.json",
+          "index": 3,
+          "sha256": "ef736b323d093d7dcd7089c052d0497b21a23e6a03b5eb2a1e24281aa699156a"
+        },
+        {
+          "file": "harmonization-primary-audit-S-local-12a03.json",
+          "index": 0,
+          "sha256": "ecd8dd5efff159a91b4d0d2839816701c88ca1efbc989f53126fd373fb908128"
+        }
+      ]
+    },
+    {
+      "sourceId": "INT-ORANGE-REDUCING-2025",
+      "pointer": "/records/28",
+      "auditHistory": [
+        {
+          "file": "harmonization-primary-audit-U-local-12a03.json",
+          "index": 0,
+          "sha256": "6e6db5779a8a21317523fd6d8425117e6f5e6173c32557d4e6503ad472f041f4"
+        }
+      ]
+    },
+    {
+      "sourceId": "INT-SUSTAINABLE-SALAMI-2023",
+      "pointer": "/records/29",
+      "auditHistory": [
+        {
+          "file": "harmonization-primary-audit-Q-local-12a03.json",
+          "index": 0,
+          "sha256": "dbe3531bf1724bfbc0586bad220bc03c546bc32ca63c7d04b38ffc14d074da10"
+        }
+      ]
+    },
+    {
+      "sourceId": "INT-KOREAN-SEASONINGS-2016",
+      "pointer": "/records/30",
+      "auditHistory": [
+        {
+          "file": "harmonization-primary-audit-Q-local-12a03.json",
+          "index": 1,
+          "sha256": "dbe3531bf1724bfbc0586bad220bc03c546bc32ca63c7d04b38ffc14d074da10"
+        }
+      ]
+    },
+    {
+      "sourceId": "INT-GALICIAN-CHORIZO-2025",
+      "pointer": "/records/31",
+      "auditHistory": [
+        {
+          "file": "harmonization-primary-audit-Q-local-12a03.json",
+          "index": 2,
+          "sha256": "dbe3531bf1724bfbc0586bad220bc03c546bc32ca63c7d04b38ffc14d074da10"
+        }
+      ]
+    },
+    {
+      "sourceId": "INT-TURKISH-BAY-SUCUK-2024",
+      "pointer": "/records/32",
+      "auditHistory": [
+        {
+          "file": "harmonization-primary-audit-R-local-12a03.json",
+          "index": 1,
+          "sha256": "ef736b323d093d7dcd7089c052d0497b21a23e6a03b5eb2a1e24281aa699156a"
+        },
+        {
+          "file": "harmonization-primary-audit-S-local-12a03.json",
+          "index": 1,
+          "sha256": "ecd8dd5efff159a91b4d0d2839816701c88ca1efbc989f53126fd373fb908128"
+        }
+      ]
+    },
+    {
+      "sourceId": "INT-GERMAN-COOKED-SPICES-2020",
+      "pointer": "/records/33",
+      "auditHistory": [
+        {
+          "file": "harmonization-primary-audit-R-local-12a03.json",
+          "index": 0,
+          "sha256": "ef736b323d093d7dcd7089c052d0497b21a23e6a03b5eb2a1e24281aa699156a"
+        }
+      ]
+    },
+    {
+      "sourceId": "INT-NUTMEG-COOKED-2015",
+      "pointer": "/records/34",
+      "auditHistory": [
+        {
+          "file": "harmonization-primary-audit-U-local-12a03.json",
+          "index": 1,
+          "sha256": "6e6db5779a8a21317523fd6d8425117e6f5e6173c32557d4e6503ad472f041f4"
+        }
+      ]
+    },
+    {
+      "sourceId": "INT-IRAN-ANISE-CHICKEN-2021",
+      "pointer": "/records/35",
+      "auditHistory": [
+        {
+          "file": "harmonization-primary-audit-U-local-12a03.json",
+          "index": 2,
+          "sha256": "6e6db5779a8a21317523fd6d8425117e6f5e6173c32557d4e6503ad472f041f4"
+        }
+      ]
+    },
+    {
+      "sourceId": "INT-SERBIA-CARAWAY-2022",
+      "pointer": "/records/36",
+      "auditHistory": [
+        {
+          "file": "harmonization-primary-audit-R-local-12a03.json",
+          "index": 4,
+          "sha256": "ef736b323d093d7dcd7089c052d0497b21a23e6a03b5eb2a1e24281aa699156a"
+        }
+      ]
+    },
+    {
+      "sourceId": "INT-TURKEY-TARRAGON-2019",
+      "pointer": "/records/37",
+      "auditHistory": [
+        {
+          "file": "harmonization-primary-audit-U-local-12a03.json",
+          "index": 3,
+          "sha256": "6e6db5779a8a21317523fd6d8425117e6f5e6173c32557d4e6503ad472f041f4"
+        }
+      ]
+    }
+  ],
+  "metadataChanges": [
+    {
+      "sourceId": "BR-THESIS-2024",
+      "field": "year",
+      "previous": 2024,
+      "value": 2023,
+      "file": "harmonization-primary-audit-J-local-12a03.json",
+      "index": 0
+    },
+    {
+      "sourceId": "BR-THESIS-2024",
+      "field": "repositoryDepositYear",
+      "previous": null,
+      "value": 2024,
+      "file": "harmonization-primary-audit-J-local-12a03.json",
+      "index": 0
+    },
+    {
+      "sourceId": "BR-PREPARACOES-2015",
+      "field": "doi",
+      "previous": null,
+      "value": "10.1590/1983-084X/13_069",
+      "file": "harmonization-primary-audit-H-local-12a03.json",
+      "index": 1
+    },
+    {
+      "sourceId": "BR-EMBRAPA-2002",
+      "field": "doiAliases",
+      "previous": null,
+      "value": [
+        "10.1590/S1678-3921.pab2002.v37.6451",
+        "10.1590/S0100-204X2002000800015"
+      ],
+      "file": "harmonization-primary-audit-I-local-12a03.json",
+      "index": 0
+    },
+    {
+      "sourceId": "BR-EMBRAPA-2002",
+      "field": "authors",
+      "previous": null,
+      "value": [
+        "Renata Tieko Nassu",
+        "Lireny Aparecida Guaraldo Gonçalves",
+        "Frederico José Beserra"
+      ],
+      "file": "harmonization-primary-audit-I-local-12a03.json",
+      "index": 0
+    },
+    {
+      "sourceId": "BR-PONSANO-BURGER-2020",
+      "field": "doi",
+      "previous": null,
+      "value": "10.1590/fst.21019",
+      "file": "harmonization-primary-audit-G-local-12a03.json",
+      "index": 1
+    },
+    {
+      "sourceId": "BR-CARVALHO-2013",
+      "field": "doi",
+      "previous": null,
+      "value": "10.1590/S0101-20612013000400025",
+      "file": "harmonization-primary-audit-H-local-12a03.json",
+      "index": 2
+    },
+    {
+      "sourceId": "BR-CARRARO-2012",
+      "field": "doi",
+      "previous": null,
+      "value": "10.1590/S0101-20612012005000051",
+      "file": "harmonization-primary-audit-G-local-12a03.json",
+      "index": 3
+    },
+    {
+      "sourceId": "BR-FRANCOIS-2009",
+      "field": "doi",
+      "previous": null,
+      "value": "10.1590/S0103-84782009000900031",
+      "file": "harmonization-primary-audit-H-local-12a03.json",
+      "index": 3
+    },
+    {
+      "sourceId": "BR-PELEGRINI-2008",
+      "field": "doi",
+      "previous": null,
+      "value": "10.1590/S0101-20612008000500023",
+      "file": "harmonization-primary-audit-H-local-12a03.json",
+      "index": 4
+    },
+    {
+      "sourceId": "BR-CAPSICUM-BACCATUM-2022",
+      "field": "doi",
+      "previous": null,
+      "value": "10.1590/fst.09221",
+      "file": "harmonization-primary-audit-J-local-12a03.json",
+      "index": 1
+    },
+    {
+      "sourceId": "BR-NATURAL-COLORANTS-2021",
+      "field": "doi",
+      "previous": null,
+      "value": "10.1590/1678-992X-2019-0211",
+      "file": "harmonization-primary-audit-J-local-12a03.json",
+      "index": 2
+    },
+    {
+      "sourceId": "INT-NUTMEG-COOKED-2015",
+      "field": "doi",
+      "previous": null,
+      "value": "10.1016/j.foodcont.2015.02.007",
+      "file": "harmonization-primary-audit-U-local-12a03.json",
+      "index": 1
+    }
+  ],
+  "precedence": [
+    {
+      "sourceId": "BR-THESIS-2024",
+      "rule": "K supplements J; year 2023, deposit 2024"
+    },
+    {
+      "sourceId": "BR-BORTOLOTTO-2018",
+      "rule": "L supersedes J pending review"
+    },
+    {
+      "sourceId": "BR-BONACINA-2020",
+      "rule": "O fills N panel size"
+    },
+    {
+      "sourceId": "BR-BUSATTA-2007",
+      "rule": "P resolves F method and table"
+    },
+    {
+      "sourceId": "BR-MATOS-2015",
+      "rule": "O results and P formula complement F"
+    },
+    {
+      "sourceId": "INT-PAPRIKA-CHORIZO-2019",
+      "rule": "S supersedes R methods"
+    },
+    {
+      "sourceId": "INT-TURKISH-BAY-SUCUK-2024",
+      "rule": "S supersedes R methods"
+    },
+    {
+      "sourceId": "BR-MARANGONI-MOURA-2011-ANTIOX",
+      "rule": "Companion; independent replication not established"
+    }
+  ],
+  "metadataConflicts": [],
+  "scienceValidated": false,
+  "safetyValidation": false,
+  "operationalUse": false
+}

@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "status": "research_only",
+  "safetyValidation": false,
+  "operationalUse": false,
+  "records": [
+    {
+      "sourceId": "MERLO2020",
+      "doi": "10.1016/j.meatsci.2020.108110",
+      "sourceUrl": "https://doi.org/10.1016/j.meatsci.2020.108110",
+      "matrix": "experimental smoked bacon",
+      "normalizedValue": null,
+      "verificationStatus": "primary_text_checked",
+      "safetyValidation": false,
+      "operationalUse": false,
+      "id": "MERLODES11B-1",
+      "kind": "experimental pork belly count",
+      "originalValue": 18,
+      "originalUnit": "count",
+      "locator": "Bacon manufacture"
+    },
+    {
+      "sourceId": "MERLO2020",
+      "doi": "10.1016/j.meatsci.2020.108110",
+      "sourceUrl": "https://doi.org/10.1016/j.meatsci.2020.108110",
+      "matrix": "experimental smoked bacon",
+      "normalizedValue": null,
+      "verificationStatus": "primary_text_checked",
+      "safetyValidation": false,
+      "operationalUse": false,
+      "id": "MERLODES11B-2",
+      "kind": "initial pork belly weight",
+      "originalValue": 5,
+      "originalUnit": "kg",
+      "locator": "Bacon manufacture",
+      "reportedUncertainty": 1,
+      "dispersionType": "unspecified"
+    },
+    {
+      "sourceId": "MERLO2020",
+      "doi": "10.1016/j.meatsci.2020.108110",
+      "sourceUrl": "https://doi.org/10.1016/j.meatsci.2020.108110",
+      "matrix": "experimental smoked bacon",
+      "normalizedValue": null,
+      "verificationStatus": "primary_text_checked",
+      "safetyValidation": false,
+      "operationalUse": false,
+      "id": "MERLODES11B-3",
+      "kind": "wood origin Eucalyptus citriodora",
+      "originalValue": "Itatinga experimental forest station, SP, Brazil",
+      "originalUnit": null,
+      "locator": "Materials"
+    },
+    {
+      "sourceId": "MERLO2020",
+      "doi": "10.1016/j.meatsci.2020.108110",
+      "sourceUrl": "https://doi.org/10.1016/j.meatsci.2020.108110",
+      "matrix": "experimental smoked bacon",
+      "normalizedValue": null,
+      "verificationStatus": "primary_text_checked",
+      "safetyValidation": false,
+      "operationalUse": false,
+      "id": "MERLODES11B-4",
+      "kind": "wood origin Acacia mearnsii",
+      "originalValue": "commercial supplier, Rio Grande, RS, Brazil",
+      "originalUnit": null,
+      "locator": "Materials"
+    },
+    {
+      "sourceId": "MERLO2020",
+      "doi": "10.1016/j.meatsci.2020.108110",
+      "sourceUrl": "https://doi.org/10.1016/j.meatsci.2020.108110",
+      "matrix": "experimental smoked bacon",
+      "normalizedValue": null,
+      "verificationStatus": "primary_text_checked",
+      "safetyValidation": false,
+      "operationalUse": false,
+      "id": "MERLODES11B-5",
+      "kind": "pH between smoking treatments",
+      "originalValue": "no significant difference reported",
+      "originalUnit": null,
+      "locator": "pH section snippet"
+    },
+    {
+      "sourceId": "MERLO2020",
+      "doi": "10.1016/j.meatsci.2020.108110",
+      "sourceUrl": "https://doi.org/10.1016/j.meatsci.2020.108110",
+      "matrix": "experimental smoked bacon",
+      "normalizedValue": null,
+      "verificationStatus": "primary_text_checked",
+      "safetyValidation": false,
+      "operationalUse": false,
+      "id": "MERLODES11B-6",
+      "kind": "pH over storage",
+      "originalValue": "decreased in all treatments",
+      "originalUnit": null,
+      "locator": "pH section snippet"
+    }
+  ],
+  "limitations": [
+    "Publisher section snippets and abstract inspected, full tables not inspected. Not a NaCl-only challenge study."
+  ]
+}

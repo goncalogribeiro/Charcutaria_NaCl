@@ -1,0 +1,155 @@
+{
+  "schemaVersion": 1,
+  "status": "research_only",
+  "safetyValidation": false,
+  "operationalUse": false,
+  "records": [
+    {
+      "id": "TRANS11A-BT-1",
+      "sourceId": "BLANK1997",
+      "doi": "10.1021/bk-1997-0660.ch003",
+      "matrix": "fenugreek",
+      "kind": "sotolone concentration",
+      "originalValue": [
+        2,
+        25
+      ],
+      "originalUnit": "ppm",
+      "normalizedValue": null,
+      "locator": "published abstract",
+      "verificationStatus": "abstract_verified",
+      "applicability": "Different origins; isotope dilution; no transfer to meat matrix",
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "TRANS11A-BT-2",
+      "sourceId": "BLANK1997",
+      "doi": "10.1021/bk-1997-0660.ch003",
+      "matrix": "fenugreek",
+      "kind": "5S sotolone enantiomer proportion",
+      "originalValue": 95,
+      "originalUnit": "%",
+      "normalizedValue": null,
+      "locator": "published abstract",
+      "verificationStatus": "abstract_verified",
+      "applicability": "Different origins; isotope dilution; no transfer to meat matrix",
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "TRANS11A-BT-3",
+      "sourceId": "TAB2022",
+      "doi": "10.1016/j.foodres.2022.111685",
+      "matrix": "industrial fermented sausage",
+      "kind": "final water activity",
+      "originalValue": [
+        0.908,
+        0.914
+      ],
+      "originalUnit": "dimensionless",
+      "normalizedValue": null,
+      "locator": "published abstract",
+      "verificationStatus": "abstract_verified",
+      "applicability": "Industrial modified process with bioprotective cultures; not NaCl-only validation; no inference of toxin absence",
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "TRANS11A-BT-4",
+      "sourceId": "TAB2022",
+      "doi": "10.1016/j.foodres.2022.111685",
+      "matrix": "industrial fermented sausage",
+      "kind": "weight loss approximately",
+      "originalValue": 38,
+      "originalUnit": "%",
+      "normalizedValue": null,
+      "locator": "published abstract",
+      "verificationStatus": "abstract_verified",
+      "applicability": "Industrial modified process with bioprotective cultures; not NaCl-only validation; no inference of toxin absence",
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "TRANS11A-BT-5",
+      "sourceId": "TAB2022",
+      "doi": "10.1016/j.foodres.2022.111685",
+      "matrix": "industrial fermented sausage",
+      "kind": "LAB count",
+      "originalValue": [
+        8.1,
+        8.3
+      ],
+      "originalUnit": "log CFU/g",
+      "normalizedValue": null,
+      "locator": "published abstract",
+      "verificationStatus": "abstract_verified",
+      "applicability": "Industrial modified process with bioprotective cultures; not NaCl-only validation; no inference of toxin absence",
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "TRANS11A-BT-6",
+      "sourceId": "TAB2022",
+      "doi": "10.1016/j.foodres.2022.111685",
+      "matrix": "industrial fermented sausage",
+      "kind": "coagulase negative cocci",
+      "originalValue": [
+        6.8,
+        7.1
+      ],
+      "originalUnit": "log CFU/g",
+      "normalizedValue": null,
+      "locator": "published abstract",
+      "verificationStatus": "abstract_verified",
+      "applicability": "Industrial modified process with bioprotective cultures; not NaCl-only validation; no inference of toxin absence",
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "TRANS11A-BT-7",
+      "sourceId": "TAB2022",
+      "doi": "10.1016/j.foodres.2022.111685",
+      "matrix": "industrial fermented sausage",
+      "kind": "TBARS lower glucose treatment",
+      "originalValue": 0.8,
+      "originalUnit": "mg MDA/kg",
+      "normalizedValue": null,
+      "locator": "published abstract",
+      "verificationStatus": "abstract_verified",
+      "applicability": "Industrial modified process with bioprotective cultures; not NaCl-only validation; no inference of toxin absence",
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "TRANS11A-BT-8",
+      "sourceId": "TAB2022",
+      "doi": "10.1016/j.foodres.2022.111685",
+      "matrix": "industrial fermented sausage",
+      "kind": "TBARS higher glucose treatment",
+      "originalValue": 1.1,
+      "originalUnit": "mg MDA/kg",
+      "normalizedValue": null,
+      "locator": "published abstract",
+      "verificationStatus": "abstract_verified",
+      "applicability": "Industrial modified process with bioprotective cultures; not NaCl-only validation; no inference of toxin absence",
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "TRANS11A-BT-9",
+      "sourceId": "TAB2022",
+      "doi": "10.1016/j.foodres.2022.111685",
+      "matrix": "industrial fermented sausage",
+      "kind": "challenge test",
+      "originalValue": "No growth reported for selected strains of L. innocua, S. enterica and C. botulinum",
+      "originalUnit": null,
+      "normalizedValue": null,
+      "locator": "published abstract",
+      "verificationStatus": "abstract_verified",
+      "applicability": "Industrial modified process with bioprotective cultures; not NaCl-only validation; no inference of toxin absence",
+      "safetyValidation": false,
+      "operationalUse": false
+    }
+  ]
+}

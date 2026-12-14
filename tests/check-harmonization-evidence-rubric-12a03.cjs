@@ -1,0 +1,21 @@
+'use strict';
+const fs=require('node:fs'),assert=require('node:assert/strict');
+const r=JSON.parse(fs.readFileSync('data/research/harmonization-evidence-rubric-12a03.json','utf8'));
+const b=JSON.parse(fs.readFileSync('data/research/harmonization-sources-12a03.json','utf8'));
+const i=JSON.parse(fs.readFileSync('data/research/harmonization-international-12a03.json','utf8'));
+const g=JSON.parse(fs.readFileSync('data/research/harmonization-sensory-evidence-gates-12a03.json','utf8'));
+const refs=[...b.evidenceRecords.map(x=>x.id),...i.sources.map(x=>x.id)];
+assert.ok(['12A.03.03-A','12A.03.03-B','12A.03.03-C'].includes(r.stage));
+assert.ok(['methodology_draft_only','individual_outcome_separation_partial_review_not_approved','source_specific_primary_method_review_partial_nonoperational'].includes(r.status));assert.equal(r.records.length,refs.length);assert.equal(r.counts.sourceRecords,refs.length);
+assert.deepEqual(r.records.map(x=>x.sourceId),refs);assert.equal(new Set(refs).size,refs.length);
+assert.equal(r.counts.brazilianRecords,b.evidenceRecords.length);assert.equal(r.counts.internationalRecords,i.sources.length);
+assert.equal(r.counts.approvedComparisons,0);assert.equal(r.counts.independentSourceReplicationsDemonstrated,0);
+assert.equal(r.records.find(x=>x.sourceId==='BR-SILVEIRA-2012-EO').scientificRole,'laboratory_antimicrobial_not_meat_or_sensory');
+assert.equal(r.records.find(x=>x.sourceId==='INT-FENUGREEK-EMULSION-2022').scientificRole,'chemistry_or_technology_not_direct_sensory');
+const gal=r.records.find(x=>x.sourceId==='INT-GALICIAN-CHORIZO-2025');assert.ok(gal);assert.ok(gal.panelAndOutcomeClass.includes('trained'));
+const comp=r.records.find(x=>x.sourceId==='BR-MARANGONI-MOURA-2011-ANTIOX');assert.equal(comp.independentExperimentalReplication,false);assert.equal(comp.derivedFromSameStudy,'BR-MARANGONI-MOURA-2011');
+for(const x of r.records){assert.equal(x.usableForCrossStudyQuantitativeScoring,false);assert.equal(x.hasVerifiedComparableDescriptor,false);assert.equal(x.sourceSpecificSensoryReviewComplete,false);assert.equal(x.promotedToHarmonyPairing,false);assert.equal(x.safetyValidation,false);assert.equal(x.legalApproval,false);assert.equal(x.operationalUse,false);}
+for(const k of ['scienceValidated','safetyValidation','legalApproval','operationalUse'])assert.equal(r[k],false);
+assert.deepEqual(r.promotedAssociations,[]);assert.deepEqual(r.approvedDosages,[]);
+assert.equal(g.reviewStatus.quantitativeHarmonyScoringApproved,false);assert.equal(g.reviewStatus.operationalApprovals,0);
+console.log('12A.03.03-A: all bibliographic records triaged without sensory conflation, scoring or operational approval');

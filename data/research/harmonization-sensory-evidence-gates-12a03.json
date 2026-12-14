@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 1,
+  "stage": "12A.03.02",
+  "status": "research_only",
+  "baselineCommit": "e43683166d1ca312cc6ab68230b1f49866682fa8",
+  "concepts": [
+    {
+      "id": "sensory_profile",
+      "definition": "descritores e intensidades reportados por painel treinado; não confundidos com agradabilidade",
+      "minimumEvidence": [
+        "método e treinamento",
+        "atributo mensurado",
+        "matriz e processo",
+        "forma botânica",
+        "estatística ou incerteza"
+      ],
+      "approvedForOperationalUse": false
+    },
+    {
+      "id": "hedonic_acceptance",
+      "definition": "preferência ou aceitação medida junto a consumidores em contexto de localidade, grupo e desenho",
+      "minimumEvidence": [
+        "escala",
+        "amostragem",
+        "controle",
+        "ordem e cegamento",
+        "comparação estatística"
+      ],
+      "approvedForOperationalUse": false
+    },
+    {
+      "id": "flavor_synergy",
+      "definition": "interação não aditiva entre dois ou mais componentes sobre desfecho sensorial controlado",
+      "minimumEvidence": [
+        "delineamento com efeitos principais e interação estimável",
+        "matriz e dose comuns",
+        "testes da interação",
+        "réplicas independentes"
+      ],
+      "approvedForOperationalUse": false
+    },
+    {
+      "id": "volatile_chemistry",
+      "definition": "identificação/concentração de composto volátil e eventual OAV, condicionado a limiar na matriz",
+      "minimumEvidence": [
+        "método de extração",
+        "identificação analítica",
+        "lote/forma",
+        "limiar apropriado na matriz",
+        "incerteza"
+      ],
+      "approvedForOperationalUse": false
+    },
+    {
+      "id": "food_safety",
+      "definition": "validação do conjunto de barreiras e perigos do produto/processo, separada de avaliação sensorial",
+      "minimumEvidence": [
+        "análise de perigos",
+        "agentes de cura e classe C0–C4",
+        "aw e pH medidos quando aplicáveis",
+        "processo rastreado",
+        "atendimento legal"
+      ],
+      "approvedForOperationalUse": false
+    }
+  ],
+  "disallowedInference": [
+    "boa aceitação implica controle microbiológico",
+    "composto com nota floral implica produto final floral",
+    "mistura com maior nota implica sinergia",
+    "ausência de diferença estatística implica equivalência",
+    "pimenta estudada em outro país ou preparo é pimenta-calabresa",
+    "marcador de oxidação equivale à escala hedônica",
+    "GC-MS ou OAV isolado autoriza harmonização operacional"
+  ],
+  "sourceIds": [
+    "BR-ALMEIDA-2024-VOLATILES",
+    "INT-SUSTAINABLE-SALAMI-2023",
+    "INT-KOREAN-SEASONINGS-2016",
+    "INT-GALICIAN-CHORIZO-2025"
+  ],
+  "promotedAssociations": [],
+  "approvedDosages": [],
+  "scienceValidated": false,
+  "safetyValidation": false,
+  "legalApproval": false,
+  "operationalUse": false,
+  "reviewStatus": {
+    "stage": "12A.03.03-methodology-C",
+    "sourceIntegrityRule": "A DOI/affiliation can be promoted only with a directly accessible bibliographic record; abstracts remain abstracts.",
+    "confirmedPrimarySources": [
+      "INT-ORANGE-REDUCING-2025",
+      "INT-SUSTAINABLE-SALAMI-2023",
+      "INT-KOREAN-SEASONINGS-2016"
+    ],
+    "pendingFullText": [
+      "INT-MUSTARD-DEODORIZED-2013"
+    ],
+    "operationalApprovals": 0,
+    "resolvedTreatmentMapping": "BR-MARANGONI-MOURA-2011",
+    "nonIndependentCompanion": "BR-MARANGONI-MOURA-2011-ANTIOX",
+    "fullTextReceivedFromUser": [
+      "INT-GALICIAN-CHORIZO-2025"
+    ],
+    "designContrastGate": "full_binary_factorial_required_for_three_way_interaction",
+    "exemplarSourceId": "INT-GALICIAN-CHORIZO-2025",
+    "inferredSynergyApproved": false,
+    "rubric": "data/research/harmonization-evidence-rubric-12a03.json",
+    "quantitativeHarmonyScoringApproved": false,
+    "sourceSpecificReviewComplete": false,
+    "reviewedOutcomeProfiles": 12,
+    "pendingOutcomeProfiles": 26,
+    "primaryPublisherMethodReviewsThisRound": 3
+  }
+}

@@ -1,0 +1,797 @@
+{
+  "schemaVersion": 1,
+  "status": "research_inventory_only",
+  "sourceCommit": "fc8457c74f32a4cbe5dbb2cfb61ec6fa0fd23197",
+  "sourcePath": "src/catalog.js",
+  "sourceBlobSha": "f1e8e53d5196afe96e27f08f54d3e2522b52678c",
+  "groups": [
+    {
+      "id": "suina",
+      "legacyName": "Suína",
+      "kind": "commercial_group",
+      "speciesIds": [],
+      "status": "legacy_group_not_species"
+    },
+    {
+      "id": "bovina",
+      "legacyName": "Bovina",
+      "kind": "commercial_group",
+      "speciesIds": [],
+      "status": "legacy_group_not_species"
+    },
+    {
+      "id": "ovina",
+      "legacyName": "Ovina",
+      "kind": "commercial_group",
+      "speciesIds": [],
+      "status": "legacy_group_not_species"
+    },
+    {
+      "id": "aves",
+      "legacyName": "Aves",
+      "kind": "commercial_group",
+      "speciesIds": [],
+      "status": "legacy_group_not_species"
+    }
+  ],
+  "cuts": [
+    {
+      "id": "suina-barriga",
+      "groupId": "suina",
+      "legacyName": "Barriga",
+      "anatomicalIdentity": null,
+      "status": "legacy_material_label_pending_review"
+    },
+    {
+      "id": "suina-pernil",
+      "groupId": "suina",
+      "legacyName": "Pernil",
+      "anatomicalIdentity": null,
+      "status": "legacy_material_label_pending_review"
+    },
+    {
+      "id": "suina-papada",
+      "groupId": "suina",
+      "legacyName": "Papada",
+      "anatomicalIdentity": null,
+      "status": "legacy_material_label_pending_review"
+    },
+    {
+      "id": "suina-sobrepaleta",
+      "groupId": "suina",
+      "legacyName": "Sobrepaleta",
+      "anatomicalIdentity": null,
+      "status": "legacy_material_label_pending_review"
+    },
+    {
+      "id": "suina-lombo",
+      "groupId": "suina",
+      "legacyName": "Lombo",
+      "anatomicalIdentity": null,
+      "status": "legacy_material_label_pending_review"
+    },
+    {
+      "id": "suina-toucinho",
+      "groupId": "suina",
+      "legacyName": "Toucinho",
+      "anatomicalIdentity": null,
+      "status": "legacy_material_label_pending_review"
+    },
+    {
+      "id": "suina-paleta",
+      "groupId": "suina",
+      "legacyName": "Paleta",
+      "anatomicalIdentity": null,
+      "status": "legacy_material_label_pending_review"
+    },
+    {
+      "id": "suina-paleta-e-gordura",
+      "groupId": "suina",
+      "legacyName": "Paleta e gordura",
+      "anatomicalIdentity": null,
+      "status": "legacy_material_label_pending_review"
+    },
+    {
+      "id": "bovina-peito",
+      "groupId": "bovina",
+      "legacyName": "Peito",
+      "anatomicalIdentity": null,
+      "status": "legacy_material_label_pending_review"
+    },
+    {
+      "id": "bovina-coxao-mole",
+      "groupId": "bovina",
+      "legacyName": "Coxão mole",
+      "anatomicalIdentity": null,
+      "status": "legacy_material_label_pending_review"
+    },
+    {
+      "id": "bovina-coxao-duro",
+      "groupId": "bovina",
+      "legacyName": "Coxão duro",
+      "anatomicalIdentity": null,
+      "status": "legacy_material_label_pending_review"
+    },
+    {
+      "id": "bovina-patinho",
+      "groupId": "bovina",
+      "legacyName": "Patinho",
+      "anatomicalIdentity": null,
+      "status": "legacy_material_label_pending_review"
+    },
+    {
+      "id": "bovina-manta",
+      "groupId": "bovina",
+      "legacyName": "Manta",
+      "anatomicalIdentity": null,
+      "status": "legacy_material_label_pending_review"
+    },
+    {
+      "id": "ovina-pernil",
+      "groupId": "ovina",
+      "legacyName": "Pernil",
+      "anatomicalIdentity": null,
+      "status": "legacy_material_label_pending_review"
+    },
+    {
+      "id": "ovina-paleta",
+      "groupId": "ovina",
+      "legacyName": "Paleta",
+      "anatomicalIdentity": null,
+      "status": "legacy_material_label_pending_review"
+    },
+    {
+      "id": "aves-peito",
+      "groupId": "aves",
+      "legacyName": "Peito",
+      "anatomicalIdentity": null,
+      "status": "legacy_material_label_pending_review"
+    }
+  ],
+  "products": [
+    {
+      "id": "suina-bacon",
+      "groupId": "suina",
+      "legacyName": "Bacon",
+      "legacyCutId": "suina-barriga",
+      "legacyIngredientNames": [
+        "Pimenta-do-reino",
+        "Alho seco",
+        "Açúcar mascavo"
+      ],
+      "legacyTechniqueIndices": [
+        1,
+        11,
+        18,
+        28
+      ],
+      "legacyReferenceKey": null,
+      "identityStatus": "legacy_association_pending_documentary_review",
+      "researchLinks": [
+        {
+          "path": "data/research/merlo-design-11b.json",
+          "id": "MERLODES11B-1",
+          "note": "experimental matrix, not product definition"
+        }
+      ],
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "suina-prosciutto-di-parma",
+      "groupId": "suina",
+      "legacyName": "Prosciutto di Parma",
+      "legacyCutId": "suina-pernil",
+      "legacyIngredientNames": [],
+      "legacyTechniqueIndices": [
+        1,
+        7,
+        8,
+        9,
+        15,
+        25
+      ],
+      "legacyReferenceKey": "parma",
+      "identityStatus": "legacy_association_pending_documentary_review",
+      "researchLinks": [],
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "suina-pancetta",
+      "groupId": "suina",
+      "legacyName": "Pancetta",
+      "legacyCutId": "suina-barriga",
+      "legacyIngredientNames": [
+        "Pimenta-do-reino",
+        "Zimbro",
+        "Louro",
+        "Noz-moscada"
+      ],
+      "legacyTechniqueIndices": [
+        1,
+        26,
+        15
+      ],
+      "legacyReferenceKey": null,
+      "identityStatus": "legacy_association_pending_documentary_review",
+      "researchLinks": [],
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "suina-guanciale",
+      "groupId": "suina",
+      "legacyName": "Guanciale",
+      "legacyCutId": "suina-papada",
+      "legacyIngredientNames": [
+        "Pimenta-do-reino",
+        "Alecrim"
+      ],
+      "legacyTechniqueIndices": [
+        1,
+        15
+      ],
+      "legacyReferenceKey": null,
+      "identityStatus": "legacy_association_pending_documentary_review",
+      "researchLinks": [],
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "suina-coppa",
+      "groupId": "suina",
+      "legacyName": "Coppa",
+      "legacyCutId": "suina-sobrepaleta",
+      "legacyIngredientNames": [
+        "Pimenta-do-reino",
+        "Erva-doce"
+      ],
+      "legacyTechniqueIndices": [
+        1,
+        22,
+        15
+      ],
+      "legacyReferenceKey": null,
+      "identityStatus": "legacy_association_pending_documentary_review",
+      "researchLinks": [
+        {
+          "path": "data/research/ingredient-dose-context-12a.json",
+          "id": "DOSE12A-RED-FLAKES",
+          "note": "related copa formulation only"
+        },
+        {
+          "path": "data/references/audit.json",
+          "id": "AFDO23-garlic",
+          "note": "related documentary formulation; not definition or safety validation"
+        },
+        {
+          "path": "data/references/audit.json",
+          "id": "AFDO23-fennel",
+          "note": "related documentary formulation; not definition or safety validation"
+        },
+        {
+          "path": "data/references/audit.json",
+          "id": "AFDO23-paprika",
+          "note": "related documentary formulation; not definition or safety validation"
+        }
+      ],
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "suina-lonza",
+      "groupId": "suina",
+      "legacyName": "Lonza",
+      "legacyCutId": "suina-lombo",
+      "legacyIngredientNames": [
+        "Pimenta-do-reino",
+        "Alho seco"
+      ],
+      "legacyTechniqueIndices": [
+        1,
+        15
+      ],
+      "legacyReferenceKey": null,
+      "identityStatus": "legacy_association_pending_documentary_review",
+      "researchLinks": [
+        {
+          "path": "data/research/loin-challenge-10d.json",
+          "id": "M0-0",
+          "note": "related pork loin matrix; not equivalence"
+        }
+      ],
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "suina-lardo",
+      "groupId": "suina",
+      "legacyName": "Lardo",
+      "legacyCutId": "suina-toucinho",
+      "legacyIngredientNames": [
+        "Pimenta-do-reino",
+        "Alho fresco",
+        "Alecrim"
+      ],
+      "legacyTechniqueIndices": [
+        1,
+        15
+      ],
+      "legacyReferenceKey": null,
+      "identityStatus": "legacy_association_pending_documentary_review",
+      "researchLinks": [],
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "suina-chourico",
+      "groupId": "suina",
+      "legacyName": "Chouriço",
+      "legacyCutId": "suina-paleta",
+      "legacyIngredientNames": [
+        "Alho fresco",
+        "Páprica doce"
+      ],
+      "legacyTechniqueIndices": [
+        5,
+        22,
+        10,
+        15
+      ],
+      "legacyReferenceKey": null,
+      "identityStatus": "legacy_association_pending_documentary_review",
+      "researchLinks": [
+        {
+          "path": "data/research/chourico-patarata-10e.json",
+          "id": "M0-0",
+          "note": "experimental context only"
+        },
+        {
+          "path": "data/references/audit.json",
+          "id": "RGM2025-C-garlic",
+          "note": "related documentary formulation; not definition or safety validation"
+        },
+        {
+          "path": "data/references/audit.json",
+          "id": "RGM2025-A-paprika",
+          "note": "related documentary formulation; not definition or safety validation"
+        }
+      ],
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "suina-salame",
+      "groupId": "suina",
+      "legacyName": "Salame",
+      "legacyCutId": "suina-paleta-e-gordura",
+      "legacyIngredientNames": [
+        "Pimenta-do-reino",
+        "Alho seco"
+      ],
+      "legacyTechniqueIndices": [
+        22,
+        16,
+        15
+      ],
+      "legacyReferenceKey": null,
+      "identityStatus": "legacy_association_pending_documentary_review",
+      "researchLinks": [],
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "suina-speck",
+      "groupId": "suina",
+      "legacyName": "Speck",
+      "legacyCutId": "suina-pernil",
+      "legacyIngredientNames": [
+        "Zimbro",
+        "Louro"
+      ],
+      "legacyTechniqueIndices": [
+        1,
+        10,
+        15
+      ],
+      "legacyReferenceKey": null,
+      "identityStatus": "legacy_association_pending_documentary_review",
+      "researchLinks": [],
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "bovina-pastrami",
+      "groupId": "bovina",
+      "legacyName": "Pastrami",
+      "legacyCutId": "bovina-peito",
+      "legacyIngredientNames": [
+        "Pimenta-do-reino",
+        "Coentro",
+        "Mostarda"
+      ],
+      "legacyTechniqueIndices": [
+        3,
+        23,
+        11,
+        18,
+        28
+      ],
+      "legacyReferenceKey": null,
+      "identityStatus": "legacy_association_pending_documentary_review",
+      "researchLinks": [],
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "bovina-bresaola",
+      "groupId": "bovina",
+      "legacyName": "Bresaola",
+      "legacyCutId": "bovina-coxao-mole",
+      "legacyIngredientNames": [
+        "Zimbro",
+        "Pimenta-do-reino"
+      ],
+      "legacyTechniqueIndices": [
+        1,
+        15
+      ],
+      "legacyReferenceKey": null,
+      "identityStatus": "legacy_association_pending_documentary_review",
+      "researchLinks": [],
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "bovina-biltong",
+      "groupId": "bovina",
+      "legacyName": "Biltong",
+      "legacyCutId": "bovina-coxao-duro",
+      "legacyIngredientNames": [
+        "Coentro",
+        "Pimenta-do-reino"
+      ],
+      "legacyTechniqueIndices": [
+        5,
+        14
+      ],
+      "legacyReferenceKey": null,
+      "identityStatus": "legacy_association_pending_documentary_review",
+      "researchLinks": [
+        {
+          "path": "data/references/audit.json",
+          "id": "ERIC-BILT-VINEGAR",
+          "note": "related documentary formulation; not definition or safety validation"
+        }
+      ],
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "bovina-jerky",
+      "groupId": "bovina",
+      "legacyName": "Jerky",
+      "legacyCutId": "bovina-patinho",
+      "legacyIngredientNames": [
+        "Pimenta-do-reino",
+        "Alho seco"
+      ],
+      "legacyTechniqueIndices": [
+        5,
+        18,
+        14
+      ],
+      "legacyReferenceKey": null,
+      "identityStatus": "legacy_association_pending_documentary_review",
+      "researchLinks": [],
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "bovina-charque",
+      "groupId": "bovina",
+      "legacyName": "Charque",
+      "legacyCutId": "bovina-manta",
+      "legacyIngredientNames": [],
+      "legacyTechniqueIndices": [
+        3,
+        1,
+        8,
+        9,
+        13
+      ],
+      "legacyReferenceKey": "fao",
+      "identityStatus": "legacy_association_pending_documentary_review",
+      "researchLinks": [],
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "bovina-carne-de-sol",
+      "groupId": "bovina",
+      "legacyName": "Carne-de-sol",
+      "legacyCutId": "bovina-coxao-mole",
+      "legacyIngredientNames": [],
+      "legacyTechniqueIndices": [
+        1,
+        8,
+        9,
+        13
+      ],
+      "legacyReferenceKey": "fao",
+      "identityStatus": "legacy_association_pending_documentary_review",
+      "researchLinks": [],
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "bovina-basturma",
+      "groupId": "bovina",
+      "legacyName": "Basturma",
+      "legacyCutId": "bovina-coxao-mole",
+      "legacyIngredientNames": [
+        "Feno-grego",
+        "Alho seco",
+        "Páprica doce"
+      ],
+      "legacyTechniqueIndices": [
+        1,
+        21,
+        24,
+        15
+      ],
+      "legacyReferenceKey": null,
+      "identityStatus": "legacy_association_pending_documentary_review",
+      "researchLinks": [],
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "bovina-cecina",
+      "groupId": "bovina",
+      "legacyName": "Cecina",
+      "legacyCutId": "bovina-coxao-duro",
+      "legacyIngredientNames": [],
+      "legacyTechniqueIndices": [
+        1,
+        15
+      ],
+      "legacyReferenceKey": null,
+      "identityStatus": "legacy_association_pending_documentary_review",
+      "researchLinks": [],
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "bovina-corned-beef",
+      "groupId": "bovina",
+      "legacyName": "Corned beef",
+      "legacyCutId": "bovina-peito",
+      "legacyIngredientNames": [
+        "Mostarda",
+        "Coentro",
+        "Louro"
+      ],
+      "legacyTechniqueIndices": [
+        3,
+        18,
+        28
+      ],
+      "legacyReferenceKey": null,
+      "identityStatus": "legacy_association_pending_documentary_review",
+      "researchLinks": [],
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "ovina-fenalar",
+      "groupId": "ovina",
+      "legacyName": "Fenalår",
+      "legacyCutId": "ovina-pernil",
+      "legacyIngredientNames": [],
+      "legacyTechniqueIndices": [
+        1,
+        15
+      ],
+      "legacyReferenceKey": null,
+      "identityStatus": "legacy_association_pending_documentary_review",
+      "researchLinks": [],
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "ovina-presunto-ovino",
+      "groupId": "ovina",
+      "legacyName": "Presunto ovino",
+      "legacyCutId": "ovina-pernil",
+      "legacyIngredientNames": [
+        "Alecrim",
+        "Tomilho",
+        "Zimbro"
+      ],
+      "legacyTechniqueIndices": [
+        1,
+        15
+      ],
+      "legacyReferenceKey": null,
+      "identityStatus": "legacy_association_pending_documentary_review",
+      "researchLinks": [],
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "ovina-paleta-defumada",
+      "groupId": "ovina",
+      "legacyName": "Paleta defumada",
+      "legacyCutId": "ovina-paleta",
+      "legacyIngredientNames": [
+        "Alecrim",
+        "Alho seco"
+      ],
+      "legacyTechniqueIndices": [
+        5,
+        11,
+        18
+      ],
+      "legacyReferenceKey": null,
+      "identityStatus": "legacy_association_pending_documentary_review",
+      "researchLinks": [],
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "ovina-charque-ovino",
+      "groupId": "ovina",
+      "legacyName": "Charque ovino",
+      "legacyCutId": "ovina-pernil",
+      "legacyIngredientNames": [],
+      "legacyTechniqueIndices": [
+        3,
+        1,
+        13
+      ],
+      "legacyReferenceKey": "fao",
+      "identityStatus": "legacy_association_pending_documentary_review",
+      "researchLinks": [],
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "ovina-biltong-ovino",
+      "groupId": "ovina",
+      "legacyName": "Biltong ovino",
+      "legacyCutId": "ovina-pernil",
+      "legacyIngredientNames": [
+        "Coentro",
+        "Pimenta-do-reino"
+      ],
+      "legacyTechniqueIndices": [
+        5,
+        14
+      ],
+      "legacyReferenceKey": null,
+      "identityStatus": "legacy_association_pending_documentary_review",
+      "researchLinks": [],
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "aves-magret-de-pato",
+      "groupId": "aves",
+      "legacyName": "Magret de pato",
+      "legacyCutId": "aves-peito",
+      "legacyIngredientNames": [
+        "Tomilho",
+        "Pimenta-do-reino"
+      ],
+      "legacyTechniqueIndices": [
+        1,
+        15
+      ],
+      "legacyReferenceKey": null,
+      "identityStatus": "legacy_association_pending_documentary_review",
+      "researchLinks": [],
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "aves-peru-defumado",
+      "groupId": "aves",
+      "legacyName": "Peru defumado",
+      "legacyCutId": "aves-peito",
+      "legacyIngredientNames": [
+        "Sálvia",
+        "Alho seco"
+      ],
+      "legacyTechniqueIndices": [
+        3,
+        11,
+        18,
+        28
+      ],
+      "legacyReferenceKey": null,
+      "identityStatus": "legacy_association_pending_documentary_review",
+      "researchLinks": [],
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "aves-pastrami-de-peru",
+      "groupId": "aves",
+      "legacyName": "Pastrami de peru",
+      "legacyCutId": "aves-peito",
+      "legacyIngredientNames": [
+        "Coentro",
+        "Mostarda",
+        "Pimenta-do-reino"
+      ],
+      "legacyTechniqueIndices": [
+        3,
+        23,
+        11,
+        18,
+        28
+      ],
+      "legacyReferenceKey": null,
+      "identityStatus": "legacy_association_pending_documentary_review",
+      "researchLinks": [],
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "aves-frango-defumado",
+      "groupId": "aves",
+      "legacyName": "Frango defumado",
+      "legacyCutId": "aves-peito",
+      "legacyIngredientNames": [
+        "Alho seco",
+        "Páprica doce"
+      ],
+      "legacyTechniqueIndices": [
+        5,
+        11,
+        18,
+        28
+      ],
+      "legacyReferenceKey": null,
+      "identityStatus": "legacy_association_pending_documentary_review",
+      "researchLinks": [],
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "aves-jerky-de-aves",
+      "groupId": "aves",
+      "legacyName": "Jerky de aves",
+      "legacyCutId": "aves-peito",
+      "legacyIngredientNames": [
+        "Pimenta-do-reino",
+        "Alho seco"
+      ],
+      "legacyTechniqueIndices": [
+        5,
+        18,
+        14
+      ],
+      "legacyReferenceKey": null,
+      "identityStatus": "legacy_association_pending_documentary_review",
+      "researchLinks": [],
+      "safetyValidation": false,
+      "operationalUse": false
+    }
+  ],
+  "additionalResearchMatrices": [
+    {
+      "name": "Botillo",
+      "path": "data/research/botillo-context-11a.json",
+      "recordId": "BOTCTX11A-4",
+      "status": "not_in_legacy_catalog_candidate_for_scope_review"
+    }
+  ],
+  "limitations": [
+    "Legacy labels are not anatomical identities; group-qualified cut IDs are inventory keys only.",
+    "No new scientific evidence or safety validation. Research links are contextual, not equivalences.",
+    "Species, geographic denomination, cut mapping and protected-name status remain unreviewed."
+  ]
+}

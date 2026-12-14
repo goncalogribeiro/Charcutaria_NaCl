@@ -1,0 +1,378 @@
+{
+  "schemaVersion": 1,
+  "stage": "12A.02E.07",
+  "asOf": "2026-12-01",
+  "baselineCommit": "cf7f991ef184552655e10c11213041878a788d22",
+  "status": "first_pass_brazilian_regulatory_screen_not_legal_opinion",
+  "sources": [
+    {
+      "id": "MAPA_RIISPOA",
+      "issuer": "Presidência da República / MAPA",
+      "act": "Decreto 9.013/2017 (RIISPOA), alterações",
+      "kind": "binding_general_framework",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/decreto/d9013.htm",
+      "locator": "Regulamento de inspeção industrial e sanitária de produtos de origem animal, âmbito e registros; consulta ao índice do MAPA atualizada em 24/11/2026",
+      "access": "official_html_index_and_consolidated_law_excerpt",
+      "scope": "Estabelecimento, processo e produto de origem animal",
+      "caveat": "Exigir avaliação da redação consolidada e jurisdição efetiva; não autoriza produtos individuais."
+    },
+    {
+      "id": "MAPA_INSPECTION",
+      "issuer": "MAPA",
+      "act": "Orientações oficiais para registro de estabelecimento e SIF",
+      "kind": "official_guidance",
+      "url": "https://www.gov.br/agricultura/pt-br/assuntos/inspecao/produtos-animal/empresario/registro-de-estabelecimentos",
+      "locator": "Seção registro SIF/ER, comércio interestadual e internacional, atualização de 24/11/2026",
+      "access": "official_html_relevant_section",
+      "scope": "Competências e âmbito de inspeção",
+      "caveat": "Produção artesanal, comércio local e SISBI devem ser avaliados por operação e ente competente; não presumir habilitação."
+    },
+    {
+      "id": "MAPA_REGISTRATION",
+      "issuer": "MAPA",
+      "act": "Portaria SDA 558/2022",
+      "kind": "official_legislation_index",
+      "url": "https://www.gov.br/agricultura/pt-br/assuntos/inspecao/produtos-animal/legislacao",
+      "locator": "Lista MAPA: procedimentos de registro, alteração, auditoria e cancelamento de produtos",
+      "access": "official_html_index_only",
+      "scope": "Registro de produtos nos estabelecimentos abrangidos",
+      "caveat": "Dispositivos e versão consolidada ainda não lidos integralmente."
+    },
+    {
+      "id": "MAPA_IN92_2020",
+      "issuer": "MAPA",
+      "act": "IN 92/2020, charque, carne salgada curada dessecada e miúdos",
+      "kind": "published_product_rtiq",
+      "url": "https://www.cidasc.sc.gov.br/inspecao/files/2020/11/INSTRU%C3%87%C3%83O-NORMATIVA-N%C2%BA-92-DE-18-DE-SETEMBRO-DE-2020-INSTRU%C3%87%C3%83O-NORMATIVA-N%C2%BA-92-DE-18-DE-SETEMBRO-DE-2020-DOU-Imprensa-Nacional.pdf",
+      "locator": "Art. 1º e escopo dos anexos, publicação oficial reproduzida pela CIDASC",
+      "access": "official_reproduction_pdf_search_excerpt_only",
+      "scope": "Identidade de categorias específicas de produtos bovinos/salgados",
+      "caveat": "Anexos, alterações e texto integral não auditados; não inferir exigência de nitrito, aw ou dose."
+    },
+    {
+      "id": "MAPA_IN22_2000",
+      "issuer": "MAPA",
+      "act": "IN 22/2000, copa, presunto cru, salames e outros",
+      "kind": "published_product_rtiq",
+      "url": "https://www.gov.br/agricultura/pt-br/assuntos/inspecao/produtos-animal/legislacao/IN222000RTsalamesalaminhocopaprescrupresparmalingcolpepperoni.pdf/@@download/file",
+      "locator": "Art. 1º e lista de RTIQ publicada; índice MAPA atualizado em 2026",
+      "access": "official_pdf_search_excerpt_and_index",
+      "scope": "Identidades legais específicas, inclusive salames e presuntos crus",
+      "caveat": "Revisar anexos e atos modificativos; não transportar obrigatoriedade da identidade para todo tipo de carne seca."
+    },
+    {
+      "id": "MAPA_IN6_2001",
+      "issuer": "MAPA",
+      "act": "IN 6/2001, produtos cárneos salgados e outros",
+      "kind": "published_product_rtiq",
+      "url": "https://www.gov.br/agricultura/pt-br/assuntos/inspecao/produtos-animal/legislacao",
+      "locator": "Índice oficial, IN 6 de 15/02/2001, anexos de produtos cárneos salgados e presunto tipo serrano",
+      "access": "official_html_index_only",
+      "scope": "RTIQ por denominação",
+      "caveat": "Texto integral e modificações posteriores pendentes de reconciliação."
+    },
+    {
+      "id": "MAPA_PORT765_2023",
+      "issuer": "MAPA",
+      "act": "Portaria SDA 765/2023, presunto cozido",
+      "kind": "published_product_rtiq",
+      "url": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2023/novas-regras-de-qualidade-e-identidade-do-presunto-sao-aprovadas",
+      "locator": "Notícia institucional de 18/07/2023, quatro identidades de presuntos cozidos",
+      "access": "official_news_summary_only",
+      "scope": "Presunto cozido, superior, tenro e de aves",
+      "caveat": "Notícia não é texto normativo; consultar ato integral e vigência antes de regra por produto."
+    },
+    {
+      "id": "MAPA_IN30_2017",
+      "issuer": "MAPA",
+      "act": "IN 30/2017, inovação tecnológica em produtos de origem animal",
+      "kind": "official_legislation_index",
+      "url": "https://www.gov.br/agricultura/pt-br/assuntos/inspecao/produtos-animal/legislacao",
+      "locator": "Índice: submissão, avaliação, validação e implementação de inovações tecnológicas",
+      "access": "official_html_index_only",
+      "scope": "Processos inovadores sob abrangência DIPOA",
+      "caveat": "Não presumir que substituição de cura convencional está autorizada."
+    },
+    {
+      "id": "ANVISA_RDC778_IN211",
+      "issuer": "Anvisa",
+      "act": "RDC 778/2023 e IN 211/2023, aditivos e coadjuvantes",
+      "kind": "binding_additive_framework_version_check_needed",
+      "url": "https://www.gov.br/anvisa/pt-br/setorregulado/regularizacao/alimentos/aditivos-alimentares",
+      "locator": "Página oficial da legislação e consulta por categoria/função, atualizada 29/04/2026",
+      "access": "official_html_relevant_section",
+      "scope": "Autorização, função, concentração, condições por categoria e base de cálculo",
+      "caveat": "Anexos e alterações de 2026 não reconciliados por versão; inclusão ≠ obrigatoriedade; não há dose aprovada."
+    },
+    {
+      "id": "ANVISA_IN211_2026_AGENDA",
+      "issuer": "Anvisa",
+      "act": "Deliberação sobre proposta de alteração IN 211 na ROP de 29/10/2026",
+      "kind": "regulatory_proposal_not_binding_text",
+      "url": "https://www.gov.br/anvisa/pt-br/composicao/diretoria-colegiada/reunioes-da-diretoria/processos/copy_of_2026/processos-deliberados-na-20a-reuniao-ordinaria-publica-de-29-de-outubro-de-2026-1",
+      "locator": "Item IN 211/2023; ROP 20 de 29/10/2026",
+      "access": "official_html_meeting_summary",
+      "scope": "Acompanhamento de atualizações de aditivos",
+      "caveat": "Deliberação ou minuta não comprovam texto final, publicação ou vigência; não fixar números IN 432/466/476 como confirmados."
+    },
+    {
+      "id": "ANVISA_MICRO",
+      "issuer": "Anvisa",
+      "act": "RDC 724/2022 e IN 161/2022, padrões microbiológicos",
+      "kind": "binding_microbiological_framework_version_check_needed",
+      "url": "https://www.gov.br/anvisa/pt-br/assuntos/alimentos/contaminantes",
+      "locator": "Página oficial, referências RDC 724/2022 e IN 161/2022",
+      "access": "official_html_index",
+      "scope": "Padrões microbiológicos por classificação alimentar",
+      "caveat": "Aplicabilidade e anexos atualizados por categoria ainda não extraídos; não equivale a validação do processo."
+    },
+    {
+      "id": "MAPA_2026_PROPOSALS",
+      "issuer": "MAPA",
+      "act": "Propostas RTIQ de produtos cárneos salgados e linguiça (2026)",
+      "kind": "regulatory_proposal_not_binding_text",
+      "url": "https://www.gov.br/agricultura/pt-br/acesso-a-informacao/bpr/analise-de-impacto-regulatorio/nota-tecnica-de-dispensa-de-analise-impacto-regulatorio/sda/2026",
+      "locator": "Linhas propostas de Portaria RTIQ de produtos cárneos salgados e linguiça, análise de impacto",
+      "access": "official_html_index_only",
+      "scope": "Risco de futura alteração regulatória",
+      "caveat": "Proposta não substitui norma publicada."
+    }
+  ],
+  "gates": [
+    {
+      "id": "LEG-01",
+      "domain": "inspection",
+      "question": "Qual esfera e serviço de inspeção correspondem ao estabelecimento, mercado e trânsito?",
+      "sourceIds": [
+        "MAPA_RIISPOA",
+        "MAPA_INSPECTION",
+        "MAPA_REGISTRATION"
+      ],
+      "required": [
+        "intended_market",
+        "municipality_state",
+        "establishment_status",
+        "inspection_service",
+        "product_registration"
+      ],
+      "verdict": "needs_case_specific_review"
+    },
+    {
+      "id": "LEG-02",
+      "domain": "identity",
+      "question": "Denominação e RTIQ correspondente são aplicáveis à espécie, corte, processamento e apresentação?",
+      "sourceIds": [
+        "MAPA_IN92_2020",
+        "MAPA_IN22_2000",
+        "MAPA_IN6_2001",
+        "MAPA_PORT765_2023"
+      ],
+      "required": [
+        "product_identity",
+        "species",
+        "cut",
+        "ready_to_eat_or_cooking",
+        "process_class",
+        "rtiq_version"
+      ],
+      "verdict": "needs_case_specific_review"
+    },
+    {
+      "id": "LEG-03",
+      "domain": "additives",
+      "question": "Aditivo e função tecnológica são autorizados na categoria e na versão vigente dos anexos?",
+      "sourceIds": [
+        "ANVISA_RDC778_IN211",
+        "ANVISA_IN211_2026_AGENDA"
+      ],
+      "required": [
+        "category",
+        "additive_identity_INS",
+        "functional_class",
+        "added_vs_residual_basis",
+        "amendment_version",
+        "legal_text_locator"
+      ],
+      "verdict": "no_generic_mandate_or_dose"
+    },
+    {
+      "id": "LEG-04",
+      "domain": "curing_agents",
+      "question": "Nitrito/nitrato é obrigatório, permitido ou vedado neste RTIQ e categoria específicos?",
+      "sourceIds": [
+        "MAPA_IN22_2000",
+        "MAPA_IN92_2020",
+        "ANVISA_RDC778_IN211"
+      ],
+      "required": [
+        "product_rtiq",
+        "curing_strategy_C0_C4",
+        "ingredient_composition",
+        "legal_act_and_annex",
+        "added_vs_residual_basis"
+      ],
+      "verdict": "unknown_until_article_level_review"
+    },
+    {
+      "id": "LEG-05",
+      "domain": "microbiology",
+      "question": "Quais padrões de produto e critérios de amostragem incidem sobre a identidade efetiva?",
+      "sourceIds": [
+        "ANVISA_MICRO",
+        "MAPA_RIISPOA"
+      ],
+      "required": [
+        "food_category",
+        "RTE_status",
+        "hazard",
+        "sampling_plan",
+        "current_norm_text"
+      ],
+      "verdict": "not_a_substitute_for_process_validation"
+    },
+    {
+      "id": "LEG-06",
+      "domain": "innovations",
+      "question": "Mudança do processo/retirada de nitrito exige avaliação de tecnologia ou registro modificado?",
+      "sourceIds": [
+        "MAPA_IN30_2017",
+        "MAPA_REGISTRATION",
+        "MAPA_RIISPOA"
+      ],
+      "required": [
+        "baseline_approved_process",
+        "change_description",
+        "competent_authority",
+        "supporting_validation"
+      ],
+      "verdict": "not_approved"
+    },
+    {
+      "id": "LEG-07",
+      "domain": "regulatory_status",
+      "question": "Consulta pública, minuta, notícia e ato oficial publicado estão corretamente separados?",
+      "sourceIds": [
+        "MAPA_2026_PROPOSALS",
+        "ANVISA_IN211_2026_AGENDA"
+      ],
+      "required": [
+        "publication_date",
+        "publication_vehicle",
+        "effective_date",
+        "consolidated_version"
+      ],
+      "verdict": "do_not_treat_proposal_as_law"
+    }
+  ],
+  "cases": [
+    {
+      "id": "CAT-CHARQUE",
+      "identity": "charque versus carne salgada curada dessecada",
+      "species": [
+        "bovina"
+      ],
+      "structure": "whole_or_cut",
+      "consumerUse": "requires_product_specific_confirmation",
+      "sourceIds": [
+        "MAPA_IN92_2020",
+        "ANVISA_RDC778_IN211",
+        "ANVISA_MICRO"
+      ],
+      "status": "unverified_legal_classification",
+      "limitation": "Identidades não intercambiáveis; exigências de agentes de cura e umidade dependem de anexos específicos."
+    },
+    {
+      "id": "CAT-SALAME",
+      "identity": "salame/embutido fermentado",
+      "species": [
+        "suína",
+        "bovina"
+      ],
+      "structure": "comminuted",
+      "consumerUse": "RTE_if_validated",
+      "sourceIds": [
+        "MAPA_IN22_2000",
+        "ANVISA_RDC778_IN211",
+        "ANVISA_MICRO"
+      ],
+      "status": "unverified_legal_classification",
+      "limitation": "Não equiparar embutido fresco, fermentado e seco; denominação exata condiciona RTIQ e aditivos."
+    },
+    {
+      "id": "CAT-PRESUNTO",
+      "identity": "presunto cru versus presunto cozido",
+      "species": [
+        "suína",
+        "aves"
+      ],
+      "structure": "whole_muscle_or_processed",
+      "consumerUse": "product_specific",
+      "sourceIds": [
+        "MAPA_IN22_2000",
+        "MAPA_PORT765_2023",
+        "ANVISA_MICRO"
+      ],
+      "status": "unverified_legal_classification",
+      "limitation": "Portaria de cozidos não abrange automaticamente presuntos crus."
+    },
+    {
+      "id": "CAT-OVINO",
+      "identity": "manta ovina e Pinnekjøtt",
+      "species": [
+        "ovina"
+      ],
+      "structure": "whole_or_bone_in",
+      "consumerUse": "separate_RTE_from_requires_cooking",
+      "sourceIds": [
+        "MAPA_RIISPOA",
+        "MAPA_IN6_2001",
+        "ANVISA_MICRO"
+      ],
+      "status": "no_direct_Brazilian_RTIQ_verified",
+      "limitation": "Não inferir equivalência de especialidade regional estrangeira com denominação brasileira; não autoriza estabilidade ambiente."
+    },
+    {
+      "id": "CAT-AVES",
+      "identity": "magret/peito de ave curado",
+      "species": [
+        "aves"
+      ],
+      "structure": "whole_muscle_skin_fat",
+      "consumerUse": "not_verified",
+      "sourceIds": [
+        "MAPA_RIISPOA",
+        "ANVISA_RDC778_IN211",
+        "ANVISA_MICRO"
+      ],
+      "status": "no_direct_Brazilian_RTIQ_verified",
+      "limitation": "Regras suínas e de presunto cozido de aves não autorizam qualquer cura/secagem de magret por analogia."
+    }
+  ],
+  "scope": "Brazil; federal framework; municipal/state inspection and product-level applicability pending",
+  "normVersionConfirmedForProduct": false,
+  "safetyValidation": false,
+  "legalApproval": false,
+  "operationalUse": false,
+  "scienceValidated": false,
+  "validatedLegalDosage": null,
+  "validatedMandatoryCuringAgent": null,
+  "validatedShelfLifeDays": null,
+  "approvedProcess": null,
+  "approvedProductIdentity": null,
+  "criticalMicrobiologicalLimits": null,
+  "additiveAnnexVersion": null,
+  "unverifiedAmendments": [
+    "IN 432/2026",
+    "IN 466/2026",
+    "IN 476/2026"
+  ],
+  "nextStage": "12A.02C",
+  "openQuestions": [
+    "Conferir publicação no DOU e vigência de alterações da IN 211/2023 (inclusive números 432, 466, 476 citados anteriormente), com anexos completos e categoria exata.",
+    "Ler anexos consolidados de cada RTIQ aplicável e registrar artigos, alterações e exceções.",
+    "Determinar SIF/SIE/SIM/SISBI a partir do estabelecimento e destino comercial concreto.",
+    "Separar pesquisa doméstica de fabricação comercial sob inspeção; não presumir dispensa de obrigações.",
+    "Investigar norma específica para cada um dos 29 produtos legados e 13 candidatos sem equiparação nominal automática.",
+    "Identificar base de cálculo de aditivos, produto final/residual/adicionado e metodologias somente após consolidação legal."
+  ]
+}

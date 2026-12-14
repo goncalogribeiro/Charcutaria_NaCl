@@ -1,0 +1,62 @@
+{
+  "stage": "12A.03.03-L",
+  "records": [
+    {
+      "sourceId": "BR-BORTOLOTTO-2018",
+      "doi": "10.1590/0103-8478cr20180233",
+      "sourceUrl": "https://new.scielo.br/j/cr/a/zwrYjkCW3JHXt74zPfNP7Vy/?lang=en",
+      "accessLevel": "primary_html_selected_methods_results_and_table2",
+      "locators": [
+        "Preparation of pork sausages",
+        "Preliminary sensory evaluation",
+        "Results and discussion",
+        "Table 2"
+      ],
+      "panelCount": 5,
+      "panelType": "trained laboratory staff preliminary assessment",
+      "sensoryScale": null,
+      "consumerGeneralization": false,
+      "sensoryControlReported": false,
+      "sensoryQuantitativeResultsReported": false,
+      "nitritePresent": true,
+      "backgroundSpices": [
+        "black pepper",
+        "red pepper",
+        "oregano",
+        "garlic powder",
+        "onion powder"
+      ],
+      "antimicrobialSynergyInVitroReported": true,
+      "antimicrobialSynergyInMeatEstablished": false,
+      "synergyConfirmed": false,
+      "safetyValidation": false,
+      "operationalUse": false,
+      "approvedDosages": [],
+      "promotedAssociations": [],
+      "table2": {
+        "initial": 6.57,
+        "day20Control": 6.27,
+        "day20T3": 5.56,
+        "day20T4": 4.7,
+        "T3ReductionFromInitial": 1.01,
+        "T4ReductionFromInitial": 1.87,
+        "T3DifferenceFromControl": 0.71,
+        "T4DifferenceFromControl": 1.57
+      },
+      "limitations": [
+        "Abstract confuses reductions from initial count with differences from control; abstract inoculum differs from methods.",
+        "Replication description internally unclear.",
+        "No isolated single-agent meat arms; no sensory interaction test.",
+        "No botulism endpoint.",
+        "Antioxidant mechanism proposed but not quantified.",
+        "AITC isolated compound not culinary mustard."
+      ],
+      "relatedDissertation": {
+        "year": 2014,
+        "url": "https://archivum.grupomarista.org.br/pergamumweb/vinculos/tede/fernandacristina3kandalski4bortolotto.pdf",
+        "access": "selected indexed excerpts",
+        "independentReplicationConfirmed": false
+      }
+    }
+  ]
+}

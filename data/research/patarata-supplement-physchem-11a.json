@@ -1,0 +1,266 @@
+{
+  "schemaVersion": 1,
+  "status": "research_only",
+  "source": {
+    "doi": "10.3390/foods9020206",
+    "filename": "foods-09-00206-s001.xlsx",
+    "sheet": "MICR-AW-PH-color-nitrite",
+    "range": "A2:L91"
+  },
+  "safetyValidation": false,
+  "operationalUse": false,
+  "stageSummary": {
+    "columns": [
+      "TIME",
+      "n",
+      "pH_mean",
+      "pH_sampleSD",
+      "Salmonella_mean",
+      "Salmonella_sampleSD",
+      "C_sporogenes_mean",
+      "C_sporogenes_sampleSD",
+      "LAB_mean",
+      "LAB_sampleSD"
+    ],
+    "values": [
+      [
+        1,
+        18,
+        5.6983,
+        0.1721,
+        6.7883,
+        0.3411,
+        3.5188,
+        0.1373,
+        3.2614,
+        0.3109
+      ],
+      [
+        2,
+        18,
+        5.5228,
+        0.0832,
+        6.8105,
+        0.7556,
+        1.7763,
+        0.3225,
+        6.619,
+        0.3111
+      ],
+      [
+        3,
+        18,
+        5.5611,
+        0.0952,
+        4.4149,
+        0.583,
+        1.6251,
+        0.3287,
+        8.0018,
+        0.1348
+      ],
+      [
+        4,
+        18,
+        5.62,
+        0.0901,
+        2.4114,
+        0.6226,
+        0.1274,
+        0.2027,
+        7.6418,
+        0.1964
+      ],
+      [
+        5,
+        18,
+        5.5855,
+        0.0998,
+        0.8244,
+        0.8953,
+        0.0962,
+        0.1685,
+        7.3407,
+        0.3492
+      ]
+    ]
+  },
+  "finalSummary": {
+    "nPerTreatment": 3,
+    "columns": [
+      "treatment",
+      "pH",
+      "aw",
+      "Salmonella",
+      "C_sporogenes",
+      "LAB",
+      "L",
+      "a",
+      "b",
+      "nitrite",
+      "nitrate"
+    ],
+    "means": [
+      [
+        "CONTROL",
+        5.771,
+        0.8797,
+        2.3861,
+        0.1855,
+        7.2013,
+        43.36,
+        11.9367,
+        18.5533,
+        null,
+        null
+      ],
+      [
+        "NITRITTE",
+        5.505,
+        0.89,
+        0.6344,
+        0.0588,
+        7.0274,
+        45.0433,
+        17.59,
+        19.7058,
+        8.6528,
+        9.1858
+      ],
+      [
+        "NITRATE",
+        5.642,
+        0.8867,
+        0.767,
+        0.0265,
+        7.6748,
+        44.1233,
+        15.92,
+        19.5275,
+        4.7722,
+        8.1348
+      ],
+      [
+        "NITRITE PLUS NITRATE",
+        5.5425,
+        0.8733,
+        0.4924,
+        0,
+        7.6109,
+        46.7933,
+        14.8667,
+        20.3067,
+        3.9315,
+        14.879
+      ],
+      [
+        "WINE",
+        5.534,
+        0.89,
+        0.3333,
+        0.2536,
+        7.5512,
+        45.75,
+        13.08,
+        18.2942,
+        null,
+        null
+      ],
+      [
+        "WINE PLUS GARLIC",
+        5.5185,
+        0.8767,
+        0.3333,
+        0.0529,
+        6.9786,
+        45.5867,
+        13.74,
+        24.035,
+        null,
+        null
+      ]
+    ],
+    "sampleSD": [
+      [
+        0.024,
+        0.0095,
+        0.213,
+        0.3213,
+        0.0777,
+        0.4851,
+        0.7414,
+        0.2673,
+        null,
+        null
+      ],
+      [
+        0.015,
+        0.01,
+        0.5515,
+        0.1019,
+        0.3769,
+        0.1358,
+        0.6239,
+        0.3163,
+        0.6352,
+        1.3013
+      ],
+      [
+        0.042,
+        0.0115,
+        0.6811,
+        0.0458,
+        0.3205,
+        1.171,
+        0.6909,
+        1.0409,
+        0.5581,
+        0.2993
+      ],
+      [
+        0.0385,
+        0.0153,
+        0.8528,
+        0,
+        0.0985,
+        1.2779,
+        0.4285,
+        0.44,
+        0.1034,
+        0.4461
+      ],
+      [
+        0.006,
+        0.01,
+        0.5774,
+        0.2196,
+        0.2125,
+        1.5562,
+        0.4139,
+        0.4237,
+        null,
+        null
+      ],
+      [
+        0.0315,
+        0.0153,
+        0.5774,
+        0.0458,
+        0.1199,
+        1.483,
+        0.3703,
+        0.4341,
+        null,
+        null
+      ]
+    ]
+  },
+  "limitations": [
+    "Recomputed from workbook, rounded to four decimals",
+    "TIME 4 day 14/15 unresolved",
+    "Raw zeros and positive censored observations retained; not estimates of absence",
+    "Pooled treatment summaries descriptive only; shared baseline and experimental dependence preclude independent n=18 inference",
+    "Residual nitrite/nitrate units not established from workbook headers; null means no numeric cell, not zero",
+    "Derived summaries overlap prior published and supplemental records; exclude from independent evidence counts"
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "stage": "12A.03.03-S",
+  "records": [
+    {
+      "sourceId": "INT-PAPRIKA-CHORIZO-2019",
+      "sourceLocator": "pp. 908–915; sections 2.1–2.9, 3.2.5; Fig 6",
+      "sourceFile": "Type of paprika as a critical quality factor in Iberian chorizo sausage manufacture.pdf",
+      "sha256": "d510278410891ee878438f230982c30e2ad0fbf110d7ae5da7d27bde4a9e6ccb",
+      "accessLevel": "uploaded_primary_pdf",
+      "details": {
+        "trainedPanel": 15,
+        "untrainedPanel": 60,
+        "hedonicScale": [
+          0,
+          10
+        ],
+        "panelReplicates": 2,
+        "productionBatches": 3,
+        "batchesPerType": 1,
+        "units": 180,
+        "addedNitriteListed": false,
+        "result": "Smoked paprika highest acceptance and lower rancidity; commercial origin and batch confounding",
+        "limitations": [
+          "Methods describe sensory evaluation at end of storage but Figure 6 shows days 7 and 60",
+          "Descriptor labels differ between methods and figure",
+          "Table 2 aw letters differ among final batches despite narrative claiming no paprika effect",
+          "No botulinum challenge"
+        ]
+      },
+      "sourceSpecificSensoryReviewComplete": false,
+      "safetyValidation": false,
+      "synergyConfirmed": false,
+      "approvedDosages": []
+    },
+    {
+      "sourceId": "INT-TURKISH-BAY-SUCUK-2024",
+      "sourceLocator": "sections 2.4, 2.10–2.11, 3.8; Table 4; Figure 4",
+      "sourceFile": "Food Science   Nutrition - 2024 - Benli - Incorporating bay leaf extract  Laurus nobilis L   and determining the quality.pdf",
+      "sha256": "db1686ab01e0e1a3fb0a21bb7239a3f14dba12c08decbb9abbf948463c3f92b3",
+      "accessLevel": "uploaded_primary_pdf",
+      "details": {
+        "panelSize": 10,
+        "sessions": 2,
+        "samePanel": true,
+        "hedonicScale": [
+          1,
+          9
+        ],
+        "productionReplicates": 2,
+        "addedNitriteListed": true,
+        "starterCulture": true,
+        "cookedSamples": true,
+        "form": "70% ethanol leaf extract",
+        "sensorySignificantDifference": false,
+        "TBARS60days": [
+          1.59,
+          1.67,
+          1.65,
+          1.73,
+          1.68
+        ],
+        "TBARS60daysSignificantDifference": false,
+        "limitations": [
+          "Convenience panel faculty and graduate students",
+          "No equivalence test",
+          "No botulinum validation"
+        ]
+      },
+      "sourceSpecificSensoryReviewComplete": false,
+      "safetyValidation": false,
+      "synergyConfirmed": false,
+      "approvedDosages": []
+    }
+  ],
+  "supersedes": "R for these two records only"
+}

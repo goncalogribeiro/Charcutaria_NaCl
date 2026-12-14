@@ -1,0 +1,300 @@
+{
+  "schemaVersion": 1,
+  "status": "research_only",
+  "safetyValidation": false,
+  "operationalUse": false,
+  "source": {
+    "doi": "10.1038/s41538-025-00687-2",
+    "locator": "Supplement Table S2",
+    "intermediateSha256": "2c39d70713fe818efe204e8c874a59734b770bc84cd7e02f7678a8e61d5d0c52"
+  },
+  "scope": "Computed counts from local intermediate matrix, not independently verified against every PDF cell",
+  "records": [
+    {
+      "id": "OL11A-COUNT-1",
+      "seasoning": "Saffron",
+      "reportedZero": 88,
+      "belowLOD": 12,
+      "above2000Censored": 11,
+      "positiveNumeric": 14,
+      "total": 125,
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "OL11A-COUNT-2",
+      "seasoning": "Clove",
+      "reportedZero": 111,
+      "belowLOD": 4,
+      "above2000Censored": 0,
+      "positiveNumeric": 10,
+      "total": 125,
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "OL11A-COUNT-3",
+      "seasoning": "Hibiscus",
+      "reportedZero": 104,
+      "belowLOD": 10,
+      "above2000Censored": 1,
+      "positiveNumeric": 10,
+      "total": 125,
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "OL11A-COUNT-4",
+      "seasoning": "Lemon pepper",
+      "reportedZero": 95,
+      "belowLOD": 6,
+      "above2000Censored": 2,
+      "positiveNumeric": 22,
+      "total": 125,
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "OL11A-COUNT-5",
+      "seasoning": "Bay Leaf",
+      "reportedZero": 90,
+      "belowLOD": 10,
+      "above2000Censored": 6,
+      "positiveNumeric": 19,
+      "total": 125,
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "OL11A-COUNT-6",
+      "seasoning": "Paprika",
+      "reportedZero": 100,
+      "belowLOD": 12,
+      "above2000Censored": 1,
+      "positiveNumeric": 12,
+      "total": 125,
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "OL11A-COUNT-7",
+      "seasoning": "Chili pepper",
+      "reportedZero": 108,
+      "belowLOD": 7,
+      "above2000Censored": 1,
+      "positiveNumeric": 9,
+      "total": 125,
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "OL11A-COUNT-8",
+      "seasoning": "White pepper",
+      "reportedZero": 96,
+      "belowLOD": 11,
+      "above2000Censored": 2,
+      "positiveNumeric": 16,
+      "total": 125,
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "OL11A-COUNT-9",
+      "seasoning": "Pink pepper",
+      "reportedZero": 85,
+      "belowLOD": 17,
+      "above2000Censored": 2,
+      "positiveNumeric": 21,
+      "total": 125,
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "OL11A-COUNT-10",
+      "seasoning": "Cayenne pepper",
+      "reportedZero": 100,
+      "belowLOD": 15,
+      "above2000Censored": 2,
+      "positiveNumeric": 8,
+      "total": 125,
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "OL11A-COUNT-11",
+      "seasoning": "Chipotle pepper",
+      "reportedZero": 95,
+      "belowLOD": 15,
+      "above2000Censored": 1,
+      "positiveNumeric": 14,
+      "total": 125,
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "OL11A-COUNT-12",
+      "seasoning": "Malagueta pepper",
+      "reportedZero": 96,
+      "belowLOD": 10,
+      "above2000Censored": 4,
+      "positiveNumeric": 15,
+      "total": 125,
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "OL11A-COUNT-13",
+      "seasoning": "Black pepper",
+      "reportedZero": 91,
+      "belowLOD": 8,
+      "above2000Censored": 4,
+      "positiveNumeric": 22,
+      "total": 125,
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "OL11A-COUNT-14",
+      "seasoning": "Syrian pepper",
+      "reportedZero": 112,
+      "belowLOD": 7,
+      "above2000Censored": 0,
+      "positiveNumeric": 6,
+      "total": 125,
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "OL11A-COUNT-15",
+      "seasoning": "Garlic",
+      "reportedZero": 110,
+      "belowLOD": 8,
+      "above2000Censored": 0,
+      "positiveNumeric": 7,
+      "total": 125,
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "OL11A-COUNT-16",
+      "seasoning": "Cinnamon",
+      "reportedZero": 107,
+      "belowLOD": 9,
+      "above2000Censored": 0,
+      "positiveNumeric": 9,
+      "total": 125,
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "OL11A-COUNT-17",
+      "seasoning": "Onion",
+      "reportedZero": 109,
+      "belowLOD": 9,
+      "above2000Censored": 0,
+      "positiveNumeric": 7,
+      "total": 125,
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "OL11A-COUNT-18",
+      "seasoning": "Coriander",
+      "reportedZero": 96,
+      "belowLOD": 9,
+      "above2000Censored": 3,
+      "positiveNumeric": 17,
+      "total": 125,
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "OL11A-COUNT-19",
+      "seasoning": "Cumin",
+      "reportedZero": 101,
+      "belowLOD": 11,
+      "above2000Censored": 3,
+      "positiveNumeric": 10,
+      "total": 125,
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "OL11A-COUNT-20",
+      "seasoning": "Curry powder",
+      "reportedZero": 101,
+      "belowLOD": 6,
+      "above2000Censored": 3,
+      "positiveNumeric": 15,
+      "total": 125,
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "OL11A-COUNT-21",
+      "seasoning": "Ginger",
+      "reportedZero": 100,
+      "belowLOD": 12,
+      "above2000Censored": 1,
+      "positiveNumeric": 12,
+      "total": 125,
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "OL11A-COUNT-22",
+      "seasoning": "Mustard",
+      "reportedZero": 92,
+      "belowLOD": 10,
+      "above2000Censored": 7,
+      "positiveNumeric": 16,
+      "total": 125,
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "OL11A-COUNT-23",
+      "seasoning": "Rosemary",
+      "reportedZero": 104,
+      "belowLOD": 3,
+      "above2000Censored": 7,
+      "positiveNumeric": 11,
+      "total": 125,
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "OL11A-COUNT-24",
+      "seasoning": "Mint",
+      "reportedZero": 94,
+      "belowLOD": 9,
+      "above2000Censored": 10,
+      "positiveNumeric": 12,
+      "total": 125,
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "OL11A-COUNT-25",
+      "seasoning": "Oregano",
+      "reportedZero": 103,
+      "belowLOD": 2,
+      "above2000Censored": 10,
+      "positiveNumeric": 10,
+      "total": 125,
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "OL11A-COUNT-26",
+      "seasoning": "Annatto",
+      "reportedZero": 97,
+      "belowLOD": 11,
+      "above2000Censored": 3,
+      "positiveNumeric": 14,
+      "total": 125,
+      "safetyValidation": false,
+      "operationalUse": false
+    }
+  ]
+}

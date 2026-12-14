@@ -1,0 +1,357 @@
+{
+  "schemaVersion": 1,
+  "stage": "12A.02C.01",
+  "date": "2026-12-01",
+  "baselineCommit": "7f13628b3a8a862cdf2792ef3c4c40e248899e13",
+  "status": "initial_scientific_chemical_legal_screen_not_approval",
+  "sources": [
+    {
+      "id": "FSIS_2023",
+      "title": "Ready-to-Eat Fermented, Salt-Cured, and Dried Products Guideline",
+      "author": "USDA-FSIS",
+      "year": 2023,
+      "url": "https://fsistraining.fsis.usda.gov/pluginfile.php/34201/mod_resource/content/1/FSIS%20Ready-to-Eat%20Fermented%2C%20Salt-Cured%2C%20and%20Dried%20Products%20Guideline%20.pdf",
+      "type": "official_guideline",
+      "locator": "p. impressa 11 (PDF página zero-index 10), Tabela 1 e Validation Element 1",
+      "reviewStatus": "PDF official text and page 11 visual verified",
+      "limits": "Diretriz norte-americana, não aprovação de formulação nem exigência universal brasileira."
+    },
+    {
+      "id": "MECH_1979",
+      "title": "Biochemical Basis for Nitrite-Inhibition of Clostridium botulinum in Cured Meat",
+      "author": "Tompkin",
+      "year": 1979,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30836461/",
+      "type": "primary_mechanistic_study",
+      "locator": "PubMed resumo: oxidação, ferro e efeito na membrana",
+      "reviewStatus": "indexed_abstract_only",
+      "limits": "Mecanismos propostos; sem ensaio novo nem taxa/dose validada no projeto."
+    },
+    {
+      "id": "MECH_1983",
+      "title": "Nitrite inhibition of Clostridium botulinum: electron spin resonance detection of iron-nitric oxide complexes",
+      "author": "Autores do estudo original",
+      "year": 1983,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6308761/",
+      "type": "primary_experimental_study",
+      "locator": "PubMed resumo: complexos ferro-óxido nítrico e proteínas ferro-enxofre",
+      "reviewStatus": "indexed_abstract_only",
+      "limits": "Mecanismo demonstrado no sistema experimental, não condição suficiente de proteção de um alimento."
+    },
+    {
+      "id": "MECH_2018",
+      "title": "Mechanisms of the bactericidal effects of nitrate and nitrite in cured meats",
+      "author": "Majou e Christieans",
+      "year": 2018,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30005374/",
+      "type": "peer_reviewed_mechanistic_review",
+      "locator": "PubMed abstract: eficácia condicional e patógenos",
+      "reviewStatus": "indexed_abstract_only",
+      "limits": "Revisão, não demonstra equivalência entre produtos ou níveis de adição."
+    },
+    {
+      "id": "EFSA_2017",
+      "title": "Re-evaluation of potassium nitrite (E249) and sodium nitrite (E250) as food additives",
+      "author": "EFSA ANS Panel",
+      "year": 2017,
+      "url": "https://doi.org/10.2903/j.efsa.2017.4786",
+      "type": "regulatory_scientific_opinion",
+      "locator": "Resumo indexado/DOI: nitrito, exposição, N-nitrosaminas e incertezas",
+      "reviewStatus": "indexed_abstract_and_excerpt_only",
+      "limits": "Parecer de 2017 da UE não é base de aprovação ou limite brasileiro vigente."
+    },
+    {
+      "id": "IARC_2010",
+      "title": "IARC Monographs: Ingested Nitrate and Nitrite, and Cyanobacterial Peptide Toxins, Volume 94",
+      "author": "IARC Working Group",
+      "year": 2010,
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK326535/",
+      "type": "monograph_evaluation",
+      "locator": "Evaluation and Rationale: nitrato/nitrito ingeridos sob condições de nitrosação endógena, Grupo 2A",
+      "reviewStatus": "public_fulltext_relevant_excerpt",
+      "limits": "Classificação de perigo dependente da condição; não equivale à classificação de toda molécula de nitrito em qualquer cenário."
+    },
+    {
+      "id": "ANVISA_RDC778",
+      "title": "RDC 778/2023, atualizada",
+      "author": "Anvisa",
+      "year": 2023,
+      "url": "https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&numeroAto=00000778&orgao=RDC%2FDC%2FANVISA%2FMS&tipo=RDC&valorAno=2023",
+      "type": "official_regulation",
+      "locator": "Texto oficial, regras gerais e alterações visíveis na consulta",
+      "reviewStatus": "official_html_relevant_sections",
+      "limits": "Versão/condições por categoria e função devem ser cruzadas com IN 211 e alterações."
+    },
+    {
+      "id": "ANVISA_IN211",
+      "title": "IN 211/2023, funções e condições de uso",
+      "author": "Anvisa",
+      "year": 2023,
+      "url": "https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&numeroAto=00000211&orgao=DC%2FANVISA%2FMS&tipo=INM&valorAno=2023",
+      "type": "official_regulation",
+      "locator": "Art. 1º e tabelas de INS 249-252 por categorias, dependentes dos anexos",
+      "reviewStatus": "official_html_selected_sections",
+      "limits": "Nenhum valor extraído como dose ou limite universal; conferir texto consolidado e bases adicionado/residual."
+    },
+    {
+      "id": "ANVISA_IN432",
+      "title": "IN Anvisa 432/2026",
+      "author": "Anvisa",
+      "year": 2026,
+      "url": "https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&numeroAto=00000432&orgao=DC%2FANVISA%2FMS&tipo=INM&valorAno=2026",
+      "type": "official_amendment",
+      "locator": "Artigos 1–4: alteração de anexos da IN 211",
+      "reviewStatus": "official_html_articles_selected",
+      "limits": "Existência confirmada; impacto em categoria cárnea e alterações posteriores não validados."
+    },
+    {
+      "id": "ANVISA_IN466",
+      "title": "IN Anvisa 466/2026",
+      "author": "Anvisa",
+      "year": 2026,
+      "url": "https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&numeroAto=00000466&orgao=DC%2FANVISA%2FMS&tipo=INM&valorAno=2026",
+      "type": "official_amendment",
+      "locator": "Artigos de alteração e exclusões da lista de aditivos IN 211",
+      "reviewStatus": "official_html_articles_selected",
+      "limits": "Sem extrapolar exclusões para INS 249-252 ou produto não auditado."
+    },
+    {
+      "id": "ANVISA_IN476",
+      "title": "IN Anvisa 476/2026",
+      "author": "Anvisa",
+      "year": 2026,
+      "url": "https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&numeroAto=00000476&orgao=DC%2FANVISA%2FMS&tipo=INM&valorAno=2026",
+      "type": "official_amendment",
+      "locator": "Artigos 1–5 e anexos; publicação/entrada em vigor no texto, categorias observadas não cárneas",
+      "reviewStatus": "official_html_selected_articles_and_annex_lines",
+      "limits": "Ato publicado confirmado; não provar modificação de regras de carne por sua mera existência."
+    },
+    {
+      "id": "NITRATE_NATURAL_2021",
+      "title": "Nitrate Is Nitrate: The Status Quo of Using Nitrate through Vegetable Extracts in Meat Products",
+      "author": "Revisão científica",
+      "year": 2021,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8702177/",
+      "type": "peer_reviewed_review",
+      "locator": "Discussão de equivalência química, variações e tecnologia de cura indireta",
+      "reviewStatus": "indexed_and_open_review_excerpt",
+      "limits": "Não autoriza substituição vegetal, redução de risco ou enquadramento legal sem avaliação própria; detalhamento reservado à 02D."
+    },
+    {
+      "id": "FSIS_2026_REVIEW",
+      "title": "Current Innovations in Meat Fermentation with a View to Producing More Sustainable, Healthier and Safer Products",
+      "author": "Revisão Foods",
+      "year": 2026,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13564684/",
+      "type": "peer_reviewed_review",
+      "locator": "Seções de nitrosilmioglobina, atividade de NO e necessidade de combinar barreiras",
+      "reviewStatus": "open_fulltext_index_excerpt",
+      "limits": "Revisão recente; não validade operacional por si só."
+    }
+  ],
+  "compounds": [
+    {
+      "id": "sodium_nitrite",
+      "chemical": "NaNO2",
+      "INS": "250",
+      "role": "nitrite_source",
+      "provenance": [
+        "ANVISA_IN211",
+        "EFSA_2017"
+      ],
+      "limits": "Concentração comercial, limites e categoria específicos não estabelecidos."
+    },
+    {
+      "id": "potassium_nitrite",
+      "chemical": "KNO2",
+      "INS": "249",
+      "role": "nitrite_source",
+      "provenance": [
+        "ANVISA_IN211",
+        "EFSA_2017"
+      ],
+      "limits": "Não presumir intercambialidade em dose ou categoria."
+    },
+    {
+      "id": "sodium_nitrate",
+      "chemical": "NaNO3",
+      "INS": "251",
+      "role": "nitrate_source_requires_reduction_for_nitrite_related_functions",
+      "provenance": [
+        "ANVISA_IN211",
+        "NITRATE_NATURAL_2021"
+      ],
+      "limits": "Conversão microbiológica depende de condições/culturas; não equivaler diretamente a nitrito."
+    },
+    {
+      "id": "potassium_nitrate",
+      "chemical": "KNO3",
+      "INS": "252",
+      "role": "nitrate_source_requires_reduction_for_nitrite_related_functions",
+      "provenance": [
+        "ANVISA_IN211",
+        "NITRATE_NATURAL_2021"
+      ],
+      "limits": "Sem taxa de redução universal ou prescrição para produtos."
+    }
+  ],
+  "mechanisms": [
+    {
+      "id": "CM01",
+      "outcome": "botulism_prevention",
+      "claim": "Espécies reativas derivadas de nitrito podem comprometer enzimas ferro-enxofre e metabolismo de clostrídios, limitando crescimento e toxinogênese sob condições específicas.",
+      "sources": [
+        "MECH_1983",
+        "MECH_1979",
+        "MECH_2018"
+      ],
+      "caution": "Inibição não comprova destruição de esporos ou controle universal de C. botulinum."
+    },
+    {
+      "id": "CM02",
+      "outcome": "curing_colour",
+      "claim": "Óxido nítrico derivado do nitrito interage com mioglobina, participando da formação de pigmentos de cura.",
+      "sources": [
+        "FSIS_2026_REVIEW",
+        "NITRATE_NATURAL_2021"
+      ],
+      "caution": "Cor rosada não atesta segurança microbiológica."
+    },
+    {
+      "id": "CM03",
+      "outcome": "oxidation_control",
+      "claim": "Nitrito contribui para estabilidade oxidativa e perfil sensorial da carne curada, de modo dependente da matriz.",
+      "sources": [
+        "FSIS_2026_REVIEW",
+        "NITRATE_NATURAL_2021"
+      ],
+      "caution": "A estabilidade sensorial não equivale à ausência de perigo microbiológico."
+    },
+    {
+      "id": "CM04",
+      "outcome": "nitrate_reduction",
+      "claim": "Nitrato pode atuar como precursor de nitrito onde exista conversão adequada; desempenho varia conforme processo microbiológico.",
+      "sources": [
+        "NITRATE_NATURAL_2021",
+        "MECH_2018"
+      ],
+      "caution": "Massa nominal de nitrato não informa nitrito formado, residual ou efetividade."
+    },
+    {
+      "id": "CM05",
+      "outcome": "multi_hurdle_synergy",
+      "claim": "Efeito antimicrobiano depende de pH, sal efetivo, aw, temperatura, tempo e processamentos associados.",
+      "sources": [
+        "FSIS_2023",
+        "MECH_2018"
+      ],
+      "caution": "Não somar barreiras intuitivamente, nem substituir nitrito por NaCl exclusivo sem validação."
+    },
+    {
+      "id": "CM06",
+      "outcome": "toxicological_balance",
+      "claim": "Exposição, N-nitrosação/nitrosaminas e controle de patógenos devem ser avaliados conjuntamente, distinguindo perigo de risco na exposição.",
+      "sources": [
+        "EFSA_2017",
+        "IARC_2010"
+      ],
+      "caution": "Classificação IARC Grupo 2A concerne a nitrato/nitrito ingeridos em condições de nitrosação endógena; não é dose operacional."
+    }
+  ],
+  "cases": [
+    {
+      "id": "C02-01",
+      "product": "presunto cru ou músculo suíno inteiro",
+      "species": "suína",
+      "structure": "whole_muscle",
+      "consumption": "RTE_if_product_validated",
+      "risk": "C. botulinum, Listeria e persistência durante maturação",
+      "questions": [
+        "presença legal e tecnológica de cura",
+        "distribuição por profundidade",
+        "tempo-pH-aw-sal na fase aquosa",
+        "exposição pós-processo"
+      ],
+      "status": "C0_no_validated_process"
+    },
+    {
+      "id": "C02-02",
+      "product": "embutido fermentado suíno/bovino",
+      "species": "suína_bovina",
+      "structure": "comminuted",
+      "consumption": "RTE_if_product_validated",
+      "risk": "S. aureus, Salmonella, STEC, C. botulinum",
+      "questions": [
+        "acidificação e culturas",
+        "conversão de nitrato",
+        "uniformidade",
+        "proteção contra toxina durante fermentação"
+      ],
+      "status": "C0_no_validated_process"
+    },
+    {
+      "id": "C02-03",
+      "product": "carne bovina salgada/dessecada",
+      "species": "bovina",
+      "structure": "whole_or_cut",
+      "consumption": "category_specific",
+      "risk": "STEC, Salmonella, C. botulinum conforme processo",
+      "questions": [
+        "charque versus curada dessecada RTIQ",
+        "tratamento térmico ou não",
+        "necessidade de agentes de cura específica"
+      ],
+      "status": "C0_no_validated_process"
+    },
+    {
+      "id": "C02-04",
+      "product": "manta ovina e Pinnekjøtt",
+      "species": "ovina",
+      "structure": "whole_or_bone_in",
+      "consumption": "distinguish_perishable_and_requires_cooking",
+      "risk": "patógenos e toxinogênese em trajetória permissiva",
+      "questions": [
+        "classificação brasileira não presumida",
+        "dessalga/cocção para Pinnekjøtt",
+        "manta não estável automaticamente"
+      ],
+      "status": "C0_no_validated_process"
+    },
+    {
+      "id": "C02-05",
+      "product": "magret/peito de ave com pele e gordura",
+      "species": "aves",
+      "structure": "whole_muscle_skin_fat",
+      "consumption": "unverified",
+      "risk": "Salmonella, Listeria e botulismo em embalagem pertinente",
+      "questions": [
+        "identidade legal",
+        "heterogeneidade de difusão",
+        "embalagem/vácuo",
+        "necessidade de validação por matriz"
+      ],
+      "status": "C0_no_validated_process"
+    }
+  ],
+  "curingClass": "C0",
+  "scientificScope": "qualitative_mechanisms_no_operational_doses",
+  "safetyValidation": false,
+  "scienceValidated": false,
+  "legalApproval": false,
+  "operationalUse": false,
+  "validatedDosage": null,
+  "validatedShelfLife": null,
+  "validatedCriticalLimits": null,
+  "validatedNitriteResidual": null,
+  "validatedNitrosamineExposure": null,
+  "validatedSaltsSubstitution": null,
+  "legalCategoryApproval": null,
+  "universalNitriteRequirement": null,
+  "openQuestions": [
+    "Reconciliar anexos e alterações da IN 211/2023 por categoria específica e base adicionado versus residual, sem transposição de limites.",
+    "Verificar composição efetiva de sais de cura comerciais e distinguir Nº 1/Nº 2 por rótulo e concentração, sem doses.",
+    "Examinar evidências por matriz e perigo para regimes C1–C4, sem retirar barreira não substituída.",
+    "Aprofundar estudos primários de nitrosaminas e produtos cárneos com exposição real.",
+    "Executar 12A.02D de fontes vegetais separadamente; não declarar origem natural como eliminação de exposição a nitrito."
+  ]
+}

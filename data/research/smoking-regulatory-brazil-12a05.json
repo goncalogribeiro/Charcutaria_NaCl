@@ -1,0 +1,217 @@
+{
+  "schemaVersion": 1,
+  "stage": "12A.05.03",
+  "asOf": "2026-12-01",
+  "baselineCommit": "71dadae229e6a2f26a970287113c0eef2bd2194e",
+  "status": "official_Brazil_smoking_contaminants_regulatory_review_nonoperational",
+  "sources": [
+    {
+      "id": "BR_RIISPOA_2017",
+      "instrument": "Decreto 9.013/2017 (RIISPOA), com alterações",
+      "issuingAuthority": "Presidência da República",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/decreto/d9013.htm",
+      "locator": "Art. 289, §1º e §2º, conceito de defumado, estufa, madeiras não resinosas secas e duras",
+      "access": "texto oficial HTML conferido",
+      "status": "primary_current_consolidated_page",
+      "limits": "A redação consolidada exige verificação contínua de alterações e não certifica espécie botânica individual."
+    },
+    {
+      "id": "BR_ANVISA_RDC725_2022",
+      "instrument": "RDC Anvisa 725/2022",
+      "issuingAuthority": "Anvisa",
+      "url": "https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&cod_menu=8542&cod_modulo=310&link=S&numeroAto=00000725&orgao=RDC%2FDC%2FANVISA%2FMS&seqAto=000&tipo=RDC&valorAno=2022",
+      "locator": "Arts. 6º e 7º, II e parágrafo único; Anexo VII madeira para aroma de fumaça",
+      "access": "texto oficial consolidado HTML conferido",
+      "status": "primary_current_consolidated_page",
+      "limits": "0,03 µg/kg diz respeito à transferência de 3,4-benzopireno pelo aromatizante e não é LMT universal de carne diretamente defumada."
+    },
+    {
+      "id": "BR_ANVISA_RDC722_2022",
+      "instrument": "RDC Anvisa 722/2022",
+      "issuingAuthority": "Anvisa",
+      "url": "https://www.gov.br/anvisa/pt-br/assuntos/alimentos/contaminantes",
+      "locator": "RDC 722/2022, princípios gerais de contaminantes e métodos de análise",
+      "access": "página oficial Anvisa explicativa",
+      "status": "primary_government_overview",
+      "limits": "A verificação de limite específico depende do anexo e da categoria aplicável na IN 160."
+    },
+    {
+      "id": "BR_ANVISA_IN160_2022",
+      "instrument": "IN Anvisa 160/2022, versão consolidada",
+      "issuingAuthority": "Anvisa",
+      "url": "https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&cod_menu=9431&cod_modulo=310&link=S&numeroAto=00000160&orgao=ANVISA%2FMS&seqAto=000&tipo=INM&valorAno=2022",
+      "locator": "Anexo III, item 3.1: benzo(a)pireno lista óleo de bagaço/caroço de oliva, 2 µg/kg; não apresenta linha específica para carne defumada nem HAP4",
+      "access": "texto oficial consolidado HTML conferido em 2026-12-01",
+      "status": "primary_current_consolidated_page",
+      "limits": "Ausência de LMT explícito nesta lista não significa ausência de obrigação de segurança geral ou permissão para qualquer contaminação."
+    },
+    {
+      "id": "BR_ANVISA_IN463_2026",
+      "instrument": "IN Anvisa 463/2026",
+      "issuingAuthority": "Anvisa",
+      "url": "https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&codTipo=&cod_menu=8499&cod_modulo=293&desItem=&desItemFim=&link=S&numeroAto=00000463&orgao=DC%2FANVISA%2FMS&seqAto=000&tipo=INM&valorAno=2026",
+      "locator": "Arts. 1º–4º e Anexo: alterações no Anexo II (micotoxinas), não no Anexo III referente a BaP",
+      "access": "ato publicado DOU de 06/08/2026 e texto integral conferido",
+      "status": "primary_official_amendment",
+      "limits": "Atualiza IN 160 mas não cria nesta alteração limite de HAP4 em carne defumada."
+    },
+    {
+      "id": "BR_MAPA_IN21_2000",
+      "instrument": "IN MAPA 21/2000 (RTIQ Bacon ou Barriga Defumada e Lombo Suíno)",
+      "issuingAuthority": "MAPA",
+      "url": "https://www.gov.br/agricultura/pt-br/assuntos/inspecao/produtos-animal/legislacao",
+      "locator": "Lista oficial de RTIQ, IN 21/2000 referente a bacon; verificar anexo integral e alterações por produto antes de interpretação de ingredientes",
+      "access": "listagem oficial MAPA conferida",
+      "status": "primary_official_index_no_full_annex_read",
+      "limits": "Identidade de bacon é específica; não aplicar requisitos automaticamente a todos os defumados."
+    },
+    {
+      "id": "BR_MAPA_IN22_2000",
+      "instrument": "IN MAPA 22/2000 (RTIQ Salames, Copa, Presuntos Crus)",
+      "issuingAuthority": "MAPA",
+      "url": "https://www.gov.br/agricultura/pt-br/assuntos/inspecao/produtos-animal/legislacao",
+      "locator": "Lista oficial de RTIQ; vínculo aos produtos já estudado em 12A.02C",
+      "access": "índice MAPA e pesquisa documental prévia no repositório",
+      "status": "primary_official_index_prior_analysis",
+      "limits": "Não confundir regra de salame/copa com bacon ou defumado genérico."
+    },
+    {
+      "id": "BR_SP_CIPOA_IS02_2020",
+      "instrument": "Instrução de Serviço CIPOA 02/2020, Estado de São Paulo",
+      "issuingAuthority": "Secretaria de Agricultura e Abastecimento de SP",
+      "url": "https://www.defesa.agricultura.sp.gov.br/www/servicos/getpdf.php?idform=1183",
+      "locator": "Defumação e fumaça líquida; documento estadual de fiscalização com critérios tecnológicos",
+      "access": "resumo/texto indexado; PDF integral ainda não auditado visualmente",
+      "status": "state_rule_not_federal",
+      "limits": "Competência e alcance de fiscalização estadual; não transpor indistintamente a estabelecimentos em outras unidades federativas."
+    },
+    {
+      "id": "EU_2023_915",
+      "instrument": "Regulamento UE 2023/915",
+      "issuingAuthority": "Comissão Europeia",
+      "url": "https://eur-lex.europa.eu/eli/reg/2023/915/eng",
+      "locator": "Limites comunitários de BaP/PAH4 conforme categorias",
+      "access": "referência oficial internacional; não transcrição de números nesta rodada",
+      "status": "foreign_comparator_not_brazilian_law",
+      "limits": "Não aplicar valores da União Europeia como limites brasileiros de conformidade legal."
+    }
+  ],
+  "decisions": [
+    {
+      "id": "REG01",
+      "question": "O produto é defumado diretamente com madeira?",
+      "answer": "Aplicar art. 289 RIISPOA conforme modalidade e produto; exigir estufa e madeira não resinosa, seca e dura; RTIQ e controles adicionais permanecem necessários",
+      "applicableSourceIds": [
+        "BR_RIISPOA_2017",
+        "BR_MAPA_IN21_2000",
+        "BR_MAPA_IN22_2000"
+      ],
+      "outcome": "review_required_not_approved"
+    },
+    {
+      "id": "REG02",
+      "question": "O produto recebeu aromatizante de fumaça?",
+      "answer": "RDC 725/2022 art. 7º II: aromatizante não pode transferir mais de 0,03 µg de 3,4-benzopireno/kg no alimento pronto; cálculo deve considerar concentração no aromatizante e quantidade usada",
+      "applicableSourceIds": [
+        "BR_ANVISA_RDC725_2022"
+      ],
+      "outcome": "ingredient_specific_rule_not_direct_smoke_limit"
+    },
+    {
+      "id": "REG03",
+      "question": "Há LMT brasileiro de HAP4 ou BaP para carnes defumadas na tabela consolidada analisada?",
+      "answer": "O item 3.1 do Anexo III da IN 160 mostra 2 µg/kg de BaP em óleo de bagaço/caroço de oliva, não carne; limite HAP4 de carne não identificado nessa tabela; não inferir permissividade ou isenção",
+      "applicableSourceIds": [
+        "BR_ANVISA_IN160_2022",
+        "BR_ANVISA_RDC722_2022"
+      ],
+      "outcome": "no_explicit_meat_limit_identified_in_reviewed_table"
+    },
+    {
+      "id": "REG04",
+      "question": "A IN 463/2026 alterou especificamente LMT de BaP/HAP4 em carne?",
+      "answer": "Não: seu Anexo altera micotoxinas do Anexo II da IN 160; não faz alterações no item BaP do Anexo III",
+      "applicableSourceIds": [
+        "BR_ANVISA_IN463_2026",
+        "BR_ANVISA_IN160_2022"
+      ],
+      "outcome": "no_inferred_PAH_change"
+    },
+    {
+      "id": "REG05",
+      "question": "Os valores europeus utilizados em pesquisas brasileiras provam conformidade brasileira?",
+      "answer": "Não; são apenas comparadores internacionais para discutir exposição e procedimentos; exigência nacional deve ser apurada por categoria e regulador",
+      "applicableSourceIds": [
+        "EU_2023_915",
+        "BR_ANVISA_IN160_2022"
+      ],
+      "outcome": "foreign_limit_not_local_compliance"
+    },
+    {
+      "id": "REG06",
+      "question": "Pode-se liberar qualquer combustível do inventário por ser madeira 'dura'?",
+      "answer": "Não: a descrição física do RIISPOA não estabelece validação taxonômica ou toxicológica automática para qualquer espécie; contaminantes de material tratado e cinética de HAP exigem evidência",
+      "applicableSourceIds": [
+        "BR_RIISPOA_2017",
+        "BR_ANVISA_RDC725_2022"
+      ],
+      "outcome": "no_wood_promotion"
+    },
+    {
+      "id": "REG07",
+      "question": "A regra estadual paulista é aplicável a todas as regiões brasileiras?",
+      "answer": "Não; identificar serviço de inspeção e âmbito federativo, além da legislação local e do produto específico",
+      "applicableSourceIds": [
+        "BR_SP_CIPOA_IS02_2020",
+        "BR_RIISPOA_2017"
+      ],
+      "outcome": "state_scope_only"
+    }
+  ],
+  "observations": {
+    "riispoaArticle": 289,
+    "directSmokingWoodConstraints": [
+      "non_resinous",
+      "dry",
+      "hard",
+      "specialized_smokehouse"
+    ],
+    "flavouringRdcArticle": 7,
+    "flavouringBapTransferMax": 0.03,
+    "flavouringBapTransferUnit": "µg/kg final ready-to-eat food",
+    "anvisaIn160BaPAnnexIIIItem31ListedCategory": "olive pomace and olive stone oil",
+    "anvisaIn160BaPListedLimit": 2,
+    "anvisaIn160BaPUnit": "µg/kg",
+    "meatSmokeBaPLimitInAnnexIII": null,
+    "meatSmokePAH4LimitInAnnexIII": null,
+    "amendment463Annex": "II — mycotoxins",
+    "foreignLimitsAppliedToBrazil": false
+  },
+  "guardrails": [
+    "no_current_explicit_meat_PAH_LMT_identified_is_not_zero_risk",
+    "RDC725_flavouring_rule_not_direct_smoking_rule",
+    "wood_from_list_not_certified",
+    "local_state_rules_require_jurisdiction",
+    "EU_regulations_are_comparators",
+    "no_specific_RTIQ_curing_salt_dose_inferred",
+    "no_product_release_without_validated_hazard_controls"
+  ],
+  "scienceValidated": false,
+  "safetyValidation": false,
+  "legalApproval": false,
+  "operationalUse": false,
+  "validatedPAH4": null,
+  "validatedBaP": null,
+  "approvedWood": null,
+  "approvedSmokeProcess": null,
+  "legalProductSpecificCompliance": null,
+  "approvedShelfLife": null,
+  "nextStage": "12A.07.01",
+  "openQuestions": [
+    "Confirmar RTIQ completo e atos supervenientes por identidade concreta do produto.",
+    "Identificar normas estaduais ou municipais pertinentes apenas após definir âmbito de produção e inspeção.",
+    "Auditar dados de madeira contra resultados brasileiros por espécie; não presumir adequação ao ser identificada como lenhosa.",
+    "Na próxima rodada, pesquisar maturação, atividade de água e gradientes antes de qualquer recomendação operacional.",
+    "Manter reavaliação de atos alteradores pós-2026 e dos anexos em cada versão."
+  ]
+}

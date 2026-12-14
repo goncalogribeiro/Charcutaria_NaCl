@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 1,
+  "stage": "12A.03.03-C",
+  "status": "primary_html_methods_checked_only",
+  "baselineCommit": "946fdefd598b5a1651a6e875ee283eedb6f83ee6",
+  "reviewDate": "2026-12-02",
+  "studies": [
+    {
+      "sourceId": "BR-BUSATTA-2007",
+      "sourceUrl": "https://www.scielo.br/j/bjm/a/4ydfrHj4y5hZFrDQnFCHq8n/?format=html&lang=en",
+      "method": {
+        "kind": "difference_from_control",
+        "panelists": 30,
+        "panelPopulation": "estudantes de pós-graduação, recrutamento local",
+        "scalePoints": 9,
+        "anchors": {
+          "1": "extremamente pior que o controle",
+          "5": "igual ao controle",
+          "9": "extremamente melhor que o controle"
+        },
+        "outcomes": [
+          "avaliação global em relação ao controle"
+        ],
+        "statisticalTest": "ANOVA e Dunnett, 95% de confiança",
+        "experimentalMatrix": "linguiça fresca refrigerada com óleo essencial de Origanum vulgare",
+        "independentConsumerPopulationSample": false
+      },
+      "sourceLocator": "Materials and Methods > Sensory analysis; Results and discussion > Sensory analysis; Table 5",
+      "interpretation": "Método de diferença do controle não mede liking absoluto em escala hedônica. A amostra B, menor concentração investigada, não diferiu significativamente do controle; demais tratamentos apresentaram diferenças no contexto observado. Ensaio bacteriostático sobre bactérias aeróbias/E. coli não avalia C. botulinum.",
+      "curingWarning": "Produto fresco refrigerado, sem estudo de segurança de charcutaria curada; óleo essencial não equivale a orégano desidratado."
+    },
+    {
+      "sourceId": "BR-KAWSKI-2017",
+      "sourceUrl": "https://www.scielo.br/j/cr/a/7VGfdcrw44mvr7DNYvXHRRQ/?lang=en",
+      "method": {
+        "kind": "ranking_preference_and_multiple_comparison",
+        "panelists": 30,
+        "panelPopulation": "provadores recrutados por questionário; não alegar representatividade populacional",
+        "replicatedBatchesPerTreatment": 4,
+        "samplingDaysSensory": [
+          12,
+          18,
+          24,
+          30
+        ],
+        "outcomes": [
+          "aparência",
+          "odor",
+          "sabor",
+          "textura",
+          "conjunto de atributos"
+        ],
+        "statisticalTest": "qui-quadrado para comparação por tempo de maturação",
+        "experimentalMatrix": "salame colonial suíno fermentado e maturado",
+        "independentConsumerPopulationSample": false
+      },
+      "sourceLocator": "Materials and Methods > Preparation of salamis, Sensory analysis, Statistical analysis; Results > Table 2",
+      "interpretation": "Preferência ordenada não equivale à intensidade descritiva. Nos tempos iniciais, controle recebeu mais preferência em alguns atributos; aos 30 dias sem diferenças sensoriais entre tratamentos. Quatro lotes/tto não equivalem a independência de avaliações repetidas no tempo.",
+      "curingWarning": "Controle contém sal de cura; tratamento com alecrim ainda usa sal de cura reduzido; tratamento alecrim+aipo utiliza extratos com nitrato/nitrito. Não classificar como cura sem nitrito/nitrato."
+    },
+    {
+      "sourceId": "BR-MATOS-2015",
+      "sourceUrl": "https://www.scielo.br/j/bjft/a/Yqn5HbrtK7zSVwFfQH85Vhw/?lang=pt",
+      "method": {
+        "kind": "untrained_panel_hedonic_acceptance",
+        "panelists": 60,
+        "panelPopulation": "avaliadores não treinados; amostra do experimento sem demonstração de representatividade nacional",
+        "outcomes": [
+          "sabor",
+          "textura",
+          "cor",
+          "aroma",
+          "aceitação global"
+        ],
+        "experimentalMatrix": "salsicha tipo frankfurter de carne de frango, cozida",
+        "treatments": [
+          "vitamina C livre",
+          "vitamina C encapsulada por spray chilling",
+          "controle sem vitamina C"
+        ],
+        "independentConsumerPopulationSample": false
+      },
+      "sourceLocator": "Resumo e seção 2 (análise sensorial) e resultados/conclusão; texto HTML SciELO",
+      "interpretation": "O ensaio compara apresentações da vitamina C. Alho desidratado e cebola permaneceram ingredientes de base sem contraste isolado; a ausência de diferença significativa entre tratamentos não é evidência de harmonização do alho ou cebola.",
+      "curingWarning": "Não valida segurança de salsicha fora das condições do estudo, nem dose de especiarias, nem substituição de agentes de cura."
+    }
+  ],
+  "counts": {
+    "reviewedThisRound": 3,
+    "nowReviewed": 12,
+    "pending": 26,
+    "total": 38
+  },
+  "limitations": [
+    "Diferença do controle não é escala de gostar, mesmo que tenha nove categorias.",
+    "Preferência por ordenação é distinta de ADQ e de teste hedônico absoluto.",
+    "Trinta julgadores em estudo não equivalem a amostra representativa de consumidores nacionais.",
+    "A química de oxidação e redução de E. coli não estabelece ausência de botulismo.",
+    "Matriz de frango cozida não permite doses de especiarias em salame suíno seco.",
+    "Cura vegetal com nitrato/nitrito é fonte indireta de agente de cura, não produto sem nitrito."
+  ],
+  "scienceValidated": false,
+  "safetyValidation": false,
+  "legalApproval": false,
+  "operationalUse": false,
+  "promotedAssociations": [],
+  "approvedDosages": []
+}

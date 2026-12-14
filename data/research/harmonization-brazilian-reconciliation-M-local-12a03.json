@@ -1,0 +1,392 @@
+{
+  "stage": "12A.03.03-M",
+  "counts": {
+    "brazilianRecords": 23,
+    "withLocalAudit": 19,
+    "baselineOnly": 4,
+    "auditOccurrences": 21,
+    "freshPrimaryChecks": 0
+  },
+  "records": [
+    {
+      "sourceId": "BR-RODRIGUES-2011",
+      "baselineMethodStatus": "manual_source_record_review_with_explicit_outcome_split",
+      "auditHistory": [],
+      "status": "baseline_only_pending_primary_recheck",
+      "reconciliationNote": null,
+      "sourceSpecificSensoryReviewComplete": false,
+      "safetyValidation": false,
+      "synergyConfirmed": false,
+      "approvedDosages": []
+    },
+    {
+      "sourceId": "BR-BORBA-2012",
+      "baselineMethodStatus": "requires_article_specific_method_extraction",
+      "auditHistory": [
+        {
+          "file": "harmonization-primary-audit-G-local-12a03.json",
+          "stage": "12A.03.03-G",
+          "basis": "primary_methods_and_selected_results"
+        }
+      ],
+      "status": "prior_audit_recorded_not_reverified",
+      "reconciliationNote": "Conferir Tabela 5 antes de ordenar condimentos.",
+      "sourceSpecificSensoryReviewComplete": false,
+      "safetyValidation": false,
+      "synergyConfirmed": false,
+      "approvedDosages": []
+    },
+    {
+      "sourceId": "BR-AMARAL-2025",
+      "baselineMethodStatus": "requires_article_specific_method_extraction",
+      "auditHistory": [
+        {
+          "file": "harmonization-primary-audit-H-local-12a03.json",
+          "stage": "12A.03.03-H",
+          "basis": "methods_excerpt"
+        }
+      ],
+      "status": "prior_audit_recorded_not_reverified",
+      "reconciliationNote": null,
+      "sourceSpecificSensoryReviewComplete": false,
+      "safetyValidation": false,
+      "synergyConfirmed": false,
+      "approvedDosages": []
+    },
+    {
+      "sourceId": "BR-BONACINA-2020",
+      "baselineMethodStatus": "manual_source_record_review_with_explicit_outcome_split",
+      "auditHistory": [],
+      "status": "baseline_only_pending_primary_recheck",
+      "reconciliationNote": null,
+      "sourceSpecificSensoryReviewComplete": false,
+      "safetyValidation": false,
+      "synergyConfirmed": false,
+      "approvedDosages": []
+    },
+    {
+      "sourceId": "BR-THESIS-2024",
+      "baselineMethodStatus": "requires_article_specific_method_extraction",
+      "auditHistory": [
+        {
+          "file": "harmonization-primary-audit-J-local-12a03.json",
+          "stage": "12A.03.03-J",
+          "basis": "institutional_metadata_only"
+        },
+        {
+          "file": "harmonization-primary-audit-K-local-12a03.json",
+          "stage": "12A.03.03-K",
+          "basis": "uploaded_primary_pdf_selected_methods_tables_results"
+        }
+      ],
+      "status": "prior_audit_recorded_not_reverified",
+      "reconciliationNote": "K amplia J; ano bibliográfico 2023 registrado nas auditorias, identificador legado preservado.",
+      "sourceSpecificSensoryReviewComplete": false,
+      "safetyValidation": false,
+      "synergyConfirmed": false,
+      "approvedDosages": []
+    },
+    {
+      "sourceId": "BR-PREPARACOES-2015",
+      "baselineMethodStatus": "requires_article_specific_method_extraction",
+      "auditHistory": [
+        {
+          "file": "harmonization-primary-audit-H-local-12a03.json",
+          "stage": "12A.03.03-H",
+          "basis": "selected_results"
+        }
+      ],
+      "status": "prior_audit_recorded_not_reverified",
+      "reconciliationNote": null,
+      "sourceSpecificSensoryReviewComplete": false,
+      "safetyValidation": false,
+      "synergyConfirmed": false,
+      "approvedDosages": []
+    },
+    {
+      "sourceId": "BR-EMBRAPA-2002",
+      "baselineMethodStatus": "requires_article_specific_method_extraction",
+      "auditHistory": [
+        {
+          "file": "harmonization-primary-audit-I-local-12a03.json",
+          "stage": "12A.03.03-I",
+          "basis": "primary_abstract_and_selected_table"
+        }
+      ],
+      "status": "prior_audit_recorded_not_reverified",
+      "reconciliationNote": null,
+      "sourceSpecificSensoryReviewComplete": false,
+      "safetyValidation": false,
+      "synergyConfirmed": false,
+      "approvedDosages": []
+    },
+    {
+      "sourceId": "BR-PONSANO-BURGER-2020",
+      "baselineMethodStatus": "requires_article_specific_method_extraction",
+      "auditHistory": [
+        {
+          "file": "harmonization-primary-audit-G-local-12a03.json",
+          "stage": "12A.03.03-G",
+          "basis": "primary_methods_and_selected_results"
+        }
+      ],
+      "status": "prior_audit_recorded_not_reverified",
+      "reconciliationNote": null,
+      "sourceSpecificSensoryReviewComplete": false,
+      "safetyValidation": false,
+      "synergyConfirmed": false,
+      "approvedDosages": []
+    },
+    {
+      "sourceId": "BR-CARVALHO-2013",
+      "baselineMethodStatus": "requires_article_specific_method_extraction",
+      "auditHistory": [
+        {
+          "file": "harmonization-primary-audit-H-local-12a03.json",
+          "stage": "12A.03.03-H",
+          "basis": "primary_abstract"
+        }
+      ],
+      "status": "prior_audit_recorded_not_reverified",
+      "reconciliationNote": null,
+      "sourceSpecificSensoryReviewComplete": false,
+      "safetyValidation": false,
+      "synergyConfirmed": false,
+      "approvedDosages": []
+    },
+    {
+      "sourceId": "BR-CARRARO-2012",
+      "baselineMethodStatus": "requires_article_specific_method_extraction",
+      "auditHistory": [
+        {
+          "file": "harmonization-primary-audit-G-local-12a03.json",
+          "stage": "12A.03.03-G",
+          "basis": "primary_methods_and_selected_results"
+        }
+      ],
+      "status": "prior_audit_recorded_not_reverified",
+      "reconciliationNote": null,
+      "sourceSpecificSensoryReviewComplete": false,
+      "safetyValidation": false,
+      "synergyConfirmed": false,
+      "approvedDosages": []
+    },
+    {
+      "sourceId": "BR-FRANCOIS-2009",
+      "baselineMethodStatus": "requires_article_specific_method_extraction",
+      "auditHistory": [
+        {
+          "file": "harmonization-primary-audit-H-local-12a03.json",
+          "stage": "12A.03.03-H",
+          "basis": "primary_abstract"
+        }
+      ],
+      "status": "prior_audit_recorded_not_reverified",
+      "reconciliationNote": null,
+      "sourceSpecificSensoryReviewComplete": false,
+      "safetyValidation": false,
+      "synergyConfirmed": false,
+      "approvedDosages": []
+    },
+    {
+      "sourceId": "BR-PELEGRINI-2008",
+      "baselineMethodStatus": "requires_article_specific_method_extraction",
+      "auditHistory": [
+        {
+          "file": "harmonization-primary-audit-H-local-12a03.json",
+          "stage": "12A.03.03-H",
+          "basis": "primary_abstract"
+        }
+      ],
+      "status": "prior_audit_recorded_not_reverified",
+      "reconciliationNote": null,
+      "sourceSpecificSensoryReviewComplete": false,
+      "safetyValidation": false,
+      "synergyConfirmed": false,
+      "approvedDosages": []
+    },
+    {
+      "sourceId": "BR-MARANGONI-MOURA-2011",
+      "baselineMethodStatus": "manual_source_record_review_with_explicit_outcome_split",
+      "auditHistory": [],
+      "status": "baseline_only_pending_primary_recheck",
+      "reconciliationNote": null,
+      "sourceSpecificSensoryReviewComplete": false,
+      "safetyValidation": false,
+      "synergyConfirmed": false,
+      "approvedDosages": []
+    },
+    {
+      "sourceId": "BR-BUSATTA-2007",
+      "baselineMethodStatus": "primary_full_text_method_outcome_review",
+      "auditHistory": [
+        {
+          "file": "harmonization-audit-F-local-12a03.json",
+          "stage": "12A.03.03-F",
+          "basis": "primary_abstract"
+        }
+      ],
+      "status": "prior_audit_recorded_not_reverified",
+      "reconciliationNote": "C detalha painel, escala e Dunnett; F não reconfirmou. Manter detalhes pendentes de conferência primária.",
+      "sourceSpecificSensoryReviewComplete": false,
+      "safetyValidation": false,
+      "synergyConfirmed": false,
+      "approvedDosages": []
+    },
+    {
+      "sourceId": "BR-KAWSKI-2017",
+      "baselineMethodStatus": "primary_full_text_method_outcome_review",
+      "auditHistory": [
+        {
+          "file": "harmonization-audit-F-local-12a03.json",
+          "stage": "12A.03.03-F",
+          "basis": "primary_methods_results"
+        }
+      ],
+      "status": "prior_audit_recorded_not_reverified",
+      "reconciliationNote": "C afirma ausência de diferenças no dia 30; F relata diferença de textura. Suspender ambas as conclusões até conferir Tabela 2.",
+      "sourceSpecificSensoryReviewComplete": false,
+      "safetyValidation": false,
+      "synergyConfirmed": false,
+      "approvedDosages": []
+    },
+    {
+      "sourceId": "BR-BORTOLOTTO-2018",
+      "baselineMethodStatus": "requires_article_specific_method_extraction",
+      "auditHistory": [
+        {
+          "file": "harmonization-primary-audit-J-local-12a03.json",
+          "stage": "12A.03.03-J",
+          "basis": "existing_registry_only_pending_primary"
+        },
+        {
+          "file": "harmonization-primary-audit-L-local-12a03.json",
+          "stage": "12A.03.03-L",
+          "basis": "see_record"
+        }
+      ],
+      "status": "prior_audit_recorded_not_reverified",
+      "reconciliationNote": "L amplia J; não confundir sinergia in vitro com sensorial.",
+      "sourceSpecificSensoryReviewComplete": false,
+      "safetyValidation": false,
+      "synergyConfirmed": false,
+      "approvedDosages": []
+    },
+    {
+      "sourceId": "BR-MATOS-2015",
+      "baselineMethodStatus": "primary_full_text_method_outcome_review",
+      "auditHistory": [
+        {
+          "file": "harmonization-audit-F-local-12a03.json",
+          "stage": "12A.03.03-F",
+          "basis": "primary_abstract"
+        }
+      ],
+      "status": "prior_audit_recorded_not_reverified",
+      "reconciliationNote": "F confirma apenas resumo; formulação e Tabela 8 pendentes. Não atribuir efeitos a alho/cebola.",
+      "sourceSpecificSensoryReviewComplete": false,
+      "safetyValidation": false,
+      "synergyConfirmed": false,
+      "approvedDosages": []
+    },
+    {
+      "sourceId": "BR-CAPSICUM-BACCATUM-2022",
+      "baselineMethodStatus": "manual_source_record_review_with_explicit_outcome_split",
+      "auditHistory": [
+        {
+          "file": "harmonization-primary-audit-J-local-12a03.json",
+          "stage": "12A.03.03-J",
+          "basis": "primary_selected_methods_and_conclusion"
+        }
+      ],
+      "status": "prior_audit_recorded_not_reverified",
+      "reconciliationNote": null,
+      "sourceSpecificSensoryReviewComplete": false,
+      "safetyValidation": false,
+      "synergyConfirmed": false,
+      "approvedDosages": []
+    },
+    {
+      "sourceId": "BR-CLEAN-LABEL-LINGUICA-2024",
+      "baselineMethodStatus": "requires_article_specific_method_extraction",
+      "auditHistory": [
+        {
+          "file": "harmonization-primary-audit-G-local-12a03.json",
+          "stage": "12A.03.03-G",
+          "basis": "primary_methods_and_selected_results"
+        }
+      ],
+      "status": "prior_audit_recorded_not_reverified",
+      "reconciliationNote": null,
+      "sourceSpecificSensoryReviewComplete": false,
+      "safetyValidation": false,
+      "synergyConfirmed": false,
+      "approvedDosages": []
+    },
+    {
+      "sourceId": "BR-NATURAL-COLORANTS-2021",
+      "baselineMethodStatus": "manual_source_record_review_with_explicit_outcome_split",
+      "auditHistory": [
+        {
+          "file": "harmonization-primary-audit-J-local-12a03.json",
+          "stage": "12A.03.03-J",
+          "basis": "primary_selected_methods_and_abstract"
+        }
+      ],
+      "status": "prior_audit_recorded_not_reverified",
+      "reconciliationNote": null,
+      "sourceSpecificSensoryReviewComplete": false,
+      "safetyValidation": false,
+      "synergyConfirmed": false,
+      "approvedDosages": []
+    },
+    {
+      "sourceId": "BR-ALMEIDA-2024-VOLATILES",
+      "baselineMethodStatus": "requires_article_specific_method_extraction",
+      "auditHistory": [
+        {
+          "file": "harmonization-primary-audit-G-local-12a03.json",
+          "stage": "12A.03.03-G",
+          "basis": "primary_methods_and_selected_results"
+        }
+      ],
+      "status": "prior_audit_recorded_not_reverified",
+      "reconciliationNote": null,
+      "sourceSpecificSensoryReviewComplete": false,
+      "safetyValidation": false,
+      "synergyConfirmed": false,
+      "approvedDosages": []
+    },
+    {
+      "sourceId": "BR-MARANGONI-MOURA-2011-ANTIOX",
+      "baselineMethodStatus": "manual_source_record_review_with_explicit_outcome_split",
+      "auditHistory": [],
+      "status": "baseline_only_pending_primary_recheck",
+      "reconciliationNote": null,
+      "sourceSpecificSensoryReviewComplete": false,
+      "safetyValidation": false,
+      "synergyConfirmed": false,
+      "approvedDosages": []
+    },
+    {
+      "sourceId": "BR-SILVEIRA-2012-EO",
+      "baselineMethodStatus": "requires_article_specific_method_extraction",
+      "auditHistory": [
+        {
+          "file": "harmonization-primary-audit-I-local-12a03.json",
+          "stage": "12A.03.03-I",
+          "basis": "primary_selected_methods_and_abstract"
+        }
+      ],
+      "status": "prior_audit_recorded_not_reverified",
+      "reconciliationNote": null,
+      "sourceSpecificSensoryReviewComplete": false,
+      "safetyValidation": false,
+      "synergyConfirmed": false,
+      "approvedDosages": []
+    }
+  ],
+  "scienceValidated": false,
+  "promotedAssociations": [],
+  "approvedDosages": []
+}

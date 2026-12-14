@@ -1,0 +1,457 @@
+{
+  "schemaVersion": 1,
+  "stage": "10I",
+  "status": "research_only",
+  "paths": [
+    "data/research/chourico-patarata-10e.json",
+    "data/research/patarata-2020-tables.json"
+  ],
+  "matched": 72,
+  "conflicts": 0,
+  "unique": 86,
+  "links": [
+    {
+      "canonical": "M4-0",
+      "duplicate": "patarata2020-0-0",
+      "match": true,
+      "valuesAgree": true
+    },
+    {
+      "canonical": "M4-1",
+      "duplicate": "patarata2020-0-1",
+      "match": true,
+      "valuesAgree": true
+    },
+    {
+      "canonical": "M4-2",
+      "duplicate": "patarata2020-0-2",
+      "match": true,
+      "valuesAgree": true
+    },
+    {
+      "canonical": "M4-3",
+      "duplicate": "patarata2020-0-3",
+      "match": true,
+      "valuesAgree": true
+    },
+    {
+      "canonical": "M4-4",
+      "duplicate": "patarata2020-0-4",
+      "match": true,
+      "valuesAgree": true
+    },
+    {
+      "canonical": "M4-5",
+      "duplicate": "patarata2020-0-5",
+      "match": true,
+      "valuesAgree": true
+    },
+    {
+      "canonical": "M5-0",
+      "duplicate": "patarata2020-1-0",
+      "match": true,
+      "valuesAgree": true
+    },
+    {
+      "canonical": "M5-1",
+      "duplicate": "patarata2020-1-1",
+      "match": true,
+      "valuesAgree": true
+    },
+    {
+      "canonical": "M5-2",
+      "duplicate": "patarata2020-1-2",
+      "match": true,
+      "valuesAgree": true
+    },
+    {
+      "canonical": "M5-3",
+      "duplicate": "patarata2020-1-3",
+      "match": true,
+      "valuesAgree": true
+    },
+    {
+      "canonical": "M5-4",
+      "duplicate": "patarata2020-1-4",
+      "match": true,
+      "valuesAgree": true
+    },
+    {
+      "canonical": "M5-5",
+      "duplicate": "patarata2020-1-5",
+      "match": true,
+      "valuesAgree": true
+    },
+    {
+      "canonical": "M6-0",
+      "duplicate": "patarata2020-2-0",
+      "match": true,
+      "valuesAgree": true
+    },
+    {
+      "canonical": "M6-1",
+      "duplicate": "patarata2020-2-1",
+      "match": true,
+      "valuesAgree": true
+    },
+    {
+      "canonical": "M6-2",
+      "duplicate": "patarata2020-2-2",
+      "match": true,
+      "valuesAgree": true
+    },
+    {
+      "canonical": "M6-3",
+      "duplicate": "patarata2020-2-3",
+      "match": true,
+      "valuesAgree": true
+    },
+    {
+      "canonical": "M6-4",
+      "duplicate": "patarata2020-2-4",
+      "match": true,
+      "valuesAgree": true
+    },
+    {
+      "canonical": "M6-5",
+      "duplicate": "patarata2020-2-5",
+      "match": true,
+      "valuesAgree": true
+    },
+    {
+      "canonical": "M7-0",
+      "duplicate": "patarata2020-3-0",
+      "match": true,
+      "valuesAgree": true
+    },
+    {
+      "canonical": "M7-1",
+      "duplicate": "patarata2020-3-1",
+      "match": true,
+      "valuesAgree": true
+    },
+    {
+      "canonical": "M7-2",
+      "duplicate": "patarata2020-3-2",
+      "match": true,
+      "valuesAgree": true
+    },
+    {
+      "canonical": "M7-3",
+      "duplicate": "patarata2020-3-3",
+      "match": true,
+      "valuesAgree": true
+    },
+    {
+      "canonical": "M7-4",
+      "duplicate": "patarata2020-3-4",
+      "match": true,
+      "valuesAgree": true
+    },
+    {
+      "canonical": "M7-5",
+      "duplicate": "patarata2020-3-5",
+      "match": true,
+      "valuesAgree": true
+    },
+    {
+      "canonical": "M0-0",
+      "duplicate": "patarata2020-4-0",
+      "match": true,
+      "valuesAgree": true
+    },
+    {
+      "canonical": "M0-1",
+      "duplicate": "patarata2020-4-1",
+      "match": true,
+      "valuesAgree": true
+    },
+    {
+      "canonical": "M0-2",
+      "duplicate": "patarata2020-4-2",
+      "match": true,
+      "valuesAgree": true
+    },
+    {
+      "canonical": "M0-3",
+      "duplicate": "patarata2020-4-3",
+      "match": true,
+      "valuesAgree": true
+    },
+    {
+      "canonical": "M0-4",
+      "duplicate": "patarata2020-4-4",
+      "match": true,
+      "valuesAgree": true
+    },
+    {
+      "canonical": "M0-5",
+      "duplicate": "patarata2020-4-5",
+      "match": true,
+      "valuesAgree": true
+    },
+    {
+      "canonical": "M1-0",
+      "duplicate": "patarata2020-5-0",
+      "match": true,
+      "valuesAgree": true
+    },
+    {
+      "canonical": "M1-1",
+      "duplicate": "patarata2020-5-1",
+      "match": true,
+      "valuesAgree": true
+    },
+    {
+      "canonical": "M1-2",
+      "duplicate": "patarata2020-5-2",
+      "match": true,
+      "valuesAgree": true
+    },
+    {
+      "canonical": "M1-3",
+      "duplicate": "patarata2020-5-3",
+      "match": true,
+      "valuesAgree": true
+    },
+    {
+      "canonical": "M1-4",
+      "duplicate": "patarata2020-5-4",
+      "match": true,
+      "valuesAgree": true
+    },
+    {
+      "canonical": "M1-5",
+      "duplicate": "patarata2020-5-5",
+      "match": true,
+      "valuesAgree": true
+    },
+    {
+      "canonical": "M2-0",
+      "duplicate": "patarata2020-6-0",
+      "match": true,
+      "valuesAgree": true
+    },
+    {
+      "canonical": "M2-1",
+      "duplicate": "patarata2020-6-1",
+      "match": true,
+      "valuesAgree": true
+    },
+    {
+      "canonical": "M2-2",
+      "duplicate": "patarata2020-6-2",
+      "match": true,
+      "valuesAgree": true
+    },
+    {
+      "canonical": "M2-3",
+      "duplicate": "patarata2020-6-3",
+      "match": true,
+      "valuesAgree": true
+    },
+    {
+      "canonical": "M2-4",
+      "duplicate": "patarata2020-6-4",
+      "match": true,
+      "valuesAgree": true
+    },
+    {
+      "canonical": "M2-5",
+      "duplicate": "patarata2020-6-5",
+      "match": true,
+      "valuesAgree": true
+    },
+    {
+      "canonical": "M3-0",
+      "duplicate": "patarata2020-7-0",
+      "match": true,
+      "valuesAgree": true
+    },
+    {
+      "canonical": "M3-1",
+      "duplicate": "patarata2020-7-1",
+      "match": true,
+      "valuesAgree": true
+    },
+    {
+      "canonical": "M3-2",
+      "duplicate": "patarata2020-7-2",
+      "match": true,
+      "valuesAgree": true
+    },
+    {
+      "canonical": "M3-3",
+      "duplicate": "patarata2020-7-3",
+      "match": true,
+      "valuesAgree": true
+    },
+    {
+      "canonical": "M3-4",
+      "duplicate": "patarata2020-7-4",
+      "match": true,
+      "valuesAgree": true
+    },
+    {
+      "canonical": "M3-5",
+      "duplicate": "patarata2020-7-5",
+      "match": true,
+      "valuesAgree": true
+    },
+    {
+      "canonical": "E0-0",
+      "duplicate": "patarata2020-8-0",
+      "match": true,
+      "valuesAgree": true
+    },
+    {
+      "canonical": "E0-1",
+      "duplicate": "patarata2020-8-1",
+      "match": true,
+      "valuesAgree": true
+    },
+    {
+      "canonical": "E0-2",
+      "duplicate": "patarata2020-8-2",
+      "match": true,
+      "valuesAgree": true
+    },
+    {
+      "canonical": "E0-3",
+      "duplicate": "patarata2020-8-3",
+      "match": true,
+      "valuesAgree": true
+    },
+    {
+      "canonical": "E0-4",
+      "duplicate": "patarata2020-8-4",
+      "match": true,
+      "valuesAgree": true
+    },
+    {
+      "canonical": "E0-5",
+      "duplicate": "patarata2020-8-5",
+      "match": true,
+      "valuesAgree": true
+    },
+    {
+      "canonical": "E1-0",
+      "duplicate": "patarata2020-9-0",
+      "match": true,
+      "valuesAgree": true
+    },
+    {
+      "canonical": "E1-1",
+      "duplicate": "patarata2020-9-1",
+      "match": true,
+      "valuesAgree": true
+    },
+    {
+      "canonical": "E1-2",
+      "duplicate": "patarata2020-9-2",
+      "match": true,
+      "valuesAgree": true
+    },
+    {
+      "canonical": "E1-3",
+      "duplicate": "patarata2020-9-3",
+      "match": true,
+      "valuesAgree": true
+    },
+    {
+      "canonical": "E1-4",
+      "duplicate": "patarata2020-9-4",
+      "match": true,
+      "valuesAgree": true
+    },
+    {
+      "canonical": "E1-5",
+      "duplicate": "patarata2020-9-5",
+      "match": true,
+      "valuesAgree": true
+    },
+    {
+      "canonical": "E2-0",
+      "duplicate": "patarata2020-10-0",
+      "match": true,
+      "valuesAgree": true
+    },
+    {
+      "canonical": "E2-1",
+      "duplicate": "patarata2020-10-1",
+      "match": true,
+      "valuesAgree": true
+    },
+    {
+      "canonical": "E2-2",
+      "duplicate": "patarata2020-10-2",
+      "match": true,
+      "valuesAgree": true
+    },
+    {
+      "canonical": "E2-3",
+      "duplicate": "patarata2020-10-3",
+      "match": true,
+      "valuesAgree": true
+    },
+    {
+      "canonical": "E2-4",
+      "duplicate": "patarata2020-10-4",
+      "match": true,
+      "valuesAgree": true
+    },
+    {
+      "canonical": "E2-5",
+      "duplicate": "patarata2020-10-5",
+      "match": true,
+      "valuesAgree": true
+    },
+    {
+      "canonical": "E3-0",
+      "duplicate": "patarata2020-11-0",
+      "match": true,
+      "valuesAgree": true
+    },
+    {
+      "canonical": "E3-1",
+      "duplicate": "patarata2020-11-1",
+      "match": true,
+      "valuesAgree": true
+    },
+    {
+      "canonical": "E3-2",
+      "duplicate": "patarata2020-11-2",
+      "match": true,
+      "valuesAgree": true
+    },
+    {
+      "canonical": "E3-3",
+      "duplicate": "patarata2020-11-3",
+      "match": true,
+      "valuesAgree": true
+    },
+    {
+      "canonical": "E3-4",
+      "duplicate": "patarata2020-11-4",
+      "match": true,
+      "valuesAgree": true
+    },
+    {
+      "canonical": "E3-5",
+      "duplicate": "patarata2020-11-5",
+      "match": true,
+      "valuesAgree": true
+    }
+  ],
+  "policy": "Count canonical observations once; retain duplicate metadata separately pending source verification.",
+  "superseded": [
+    {
+      "path": "data/research/audit-contaminants-10g.json",
+      "ids": [
+        "Z2023-2",
+        "Z2023-3"
+      ],
+      "replacement": "data/research/zastrow-2023-10h.json"
+    }
+  ]
+}

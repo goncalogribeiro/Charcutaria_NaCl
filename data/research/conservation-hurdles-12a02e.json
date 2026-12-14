@@ -1,0 +1,429 @@
+{
+  "schemaVersion": 1,
+  "stage": "12A.02E.05",
+  "date": "2026-12-01",
+  "baselineCommit": "15a66d897ea7038008aef62166b9804bfed107d2",
+  "status": "initial_documentary_hurdle_matrix_not_process_validation",
+  "scope": "research_only",
+  "sources": [
+    {
+      "id": "FSIS_2023",
+      "author": "USDA-FSIS",
+      "year": 2023,
+      "title": "Ready-to-Eat Fermented, Salt-Cured, and Dried Products Guideline",
+      "type": "official_guideline",
+      "url": "https://fsistraining.fsis.usda.gov/pluginfile.php/34201/mod_resource/content/1/FSIS%20Ready-to-Eat%20Fermented%2C%20Salt-Cured%2C%20and%20Dried%20Products%20Guideline%20.pdf",
+      "locator": "PDF páginas impressas 10, 14 e 24; texto extraído, tabela 1 e referências; páginas 14 e 24 inspecionadas visualmente",
+      "accessLevel": "official_pdf_selected_sections_text_and_visual",
+      "limitation": "Recomendações dos EUA não são limites brasileiros; inspeção seletiva, não leitura integral nem validação individual."
+    },
+    {
+      "id": "FDA_FOODCODE_2022",
+      "author": "US FDA",
+      "year": 2022,
+      "title": "FDA Food Code 2022, Annex 3, Reduced Oxygen Packaging",
+      "type": "official_model_code",
+      "url": "https://www.fda.gov/files/food/published/FDA-FoodCode2022-FullDocument-01182023_0.pdf",
+      "locator": "Anexo 3, seção 3-502.12, página impressa Annex 3-140 (PDF página 424), inspecionada visualmente",
+      "accessLevel": "official_pdf_selected_section_text_and_visual",
+      "limitation": "Código-modelo de varejo norte-americano, não regulamento do MAPA; valores nele descritos não são adotados como critérios de processo."
+    },
+    {
+      "id": "FAO_PROCESS",
+      "author": "FAO",
+      "year": null,
+      "title": "Preservation and processing technologies to improve availability and safety of meat and meat products in developing countries",
+      "type": "official_technical_html",
+      "url": "https://www.fao.org/4/v8180t/v8180T11.htm",
+      "locator": "Tabela Methods/basic technologies/main effects e seções dried meat, fermentation, heat-treated products",
+      "accessLevel": "official_html_relevant_section_read",
+      "limitation": "Visão tecnológica geral, sem comprovação para produtos brasileiros ou lotes artesanais."
+    },
+    {
+      "id": "FAO_SAUSAGE",
+      "author": "FAO",
+      "year": null,
+      "title": "Guidelines for slaughtering, meat cutting and further processing",
+      "type": "official_technical_html",
+      "url": "https://www.fao.org/4/t0279e/t0279e06.htm",
+      "locator": "Seções sobre dry sausages, secagem, crosta e higiene",
+      "accessLevel": "official_html_index_and_excerpt",
+      "limitation": "Descrição geral; processo e parâmetros históricos não são padrão sanitário contemporâneo."
+    },
+    {
+      "id": "LEISTNER_2000",
+      "author": "Leistner, L.",
+      "year": 2000,
+      "title": "Basic aspects of food preservation by hurdle technology",
+      "type": "peer_reviewed_conceptual_article",
+      "url": "https://doi.org/10.1016/S0168-1605(00)00161-6",
+      "locator": "Resumo indexado no PubMed PMID 10791741 e editora, hipótese de múltiplos alvos e homeostase",
+      "accessLevel": "publisher_and_pubmed_abstract_only",
+      "limitation": "Texto integral não examinado nesta execução; fundamento conceitual, não valida combinação para uma matriz."
+    },
+    {
+      "id": "REVIEW_FERMENT_2026",
+      "author": "Autores da revisão Current Innovations in Meat Fermentation",
+      "year": 2026,
+      "title": "Current Innovations in Meat Fermentation with a View to Producing More Sustainable, Healthier and Safer Products",
+      "type": "peer_reviewed_review",
+      "url": "https://www.mdpi.com/2304-8158/15/17/3057",
+      "locator": "Resumo indexado e excertos de mecanismos de fermentação, culturas e embalagem",
+      "accessLevel": "search_indexed_excerpt_only",
+      "limitation": "Página PMC solicitou verificação de navegador; conteúdo integral não auditado, artigo de revisão, não fonte de validação."
+    }
+  ],
+  "barriers": [
+    {
+      "id": "water_activity",
+      "mechanism": "inhibition",
+      "caveat": "redução da disponibilidade termodinâmica de água; não prova inativação"
+    },
+    {
+      "id": "water_phase_salt",
+      "mechanism": "inhibition",
+      "caveat": "gradientes e concentração efetiva importam; adição nominal não é concentração aquosa"
+    },
+    {
+      "id": "acidification_ph",
+      "mechanism": "inhibition",
+      "caveat": "fermentação e pH exigem trajetória e homogeneidade"
+    },
+    {
+      "id": "temperature",
+      "mechanism": "inhibition_or_growth_support",
+      "caveat": "histórico temporal e localização da medição são determinantes"
+    },
+    {
+      "id": "process_lethality",
+      "mechanism": "lethality_if_validated",
+      "caveat": "tratamento específico demonstrado, não presumido"
+    },
+    {
+      "id": "validated_cooking",
+      "mechanism": "lethality_if_validated",
+      "caveat": "cocção não é equivalente à destruição de toxinas pré-formadas"
+    },
+    {
+      "id": "starter_cultures",
+      "mechanism": "competition_and_acidification",
+      "caveat": "identidade, desempenho e contaminantes dependem de matriz/processo"
+    },
+    {
+      "id": "curing_agents_if_justified",
+      "mechanism": "conditional_inhibition",
+      "caveat": "nitrito/nitrato não são universalmente dispensáveis ou obrigatórios"
+    },
+    {
+      "id": "smoking",
+      "mechanism": "conditional_surface_and_thermal_effect",
+      "caveat": "defumação fria não é cocção; efeitos e contaminantes requerem exame"
+    },
+    {
+      "id": "packaging_control",
+      "mechanism": "recontamination_control_and_modified_growth",
+      "caveat": "vácuo pode aumentar risco anaeróbio"
+    },
+    {
+      "id": "hygiene",
+      "mechanism": "contamination_prevention",
+      "caveat": "boas práticas não equivalem a etapa letal"
+    },
+    {
+      "id": "cold_chain",
+      "mechanism": "growth_control_not_sterilization",
+      "caveat": "temperaturas reais e desvios exigem registro"
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "H05-S01",
+      "matrix": "suína, peça inteira seca/salgada",
+      "species": [
+        "suína"
+      ],
+      "structure": "whole_muscle",
+      "consumerUse": "RTE_only_if_validated",
+      "stage": "salga_e_secagem",
+      "hazard": "Salmonella spp. e Listeria monocytogenes",
+      "barriers": [
+        "water_phase_salt",
+        "water_activity",
+        "temperature",
+        "hygiene"
+      ],
+      "mechanism": "growth_inhibition_and_possible_survival",
+      "sourceIds": [
+        "FSIS_2023",
+        "FAO_PROCESS",
+        "FAO_SAUSAGE"
+      ],
+      "extrapolation": "Não inferir letalidade, uniformidade central ou estabilidade a partir de massa final; validação específica."
+    },
+    {
+      "id": "H05-S02",
+      "matrix": "suína, embutido fermentado/moído",
+      "species": [
+        "suína"
+      ],
+      "structure": "comminuted",
+      "consumerUse": "RTE_only_if_validated",
+      "stage": "moagem_fermentacao_secagem",
+      "hazard": "Salmonella spp., STEC quando aplicável e Staphylococcus aureus",
+      "barriers": [
+        "starter_cultures",
+        "acidification_ph",
+        "water_activity",
+        "temperature",
+        "hygiene"
+      ],
+      "mechanism": "competitive_inhibition_and_growth_control_not_automatic_lethality",
+      "sourceIds": [
+        "FSIS_2023",
+        "FAO_PROCESS",
+        "REVIEW_FERMENT_2026"
+      ],
+      "extrapolation": "Cinética de acidificação, distribuição e histórico microbiológico não podem ser inferidos do pH final."
+    },
+    {
+      "id": "H05-S03",
+      "matrix": "bovina, músculo inteiro curado ou seco",
+      "species": [
+        "bovina"
+      ],
+      "structure": "whole_muscle",
+      "consumerUse": "RTE_only_if_validated",
+      "stage": "secagem_cura",
+      "hazard": "STEC, Salmonella spp. e Listeria monocytogenes",
+      "barriers": [
+        "water_activity",
+        "water_phase_salt",
+        "process_lethality",
+        "hygiene"
+      ],
+      "mechanism": "inhibition_distinct_from_pathogen_inactivation",
+      "sourceIds": [
+        "FSIS_2023"
+      ],
+      "extrapolation": "Dry-aging, presunto suíno e secagem de bovinos não são métodos intercambiáveis."
+    },
+    {
+      "id": "H05-S04",
+      "matrix": "ovina, manta salgada",
+      "species": [
+        "ovina"
+      ],
+      "structure": "whole_muscle_or_cut_specific",
+      "consumerUse": "requires_individual_classification",
+      "stage": "salga_secagem_armazenamento",
+      "hazard": "Salmonella spp., Staphylococcus aureus e contaminação posterior",
+      "barriers": [
+        "water_phase_salt",
+        "water_activity",
+        "temperature",
+        "hygiene"
+      ],
+      "mechanism": "possible_growth_limitation_not_ambient_stability",
+      "sourceIds": [
+        "FAO_PROCESS",
+        "FSIS_2023"
+      ],
+      "extrapolation": "Sem dados específicos, manter alerta de perecibilidade do inventário 02B; nenhuma estabilidade ambiente presumida."
+    },
+    {
+      "id": "H05-S05",
+      "matrix": "ovina, Pinnekjøtt",
+      "species": [
+        "ovina"
+      ],
+      "structure": "whole_muscle_bone_in",
+      "consumerUse": "requires_desalting_and_cooking",
+      "stage": "preparo_domestico",
+      "hazard": "patógenos vegetativos e possível recontaminação",
+      "barriers": [
+        "validated_cooking",
+        "hygiene",
+        "cold_chain"
+      ],
+      "mechanism": "lethality_if_cooking_validated",
+      "sourceIds": [
+        "FAO_PROCESS",
+        "FSIS_2023"
+      ],
+      "extrapolation": "Classificação de consumo vem do registro documental anterior; FAO/FSIS apenas fundamentam mecanismo geral, não o preparo específico."
+    },
+    {
+      "id": "H05-S06",
+      "matrix": "aves, peito com pele/gordura (magret)",
+      "species": [
+        "aves"
+      ],
+      "structure": "whole_muscle_with_skin_and_fat",
+      "consumerUse": "unknown_until_variant_review",
+      "stage": "salga_secagem_embalagem",
+      "hazard": "Salmonella spp., Listeria monocytogenes e Clostridium botulinum",
+      "barriers": [
+        "temperature",
+        "water_activity",
+        "curing_agents_if_justified",
+        "packaging_control",
+        "hygiene"
+      ],
+      "mechanism": "conditional_growth_and_toxin_prevention",
+      "sourceIds": [
+        "FSIS_2023",
+        "FDA_FOODCODE_2022"
+      ],
+      "extrapolation": "Não transferir cinética de presunto suíno; geometria, gordura e permeabilidade exigem dados próprios."
+    },
+    {
+      "id": "H05-S07",
+      "matrix": "qualquer carne sob embalagem com oxigênio reduzido",
+      "species": [
+        "suína",
+        "bovina",
+        "ovina",
+        "aves"
+      ],
+      "structure": "all",
+      "consumerUse": "RTE_or_requires_cooking_as_documented",
+      "stage": "embalagem_armazenamento",
+      "hazard": "Clostridium botulinum não proteolítico e Listeria monocytogenes",
+      "barriers": [
+        "packaging_control",
+        "temperature",
+        "water_activity",
+        "acidification_ph",
+        "curing_agents_if_justified"
+      ],
+      "mechanism": "anaerobiosis_may_increase_risk_without_other_controls",
+      "sourceIds": [
+        "FDA_FOODCODE_2022"
+      ],
+      "extrapolation": "Vácuo não esteriliza; cadeia fria isolada não assegura ausência de crescimento/toxina; parâmetros do Food Code não importados."
+    },
+    {
+      "id": "H05-S08",
+      "matrix": "carne manipulada durante fermentação/secagem",
+      "species": [
+        "suína",
+        "bovina",
+        "ovina",
+        "aves"
+      ],
+      "structure": "all",
+      "consumerUse": "all",
+      "stage": "manipulacao_fermentacao_secagem",
+      "hazard": "Staphylococcus aureus e enterotoxina pré-formada",
+      "barriers": [
+        "hygiene",
+        "temperature",
+        "acidification_ph",
+        "water_activity"
+      ],
+      "mechanism": "prevent_growth_and_toxinogenesis_before_endpoint",
+      "sourceIds": [
+        "FSIS_2023",
+        "FAO_PROCESS"
+      ],
+      "extrapolation": "Letalidade subsequente não deve ser tomada como prova de destruição de toxina pré-formada; remete à auditoria FDA 2012 da 02E.03."
+    },
+    {
+      "id": "H05-S09",
+      "matrix": "carne tratada termicamente e depois fatiada",
+      "species": [
+        "suína",
+        "bovina",
+        "ovina",
+        "aves"
+      ],
+      "structure": "whole_or_comminuted",
+      "consumerUse": "RTE_if_validated",
+      "stage": "tratamento_termico_pos_letalidade",
+      "hazard": "Listeria monocytogenes e recontaminação",
+      "barriers": [
+        "validated_cooking",
+        "hygiene",
+        "packaging_control",
+        "cold_chain"
+      ],
+      "mechanism": "lethality_then_recontamination_prevention",
+      "sourceIds": [
+        "FSIS_2023",
+        "FAO_PROCESS"
+      ],
+      "extrapolation": "Temperatura interna sem histórico e distribuição não comprova letalidade; embalagem não impede recontaminação anterior."
+    },
+    {
+      "id": "H05-S10",
+      "matrix": "produto curado com nitrito/nitrato ou alternativa vegetal",
+      "species": [
+        "suína",
+        "bovina",
+        "ovina",
+        "aves"
+      ],
+      "structure": "all",
+      "consumerUse": "variant_specific",
+      "stage": "cura_e_armazenamento",
+      "hazard": "Clostridium botulinum",
+      "barriers": [
+        "curing_agents_if_justified",
+        "water_phase_salt",
+        "acidification_ph",
+        "temperature",
+        "water_activity"
+      ],
+      "mechanism": "conditional_spore_outgrowth_inhibition_not_spore_destruction",
+      "sourceIds": [
+        "FDA_FOODCODE_2022",
+        "FSIS_2023"
+      ],
+      "extrapolation": "Não autoriza retirada, substituição vegetal, dose, composição presumida ou dispensa normativa brasileira."
+    }
+  ],
+  "distinctions": [
+    "growth_vs_survival",
+    "toxinogenesis_vs_lethality",
+    "spore_outgrowth_vs_spore_elimination",
+    "shelf_stability_vs_lethality",
+    "postprocess_recontamination_vs_initial_contamination",
+    "final_aw_vs_full_process_history",
+    "whole_muscle_vs_comminuted",
+    "RTE_vs_requires_cooking",
+    "us_guideline_vs_brazilian_legal_approval"
+  ],
+  "validationRequired": [
+    "species_and_cut",
+    "raw_material_origin",
+    "whole_vs_comminuted",
+    "geometry_and_core_surface_distribution",
+    "time_temperature_history",
+    "measured_aw_where_applicable",
+    "measured_ph_where_applicable",
+    "water_phase_salt_where_applicable",
+    "culture_identification_and_performance",
+    "curing_agent_composition_and_legal_basis",
+    "packaging_gas_permeability_and_storage",
+    "hazard_specific_lethality_studies",
+    "recontamination_controls",
+    "brazilian_product_specific_legal_review"
+  ],
+  "safetyValidation": false,
+  "legalApproval": false,
+  "operationalUse": false,
+  "validatedCriticalLimits": null,
+  "validatedDose": null,
+  "validatedShelfLifeDays": null,
+  "validatedAwLimit": null,
+  "validatedPhLimit": null,
+  "validatedRelativeHumidity": null,
+  "validatedTimeTemperature": null,
+  "openQuestions": [
+    "Reabrir integralmente os estudos experimentais específicos por espécie e produto; guia FSIS somente seções selecionadas nesta etapa.",
+    "Validar estabilidade e/ou letalidade por perigo e histórico, e não somente medidas finais.",
+    "Investigar toxinas pré-formadas e esporos em cenário de processo efetivo.",
+    "Estudar requisitos MAPA/Anvisa vigentes na 02E.07, sem transportar Food Code como norma local.",
+    "Conectar posteriormente ao cadastro de produtos sem promoção de estados operacionais."
+  ]
+}

@@ -1,0 +1,37 @@
+'use strict';
+const fs=require('node:fs'),assert=require('node:assert/strict');
+const ingredientText=fs.readFileSync('data/catalog/ingredients.js','utf8');
+const catalog=JSON.parse(ingredientText.split('const ingredientCatalog = ')[1].replace(/;\s*$/,''));
+const phy=JSON.parse(fs.readFileSync('data/references/phytochemistry.json','utf8'));
+const sources=JSON.parse(fs.readFileSync('data/research/harmonization-sources-12a03.json','utf8'));
+const data=JSON.parse(fs.readFileSync('data/research/spice-coverage-matrix-12a03.json','utf8'));
+const names=catalog.entries.filter(e=>e.category==='spice').map(e=>e.name);
+assert.equal(names.length,37);
+assert.deepEqual(data.entries.map(e=>e.name),names);
+assert.equal(new Set(data.entries.map(e=>e.name)).size,37);
+const ids=new Set(sources.evidenceRecords.map(r=>r.id));
+const chemicalIds=new Set(phy.records.map(r=>r.id));
+for(const row of data.entries){
+ const sourceRows=sources.evidenceRecords.filter(r=>(r.ingredients||[]).includes(row.name));
+ assert.deepEqual(row.brazilianScreeningIds,sourceRows.map(r=>r.id));
+ for(const id of row.brazilianScreeningIds)assert.ok(ids.has(id));
+ for(const id of row.directSensoryStudyIds)assert.ok(ids.has(id)&&row.brazilianScreeningIds.includes(id));
+ for(const id of row.phytochemicalRecordIds)assert.ok(chemicalIds.has(id));
+ assert.equal(row.relevantMatrixAndFormConfirmed,false);
+ assert.equal(row.sourceSpecificSensoryReviewComplete,false);
+ assert.equal(row.sensoryCompatibilityScore,null);
+ for(const k of ['scienceValidated','safetyValidation','legalApproval','operationalUse','synergyValidated'])assert.equal(row[k],false);
+}
+assert.equal(data.counts.spiceEntries,37);
+assert.equal(data.counts.withRelatedBrazilianScreening,data.entries.filter(r=>r.brazilianScreeningIds.length).length);
+assert.equal(data.counts.withDirectRelatedExperimentalStudy,data.entries.filter(r=>r.directSensoryStudyIds.length).length);
+assert.equal(data.counts.withPhytochemicalRecord,data.entries.filter(r=>r.phytochemicalRecordIds.length).length);
+const conflict=sources.evidenceRecords.find(r=>r.id==='BR-MARANGONI-MOURA-2011');
+assert.ok(conflict);assert.equal(conflict.sourceConflict.status,'abstract_typographical_inconsistency_with_primary_methods_resolution');
+assert.equal(conflict.sourceConflict.resolved,true);
+assert.equal(conflict.sourceConflict.abstractStillIncorrect,true);
+assert.equal(conflict.sourceConflict.methods,'coentro=T2; BHT=T3');
+assert.ok(sources.evidenceRecords.some(r=>r.id==='BR-BUSATTA-2007'));
+for(const k of ['scienceValidated','safetyValidation','legalApproval','operationalUse'])assert.equal(data[k],false);
+assert.deepEqual(data.promotedAssociations,[]);assert.deepEqual(data.approvedDosages,[]);
+console.log('12A.03.02-C: 37-ingredient coverage and quarantine guards validated');

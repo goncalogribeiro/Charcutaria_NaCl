@@ -1,0 +1,882 @@
+{
+  "schemaVersion": 1,
+  "stage": "12A.02D.01",
+  "date": "2026-12-01",
+  "baselineCommit": "64ba3c9cdbce207bb8284be4f71789da1f16900a",
+  "status": "broad_qualitative_botanical_screen_not_ingredient_implementation",
+  "scope": "comparative_screen_all_candidates_before_adoption",
+  "sources": [
+    {
+      "id": "NITRATE_2021",
+      "author": "Revisão Ferysiuk/Wójciak",
+      "year": 2021,
+      "title": "Nitrate Is Nitrate: The Status Quo of Using Nitrate through Vegetable Extracts in Meat Products",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8702177/",
+      "type": "review",
+      "access": "open_fulltext_relevant_sections",
+      "locator": "Seções 2–5: espécies, extratos, variabilidade, cura indireta e limites de extrapolação",
+      "limitation": "Grupos qualitativos não são dados de lotes específicos nem licenças brasileiras."
+    },
+    {
+      "id": "BETA_2021",
+      "author": "Revisão científica",
+      "year": 2021,
+      "title": "Beta vulgaris as a Natural Nitrate Source for Meat Products: A Review",
+      "url": "https://www.mdpi.com/2304-8158/10/9/2094",
+      "type": "review",
+      "access": "open_abstract_and_search_excerpt",
+      "locator": "Resumo e identidade de variedades de Beta vulgaris",
+      "limitation": "Não transpor números, variantes ou resultados de carne suína para outros produtos."
+    },
+    {
+      "id": "FERMENTATION_2025",
+      "author": "Revisão Food Science & Nutrition",
+      "year": 2025,
+      "title": "Effects of Plant Substitutes for Nitrite on the Technological Characteristics of Fermented Sausages",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12008047/",
+      "type": "review",
+      "access": "open_fulltext_relevant_sections",
+      "locator": "Seção 3 e Tabela 1, variáveis agronômicas, espécies, estudos em embutidos",
+      "limitation": "Números em tabelas não são transferíveis entre cultivos ou processos."
+    },
+    {
+      "id": "CLEANLABEL_2025",
+      "author": "Revisão Foods",
+      "year": 2025,
+      "title": "Clean-Label Strategies for the Replacement of Nitrite, Ascorbate, and Phosphate in Meat Products",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12294784/",
+      "type": "review",
+      "access": "indexed_fulltext_excerpt",
+      "locator": "Seções sobre aipo, espinafre, rabanete, beterraba, acelga e couve-chinesa",
+      "limitation": "Não comprova eficácia antibotulínica para nenhum produto do catálogo."
+    },
+    {
+      "id": "PLANT_MEAT_2020",
+      "author": "Estudo experimental",
+      "year": 2020,
+      "title": "Effect of Using Vegetable Powders as Nitrite/Nitrate Sources on the Physicochemical Characteristics of Cooked Pork Products",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7492172/",
+      "type": "primary_meat_experiment",
+      "access": "indexed_abstract_and_excerpt_only",
+      "locator": "Resumo e trechos indexados: aipo, beterraba, espinafre e acelga em matriz suína cozida",
+      "limitation": "Acesso integral obstruído por verificação da plataforma; sem extração de dose ou validação antibotulínica."
+    },
+    {
+      "id": "BACTERIA_2021",
+      "author": "Bhusal e Muriana",
+      "year": 2021,
+      "title": "Isolation and Characterization of Nitrate Reducing Bacteria for Conversion of Vegetable-Derived Nitrate to Natural Nitrite",
+      "url": "https://www.mdpi.com/2673-8007/1/1/2",
+      "type": "primary_microbiology_experiment",
+      "access": "open_abstract_relevant_section",
+      "locator": "Resumo e resultados de triagem em meio de cultura, detecção de nitrito",
+      "limitation": "Experimento in vitro, não prova eficiência/segurança de fermentação em carne."
+    },
+    {
+      "id": "VEGETABLE_2008",
+      "author": "EFSA CONTAM Panel",
+      "year": 2008,
+      "title": "Nitrate in vegetables — scientific opinion",
+      "url": "https://doi.org/10.2903/j.efsa.2008.689",
+      "type": "regulatory_scientific_opinion",
+      "access": "bibliographic_abstract_only",
+      "locator": "Escopo do parecer científico e variabilidade em hortaliças",
+      "limitation": "Texto completo não acessado nesta rodada; normas UE não são brasileiras."
+    },
+    {
+      "id": "STORAGE_2025",
+      "author": "Estudo experimental",
+      "year": 2025,
+      "title": "Nitrates and Nitrites in Leafy Vegetables: The Influence of Culinary Processing on Concentration Levels and Possible Impact on Health",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11988860/",
+      "type": "primary_vegetable_study",
+      "access": "indexed_abstract_excerpt_only",
+      "locator": "Resumo: heterogeneidade amostral, cocção e nitrito residual em hortaliças",
+      "limitation": "Acesso ao HTML integral impedido; transformação culinária não reproduz processamento de carne."
+    },
+    {
+      "id": "ANVISA_IN211",
+      "author": "Anvisa",
+      "year": 2023,
+      "title": "IN 211/2023, aditivos por função e categoria",
+      "url": "https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&cod_menu=9431&cod_modulo=310&link=S&numeroAto=00000211&orgao=DC%2FANVISA%2FMS&seqAto=000&tipo=INM&valorAno=2023",
+      "type": "Brazilian_regulation",
+      "access": "official_html_selected_sections_prior_and_current",
+      "locator": "Anexo III, classes cárneas e INS 249–252, a conferir para extratos vegetais",
+      "limitation": "Não afirma enquadramento de ingrediente vegetal como aditivo; análise específica por função e versão pendente."
+    },
+    {
+      "id": "MAPA_IN22",
+      "author": "MAPA",
+      "year": 2000,
+      "title": "IN 22/2000, salames e copa, presuntos crus",
+      "url": "https://www.gov.br/agricultura/pt-br/assuntos/inspecao/produtos-animal/legislacao/IN222000RTsalamesalaminhocopaprescrupresparmalingcolpepperoni.pdf/@@download/file",
+      "type": "Brazilian_RTIQ",
+      "access": "official_selected_sections_prior_phase",
+      "locator": "RTIQ de copa, salame, presuntos; agentes de cura sob identidade específica",
+      "limitation": "Vegetal não substitui automaticamente agente listado obrigatoriamente no RTIQ."
+    },
+    {
+      "id": "MAPA_IN92",
+      "author": "MAPA",
+      "year": 2020,
+      "title": "IN 92/2020, charque e carne salgada curada dessecada",
+      "url": "https://www.gov.br/agricultura/pt-br/assuntos/inspecao/produtos-animal/legislacao/IN922020RTCharqueCarneSalgadaMidoSalgado.pdf",
+      "type": "Brazilian_RTIQ",
+      "access": "official_selected_sections_prior_phase",
+      "locator": "Art. 4 e art. 16 e variantes de carne salgada",
+      "limitation": "Não inferir equivalência regulatória de vegetal com nitrito/nitrato em identidade obrigatória."
+    }
+  ],
+  "plantCandidates": [
+    {
+      "id": "celery",
+      "commonName": "aipo/salsão",
+      "botanicalTaxon": "Apium graveolens",
+      "plantParts": "pecíolos/folhas",
+      "evidenceTier": "meat_review",
+      "sourceIds": [
+        "NITRATE_2021",
+        "PLANT_MEAT_2020"
+      ],
+      "nitrateContentMgKg": null,
+      "nitriteContentMgKg": null,
+      "nitrateConversionFraction": null,
+      "validatedDose": null,
+      "observedBatch": null,
+      "candidateOnly": true,
+      "legalApproved": false,
+      "microbiologicalValidation": false,
+      "notes": "Teores e funções dependem de forma de apresentação, cultivar, ambiente e método; não extrapolar valor da literatura."
+    },
+    {
+      "id": "beetroot",
+      "commonName": "beterraba",
+      "botanicalTaxon": "Beta vulgaris (grupo Conditiva)",
+      "plantParts": "raiz tuberosa",
+      "evidenceTier": "meat_review",
+      "sourceIds": [
+        "BETA_2021",
+        "PLANT_MEAT_2020"
+      ],
+      "nitrateContentMgKg": null,
+      "nitriteContentMgKg": null,
+      "nitrateConversionFraction": null,
+      "validatedDose": null,
+      "observedBatch": null,
+      "candidateOnly": true,
+      "legalApproved": false,
+      "microbiologicalValidation": false,
+      "notes": "Teores e funções dependem de forma de apresentação, cultivar, ambiente e método; não extrapolar valor da literatura."
+    },
+    {
+      "id": "chard",
+      "commonName": "acelga-de-folhas/beterraba-folha (Swiss chard)",
+      "botanicalTaxon": "Beta vulgaris (grupo Cicla)",
+      "plantParts": "folhas/pecíolos",
+      "evidenceTier": "meat_review",
+      "sourceIds": [
+        "BETA_2021",
+        "PLANT_MEAT_2020"
+      ],
+      "nitrateContentMgKg": null,
+      "nitriteContentMgKg": null,
+      "nitrateConversionFraction": null,
+      "validatedDose": null,
+      "observedBatch": null,
+      "candidateOnly": true,
+      "legalApproved": false,
+      "microbiologicalValidation": false,
+      "notes": "Teores e funções dependem de forma de apresentação, cultivar, ambiente e método; não extrapolar valor da literatura."
+    },
+    {
+      "id": "spinach",
+      "commonName": "espinafre",
+      "botanicalTaxon": "Spinacia oleracea",
+      "plantParts": "folhas",
+      "evidenceTier": "meat_review",
+      "sourceIds": [
+        "FERMENTATION_2025",
+        "PLANT_MEAT_2020"
+      ],
+      "nitrateContentMgKg": null,
+      "nitriteContentMgKg": null,
+      "nitrateConversionFraction": null,
+      "validatedDose": null,
+      "observedBatch": null,
+      "candidateOnly": true,
+      "legalApproved": false,
+      "microbiologicalValidation": false,
+      "notes": "Teores e funções dependem de forma de apresentação, cultivar, ambiente e método; não extrapolar valor da literatura."
+    },
+    {
+      "id": "rocket",
+      "commonName": "rúcula cultivada",
+      "botanicalTaxon": "Eruca vesicaria subsp. sativa (sin. Eruca sativa)",
+      "plantParts": "folhas",
+      "evidenceTier": "plant_composition_review",
+      "sourceIds": [
+        "NITRATE_2021",
+        "FERMENTATION_2025"
+      ],
+      "nitrateContentMgKg": null,
+      "nitriteContentMgKg": null,
+      "nitrateConversionFraction": null,
+      "validatedDose": null,
+      "observedBatch": null,
+      "candidateOnly": true,
+      "legalApproved": false,
+      "microbiologicalValidation": false,
+      "notes": "Teores e funções dependem de forma de apresentação, cultivar, ambiente e método; não extrapolar valor da literatura."
+    },
+    {
+      "id": "wild_rocket",
+      "commonName": "rúcula selvagem",
+      "botanicalTaxon": "Diplotaxis tenuifolia",
+      "plantParts": "folhas",
+      "evidenceTier": "taxonomic_screen_only",
+      "sourceIds": [
+        "NITRATE_2021"
+      ],
+      "nitrateContentMgKg": null,
+      "nitriteContentMgKg": null,
+      "nitrateConversionFraction": null,
+      "validatedDose": null,
+      "observedBatch": null,
+      "candidateOnly": true,
+      "legalApproved": false,
+      "microbiologicalValidation": false,
+      "notes": "Identidade taxonômica incluída para evitar confusão de nomes vernaculares; não atribuir resultado cárneo experimental."
+    },
+    {
+      "id": "lettuce",
+      "commonName": "alface",
+      "botanicalTaxon": "Lactuca sativa",
+      "plantParts": "folhas",
+      "evidenceTier": "plant_composition_review",
+      "sourceIds": [
+        "NITRATE_2021",
+        "FERMENTATION_2025"
+      ],
+      "nitrateContentMgKg": null,
+      "nitriteContentMgKg": null,
+      "nitrateConversionFraction": null,
+      "validatedDose": null,
+      "observedBatch": null,
+      "candidateOnly": true,
+      "legalApproved": false,
+      "microbiologicalValidation": false,
+      "notes": "Teores e funções dependem de forma de apresentação, cultivar, ambiente e método; não extrapolar valor da literatura."
+    },
+    {
+      "id": "garden_cress",
+      "commonName": "agrião-de-jardim (garden cress)",
+      "botanicalTaxon": "Lepidium sativum",
+      "plantParts": "folhas",
+      "evidenceTier": "plant_composition_review",
+      "sourceIds": [
+        "NITRATE_2021"
+      ],
+      "nitrateContentMgKg": null,
+      "nitriteContentMgKg": null,
+      "nitrateConversionFraction": null,
+      "validatedDose": null,
+      "observedBatch": null,
+      "candidateOnly": true,
+      "legalApproved": false,
+      "microbiologicalValidation": false,
+      "notes": "Teores e funções dependem de forma de apresentação, cultivar, ambiente e método; não extrapolar valor da literatura."
+    },
+    {
+      "id": "watercress",
+      "commonName": "agrião-d'água",
+      "botanicalTaxon": "Nasturtium officinale",
+      "plantParts": "folhas/caules",
+      "evidenceTier": "taxonomic_screen_only",
+      "sourceIds": [
+        "VEGETABLE_2008"
+      ],
+      "nitrateContentMgKg": null,
+      "nitriteContentMgKg": null,
+      "nitrateConversionFraction": null,
+      "validatedDose": null,
+      "observedBatch": null,
+      "candidateOnly": true,
+      "legalApproved": false,
+      "microbiologicalValidation": false,
+      "notes": "Identidade taxonômica incluída para evitar confusão de nomes vernaculares; não atribuir resultado cárneo experimental."
+    },
+    {
+      "id": "radish",
+      "commonName": "rabanete",
+      "botanicalTaxon": "Raphanus sativus",
+      "plantParts": "raiz/folha (distinguir)",
+      "evidenceTier": "meat_review",
+      "sourceIds": [
+        "CLEANLABEL_2025",
+        "FERMENTATION_2025"
+      ],
+      "nitrateContentMgKg": null,
+      "nitriteContentMgKg": null,
+      "nitrateConversionFraction": null,
+      "validatedDose": null,
+      "observedBatch": null,
+      "candidateOnly": true,
+      "legalApproved": false,
+      "microbiologicalValidation": false,
+      "notes": "Teores e funções dependem de forma de apresentação, cultivar, ambiente e método; não extrapolar valor da literatura."
+    },
+    {
+      "id": "chinese_cabbage",
+      "commonName": "couve-chinesa/repolho chinês",
+      "botanicalTaxon": "Brassica rapa (grupo Pekinensis)",
+      "plantParts": "folhas",
+      "evidenceTier": "meat_review",
+      "sourceIds": [
+        "CLEANLABEL_2025"
+      ],
+      "nitrateContentMgKg": null,
+      "nitriteContentMgKg": null,
+      "nitrateConversionFraction": null,
+      "validatedDose": null,
+      "observedBatch": null,
+      "candidateOnly": true,
+      "legalApproved": false,
+      "microbiologicalValidation": false,
+      "notes": "Teores e funções dependem de forma de apresentação, cultivar, ambiente e método; não extrapolar valor da literatura."
+    },
+    {
+      "id": "pak_choi",
+      "commonName": "pak choi/bok choy",
+      "botanicalTaxon": "Brassica rapa (grupo Chinensis)",
+      "plantParts": "folhas/pecíolos",
+      "evidenceTier": "taxonomic_screen_only",
+      "sourceIds": [
+        "NITRATE_2021"
+      ],
+      "nitrateContentMgKg": null,
+      "nitriteContentMgKg": null,
+      "nitrateConversionFraction": null,
+      "validatedDose": null,
+      "observedBatch": null,
+      "candidateOnly": true,
+      "legalApproved": false,
+      "microbiologicalValidation": false,
+      "notes": "Identidade taxonômica incluída para evitar confusão de nomes vernaculares; não atribuir resultado cárneo experimental."
+    },
+    {
+      "id": "cabbage",
+      "commonName": "repolho comum",
+      "botanicalTaxon": "Brassica oleracea (grupo Capitata)",
+      "plantParts": "folhas",
+      "evidenceTier": "plant_composition_review",
+      "sourceIds": [
+        "NITRATE_2021"
+      ],
+      "nitrateContentMgKg": null,
+      "nitriteContentMgKg": null,
+      "nitrateConversionFraction": null,
+      "validatedDose": null,
+      "observedBatch": null,
+      "candidateOnly": true,
+      "legalApproved": false,
+      "microbiologicalValidation": false,
+      "notes": "Teores e funções dependem de forma de apresentação, cultivar, ambiente e método; não extrapolar valor da literatura."
+    },
+    {
+      "id": "savoy_cabbage",
+      "commonName": "repolho crespo",
+      "botanicalTaxon": "Brassica oleracea (grupo Sabauda)",
+      "plantParts": "folhas",
+      "evidenceTier": "plant_composition_review",
+      "sourceIds": [
+        "NITRATE_2021"
+      ],
+      "nitrateContentMgKg": null,
+      "nitriteContentMgKg": null,
+      "nitrateConversionFraction": null,
+      "validatedDose": null,
+      "observedBatch": null,
+      "candidateOnly": true,
+      "legalApproved": false,
+      "microbiologicalValidation": false,
+      "notes": "Teores e funções dependem de forma de apresentação, cultivar, ambiente e método; não extrapolar valor da literatura."
+    },
+    {
+      "id": "kale",
+      "commonName": "couve-folha",
+      "botanicalTaxon": "Brassica oleracea (grupo Acephala)",
+      "plantParts": "folhas",
+      "evidenceTier": "taxonomic_screen_only",
+      "sourceIds": [
+        "FERMENTATION_2025"
+      ],
+      "nitrateContentMgKg": null,
+      "nitriteContentMgKg": null,
+      "nitrateConversionFraction": null,
+      "validatedDose": null,
+      "observedBatch": null,
+      "candidateOnly": true,
+      "legalApproved": false,
+      "microbiologicalValidation": false,
+      "notes": "Identidade taxonômica incluída para evitar confusão de nomes vernaculares; não atribuir resultado cárneo experimental."
+    },
+    {
+      "id": "turnip",
+      "commonName": "nabo",
+      "botanicalTaxon": "Brassica rapa (grupo Rapifera)",
+      "plantParts": "raiz e folhas (separar)",
+      "evidenceTier": "plant_composition_review",
+      "sourceIds": [
+        "NITRATE_2021"
+      ],
+      "nitrateContentMgKg": null,
+      "nitriteContentMgKg": null,
+      "nitrateConversionFraction": null,
+      "validatedDose": null,
+      "observedBatch": null,
+      "candidateOnly": true,
+      "legalApproved": false,
+      "microbiologicalValidation": false,
+      "notes": "Teores e funções dependem de forma de apresentação, cultivar, ambiente e método; não extrapolar valor da literatura."
+    },
+    {
+      "id": "mustard_greens",
+      "commonName": "mostarda-folha",
+      "botanicalTaxon": "Brassica juncea",
+      "plantParts": "folhas",
+      "evidenceTier": "taxonomic_screen_only",
+      "sourceIds": [
+        "FERMENTATION_2025"
+      ],
+      "nitrateContentMgKg": null,
+      "nitriteContentMgKg": null,
+      "nitrateConversionFraction": null,
+      "validatedDose": null,
+      "observedBatch": null,
+      "candidateOnly": true,
+      "legalApproved": false,
+      "microbiologicalValidation": false,
+      "notes": "Identidade taxonômica incluída para evitar confusão de nomes vernaculares; não atribuir resultado cárneo experimental."
+    },
+    {
+      "id": "endive",
+      "commonName": "endívia",
+      "botanicalTaxon": "Cichorium endivia",
+      "plantParts": "folhas",
+      "evidenceTier": "plant_composition_review",
+      "sourceIds": [
+        "NITRATE_2021"
+      ],
+      "nitrateContentMgKg": null,
+      "nitriteContentMgKg": null,
+      "nitrateConversionFraction": null,
+      "validatedDose": null,
+      "observedBatch": null,
+      "candidateOnly": true,
+      "legalApproved": false,
+      "microbiologicalValidation": false,
+      "notes": "Teores e funções dependem de forma de apresentação, cultivar, ambiente e método; não extrapolar valor da literatura."
+    },
+    {
+      "id": "chicory",
+      "commonName": "chicória",
+      "botanicalTaxon": "Cichorium intybus",
+      "plantParts": "folhas",
+      "evidenceTier": "taxonomic_screen_only",
+      "sourceIds": [
+        "VEGETABLE_2008"
+      ],
+      "nitrateContentMgKg": null,
+      "nitriteContentMgKg": null,
+      "nitrateConversionFraction": null,
+      "validatedDose": null,
+      "observedBatch": null,
+      "candidateOnly": true,
+      "legalApproved": false,
+      "microbiologicalValidation": false,
+      "notes": "Identidade taxonômica incluída para evitar confusão de nomes vernaculares; não atribuir resultado cárneo experimental."
+    },
+    {
+      "id": "leek",
+      "commonName": "alho-poró",
+      "botanicalTaxon": "Allium ampeloprasum (grupo Porrum)",
+      "plantParts": "pseudocaule/folhas",
+      "evidenceTier": "plant_composition_review",
+      "sourceIds": [
+        "NITRATE_2021"
+      ],
+      "nitrateContentMgKg": null,
+      "nitriteContentMgKg": null,
+      "nitrateConversionFraction": null,
+      "validatedDose": null,
+      "observedBatch": null,
+      "candidateOnly": true,
+      "legalApproved": false,
+      "microbiologicalValidation": false,
+      "notes": "Teores e funções dependem de forma de apresentação, cultivar, ambiente e método; não extrapolar valor da literatura."
+    },
+    {
+      "id": "parsley",
+      "commonName": "salsa",
+      "botanicalTaxon": "Petroselinum crispum",
+      "plantParts": "folhas/pecíolos",
+      "evidenceTier": "meat_review",
+      "sourceIds": [
+        "NITRATE_2021",
+        "FERMENTATION_2025"
+      ],
+      "nitrateContentMgKg": null,
+      "nitriteContentMgKg": null,
+      "nitrateConversionFraction": null,
+      "validatedDose": null,
+      "observedBatch": null,
+      "candidateOnly": true,
+      "legalApproved": false,
+      "microbiologicalValidation": false,
+      "notes": "Teores e funções dependem de forma de apresentação, cultivar, ambiente e método; não extrapolar valor da literatura."
+    },
+    {
+      "id": "chervil",
+      "commonName": "cerefólio",
+      "botanicalTaxon": "Anthriscus cerefolium",
+      "plantParts": "folhas",
+      "evidenceTier": "plant_composition_review",
+      "sourceIds": [
+        "VEGETABLE_2008"
+      ],
+      "nitrateContentMgKg": null,
+      "nitriteContentMgKg": null,
+      "nitrateConversionFraction": null,
+      "validatedDose": null,
+      "observedBatch": null,
+      "candidateOnly": true,
+      "legalApproved": false,
+      "microbiologicalValidation": false,
+      "notes": "Teores e funções dependem de forma de apresentação, cultivar, ambiente e método; não extrapolar valor da literatura."
+    },
+    {
+      "id": "carrot",
+      "commonName": "cenoura",
+      "botanicalTaxon": "Daucus carota subsp. sativus",
+      "plantParts": "raiz",
+      "evidenceTier": "plant_composition_review",
+      "sourceIds": [
+        "NITRATE_2021",
+        "FERMENTATION_2025"
+      ],
+      "nitrateContentMgKg": null,
+      "nitriteContentMgKg": null,
+      "nitrateConversionFraction": null,
+      "validatedDose": null,
+      "observedBatch": null,
+      "candidateOnly": true,
+      "legalApproved": false,
+      "microbiologicalValidation": false,
+      "notes": "Teores e funções dependem de forma de apresentação, cultivar, ambiente e método; não extrapolar valor da literatura."
+    },
+    {
+      "id": "broccoli",
+      "commonName": "brócolis",
+      "botanicalTaxon": "Brassica oleracea (grupo Italica)",
+      "plantParts": "inflorescências/caules",
+      "evidenceTier": "plant_composition_review",
+      "sourceIds": [
+        "NITRATE_2021",
+        "FERMENTATION_2025"
+      ],
+      "nitrateContentMgKg": null,
+      "nitriteContentMgKg": null,
+      "nitrateConversionFraction": null,
+      "validatedDose": null,
+      "observedBatch": null,
+      "candidateOnly": true,
+      "legalApproved": false,
+      "microbiologicalValidation": false,
+      "notes": "Teores e funções dependem de forma de apresentação, cultivar, ambiente e método; não extrapolar valor da literatura."
+    },
+    {
+      "id": "cucumber",
+      "commonName": "pepino",
+      "botanicalTaxon": "Cucumis sativus",
+      "plantParts": "fruto",
+      "evidenceTier": "plant_composition_review",
+      "sourceIds": [
+        "NITRATE_2021"
+      ],
+      "nitrateContentMgKg": null,
+      "nitriteContentMgKg": null,
+      "nitrateConversionFraction": null,
+      "validatedDose": null,
+      "observedBatch": null,
+      "candidateOnly": true,
+      "legalApproved": false,
+      "microbiologicalValidation": false,
+      "notes": "Teores e funções dependem de forma de apresentação, cultivar, ambiente e método; não extrapolar valor da literatura."
+    },
+    {
+      "id": "pumpkin",
+      "commonName": "abóbora",
+      "botanicalTaxon": "Cucurbita spp.",
+      "plantParts": "fruto",
+      "evidenceTier": "plant_composition_review",
+      "sourceIds": [
+        "NITRATE_2021"
+      ],
+      "nitrateContentMgKg": null,
+      "nitriteContentMgKg": null,
+      "nitrateConversionFraction": null,
+      "validatedDose": null,
+      "observedBatch": null,
+      "candidateOnly": true,
+      "legalApproved": false,
+      "microbiologicalValidation": false,
+      "notes": "Teores e funções dependem de forma de apresentação, cultivar, ambiente e método; não extrapolar valor da literatura."
+    },
+    {
+      "id": "potato",
+      "commonName": "batata",
+      "botanicalTaxon": "Solanum tuberosum",
+      "plantParts": "tubérculo",
+      "evidenceTier": "plant_composition_review",
+      "sourceIds": [
+        "NITRATE_2021"
+      ],
+      "nitrateContentMgKg": null,
+      "nitriteContentMgKg": null,
+      "nitrateConversionFraction": null,
+      "validatedDose": null,
+      "observedBatch": null,
+      "candidateOnly": true,
+      "legalApproved": false,
+      "microbiologicalValidation": false,
+      "notes": "Teores e funções dependem de forma de apresentação, cultivar, ambiente e método; não extrapolar valor da literatura."
+    },
+    {
+      "id": "tomato",
+      "commonName": "tomate",
+      "botanicalTaxon": "Solanum lycopersicum",
+      "plantParts": "fruto",
+      "evidenceTier": "plant_composition_review",
+      "sourceIds": [
+        "NITRATE_2021"
+      ],
+      "nitrateContentMgKg": null,
+      "nitriteContentMgKg": null,
+      "nitrateConversionFraction": null,
+      "validatedDose": null,
+      "observedBatch": null,
+      "candidateOnly": true,
+      "legalApproved": false,
+      "microbiologicalValidation": false,
+      "notes": "Teores e funções dependem de forma de apresentação, cultivar, ambiente e método; não extrapolar valor da literatura."
+    },
+    {
+      "id": "onion",
+      "commonName": "cebola",
+      "botanicalTaxon": "Allium cepa",
+      "plantParts": "bulbo",
+      "evidenceTier": "plant_composition_review",
+      "sourceIds": [
+        "NITRATE_2021"
+      ],
+      "nitrateContentMgKg": null,
+      "nitriteContentMgKg": null,
+      "nitrateConversionFraction": null,
+      "validatedDose": null,
+      "observedBatch": null,
+      "candidateOnly": true,
+      "legalApproved": false,
+      "microbiologicalValidation": false,
+      "notes": "Teores e funções dependem de forma de apresentação, cultivar, ambiente e método; não extrapolar valor da literatura."
+    },
+    {
+      "id": "eggplant",
+      "commonName": "berinjela",
+      "botanicalTaxon": "Solanum melongena",
+      "plantParts": "fruto",
+      "evidenceTier": "plant_composition_review",
+      "sourceIds": [
+        "NITRATE_2021"
+      ],
+      "nitrateContentMgKg": null,
+      "nitriteContentMgKg": null,
+      "nitrateConversionFraction": null,
+      "validatedDose": null,
+      "observedBatch": null,
+      "candidateOnly": true,
+      "legalApproved": false,
+      "microbiologicalValidation": false,
+      "notes": "Teores e funções dependem de forma de apresentação, cultivar, ambiente e método; não extrapolar valor da literatura."
+    },
+    {
+      "id": "asparagus",
+      "commonName": "aspargo",
+      "botanicalTaxon": "Asparagus officinalis",
+      "plantParts": "broto/haste jovem",
+      "evidenceTier": "plant_composition_review",
+      "sourceIds": [
+        "NITRATE_2021"
+      ],
+      "nitrateContentMgKg": null,
+      "nitriteContentMgKg": null,
+      "nitrateConversionFraction": null,
+      "validatedDose": null,
+      "observedBatch": null,
+      "candidateOnly": true,
+      "legalApproved": false,
+      "microbiologicalValidation": false,
+      "notes": "Teores e funções dependem de forma de apresentação, cultivar, ambiente e método; não extrapolar valor da literatura."
+    }
+  ],
+  "screeningVariables": [
+    {
+      "id": "agronomic_variability",
+      "factors": [
+        "genótipo/cultivar",
+        "dose e forma de fertilizante nitrogenado",
+        "luminosidade e fotoperíodo",
+        "temperatura",
+        "água no solo",
+        "estação/safra",
+        "momento da colheita"
+      ],
+      "question": "Qual tecido e lote, com qual análise de nitrato e nitrito?",
+      "sourceIds": [
+        "FERMENTATION_2025",
+        "VEGETABLE_2008"
+      ]
+    },
+    {
+      "id": "plant_part_taxonomy",
+      "factors": [
+        "espécie",
+        "parte vegetal",
+        "estádio fenológico",
+        "tecido",
+        "cultivar",
+        "nome popular ambíguo"
+      ],
+      "question": "Identidade botânica e parte correspondente são verificadas?",
+      "sourceIds": [
+        "NITRATE_2021",
+        "BETA_2021"
+      ]
+    },
+    {
+      "id": "postharvest",
+      "factors": [
+        "tempo/temperatura de armazenamento",
+        "higienização",
+        "desidratação",
+        "concentração",
+        "enzimas ou microbiota",
+        "perdas no processamento"
+      ],
+      "question": "O lote processado possui composição medida após armazenamento e transformação?",
+      "sourceIds": [
+        "STORAGE_2025",
+        "NITRATE_2021"
+      ]
+    },
+    {
+      "id": "nitrate_nitrite_conversion",
+      "factors": [
+        "microrganismo redutor identificado",
+        "capacidade de nitrato-redutase",
+        "conversão controlada",
+        "pH",
+        "temperatura",
+        "tempo",
+        "substrato"
+      ],
+      "question": "É pré-convertido? O nitrato e o nitrito efetivos foram analisados separadamente?",
+      "sourceIds": [
+        "BACTERIA_2021",
+        "PLANT_MEAT_2020"
+      ]
+    },
+    {
+      "id": "microbiological_validation",
+      "factors": [
+        "estrutura do alimento",
+        "C. botulinum e toxina",
+        "S. aureus e enterotoxina",
+        "Salmonella/STEC",
+        "Listeria",
+        "etapas e embalagem"
+      ],
+      "question": "Há estudos de controle do perigo específico na matriz, inclusive antes de atingir condição final?",
+      "sourceIds": [
+        "NITRATE_2021",
+        "CLEANLABEL_2025"
+      ]
+    },
+    {
+      "id": "nitrosation_exposure",
+      "factors": [
+        "nitrosaminas",
+        "residual nitrito e nitrato",
+        "condições térmicas",
+        "aminas",
+        "antioxidantes",
+        "exposição de consumidor"
+      ],
+      "question": "O risco químico foi avaliado em conjunto com os ganhos microbiológicos?",
+      "sourceIds": [
+        "NITRATE_2021",
+        "CLEANLABEL_2025"
+      ]
+    },
+    {
+      "id": "Brazilian_legal_identity",
+      "factors": [
+        "classificação funcional do extrato",
+        "RTIQ produto",
+        "Anvisa INS e categorias",
+        "rotulagem",
+        "registro de processo"
+      ],
+      "question": "A fonte vegetal intencional como agente de cura é permitida no cenário de fabricação e identidade?",
+      "sourceIds": [
+        "ANVISA_IN211",
+        "MAPA_IN22",
+        "MAPA_IN92"
+      ]
+    }
+  ],
+  "productApplication": null,
+  "sampleAnalyses": null,
+  "validatedProcess": null,
+  "validatedVegetableDose": null,
+  "validatedResidualNitrite": null,
+  "validatedShelfLife": null,
+  "validatedNitrateConversion": null,
+  "legalClassificationOfExtract": null,
+  "safetyValidation": false,
+  "scienceValidated": false,
+  "legalApproval": false,
+  "operationalUse": false,
+  "botanicalScopeNote": "Plantas pesquisadas como candidatas; fungos alimentícios não se confundem com Reino Plantae. Nomes vernaculares rúcula/agrião, tipos de Beta e Brassica exigem taxonomia.",
+  "evidenceGuards": [
+    "intentional_vegetable_nitrate_is_indirect_curing",
+    "nitrate_is_nitrate_regardless_origin",
+    "no_health_halo_from_natural_origin",
+    "plant_fresh_nitrate_not_extract_concentration",
+    "nitrate_level_not_effective_nitrite",
+    "conversion_in_broth_not_meat_validation",
+    "cured_colour_not_antibotulinal_validation",
+    "plant_ingredient_not_automatically_legal_additive",
+    "preconverted_nitrite_not_nitrite_free",
+    "species_name_not_sufficient_to_infer_batch_content"
+  ],
+  "nextStage": "12A.02D.02",
+  "openQuestions": [
+    "Auditar estudos primários completos para comparação experimental por espécies e produtos, reconhecendo acesso parcial a alguns.",
+    "Auditar metrologia de nitrato/nitrito por tecidos, etapas e variantes incluindo método analítico e incerteza.",
+    "Analisar separadamente pó/infusão/extrato/concentrado/preconvertido, não utilizar teores da hortaliça fresca em cálculo de receita.",
+    "Confirmar enquadramento legal brasileiro de ingredientes vegetais usados por finalidade de cura indireta e rotulagem.",
+    "Aplicar comparabilidade aos 29 produtos legados e 13 candidatos só depois de documentação robusta.",
+    "Riscos botulínicos e de formação de compostos N-nitrosos exigem evidência de eficácia e exposição no produto específico."
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "stage": "12A.03.02",
+  "status": "research_only",
+  "baselineCommit": "ea465c1b3b0a0cfae4d246cedf69db9fa6cb47d6",
+  "studyPair": {
+    "primary": "BR-MARANGONI-MOURA-2011",
+    "companion": "BR-MARANGONI-MOURA-2011-ANTIOX",
+    "independentReplications": 0,
+    "primaryAbstractLabelCorrect": false,
+    "methodsMapping": {
+      "T1": "controle",
+      "T2": "óleo essencial coentro",
+      "T3": "BHT",
+      "T4": "coentro e BHT"
+    },
+    "resolution": "methods_results_companion_support_T2",
+    "sensorySynergyDemonstrated": false,
+    "antioxidantSynergyReported": false,
+    "commercialDoseApproved": false,
+    "foodSafetyValidated": false
+  },
+  "galicianStudy": {
+    "sourceId": "INT-GALICIAN-CHORIZO-2025",
+    "doi": "10.1016/j.lwt.2025.117322",
+    "country": "Spain",
+    "authors": [
+      "Rodríguez-González, M.",
+      "Purriños, L.",
+      "Martínez, S.",
+      "Carballo, J."
+    ],
+    "metadataVerified": true,
+    "fullTextReviewed": true,
+    "synergyDemonstrated": false,
+    "primarySourceSha256": "2224415ade28ff6dd2bf224b5ec624f29ef37d20a9fe17b066cdde0bd2133b75",
+    "extractionPath": "data/research/galician-chorizo-primary-extraction-12a03.json"
+  },
+  "promotedAssociations": [],
+  "approvedDosages": [],
+  "scienceValidated": false,
+  "safetyValidation": false,
+  "legalApproval": false,
+  "operationalUse": false
+}

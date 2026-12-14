@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "status": "research_only",
+  "safetyValidation": false,
+  "operationalUse": false,
+  "sources": [
+    {
+      "id": "HIT2013",
+      "doi": "10.1016/j.foodchem.2013.02.011",
+      "verification": "publisher abstract"
+    },
+    {
+      "id": "IN160",
+      "url": "https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&cod_menu=1686&cod_modulo=135&link=S&numeroAto=00000160&orgao=ANVISA%2FMS&seqAto=000&tipo=INM&valorAno=2022",
+      "verification": "official consolidated text"
+    },
+    {
+      "id": "IN463",
+      "url": "https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&codTipo=&cod_menu=8499&cod_modulo=293&desItem=&desItemFim=&link=S&numeroAto=00000463&orgao=DC%2FANVISA%2FMS&seqAto=000&tipo=INM&valorAno=2026"
+    },
+    {
+      "id": "CXC68",
+      "url": "https://workspace.fao.org/sites/codex/Standards/CXC%2068-2009/CXC_068e.pdf",
+      "verification": "official paragraphs 25–29; paragraph 31 via secondary mirror"
+    }
+  ],
+  "records": [
+    {
+      "id": "TRANS11A-1",
+      "sourceId": "HIT2013",
+      "locator": "Abstract",
+      "claim": "Relative PAH decrease with poplar and hickory compared with beech",
+      "originalValue": [
+        35,
+        55
+      ],
+      "originalUnit": "%",
+      "denominator": "PAH content relative to beech; specific aggregate not resolved in abstract",
+      "conditions": {
+        "experimentsTotal": 51,
+        "products": [
+          "Frankfurters",
+          "mini-salamis"
+        ],
+        "smoke": "smouldering"
+      },
+      "verificationStatus": "abstract_only",
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "TRANS11A-2",
+      "sourceId": "IN160",
+      "locator": "Annex II 2.2",
+      "claim": "Aflatoxins B1+B2+G1+G2 maximum for listed spices and mixtures containing them",
+      "originalValue": 20,
+      "originalUnit": "µg/kg",
+      "denominator": "listed spice product",
+      "conditions": {
+        "taxa": [
+          "Capsicum spp. dried fruit",
+          "Piper spp. fruit",
+          "Myristica fragrans nutmeg",
+          "Zingiber officinale",
+          "Curcuma longa"
+        ],
+        "jurisdiction": "BR"
+      },
+      "verificationStatus": "official_text_checked",
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "TRANS11A-3",
+      "sourceId": "IN160",
+      "locator": "Annex III 3.1",
+      "claim": "BaP limit for olive pomace and/or stone oil only",
+      "originalValue": 2,
+      "originalUnit": "µg/kg",
+      "denominator": "specified oil",
+      "verificationStatus": "official_text_checked",
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "TRANS11A-4",
+      "sourceId": "IN160",
+      "locator": "Annex III 3.2",
+      "claim": "PCDD+PCDF+PCB limit for pork",
+      "originalValue": 1.25,
+      "originalUnit": "pg/g",
+      "denominator": "fat",
+      "verificationStatus": "official_text_checked",
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "TRANS11A-5",
+      "sourceId": "IN160",
+      "locator": "Annex III 3.2",
+      "claim": "PCDD+PCDF limit for pork",
+      "originalValue": 1,
+      "originalUnit": "pg/g",
+      "denominator": "fat",
+      "verificationStatus": "official_text_checked",
+      "safetyValidation": false,
+      "operationalUse": false
+    }
+  ],
+  "limitations": [
+    "No operational compliance engine",
+    "Hitzel full tables pending; range is not species-specific estimate",
+    "IN463 modifies Annex II; complete amendment audit pending",
+    "No inference of Brazilian PAH limit for smoked meat from olive oil category",
+    "Codex risk controls qualitative, not validation"
+  ]
+}

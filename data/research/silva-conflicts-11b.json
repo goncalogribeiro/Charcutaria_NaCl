@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "status": "quarantined",
+  "safetyValidation": false,
+  "operationalUse": false,
+  "records": [
+    {
+      "sourceId": "SILVA2024",
+      "doi": "10.1186/s43014-024-00253-5",
+      "safetyValidation": false,
+      "operationalUse": false,
+      "normalizedValue": null,
+      "verificationStatus": "source_conflict",
+      "id": "SILVAQ11B-1",
+      "supersedes": "SILVAMAX11B-7",
+      "locator": "Table 2 p.8 and results p.6",
+      "matrix": "other products",
+      "kind": "conflicting positive sample count",
+      "originalValue": null,
+      "note": "Pyr > LOQ 100% of 7 conflicts with derived 4."
+    },
+    {
+      "sourceId": "SILVA2024",
+      "doi": "10.1186/s43014-024-00253-5",
+      "safetyValidation": false,
+      "operationalUse": false,
+      "normalizedValue": null,
+      "verificationStatus": "source_conflict",
+      "id": "SILVAQ11B-2",
+      "supersedes": "SILVAMAX11B-2",
+      "locator": "Table 2 p.7 and results p.6",
+      "matrix": "smoked bacon",
+      "kind": "PAH9 maximum conflict",
+      "originalValue": null,
+      "note": "Table < LOQ versus text 51.24 µg/kg."
+    }
+  ]
+}

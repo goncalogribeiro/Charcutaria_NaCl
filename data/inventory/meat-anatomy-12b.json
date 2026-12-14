@@ -1,0 +1,235 @@
+{
+  "schemaVersion": 1,
+  "status": "documentary_review_only",
+  "sourceCommit": "d449f482db33d84f812cfa37fdaa9a9ea9c34f34",
+  "sources": [
+    {
+      "id": "CFIA-PORK",
+      "url": "https://inspection.canada.ca/en/food-labels/labelling/industry/meat-and-poultry-products/meat-cuts/pork",
+      "scope": "full HTML items 5–8 inspected"
+    },
+    {
+      "id": "FAO-CUTS",
+      "year": 1991,
+      "url": "https://www.fao.org/4/T0279E/T0279E05.htm",
+      "scope": "pork and lamb cutting sections inspected"
+    },
+    {
+      "id": "CFIA-POULTRY",
+      "url": "https://inspection.canada.ca/en/food-labels/labelling/industry/meat-and-poultry-products/meat-cuts/poultry",
+      "scope": "items 2.4–2.4.4 inspected"
+    },
+    {
+      "id": "UFPR-MUSCLES",
+      "year": null,
+      "url": "https://acervodigital.ufpr.br/xmlui/bitstream/handle/1884/60871/M%C3%BAsculos%20dos%20cortes%20comerciais%20-%20bovino.pdf?sequence=1",
+      "scope": "pages 1–2 visually inspected; teaching material citing Popesko, not primary experiment"
+    },
+    {
+      "id": "EMBRAPA-CUTS",
+      "year": 2012,
+      "url": "https://www.embrapa.br/en/web/hortalicas/busca-de-publicacoes/-/publicacao/929819/caracteristicas-dos-cortes-comerciais-da-carne-de-tourinhos-e-novilhas-cruzados-terminados-em-confinamento",
+      "scope": "indexed abstract only, year pending bibliographic confirmation"
+    }
+  ],
+  "records": [
+    {
+      "id": "suina-barriga",
+      "region": "ventral do tronco",
+      "internationalLabel": "Belly",
+      "sourceId": "CFIA-PORK",
+      "locator": "8, 8.1",
+      "status": "regional_correspondence",
+      "qualification": "Conferir costelas, pele e aparagem.",
+      "anatomicalEquivalenceConfirmed": false,
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "suina-pernil",
+      "region": "membro posterior",
+      "internationalLabel": "Leg",
+      "sourceId": "CFIA-PORK",
+      "locator": "6",
+      "status": "regional_correspondence",
+      "qualification": "Conferir osso, pele e limites.",
+      "anatomicalEquivalenceConfirmed": false,
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "suina-papada",
+      "region": "região mandibular adjacente à paleta",
+      "internationalLabel": "Jowl",
+      "sourceId": "CFIA-PORK",
+      "locator": "5.4",
+      "status": "regional_correspondence",
+      "qualification": "Conferir aparagem e tecido adiposo.",
+      "anatomicalEquivalenceConfirmed": false,
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "suina-sobrepaleta",
+      "region": "região escapular",
+      "internationalLabel": "Shoulder blade",
+      "sourceId": "CFIA-PORK",
+      "locator": "5.8",
+      "status": "candidate_only",
+      "qualification": "Não equiparar à musculatura específica de Coppa.",
+      "anatomicalEquivalenceConfirmed": false,
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "suina-lombo",
+      "region": "região dorsal entre paleta e pernil",
+      "internationalLabel": "Loin",
+      "sourceId": "CFIA-PORK",
+      "locator": "7, 7.7",
+      "status": "regional_correspondence",
+      "qualification": "Não confundir com tenderloin; conferir osso e músculos incluídos.",
+      "anatomicalEquivalenceConfirmed": false,
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "suina-toucinho",
+      "region": "tecido adiposo subcutâneo; dorso se declarado",
+      "internationalLabel": "Fat back",
+      "sourceId": "FAO-CUTS",
+      "locator": "Pork cutting, loin, fig. 104",
+      "status": "candidate_only",
+      "qualification": "Origem do toucinho não determinada; não assumir gordura dorsal.",
+      "anatomicalEquivalenceConfirmed": false,
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "suina-paleta",
+      "region": "região anterior",
+      "internationalLabel": "Shoulder",
+      "sourceId": "CFIA-PORK",
+      "locator": "5, 5.7, 5.8",
+      "status": "regional_correspondence",
+      "qualification": "Conferir limites e subdivisão.",
+      "anatomicalEquivalenceConfirmed": false,
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "suina-paleta-e-gordura",
+      "region": null,
+      "internationalLabel": null,
+      "sourceId": null,
+      "locator": null,
+      "status": "material_combination",
+      "qualification": "Componentes e proporções a declarar; não é corte único.",
+      "anatomicalEquivalenceConfirmed": false,
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "bovina-peito",
+      "region": "região anterior",
+      "internationalLabel": "Brisket",
+      "sourceId": "FAO-CUTS",
+      "locator": "Beef cutting, figs. 58, 71",
+      "status": "candidate_only",
+      "qualification": "Composição muscular e equivalência comercial não conferidas.",
+      "anatomicalEquivalenceConfirmed": false,
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "bovina-coxao-mole",
+      "region": "quarto traseiro",
+      "internationalLabel": null,
+      "sourceId": "UFPR-MUSCLES",
+      "locator": "p. 2, Coxão mole",
+      "status": "muscles_documented",
+      "qualification": "Sartório, grácil, pectíneo, adutor, semimembranoso.",
+      "anatomicalEquivalenceConfirmed": false,
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "bovina-coxao-duro",
+      "region": "quarto traseiro",
+      "internationalLabel": null,
+      "sourceId": "UFPR-MUSCLES",
+      "locator": "p. 1, Coxão duro",
+      "status": "muscles_documented",
+      "qualification": "Gluteobíceps conforme nomenclatura da fonte.",
+      "anatomicalEquivalenceConfirmed": false,
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "bovina-patinho",
+      "region": "quarto traseiro",
+      "internationalLabel": null,
+      "sourceId": "UFPR-MUSCLES",
+      "locator": "p. 2, Patinho",
+      "status": "muscles_documented",
+      "qualification": "Quadríceps femoral: reto femoral e vastos lateral, medial e intermédio; não contar grupo e componentes duas vezes.",
+      "anatomicalEquivalenceConfirmed": false,
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "bovina-manta",
+      "region": null,
+      "internationalLabel": null,
+      "sourceId": null,
+      "locator": null,
+      "status": "identity_pending",
+      "qualification": "Apresentação; exigir descrição anatômica do fornecedor.",
+      "anatomicalEquivalenceConfirmed": false,
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "ovina-pernil",
+      "region": "membro posterior",
+      "internationalLabel": "Leg",
+      "sourceId": "FAO-CUTS",
+      "locator": "Lamb cutting, figs. 111–113",
+      "status": "regional_correspondence",
+      "qualification": "Conferir osso e aparagem.",
+      "anatomicalEquivalenceConfirmed": false,
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "ovina-paleta",
+      "region": "região anterior escapular",
+      "internationalLabel": "Shoulder",
+      "sourceId": "FAO-CUTS",
+      "locator": "Lamb cutting, figs. 111, 118",
+      "status": "regional_correspondence",
+      "qualification": "Conferir osso e aparagem.",
+      "anatomicalEquivalenceConfirmed": false,
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "aves-peito",
+      "region": "região peitoral",
+      "internationalLabel": "Breast",
+      "sourceId": "CFIA-POULTRY",
+      "locator": "2.4–2.4.4",
+      "status": "regional_correspondence",
+      "qualification": "Indicar espécie, osso, pele e apresentação; breast fillet na CFIA é músculo peitoral profundo, não sinônimo de peito inteiro.",
+      "anatomicalEquivalenceConfirmed": false,
+      "safetyValidation": false,
+      "operationalUse": false
+    }
+  ],
+  "limitations": [
+    "Regional correspondence is not exact anatomical equivalence.",
+    "No numerical fat or connective tissue composition inferred.",
+    "Existing MAPA citations not independently reopened in this increment.",
+    "No product suitability or safety validation."
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "stage": "12A.03.02-N",
+  "status": "research_only",
+  "baseCommit": "b2348186803fe3909739c9e37bd7f1d164184c74",
+  "sourceIds": [
+    "INT-IRAN-ANISE-CHICKEN-2021",
+    "INT-SERBIA-CARAWAY-2022",
+    "INT-TURKEY-TARRAGON-2019"
+  ],
+  "sourceQuality": "publisher/PubMed abstracts for three studies; full quantitative tables pending",
+  "taxonomyControls": [
+    {
+      "catalogName": "Anis",
+      "acceptedTaxon": "Pimpinella anisum L.",
+      "excludedFalseSynonym": "Ocimum selloi (anis verde; não equivalente)",
+      "studiedMaterial": "óleo essencial em filme, não fruta culinária",
+      "transferrable": false
+    },
+    {
+      "catalogName": "Alcaravia",
+      "acceptedTaxon": "Carum carvi L.",
+      "studiedMaterial": "óleo essencial de alcaravia",
+      "transferrable": false
+    },
+    {
+      "catalogName": "Estragão",
+      "acceptedTaxon": "Artemisia dracunculus L.",
+      "studiedMaterial": "óleo essencial de folhas frescas",
+      "transferrable": false
+    },
+    {
+      "catalogName": "Macis",
+      "acceptedTaxon": "Myristica fragrans Houtt.",
+      "plantPart": "arilo",
+      "contrastedWith": "Noz-moscada: amêndoa da semente",
+      "supportedBy": "https://spices.res.in/products/spices/nutmeg-mace.html",
+      "meatExperimentConfirmed": false,
+      "transferrable": false
+    }
+  ],
+  "unlinkedAfterRound": [
+    "Pimenta-do-reino preta ou branca",
+    "Macis",
+    "Páprica não especificada",
+    "Pimenta não especificada"
+  ],
+  "counts": {
+    "newInternationalStudies": 3,
+    "totalInternationalStudies": 15,
+    "spiceCatalogRows": 37,
+    "withSomeLink": 33,
+    "withoutLink": 4
+  },
+  "unvalidatedSensoryAndOperationalScores": [],
+  "promotedAssociations": [],
+  "approvedDosages": [],
+  "scienceValidated": false,
+  "safetyValidation": false,
+  "legalApproval": false,
+  "operationalUse": false
+}

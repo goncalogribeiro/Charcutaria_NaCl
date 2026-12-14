@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "stage": "12A.03.02-M",
+  "baselineCommit": "f43d38887f794c2ea83ac4e3365e6a2c0efb668a",
+  "status": "research_only_unchanged_gates",
+  "entries": [
+    {
+      "sourceId": "BR-SILVEIRA-2012-EO",
+      "nationalResearch": true,
+      "targets": [
+        "Louro",
+        "Canela"
+      ],
+      "type": "in_vitro_microbial_and_volatile_oils_only",
+      "directMeatMatrix": false,
+      "fullTextRead": true,
+      "sensoryResultAvailable": false,
+      "transferable": false,
+      "reason": "óleo essencial e teste in vitro ≠ condimento desidratado/embutido seguro"
+    },
+    {
+      "sourceId": "INT-TURKISH-BAY-SUCUK-2024",
+      "nationalResearch": false,
+      "targets": [
+        "Louro"
+      ],
+      "type": "fermented_beef_sausage_extracted_laurel",
+      "directMeatMatrix": true,
+      "fullTextRead": true,
+      "sensoryResultAvailable": true,
+      "transferable": false,
+      "reason": "extrato vegetal ≠ folha seca; fermentação/cura devem ser consideradas"
+    },
+    {
+      "sourceId": "INT-GERMAN-COOKED-SPICES-2020",
+      "nationalResearch": false,
+      "targets": [
+        "Cominho",
+        "Mostarda",
+        "Pimenta-do-reino",
+        "Cebola"
+      ],
+      "type": "cooked_pork_multi_spice_mixture",
+      "directMeatMatrix": true,
+      "fullTextRead": false,
+      "sensoryResultAvailable": true,
+      "transferable": false,
+      "reason": "mistura ≠ efeito isolado; térmico ≠ maturado"
+    },
+    {
+      "sourceId": "INT-NUTMEG-COOKED-2015",
+      "nationalResearch": false,
+      "targets": [
+        "Noz-moscada"
+      ],
+      "type": "cooked_sausage_nutmeg_essential_oil",
+      "directMeatMatrix": true,
+      "fullTextRead": false,
+      "sensoryResultAvailable": true,
+      "transferable": false,
+      "reason": "óleo ≠ especiaria moída; dados só de resumo"
+    }
+  ],
+  "unlinkedAfterRound": [
+    "Pimenta-do-reino preta ou branca",
+    "Anis",
+    "Alcaravia",
+    "Macis",
+    "Estragão",
+    "Páprica não especificada",
+    "Pimenta não especificada"
+  ],
+  "counts": {
+    "newBrazilianRecords": 1,
+    "newInternationalRecords": 3,
+    "catalogSpices": 37,
+    "withAnyBibliographyLink": 30,
+    "withoutAnyBibliographyLink": 7
+  },
+  "pending": [
+    "Identificação bibliográfica primária de da Silveira et al. (2014) óleo essencial de louro aplicado à linguiça frescal toscana brasileira",
+    "Conferir DOI/autor/país do estudo óleo essencial noz-moscada 2015",
+    "Artigo brasileiro 2025 sobre voláteis em temperos (DOI 10.1038/s41538-025-00687-2) requer leitura direta de tabelas e suplementos; não elevar OAV de insumo a aroma de carne",
+    "Buscar pesquisas de anís Pimpinella anisum, alcaravia, macis, estragão e genéricos no produto cárneo",
+    "Anis/alcaravia/estragão: usar exclusivamente resultados dentro da matriz e forma estudadas, nunca como prova de proteção botulínica; macis: localizar ensaio que isole arilo de Myristica fragrans em produto cárneo."
+  ],
+  "scienceValidated": false,
+  "safetyValidation": false,
+  "legalApproval": false,
+  "operationalUse": false,
+  "promotedAssociations": [],
+  "approvedDosages": []
+}

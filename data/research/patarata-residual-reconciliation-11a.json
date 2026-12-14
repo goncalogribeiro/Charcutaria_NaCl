@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 1,
+  "status": "research_only",
+  "source": {
+    "doi": "10.3390/foods9020206",
+    "file": "foods-09-00206-s001.xlsx",
+    "sheet": "MICR-AW-PH-color-nitrite",
+    "locator": "TIME=5, columns K:L; Folha1 C1:D12"
+  },
+  "safetyValidation": false,
+  "operationalUse": false,
+  "unit": "mg/kg",
+  "records": [
+    {
+      "treatment": "CONTROL",
+      "nitrite": [
+        "< 2",
+        "< 2",
+        "< 2"
+      ],
+      "nitrate": [
+        "< 2",
+        "< 2",
+        "< 2"
+      ],
+      "verificationStatus": "workbook_rechecked",
+      "safetyValidation": false
+    },
+    {
+      "treatment": "NITRITTE",
+      "nitrite": [
+        9.3774375,
+        8.1922,
+        8.38885
+      ],
+      "nitrate": [
+        7.6859375,
+        10.0158125,
+        9.8555
+      ],
+      "verificationStatus": "workbook_rechecked",
+      "safetyValidation": false
+    },
+    {
+      "treatment": "NITRATE",
+      "nitrite": [
+        5.41345,
+        4.396,
+        4.50715
+      ],
+      "nitrate": [
+        7.7928125,
+        8.3485625,
+        8.2630625
+      ],
+      "verificationStatus": "workbook_rechecked",
+      "safetyValidation": false
+    },
+    {
+      "treatment": "NITRITE PLUS NITRATE",
+      "nitrite": [
+        3.8146,
+        4.01125,
+        3.9685
+      ],
+      "nitrate": [
+        14.3774375,
+        15.02825,
+        15.2313125
+      ],
+      "verificationStatus": "workbook_rechecked",
+      "safetyValidation": false
+    },
+    {
+      "treatment": "WINE",
+      "nitrite": [
+        "< 2",
+        "< 2",
+        "< 2"
+      ],
+      "nitrate": [
+        "< 2",
+        "< 2",
+        "< 2"
+      ],
+      "verificationStatus": "workbook_rechecked",
+      "safetyValidation": false
+    },
+    {
+      "treatment": "WINE PLUS GARLIC",
+      "nitrite": [
+        "< 2",
+        "< 2",
+        "< 2"
+      ],
+      "nitrate": [
+        "< 2",
+        "< 2",
+        "< 2"
+      ],
+      "verificationStatus": "workbook_rechecked",
+      "safetyValidation": false
+    }
+  ],
+  "supersedes": "Residual nitrite/nitrate fields only in patarata-supplement-physchem-11a.json; null interpretation incorrect for censored cells",
+  "limitations": [
+    "Folha1 numeric control and wine values not substituted for main sheet censored results; analytical relationship unknown",
+    "Chemical reporting basis ion versus salt not established",
+    "Article prose reports combined nitrite 5 mg/kg and nitrate 15 mg/kg; workbook combined nitrite mean 3.93145 mg/kg",
+    "No independent evidence count"
+  ]
+}

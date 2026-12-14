@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "status": "research_only",
+  "safetyValidation": false,
+  "operationalUse": false,
+  "records": [
+    {
+      "id": "BOT11A-01",
+      "sourceId": "HOSPITAL2016",
+      "doi": "10.1016/j.ijfoodmicro.2015.11.009",
+      "locator": "Published abstract, PMID 26619314",
+      "product": [
+        "fuet",
+        "salchichón"
+      ],
+      "organism": "Clostridium botulinum groups I and II",
+      "kind": "toxin_detection",
+      "originalValue": "not detected in any tested formulation, including without added nitrate/nitrite",
+      "originalUnit": null,
+      "normalizedValue": null,
+      "detectionLimit": null,
+      "verificationStatus": "publisher_abstract_verified",
+      "applicability": "Study-specific; no operational extrapolation; full methods and detection limit not recovered",
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "BOT11A-02",
+      "sourceId": "VANDERVEKEN2023",
+      "doi": "10.1016/j.meatsci.2023.109158",
+      "locator": "Published abstract, PMID 36905786",
+      "product": "fermented sausages without added nitrate/nitrite",
+      "organism": "nontoxigenic group I Clostridium botulinum",
+      "kind": "growth_observation",
+      "originalValue": "limited outgrowth; no additional inhibition from tested anticlostridial starter",
+      "originalUnit": null,
+      "normalizedValue": null,
+      "verificationStatus": "abstract_verified",
+      "applicability": "Nontoxigenic strains; cannot establish toxin absence",
+      "safetyValidation": false,
+      "operationalUse": false
+    }
+  ]
+}

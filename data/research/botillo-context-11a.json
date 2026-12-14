@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "status": "research_only",
+  "safetyValidation": false,
+  "operationalUse": false,
+  "records": [
+    {
+      "id": "BOTCTX11A-1",
+      "sourceId": "BOTILLO2024",
+      "doi": "10.3390/foods13244089",
+      "locator": "2.1",
+      "matrix": "Botillo formulation",
+      "ingredient": "salt",
+      "kind": "reported formulation mass fraction",
+      "originalValue": [
+        1.8,
+        2.5
+      ],
+      "originalUnit": "% w/w",
+      "normalizedValue": [
+        18,
+        25
+      ],
+      "normalizedUnit": "g/kg on original formulation basis",
+      "verificationStatus": "primary_text_checked",
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "BOTCTX11A-2",
+      "sourceId": "BOTILLO2024",
+      "doi": "10.3390/foods13244089",
+      "locator": "2.1",
+      "matrix": "Botillo formulation",
+      "ingredient": "paprika paste",
+      "kind": "reported formulation mass fraction",
+      "originalValue": [
+        2.1,
+        3
+      ],
+      "originalUnit": "% w/w",
+      "normalizedValue": [
+        21,
+        30
+      ],
+      "normalizedUnit": "g/kg on original formulation basis",
+      "verificationStatus": "primary_text_checked",
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "BOTCTX11A-3",
+      "sourceId": "BOTILLO2024",
+      "doi": "10.3390/foods13244089",
+      "locator": "2.1",
+      "matrix": "Botillo formulation",
+      "ingredient": "garlic paste",
+      "kind": "reported formulation mass fraction",
+      "originalValue": [
+        0.2,
+        0.5
+      ],
+      "originalUnit": "% w/w",
+      "normalizedValue": [
+        2,
+        5
+      ],
+      "normalizedUnit": "g/kg on original formulation basis",
+      "verificationStatus": "primary_text_checked",
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "BOTCTX11A-4",
+      "sourceId": "BOTILLO2024",
+      "doi": "10.3390/foods13244089",
+      "locator": "2.1",
+      "matrix": "Botillo edible portion",
+      "kind": "sample preparation",
+      "originalValue": "Casing and bones removed; edible portion homogenized",
+      "originalUnit": null,
+      "normalizedValue": null,
+      "verificationStatus": "primary_text_checked",
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "BOTCTX11A-5",
+      "sourceId": "BOTILLO2024",
+      "doi": "10.3390/foods13244089",
+      "locator": "3, Figure 3",
+      "matrix": "Botillo edible portion",
+      "kind": "smoked vs unsmoked contrast",
+      "originalValue": "No statistically significant differences in measured PAHs; not an equivalence test",
+      "originalUnit": null,
+      "normalizedValue": null,
+      "verificationStatus": "primary_text_checked",
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "BOTCTX11A-6",
+      "sourceId": "BOTILLO2024",
+      "doi": "10.3390/foods13244089",
+      "locator": "Data Availability Statement",
+      "matrix": "Botillo edible portion",
+      "kind": "data availability",
+      "originalValue": "Individual data not public; available on reasonable request",
+      "originalUnit": null,
+      "normalizedValue": null,
+      "verificationStatus": "primary_text_checked",
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "BOTCTX11A-7",
+      "sourceId": "BOTILLO2024",
+      "doi": "10.3390/foods13244089",
+      "locator": "3, Table 3 narrative",
+      "matrix": "Botillo edible portion",
+      "kind": "company PAH4 means range",
+      "originalValue": [
+        1.8,
+        22.46
+      ],
+      "originalUnit": "µg/kg dry weight",
+      "normalizedValue": null,
+      "verificationStatus": "primary_text_checked",
+      "safetyValidation": false,
+      "operationalUse": false,
+      "supersedes": "PAPMUS11A-7",
+      "note": "Extrema of company means, not verified individual extrema"
+    }
+  ]
+}

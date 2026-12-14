@@ -1,0 +1,1526 @@
+{
+  "stage": "12A.03.03-V",
+  "scope": "Reconciliation of recorded audits, not new primary verification",
+  "counts": {
+    "records": 38,
+    "brazilian": 23,
+    "international": 15,
+    "auditOccurrences": 48,
+    "metadataChanges": 13
+  },
+  "records": [
+    {
+      "sourceId": "BR-RODRIGUES-2011",
+      "country": "Brazil",
+      "matrix": "caldo com frango cozido",
+      "form": "plantas condimentares individualmente no caldo",
+      "ingredientIdentities": [],
+      "baselineEvidenceType": "hedonic_acceptance_test",
+      "reconciledEvidenceType": "hedonic_acceptance_test",
+      "metadata": {
+        "author": "Rodrigues, F.; Carvalho, H. H. C.; Wiest, J. M.",
+        "year": 2011,
+        "doi": "10.1590/S1516-05722011000300014"
+      },
+      "metadataProvenance": {},
+      "auditHistory": [
+        {
+          "file": "harmonization-primary-audit-N-local-12a03.json",
+          "index": 0,
+          "sha256": "421268959ab8d3d7f2e2cfee7879dc34cc77e7db5c6a5a4b91461985ab64f82b"
+        }
+      ],
+      "reviewStatus": "addressed_not_validated",
+      "safetyValidation": false,
+      "synergyConfirmed": false,
+      "operationalUse": false,
+      "approvedDosages": []
+    },
+    {
+      "sourceId": "BR-BORBA-2012",
+      "country": "Brazil",
+      "matrix": "embutido fresco de aves de postura de descarte",
+      "form": "condimentos; apresentação detalhada pendente de conferência no texto integral",
+      "ingredientIdentities": [],
+      "baselineEvidenceType": "experimental_sensory_comparison",
+      "reconciledEvidenceType": "experimental_sensory_comparison",
+      "metadata": {
+        "author": "Borba, H.; Scatolini-Silva, A. M.; Giampietro-Ganeco, A.; Boiago, M. M.; Souza, P. A.",
+        "year": 2012,
+        "doi": null
+      },
+      "metadataProvenance": {},
+      "auditHistory": [
+        {
+          "file": "harmonization-primary-audit-G-local-12a03.json",
+          "index": 4,
+          "sha256": "dfb3c904f6099e49cbce7387eb589a805414feb8465a4f56e6aac84d59c19610"
+        },
+        {
+          "file": "harmonization-primary-audit-O-local-12a03.json",
+          "index": 1,
+          "sha256": "80fc9ad182bc36073e7ab2acdec6e58ccd8ada449e95a0db65742a0a528b4258"
+        }
+      ],
+      "reviewStatus": "addressed_not_validated",
+      "safetyValidation": false,
+      "synergyConfirmed": false,
+      "operationalUse": false,
+      "approvedDosages": []
+    },
+    {
+      "sourceId": "BR-AMARAL-2025",
+      "country": "Brazil",
+      "matrix": "linguiça fresca refrigerada, embalada a vácuo",
+      "form": "extrato comercial de alecrim; outros ingredientes tecnológicos",
+      "ingredientIdentities": [],
+      "baselineEvidenceType": "experimental_sensory_comparison",
+      "reconciledEvidenceType": "experimental_sensory_comparison",
+      "metadata": {
+        "author": "Amaral, A. M. P. et al.",
+        "year": 2025,
+        "doi": "10.1590/1809-6891v26e-80480P"
+      },
+      "metadataProvenance": {},
+      "auditHistory": [
+        {
+          "file": "harmonization-primary-audit-H-local-12a03.json",
+          "index": 0,
+          "sha256": "42aa838ffe4a3a1ee4eabfd3e633060d8e2c7ffd57294b5556a15c6ef0d84ba3"
+        }
+      ],
+      "reviewStatus": "addressed_not_validated",
+      "safetyValidation": false,
+      "synergyConfirmed": false,
+      "operationalUse": false,
+      "approvedDosages": []
+    },
+    {
+      "sourceId": "BR-BONACINA-2020",
+      "country": "Brazil",
+      "matrix": "salame tipo italiano e linguiça colonial",
+      "form": null,
+      "ingredientIdentities": [],
+      "baselineEvidenceType": "consumer_profile_process_context",
+      "reconciledEvidenceType": "consumer_profile_process_context",
+      "metadata": {
+        "author": "Bonacina, M.; Silva, G. S.; Mitterer-Daltoé, M. L.",
+        "year": 2020,
+        "doi": "10.1590/0103-8478cr20200143"
+      },
+      "metadataProvenance": {},
+      "auditHistory": [
+        {
+          "file": "harmonization-primary-audit-N-local-12a03.json",
+          "index": 1,
+          "sha256": "421268959ab8d3d7f2e2cfee7879dc34cc77e7db5c6a5a4b91461985ab64f82b"
+        },
+        {
+          "file": "harmonization-primary-audit-O-local-12a03.json",
+          "index": 3,
+          "sha256": "80fc9ad182bc36073e7ab2acdec6e58ccd8ada449e95a0db65742a0a528b4258"
+        }
+      ],
+      "reviewStatus": "addressed_not_validated",
+      "safetyValidation": false,
+      "synergyConfirmed": false,
+      "operationalUse": false,
+      "approvedDosages": []
+    },
+    {
+      "sourceId": "BR-THESIS-2024",
+      "country": "Brazil",
+      "matrix": "linguiça experimental",
+      "form": "óleos essenciais; não condimentos íntegros",
+      "ingredientIdentities": [],
+      "baselineEvidenceType": "academic_experimental_sensory_and_microbiology",
+      "reconciledEvidenceType": "academic_experimental_sensory_and_microbiology",
+      "metadata": {
+        "author": null,
+        "year": 2023,
+        "doi": null,
+        "repositoryDepositYear": 2024
+      },
+      "metadataProvenance": {
+        "year": {
+          "file": "harmonization-primary-audit-J-local-12a03.json",
+          "index": 0
+        },
+        "repositoryDepositYear": {
+          "file": "harmonization-primary-audit-J-local-12a03.json",
+          "index": 0
+        }
+      },
+      "auditHistory": [
+        {
+          "file": "harmonization-primary-audit-J-local-12a03.json",
+          "index": 0,
+          "sha256": "e3a7b0ab47f2da578e4425910157561a5a925b4ab5e9339771301632b0163564"
+        },
+        {
+          "file": "harmonization-primary-audit-K-local-12a03.json",
+          "index": 0,
+          "sha256": "39f7ec584798cc9b503a8724aa5a5c623b971fc659ae5ec67fc2df6035f90afa"
+        }
+      ],
+      "reviewStatus": "addressed_not_validated",
+      "safetyValidation": false,
+      "synergyConfirmed": false,
+      "operationalUse": false,
+      "approvedDosages": []
+    },
+    {
+      "sourceId": "BR-PREPARACOES-2015",
+      "country": "Brazil",
+      "matrix": "preparações condimentares alimentares, não carne curada",
+      "form": "misturas condimentares",
+      "ingredientIdentities": [],
+      "baselineEvidenceType": "condiment_mixture_acceptance_context",
+      "reconciledEvidenceType": "condiment_mixture_acceptance_context",
+      "metadata": {
+        "author": null,
+        "year": 2015,
+        "doi": "10.1590/1983-084X/13_069"
+      },
+      "metadataProvenance": {
+        "doi": {
+          "file": "harmonization-primary-audit-H-local-12a03.json",
+          "index": 1
+        }
+      },
+      "auditHistory": [
+        {
+          "file": "harmonization-primary-audit-H-local-12a03.json",
+          "index": 1,
+          "sha256": "42aa838ffe4a3a1ee4eabfd3e633060d8e2c7ffd57294b5556a15c6ef0d84ba3"
+        }
+      ],
+      "reviewStatus": "addressed_not_validated",
+      "safetyValidation": false,
+      "synergyConfirmed": false,
+      "operationalUse": false,
+      "approvedDosages": []
+    },
+    {
+      "sourceId": "BR-EMBRAPA-2002",
+      "country": "Brazil",
+      "matrix": "embutido fermentado caprino",
+      "form": null,
+      "ingredientIdentities": [],
+      "baselineEvidenceType": "process_matrix_confounder",
+      "reconciledEvidenceType": "process_matrix_confounder",
+      "metadata": {
+        "author": null,
+        "year": 2002,
+        "doi": "10.1590/S1678-3921.pab2002.v37.6451",
+        "doiAliases": [
+          "10.1590/S1678-3921.pab2002.v37.6451",
+          "10.1590/S0100-204X2002000800015"
+        ],
+        "authors": [
+          "Renata Tieko Nassu",
+          "Lireny Aparecida Guaraldo Gonçalves",
+          "Frederico José Beserra"
+        ]
+      },
+      "metadataProvenance": {
+        "doiAliases": {
+          "file": "harmonization-primary-audit-I-local-12a03.json",
+          "index": 0
+        },
+        "authors": {
+          "file": "harmonization-primary-audit-I-local-12a03.json",
+          "index": 0
+        }
+      },
+      "auditHistory": [
+        {
+          "file": "harmonization-primary-audit-I-local-12a03.json",
+          "index": 0,
+          "sha256": "c8d9d75291be4af4d5de417ebedd0f65d8b11545bab669fcf83c2ac75e3f5d31"
+        }
+      ],
+      "reviewStatus": "addressed_not_validated",
+      "safetyValidation": false,
+      "synergyConfirmed": false,
+      "operationalUse": false,
+      "approvedDosages": []
+    },
+    {
+      "sourceId": "BR-PONSANO-BURGER-2020",
+      "country": "Brazil",
+      "matrix": "hambúrguer bovino",
+      "form": "gengibre e outros condimentos em formulações de hambúrguer",
+      "ingredientIdentities": [],
+      "baselineEvidenceType": "experimental_sensory_comparison",
+      "reconciledEvidenceType": "experimental_sensory_comparison",
+      "metadata": {
+        "author": "Ponsano et al. (autoria completa a conferir)",
+        "year": 2020,
+        "doi": "10.1590/fst.21019"
+      },
+      "metadataProvenance": {
+        "doi": {
+          "file": "harmonization-primary-audit-G-local-12a03.json",
+          "index": 1
+        }
+      },
+      "auditHistory": [
+        {
+          "file": "harmonization-primary-audit-G-local-12a03.json",
+          "index": 1,
+          "sha256": "dfb3c904f6099e49cbce7387eb589a805414feb8465a4f56e6aac84d59c19610"
+        }
+      ],
+      "reviewStatus": "addressed_not_validated",
+      "safetyValidation": false,
+      "synergyConfirmed": false,
+      "operationalUse": false,
+      "approvedDosages": []
+    },
+    {
+      "sourceId": "BR-CARVALHO-2013",
+      "country": "Brazil",
+      "matrix": "carnes bovina e de frango marinadas",
+      "form": "marinada com ervas e especiarias, variando NaCl/KCl",
+      "ingredientIdentities": [],
+      "baselineEvidenceType": "process_matrix_confounder",
+      "reconciledEvidenceType": "process_matrix_confounder",
+      "metadata": {
+        "author": "Carvalho, C. B.; Madrona, G. S.; Corradine, S. S.; Reche, P. M.; Pozza, M. S. S.; Prado, I. N.",
+        "year": 2013,
+        "doi": "10.1590/S0101-20612013000400025"
+      },
+      "metadataProvenance": {
+        "doi": {
+          "file": "harmonization-primary-audit-H-local-12a03.json",
+          "index": 2
+        }
+      },
+      "auditHistory": [
+        {
+          "file": "harmonization-primary-audit-H-local-12a03.json",
+          "index": 2,
+          "sha256": "42aa838ffe4a3a1ee4eabfd3e633060d8e2c7ffd57294b5556a15c6ef0d84ba3"
+        }
+      ],
+      "reviewStatus": "addressed_not_validated",
+      "safetyValidation": false,
+      "synergyConfirmed": false,
+      "operationalUse": false,
+      "approvedDosages": []
+    },
+    {
+      "sourceId": "BR-CARRARO-2012",
+      "country": "Brazil",
+      "matrix": "mortadela emulsionada",
+      "form": "misturas de especiarias associadas a substituição parcial de NaCl por KCl",
+      "ingredientIdentities": [],
+      "baselineEvidenceType": "experimental_sensory_comparison",
+      "reconciledEvidenceType": "experimental_sensory_comparison",
+      "metadata": {
+        "author": "Carraro, C. I.; Machado, R.; Espindola, V.; Campagnol, P. C. B.; Pollonio, M. A. R.",
+        "year": 2012,
+        "doi": "10.1590/S0101-20612012005000051"
+      },
+      "metadataProvenance": {
+        "doi": {
+          "file": "harmonization-primary-audit-G-local-12a03.json",
+          "index": 3
+        }
+      },
+      "auditHistory": [
+        {
+          "file": "harmonization-primary-audit-G-local-12a03.json",
+          "index": 3,
+          "sha256": "dfb3c904f6099e49cbce7387eb589a805414feb8465a4f56e6aac84d59c19610"
+        }
+      ],
+      "reviewStatus": "addressed_not_validated",
+      "safetyValidation": false,
+      "synergyConfirmed": false,
+      "operationalUse": false,
+      "approvedDosages": []
+    },
+    {
+      "sourceId": "BR-FRANCOIS-2009",
+      "country": "Brazil",
+      "matrix": "salame fermentado misto ovino/suíno",
+      "form": "mistura de carnes em diferentes proporções; condimentos não isolados",
+      "ingredientIdentities": [],
+      "baselineEvidenceType": "process_matrix_confounder",
+      "reconciledEvidenceType": "process_matrix_confounder",
+      "metadata": {
+        "author": "François et al.",
+        "year": 2009,
+        "doi": "10.1590/S0103-84782009000900031"
+      },
+      "metadataProvenance": {
+        "doi": {
+          "file": "harmonization-primary-audit-H-local-12a03.json",
+          "index": 3
+        }
+      },
+      "auditHistory": [
+        {
+          "file": "harmonization-primary-audit-H-local-12a03.json",
+          "index": 3,
+          "sha256": "42aa838ffe4a3a1ee4eabfd3e633060d8e2c7ffd57294b5556a15c6ef0d84ba3"
+        }
+      ],
+      "reviewStatus": "addressed_not_validated",
+      "safetyValidation": false,
+      "synergyConfirmed": false,
+      "operationalUse": false,
+      "approvedDosages": []
+    },
+    {
+      "sourceId": "BR-PELEGRINI-2008",
+      "country": "Brazil",
+      "matrix": "embutido fermentado ovino/suíno",
+      "form": "80% ovino e 20% suíno; condimentos não isolados",
+      "ingredientIdentities": [],
+      "baselineEvidenceType": "process_matrix_confounder",
+      "reconciledEvidenceType": "process_matrix_confounder",
+      "metadata": {
+        "author": "Pelegrini, L. F. V.; Pires, C. C.; Terra, N. N.; Campagnol, P. C. B.; Galvani, D. B.; Chequim, R. M.",
+        "year": 2008,
+        "doi": "10.1590/S0101-20612008000500023"
+      },
+      "metadataProvenance": {
+        "doi": {
+          "file": "harmonization-primary-audit-H-local-12a03.json",
+          "index": 4
+        }
+      },
+      "auditHistory": [
+        {
+          "file": "harmonization-primary-audit-H-local-12a03.json",
+          "index": 4,
+          "sha256": "42aa838ffe4a3a1ee4eabfd3e633060d8e2c7ffd57294b5556a15c6ef0d84ba3"
+        }
+      ],
+      "reviewStatus": "addressed_not_validated",
+      "safetyValidation": false,
+      "synergyConfirmed": false,
+      "operationalUse": false,
+      "approvedDosages": []
+    },
+    {
+      "sourceId": "BR-MARANGONI-MOURA-2011",
+      "country": "Brazil",
+      "matrix": "salame tipo italiano maturado",
+      "form": "óleo essencial de coentro; não fruto integral",
+      "ingredientIdentities": [],
+      "baselineEvidenceType": "experimental_sensory_comparison",
+      "reconciledEvidenceType": "experimental_sensory_comparison",
+      "metadata": {
+        "author": "Marangoni, C.; Moura, N. F.",
+        "year": 2011,
+        "doi": "10.1590/S0101-20612011000100016"
+      },
+      "metadataProvenance": {},
+      "auditHistory": [
+        {
+          "file": "harmonization-primary-audit-N-local-12a03.json",
+          "index": 2,
+          "sha256": "421268959ab8d3d7f2e2cfee7879dc34cc77e7db5c6a5a4b91461985ab64f82b"
+        }
+      ],
+      "reviewStatus": "addressed_not_validated",
+      "safetyValidation": false,
+      "synergyConfirmed": false,
+      "operationalUse": false,
+      "approvedDosages": []
+    },
+    {
+      "sourceId": "BR-BUSATTA-2007",
+      "country": "Brazil",
+      "matrix": "linguiça fresca",
+      "form": "óleo essencial de Origanum vulgare, concentração experimental específica",
+      "ingredientIdentities": [],
+      "baselineEvidenceType": "experimental_sensory_comparison",
+      "reconciledEvidenceType": "experimental_sensory_comparison",
+      "metadata": {
+        "author": "Busatta, C.; Mossi, A. J.; Rodrigues, M. R. A.; Cansian, R. L.; Oliveira, J. V.",
+        "year": 2007,
+        "doi": "10.1590/S1517-83822007000400006"
+      },
+      "metadataProvenance": {},
+      "auditHistory": [
+        {
+          "file": "harmonization-audit-F-local-12a03.json",
+          "index": 2,
+          "sha256": "e96f440cba7ef2d8e151d91b702970a9670bb3b126398cdb74e8a75b186c132b"
+        },
+        {
+          "file": "harmonization-primary-audit-P-local-12a03.json",
+          "index": 0,
+          "sha256": "a121292b212c478b09845959095a10f2bbaa47555a25987cde1f86aaae74a194"
+        }
+      ],
+      "reviewStatus": "addressed_not_validated",
+      "safetyValidation": false,
+      "synergyConfirmed": false,
+      "operationalUse": false,
+      "approvedDosages": []
+    },
+    {
+      "sourceId": "BR-KAWSKI-2017",
+      "country": "Brazil",
+      "matrix": "salame colonial suíno, fermentado e maturado",
+      "form": "extrato oleoso desodorizado de alecrim; ingredientes comerciais Veg 503/504 à base de aipo e sal marinho, fontes de nitrato/nitrito",
+      "ingredientIdentities": [],
+      "baselineEvidenceType": "experimental_sensory_comparison",
+      "reconciledEvidenceType": "experimental_sensory_comparison",
+      "metadata": {
+        "author": "Kawski, V. L.; Bertol, T. M.; Santos, M. J. H.; Sawitzki, M. C.; Fiorentini, A. M.; Coldebella, A.; Agnes, I. B. L.",
+        "year": 2017,
+        "doi": "10.1590/0103-8478cr20151510"
+      },
+      "metadataProvenance": {},
+      "auditHistory": [
+        {
+          "file": "harmonization-audit-F-local-12a03.json",
+          "index": 0,
+          "sha256": "e96f440cba7ef2d8e151d91b702970a9670bb3b126398cdb74e8a75b186c132b"
+        },
+        {
+          "file": "harmonization-primary-audit-O-local-12a03.json",
+          "index": 0,
+          "sha256": "80fc9ad182bc36073e7ab2acdec6e58ccd8ada449e95a0db65742a0a528b4258"
+        }
+      ],
+      "reviewStatus": "addressed_not_validated",
+      "safetyValidation": false,
+      "synergyConfirmed": false,
+      "operationalUse": false,
+      "approvedDosages": []
+    },
+    {
+      "sourceId": "BR-BORTOLOTTO-2018",
+      "country": "Brazil",
+      "matrix": "linguiça suína fresca experimental refrigerada",
+      "form": "óleo essencial de alho + isotiocianato de alila (substância isolada, não mostarda de cozinha)",
+      "ingredientIdentities": [],
+      "baselineEvidenceType": "process_matrix_confounder",
+      "reconciledEvidenceType": "process_matrix_confounder",
+      "metadata": {
+        "author": "Bortolotto, F. C. K.; Ceccoti, S. P. C.; Orso, P. B.; Wolupeck, H. L.; Holley, R. A.; Luciano, F. B.; Macedo, R. E. F.",
+        "year": 2018,
+        "doi": "10.1590/0103-8478cr20180233"
+      },
+      "metadataProvenance": {},
+      "auditHistory": [
+        {
+          "file": "harmonization-primary-audit-J-local-12a03.json",
+          "index": 3,
+          "sha256": "e3a7b0ab47f2da578e4425910157561a5a925b4ab5e9339771301632b0163564"
+        },
+        {
+          "file": "harmonization-primary-audit-L-local-12a03.json",
+          "index": 0,
+          "sha256": "1fd50f827930b195858bed4f2e9b237a6ac69600ad0b9de11e994e71a96dc281"
+        }
+      ],
+      "reviewStatus": "addressed_not_validated",
+      "safetyValidation": false,
+      "synergyConfirmed": false,
+      "operationalUse": false,
+      "approvedDosages": []
+    },
+    {
+      "sourceId": "BR-MATOS-2015",
+      "country": "Brazil",
+      "matrix": "salsicha cozida de carne de frango",
+      "form": "alho desidratado e cebola in natura presentes nas formulações, mas não randomizados como fatores individuais",
+      "ingredientIdentities": [],
+      "baselineEvidenceType": "process_matrix_confounder",
+      "reconciledEvidenceType": "process_matrix_confounder",
+      "metadata": {
+        "author": "Matos Junior, F. E.; Thomazini, M.; Trindade, M. A.; outros coautores a conferir",
+        "year": 2015,
+        "doi": "10.1590/1981-6723.5615"
+      },
+      "metadataProvenance": {},
+      "auditHistory": [
+        {
+          "file": "harmonization-audit-F-local-12a03.json",
+          "index": 1,
+          "sha256": "e96f440cba7ef2d8e151d91b702970a9670bb3b126398cdb74e8a75b186c132b"
+        },
+        {
+          "file": "harmonization-primary-audit-O-local-12a03.json",
+          "index": 2,
+          "sha256": "80fc9ad182bc36073e7ab2acdec6e58ccd8ada449e95a0db65742a0a528b4258"
+        },
+        {
+          "file": "harmonization-primary-audit-P-local-12a03.json",
+          "index": 1,
+          "sha256": "a121292b212c478b09845959095a10f2bbaa47555a25987cde1f86aaae74a194"
+        }
+      ],
+      "reviewStatus": "addressed_not_validated",
+      "safetyValidation": false,
+      "synergyConfirmed": false,
+      "operationalUse": false,
+      "approvedDosages": []
+    },
+    {
+      "sourceId": "BR-CAPSICUM-BACCATUM-2022",
+      "country": "Brazil",
+      "matrix": "linguiças suínas frescais e defumadas experimentais",
+      "form": "extrato aquoso dos frutos de Capsicum baccatum var. pendulum, não pimenta calabresa em flocos",
+      "ingredientIdentities": [],
+      "baselineEvidenceType": "experimental_sensory_comparison",
+      "reconciledEvidenceType": "experimental_sensory_comparison",
+      "metadata": {
+        "author": null,
+        "year": 2022,
+        "doi": "10.1590/fst.09221"
+      },
+      "metadataProvenance": {
+        "doi": {
+          "file": "harmonization-primary-audit-J-local-12a03.json",
+          "index": 1
+        }
+      },
+      "auditHistory": [
+        {
+          "file": "harmonization-primary-audit-J-local-12a03.json",
+          "index": 1,
+          "sha256": "e3a7b0ab47f2da578e4425910157561a5a925b4ab5e9339771301632b0163564"
+        }
+      ],
+      "reviewStatus": "addressed_not_validated",
+      "safetyValidation": false,
+      "synergyConfirmed": false,
+      "operationalUse": false,
+      "approvedDosages": []
+    },
+    {
+      "sourceId": "BR-CLEAN-LABEL-LINGUICA-2024",
+      "country": "Brazil",
+      "matrix": "linguiça suína frescal refrigerada; indústria no Paraná",
+      "form": "extrato fermentado de aipo com nitrito; extrato/resina de alecrim com curry; alho e pimenta-do-reino na formulação de base",
+      "ingredientIdentities": [],
+      "baselineEvidenceType": "experimental_sensory_comparison",
+      "reconciledEvidenceType": "experimental_sensory_comparison",
+      "metadata": {
+        "author": null,
+        "year": 2024,
+        "doi": "10.1590/1678-992X-2023-0251"
+      },
+      "metadataProvenance": {},
+      "auditHistory": [
+        {
+          "file": "harmonization-primary-audit-G-local-12a03.json",
+          "index": 2,
+          "sha256": "dfb3c904f6099e49cbce7387eb589a805414feb8465a4f56e6aac84d59c19610"
+        }
+      ],
+      "reviewStatus": "addressed_not_validated",
+      "safetyValidation": false,
+      "synergyConfirmed": false,
+      "operationalUse": false,
+      "approvedDosages": []
+    },
+    {
+      "sourceId": "BR-NATURAL-COLORANTS-2021",
+      "country": "Brazil",
+      "matrix": "linguiça suína congelada, submetida a cocção para análise sensorial",
+      "form": "alho natural e pimenta-branca constantes em todos os tratamentos; fatores experimentais: corantes e nitrito",
+      "ingredientIdentities": [],
+      "baselineEvidenceType": "process_matrix_confounder",
+      "reconciledEvidenceType": "process_matrix_confounder",
+      "metadata": {
+        "author": null,
+        "year": 2021,
+        "doi": "10.1590/1678-992X-2019-0211"
+      },
+      "metadataProvenance": {
+        "doi": {
+          "file": "harmonization-primary-audit-J-local-12a03.json",
+          "index": 2
+        }
+      },
+      "auditHistory": [
+        {
+          "file": "harmonization-primary-audit-J-local-12a03.json",
+          "index": 2,
+          "sha256": "e3a7b0ab47f2da578e4425910157561a5a925b4ab5e9339771301632b0163564"
+        }
+      ],
+      "reviewStatus": "addressed_not_validated",
+      "safetyValidation": false,
+      "synergyConfirmed": false,
+      "operationalUse": false,
+      "approvedDosages": []
+    },
+    {
+      "sourceId": "BR-ALMEIDA-2024-VOLATILES",
+      "country": "Brazil",
+      "matrix": "salame tipo italiano fermentado, seis tratamentos de sais cloretos",
+      "form": "substituição parcial de NaCl por KCl e CaCl2; especiarias não isoladas como fatores",
+      "ingredientIdentities": [],
+      "baselineEvidenceType": "process_matrix_confounder",
+      "reconciledEvidenceType": "process_matrix_confounder",
+      "metadata": {
+        "author": "Almeida, M. A.; Fadda, S. G.; Sentandreu Vicente, M. A.; Montes Villanueva, N. D.; Pinto, J. S. S.; Contreras Castillo, C. J.",
+        "year": 2024,
+        "doi": "10.1186/s43014-024-00236-6"
+      },
+      "metadataProvenance": {},
+      "auditHistory": [
+        {
+          "file": "harmonization-primary-audit-G-local-12a03.json",
+          "index": 0,
+          "sha256": "dfb3c904f6099e49cbce7387eb589a805414feb8465a4f56e6aac84d59c19610"
+        }
+      ],
+      "reviewStatus": "addressed_not_validated",
+      "safetyValidation": false,
+      "synergyConfirmed": false,
+      "operationalUse": false,
+      "approvedDosages": []
+    },
+    {
+      "sourceId": "BR-MARANGONI-MOURA-2011-ANTIOX",
+      "country": "Brazil",
+      "matrix": "salame tipo italiano; mesmo grupo de pesquisa e série de tratamentos do estudo ADQ",
+      "form": "óleo essencial de Coriandrum sativum, controle e BHT",
+      "ingredientIdentities": [],
+      "baselineEvidenceType": "experimental_sensory_comparison",
+      "reconciledEvidenceType": "oxidative_companion_not_independent",
+      "metadata": {
+        "author": "Marangoni, C.; Moura, N. F.",
+        "year": 2011,
+        "doi": "10.1590/S0101-20612011000100017"
+      },
+      "metadataProvenance": {},
+      "auditHistory": [
+        {
+          "file": "harmonization-primary-audit-N-local-12a03.json",
+          "index": 3,
+          "sha256": "421268959ab8d3d7f2e2cfee7879dc34cc77e7db5c6a5a4b91461985ab64f82b"
+        }
+      ],
+      "reviewStatus": "addressed_not_validated",
+      "safetyValidation": false,
+      "synergyConfirmed": false,
+      "operationalUse": false,
+      "approvedDosages": []
+    },
+    {
+      "sourceId": "BR-SILVEIRA-2012-EO",
+      "country": "Brazil",
+      "matrix": "ensaios microbiológicos in vitro; não testou produto cárneo nesta publicação",
+      "form": "óleos essenciais de folhas de louro e canela, entre outros, extraídos de ervas cultivadas no Sul do Brasil",
+      "ingredientIdentities": [],
+      "baselineEvidenceType": "in_vitro_antimicrobial_not_meat",
+      "reconciledEvidenceType": "in_vitro_antimicrobial_not_meat",
+      "metadata": {
+        "author": "Silveira, S. M.; Cunha Junior, A.; Scheuermann, G. N.; Secchi, F. L.; Vieira, C. R. W.",
+        "year": 2012,
+        "doi": "10.1590/S0103-84782012000700026"
+      },
+      "metadataProvenance": {},
+      "auditHistory": [
+        {
+          "file": "harmonization-primary-audit-I-local-12a03.json",
+          "index": 1,
+          "sha256": "c8d9d75291be4af4d5de417ebedd0f65d8b11545bab669fcf83c2ac75e3f5d31"
+        }
+      ],
+      "reviewStatus": "addressed_not_validated",
+      "safetyValidation": false,
+      "synergyConfirmed": false,
+      "operationalUse": false,
+      "approvedDosages": []
+    },
+    {
+      "sourceId": "INT-WOJCIAK-DOLATOWSKI-2016",
+      "country": "Poland",
+      "matrix": "embutido fermentado modelo",
+      "form": null,
+      "ingredientIdentities": [
+        {
+          "catalogName": "Mostarda em semente",
+          "studiedTaxon": "Sinapis alba L.",
+          "studiedForm": "extrato etanólico de sementes secas",
+          "matchingPart": true,
+          "matchingCommercialForm": false
+        },
+        {
+          "catalogName": "Zimbro",
+          "studiedTaxon": "Juniperus communis L.",
+          "studiedForm": "extrato de gálbulos secos",
+          "matchingPart": true,
+          "matchingCommercialForm": false
+        },
+        {
+          "catalogName": "Alecrim",
+          "studiedTaxon": "Rosmarinus officinalis L.",
+          "studiedForm": "extrato de folhas secas",
+          "matchingPart": true,
+          "matchingCommercialForm": false
+        }
+      ],
+      "baselineEvidenceType": "experimental_sensory_comparison",
+      "reconciledEvidenceType": "experimental_sensory_comparison",
+      "metadata": {
+        "author": "Wójciak, K. M.; Dolatowski, Z. J.",
+        "year": 2016,
+        "doi": "10.1590/0103-9016-2015-0087"
+      },
+      "metadataProvenance": {},
+      "auditHistory": [
+        {
+          "file": "harmonization-primary-audit-T-local-12a03.json",
+          "index": 0,
+          "sha256": "97c563c3d4839394d2ee8e617a781e3ba63fbc25f9d1a9bd2e70895ca1a8b418"
+        }
+      ],
+      "reviewStatus": "addressed_not_validated",
+      "safetyValidation": false,
+      "synergyConfirmed": false,
+      "operationalUse": false,
+      "approvedDosages": []
+    },
+    {
+      "sourceId": "INT-GOK-CAGLAR-TOMAR-2021",
+      "country": "Turkey",
+      "matrix": "sementes de mostarda moídas; sem produto cárneo",
+      "form": null,
+      "ingredientIdentities": [
+        {
+          "catalogName": "Mostarda em semente",
+          "studiedTaxon": "Sinapis alba, Brassica nigra e Brassica juncea",
+          "studiedForm": "sementes moídas, autoclavadas ou não",
+          "matchingPart": true,
+          "matchingCommercialForm": null
+        }
+      ],
+      "baselineEvidenceType": "chemical_characterization_only",
+      "reconciledEvidenceType": "chemical_characterization_only",
+      "metadata": {
+        "author": "Gök, V.; Çağlar, M. Y.; Tomar, O.",
+        "year": 2021,
+        "doi": "10.1590/fst.09020"
+      },
+      "metadataProvenance": {},
+      "auditHistory": [
+        {
+          "file": "harmonization-primary-audit-T-local-12a03.json",
+          "index": 1,
+          "sha256": "97c563c3d4839394d2ee8e617a781e3ba63fbc25f9d1a9bd2e70895ca1a8b418"
+        }
+      ],
+      "reviewStatus": "addressed_not_validated",
+      "safetyValidation": false,
+      "synergyConfirmed": false,
+      "operationalUse": false,
+      "approvedDosages": []
+    },
+    {
+      "sourceId": "INT-MUSTARD-DEODORIZED-2013",
+      "country": "Canada",
+      "matrix": "embutido seco fermentado",
+      "form": null,
+      "ingredientIdentities": [
+        {
+          "catalogName": "Mostarda em semente",
+          "studiedTaxon": "Sinapis alba — atribuição taxonômica a conferir no texto integral",
+          "studiedForm": "mostarda amarela moída e desodorizada",
+          "matchingPart": true,
+          "matchingCommercialForm": false
+        }
+      ],
+      "baselineEvidenceType": "experimental_sensory_comparison",
+      "reconciledEvidenceType": "experimental_sensory_comparison",
+      "metadata": {
+        "author": "Li, S.; Aliani, M.; Holley, R. A.",
+        "year": 2013,
+        "doi": "10.1111/1750-3841.12252"
+      },
+      "metadataProvenance": {},
+      "auditHistory": [
+        {
+          "file": "harmonization-primary-audit-R-local-12a03.json",
+          "index": 2,
+          "sha256": "ef736b323d093d7dcd7089c052d0497b21a23e6a03b5eb2a1e24281aa699156a"
+        }
+      ],
+      "reviewStatus": "addressed_not_validated",
+      "safetyValidation": false,
+      "synergyConfirmed": false,
+      "operationalUse": false,
+      "approvedDosages": []
+    },
+    {
+      "sourceId": "INT-FENUGREEK-EMULSION-2022",
+      "country": "Greece",
+      "matrix": "sistema de emulsão de carne com azeite",
+      "form": null,
+      "ingredientIdentities": [
+        {
+          "catalogName": "Feno-grego",
+          "studiedTaxon": "Trigonella foenum-graecum",
+          "studiedForm": "pó de sementes",
+          "matchingPart": true,
+          "matchingCommercialForm": null
+        }
+      ],
+      "baselineEvidenceType": "chemical_characterization_only",
+      "reconciledEvidenceType": "meat_technology_not_hedonic",
+      "metadata": {
+        "author": "Frangopoulos, T.",
+        "year": 2022,
+        "doi": "10.1007/s13197-021-05220-3"
+      },
+      "metadataProvenance": {},
+      "auditHistory": [
+        {
+          "file": "harmonization-primary-audit-T-local-12a03.json",
+          "index": 2,
+          "sha256": "97c563c3d4839394d2ee8e617a781e3ba63fbc25f9d1a9bd2e70895ca1a8b418"
+        }
+      ],
+      "reviewStatus": "addressed_not_validated",
+      "safetyValidation": false,
+      "synergyConfirmed": false,
+      "operationalUse": false,
+      "approvedDosages": []
+    },
+    {
+      "sourceId": "INT-PAPRIKA-CHORIZO-2019",
+      "country": "Spain",
+      "matrix": "chorizo ibérico",
+      "form": null,
+      "ingredientIdentities": [
+        {
+          "catalogName": "Páprica defumada",
+          "studiedTaxon": null,
+          "studiedForm": "páprica defumada versus tipos secos ao forno/sol",
+          "matchingPart": true,
+          "matchingCommercialForm": null
+        },
+        {
+          "catalogName": "Páprica doce",
+          "studiedTaxon": null,
+          "studiedForm": "tipo de páprica e processo de secagem diferenciados, mas doçura não confirmada",
+          "matchingPart": true,
+          "matchingCommercialForm": false
+        }
+      ],
+      "baselineEvidenceType": "experimental_sensory_comparison",
+      "reconciledEvidenceType": "experimental_sensory_comparison",
+      "metadata": {
+        "author": "Pereira, C.; Córdoba, M. G.; Aranda, E.; Hernández, A.; Velázquez, R.; Bartolomé, T.; Martín, A.",
+        "year": 2019,
+        "doi": "10.1080/19476337.2019.1668861"
+      },
+      "metadataProvenance": {},
+      "auditHistory": [
+        {
+          "file": "harmonization-primary-audit-R-local-12a03.json",
+          "index": 3,
+          "sha256": "ef736b323d093d7dcd7089c052d0497b21a23e6a03b5eb2a1e24281aa699156a"
+        },
+        {
+          "file": "harmonization-primary-audit-S-local-12a03.json",
+          "index": 0,
+          "sha256": "ecd8dd5efff159a91b4d0d2839816701c88ca1efbc989f53126fd373fb908128"
+        }
+      ],
+      "reviewStatus": "addressed_not_validated",
+      "safetyValidation": false,
+      "synergyConfirmed": false,
+      "operationalUse": false,
+      "approvedDosages": []
+    },
+    {
+      "sourceId": "INT-ORANGE-REDUCING-2025",
+      "country": "South Korea",
+      "matrix": "linguiça suína curada com pó vegetal pré-convertido fornecedor de nitrito",
+      "form": null,
+      "ingredientIdentities": [
+        {
+          "catalogName": "Casca de laranja",
+          "studiedTaxon": "Citrus spp. (espécie de laranja do estudo a conferir)",
+          "studiedForm": "pó de extrato de casca, não casca culinária",
+          "matchingPart": true,
+          "matchingCommercialForm": false
+        }
+      ],
+      "baselineEvidenceType": "chemical_characterization_only",
+      "reconciledEvidenceType": "chemical_characterization_only",
+      "metadata": {
+        "author": null,
+        "year": 2025,
+        "doi": "10.3390/foods14081397"
+      },
+      "metadataProvenance": {},
+      "auditHistory": [
+        {
+          "file": "harmonization-primary-audit-U-local-12a03.json",
+          "index": 0,
+          "sha256": "6e6db5779a8a21317523fd6d8425117e6f5e6173c32557d4e6503ad472f041f4"
+        }
+      ],
+      "reviewStatus": "addressed_not_validated",
+      "safetyValidation": false,
+      "synergyConfirmed": false,
+      "operationalUse": false,
+      "approvedDosages": []
+    },
+    {
+      "sourceId": "INT-SUSTAINABLE-SALAMI-2023",
+      "country": "Italy",
+      "matrix": "salame cacciatore com javali e suíno em proporções distintas",
+      "form": null,
+      "ingredientIdentities": [
+        {
+          "catalogName": "Erva-doce",
+          "studiedTaxon": "Foeniculum vulgare (confirmação taxonômica do lote pendente)",
+          "studiedForm": "sementes de erva-doce em mistura com pimenta picante",
+          "matchingPart": true,
+          "matchingCommercialForm": null
+        },
+        {
+          "catalogName": "Pimenta-do-reino",
+          "studiedTaxon": "Piper nigrum",
+          "studiedForm": "pimenta-preta em formulações comparativas",
+          "matchingPart": true,
+          "matchingCommercialForm": null
+        },
+        {
+          "catalogName": "Alho fresco",
+          "studiedTaxon": "Allium sativum (identificação do material no método)",
+          "studiedForm": "dentes de alho macerados em vinho, não alho fresco diretamente adicionado",
+          "matchingPart": true,
+          "matchingCommercialForm": false
+        }
+      ],
+      "baselineEvidenceType": "experimental_sensory_comparison",
+      "reconciledEvidenceType": "experimental_sensory_comparison",
+      "metadata": {
+        "author": "Freschi, P.; Braghieri, A.; Pacelli, C.; Langella, E.; Riviezzi, A. M.; Paolino, R.; Cosentino, C.",
+        "year": 2023,
+        "doi": "10.3390/foods12051089"
+      },
+      "metadataProvenance": {},
+      "auditHistory": [
+        {
+          "file": "harmonization-primary-audit-Q-local-12a03.json",
+          "index": 0,
+          "sha256": "dbe3531bf1724bfbc0586bad220bc03c546bc32ca63c7d04b38ffc14d074da10"
+        }
+      ],
+      "reviewStatus": "addressed_not_validated",
+      "safetyValidation": false,
+      "synergyConfirmed": false,
+      "operationalUse": false,
+      "approvedDosages": []
+    },
+    {
+      "sourceId": "INT-KOREAN-SEASONINGS-2016",
+      "country": "South Korea",
+      "matrix": "embutido fermentado modelo em seis tratamentos",
+      "form": null,
+      "ingredientIdentities": [
+        {
+          "catalogName": "Alho fresco",
+          "studiedTaxon": "Allium sativum",
+          "studiedForm": "alho fresco moído (tabela de tratamentos)",
+          "matchingPart": true,
+          "matchingCommercialForm": null
+        },
+        {
+          "catalogName": "Pimenta-calabresa",
+          "studiedTaxon": "Capsicum sp. cultivar a conferir",
+          "studiedForm": "pimentas verdes/vermelhas de ardência média/alta moídas; não flocos de calabresa",
+          "matchingPart": true,
+          "matchingCommercialForm": false
+        }
+      ],
+      "baselineEvidenceType": "experimental_sensory_comparison",
+      "reconciledEvidenceType": "experimental_sensory_comparison",
+      "metadata": {
+        "author": "Kim, Y.-S.; Cho, S.-H.; Kim, J.-H.; Hoa, V.-B.",
+        "year": 2016,
+        "doi": "10.5713/ajas.15.0738"
+      },
+      "metadataProvenance": {},
+      "auditHistory": [
+        {
+          "file": "harmonization-primary-audit-Q-local-12a03.json",
+          "index": 1,
+          "sha256": "dbe3531bf1724bfbc0586bad220bc03c546bc32ca63c7d04b38ffc14d074da10"
+        }
+      ],
+      "reviewStatus": "addressed_not_validated",
+      "safetyValidation": false,
+      "synergyConfirmed": false,
+      "operationalUse": false,
+      "approvedDosages": []
+    },
+    {
+      "sourceId": "INT-GALICIAN-CHORIZO-2025",
+      "country": "Spain",
+      "matrix": "chouriço galego fermentado/maturado",
+      "form": null,
+      "ingredientIdentities": [
+        {
+          "catalogName": "Páprica doce",
+          "studiedTaxon": "Capsicum annuum L. (definição bibliográfica dos autores; identidade do lote comercial não autenticada)",
+          "studiedForm": "fruto maduro desidratado/moído, base constante",
+          "matchingPart": true,
+          "matchingCommercialForm": true
+        },
+        {
+          "catalogName": "Alho",
+          "studiedTaxon": "Allium sativum L.",
+          "studiedForm": "dentes frescos finamente picados",
+          "matchingPart": true,
+          "matchingCommercialForm": true
+        },
+        {
+          "catalogName": "Alho fresco",
+          "studiedTaxon": "Allium sativum L.",
+          "studiedForm": "dentes frescos finamente picados",
+          "matchingPart": true,
+          "matchingCommercialForm": true
+        },
+        {
+          "catalogName": "Orégano",
+          "studiedTaxon": "Origanum vulgare L.",
+          "studiedForm": "material desidratado, sem especificação adicional de folha/caule no lote",
+          "matchingPart": true,
+          "matchingCommercialForm": true
+        },
+        {
+          "catalogName": "Pimenta-calabresa",
+          "studiedTaxon": "Capsicum annuum L. na definição de páprica dos autores; não identificado como a categoria comercial brasileira 'pimenta-calabresa'",
+          "studiedForm": "páprica picante em pó, NÃO flocos de pimenta-calabresa",
+          "matchingPart": true,
+          "matchingCommercialForm": false
+        }
+      ],
+      "baselineEvidenceType": "experimental_sensory_comparison",
+      "reconciledEvidenceType": "experimental_sensory_comparison",
+      "metadata": {
+        "author": "Rodríguez-González, M.; Purriños, L.; Martínez, S.; Carballo, J.",
+        "year": 2025,
+        "doi": "10.1016/j.lwt.2025.117322"
+      },
+      "metadataProvenance": {},
+      "auditHistory": [
+        {
+          "file": "harmonization-primary-audit-Q-local-12a03.json",
+          "index": 2,
+          "sha256": "dbe3531bf1724bfbc0586bad220bc03c546bc32ca63c7d04b38ffc14d074da10"
+        }
+      ],
+      "reviewStatus": "addressed_not_validated",
+      "safetyValidation": false,
+      "synergyConfirmed": false,
+      "operationalUse": false,
+      "approvedDosages": []
+    },
+    {
+      "sourceId": "INT-TURKISH-BAY-SUCUK-2024",
+      "country": "Turkey",
+      "matrix": "sucuk fermentado bovino",
+      "form": null,
+      "ingredientIdentities": [
+        {
+          "catalogName": "Louro",
+          "studiedTaxon": "Laurus nobilis L.",
+          "studiedForm": "extratos aquosos/etanólicos concentrados de folhas secas",
+          "matchingPart": true,
+          "matchingCommercialForm": false
+        }
+      ],
+      "baselineEvidenceType": "experimental_sensory_comparison",
+      "reconciledEvidenceType": "experimental_sensory_comparison",
+      "metadata": {
+        "author": null,
+        "year": 2024,
+        "doi": "10.1002/fsn3.3929"
+      },
+      "metadataProvenance": {},
+      "auditHistory": [
+        {
+          "file": "harmonization-primary-audit-R-local-12a03.json",
+          "index": 1,
+          "sha256": "ef736b323d093d7dcd7089c052d0497b21a23e6a03b5eb2a1e24281aa699156a"
+        },
+        {
+          "file": "harmonization-primary-audit-S-local-12a03.json",
+          "index": 1,
+          "sha256": "ecd8dd5efff159a91b4d0d2839816701c88ca1efbc989f53126fd373fb908128"
+        }
+      ],
+      "reviewStatus": "addressed_not_validated",
+      "safetyValidation": false,
+      "synergyConfirmed": false,
+      "operationalUse": false,
+      "approvedDosages": []
+    },
+    {
+      "sourceId": "INT-GERMAN-COOKED-SPICES-2020",
+      "country": "Germany",
+      "matrix": "linguiças suínas cozidas a 78 °C",
+      "form": null,
+      "ingredientIdentities": [
+        {
+          "catalogName": "Cominho",
+          "studiedTaxon": "Cuminum cyminum (nome botânico não especificado no resumo)",
+          "studiedForm": "condimento moído seco, em misturas com mostarda-preta e cebola ou pimenta-preta e levístico",
+          "matchingPart": null,
+          "matchingCommercialForm": null
+        },
+        {
+          "catalogName": "Mostarda",
+          "studiedTaxon": "mostarda-preta (Brassica nigra provável, a confirmar no texto integral)",
+          "studiedForm": "condimento moído seco em mistura com cebola e cominho",
+          "matchingPart": null,
+          "matchingCommercialForm": null
+        },
+        {
+          "catalogName": "Pimenta-do-reino",
+          "studiedTaxon": "Piper nigrum; forma preta",
+          "studiedForm": "pimenta moída em misturas com melissa e salsa ou cominho e levístico",
+          "matchingPart": true,
+          "matchingCommercialForm": null
+        },
+        {
+          "catalogName": "Cebola",
+          "studiedTaxon": "Allium cepa",
+          "studiedForm": "cebola desidratada moída",
+          "matchingPart": true,
+          "matchingCommercialForm": null
+        }
+      ],
+      "baselineEvidenceType": "experimental_sensory_comparison",
+      "reconciledEvidenceType": "experimental_sensory_comparison",
+      "metadata": {
+        "author": "Huynh, D. B. T.; Krickmeier, J.; Schnaeckel, W.",
+        "year": 2020,
+        "doi": "10.1002/jsfa.10316"
+      },
+      "metadataProvenance": {},
+      "auditHistory": [
+        {
+          "file": "harmonization-primary-audit-R-local-12a03.json",
+          "index": 0,
+          "sha256": "ef736b323d093d7dcd7089c052d0497b21a23e6a03b5eb2a1e24281aa699156a"
+        }
+      ],
+      "reviewStatus": "addressed_not_validated",
+      "safetyValidation": false,
+      "synergyConfirmed": false,
+      "operationalUse": false,
+      "approvedDosages": []
+    },
+    {
+      "sourceId": "INT-NUTMEG-COOKED-2015",
+      "country": null,
+      "matrix": "linguiça cozida refrigerada",
+      "form": null,
+      "ingredientIdentities": [
+        {
+          "catalogName": "Noz-moscada",
+          "studiedTaxon": "Myristica fragrans",
+          "studiedForm": "óleo essencial, não noz-moscada ralada/pó",
+          "matchingPart": null,
+          "matchingCommercialForm": false
+        }
+      ],
+      "baselineEvidenceType": "experimental_sensory_comparison",
+      "reconciledEvidenceType": "experimental_sensory_comparison",
+      "metadata": {
+        "author": null,
+        "year": 2015,
+        "doi": "10.1016/j.foodcont.2015.02.007"
+      },
+      "metadataProvenance": {
+        "doi": {
+          "file": "harmonization-primary-audit-U-local-12a03.json",
+          "index": 1
+        }
+      },
+      "auditHistory": [
+        {
+          "file": "harmonization-primary-audit-U-local-12a03.json",
+          "index": 1,
+          "sha256": "6e6db5779a8a21317523fd6d8425117e6f5e6173c32557d4e6503ad472f041f4"
+        }
+      ],
+      "reviewStatus": "addressed_not_validated",
+      "safetyValidation": false,
+      "synergyConfirmed": false,
+      "operationalUse": false,
+      "approvedDosages": []
+    },
+    {
+      "sourceId": "INT-IRAN-ANISE-CHICKEN-2021",
+      "country": "Iran",
+      "matrix": "filés de frango refrigerados em filmes ativos de gelatina",
+      "form": null,
+      "ingredientIdentities": [
+        {
+          "catalogName": "Anis",
+          "studiedTaxon": "Pimpinella anisum L.",
+          "studiedForm": "óleo essencial de fruto incorporado ao filme de gelatina; não fruto seco adicionado diretamente",
+          "matchingPart": null,
+          "matchingCommercialForm": false
+        }
+      ],
+      "baselineEvidenceType": "experimental_sensory_comparison",
+      "reconciledEvidenceType": "active_packaging_not_direct_harmonization",
+      "metadata": {
+        "author": "Fathi-Achachlouei, B.; Babolanimogadam, N.; Zahedi, Y.",
+        "year": 2021,
+        "doi": "10.1177/1082013220935224"
+      },
+      "metadataProvenance": {},
+      "auditHistory": [
+        {
+          "file": "harmonization-primary-audit-U-local-12a03.json",
+          "index": 2,
+          "sha256": "6e6db5779a8a21317523fd6d8425117e6f5e6173c32557d4e6503ad472f041f4"
+        }
+      ],
+      "reviewStatus": "addressed_not_validated",
+      "safetyValidation": false,
+      "synergyConfirmed": false,
+      "operationalUse": false,
+      "approvedDosages": []
+    },
+    {
+      "sourceId": "INT-SERBIA-CARAWAY-2022",
+      "country": "Serbia",
+      "matrix": "embutidos fermentados secos de diferentes teores de gordura e nitrito",
+      "form": null,
+      "ingredientIdentities": [
+        {
+          "catalogName": "Alcaravia",
+          "studiedTaxon": "Carum carvi L.",
+          "studiedForm": "óleo essencial de alcaravia, não fruto inteiro/moído",
+          "matchingPart": null,
+          "matchingCommercialForm": false
+        }
+      ],
+      "baselineEvidenceType": "experimental_sensory_comparison",
+      "reconciledEvidenceType": "experimental_sensory_comparison",
+      "metadata": {
+        "author": "Tomović, V.; Šojić, B.; Savanović, J.; Kocić-Tanackov, S.; Pavlić, B.; Jokanović, M.; Đorđević, V.; Parunović, N.; Martinović, A.; Vujadinović, D.",
+        "year": 2022,
+        "doi": "10.1111/jfpp.15786"
+      },
+      "metadataProvenance": {},
+      "auditHistory": [
+        {
+          "file": "harmonization-primary-audit-R-local-12a03.json",
+          "index": 4,
+          "sha256": "ef736b323d093d7dcd7089c052d0497b21a23e6a03b5eb2a1e24281aa699156a"
+        }
+      ],
+      "reviewStatus": "addressed_not_validated",
+      "safetyValidation": false,
+      "synergyConfirmed": false,
+      "operationalUse": false,
+      "approvedDosages": []
+    },
+    {
+      "sourceId": "INT-TURKEY-TARRAGON-2019",
+      "country": "Turkey",
+      "matrix": "salsicha tipo frankfurter cozida",
+      "form": null,
+      "ingredientIdentities": [
+        {
+          "catalogName": "Estragão",
+          "studiedTaxon": "Artemisia dracunculus L.",
+          "studiedForm": "óleo essencial de folhas frescas obtido por hidrodestilação, não folhas secas/frescas culinárias",
+          "matchingPart": true,
+          "matchingCommercialForm": false
+        }
+      ],
+      "baselineEvidenceType": "experimental_sensory_comparison",
+      "reconciledEvidenceType": "experimental_sensory_comparison",
+      "metadata": {
+        "author": "Kirkin, C.; Inbat, S. M.; Nikolov, D.; Yildirim, S.",
+        "year": 2019,
+        "doi": "10.3934/agrfood.2019.2.244"
+      },
+      "metadataProvenance": {},
+      "auditHistory": [
+        {
+          "file": "harmonization-primary-audit-U-local-12a03.json",
+          "index": 3,
+          "sha256": "6e6db5779a8a21317523fd6d8425117e6f5e6173c32557d4e6503ad472f041f4"
+        }
+      ],
+      "reviewStatus": "addressed_not_validated",
+      "safetyValidation": false,
+      "synergyConfirmed": false,
+      "operationalUse": false,
+      "approvedDosages": []
+    }
+  ],
+  "metadataChanges": [
+    {
+      "sourceId": "BR-THESIS-2024",
+      "field": "year",
+      "previous": 2024,
+      "value": 2023,
+      "file": "harmonization-primary-audit-J-local-12a03.json",
+      "index": 0
+    },
+    {
+      "sourceId": "BR-THESIS-2024",
+      "field": "repositoryDepositYear",
+      "previous": null,
+      "value": 2024,
+      "file": "harmonization-primary-audit-J-local-12a03.json",
+      "index": 0
+    },
+    {
+      "sourceId": "BR-PREPARACOES-2015",
+      "field": "doi",
+      "previous": null,
+      "value": "10.1590/1983-084X/13_069",
+      "file": "harmonization-primary-audit-H-local-12a03.json",
+      "index": 1
+    },
+    {
+      "sourceId": "BR-EMBRAPA-2002",
+      "field": "doiAliases",
+      "previous": null,
+      "value": [
+        "10.1590/S1678-3921.pab2002.v37.6451",
+        "10.1590/S0100-204X2002000800015"
+      ],
+      "file": "harmonization-primary-audit-I-local-12a03.json",
+      "index": 0
+    },
+    {
+      "sourceId": "BR-EMBRAPA-2002",
+      "field": "authors",
+      "previous": null,
+      "value": [
+        "Renata Tieko Nassu",
+        "Lireny Aparecida Guaraldo Gonçalves",
+        "Frederico José Beserra"
+      ],
+      "file": "harmonization-primary-audit-I-local-12a03.json",
+      "index": 0
+    },
+    {
+      "sourceId": "BR-PONSANO-BURGER-2020",
+      "field": "doi",
+      "previous": null,
+      "value": "10.1590/fst.21019",
+      "file": "harmonization-primary-audit-G-local-12a03.json",
+      "index": 1
+    },
+    {
+      "sourceId": "BR-CARVALHO-2013",
+      "field": "doi",
+      "previous": null,
+      "value": "10.1590/S0101-20612013000400025",
+      "file": "harmonization-primary-audit-H-local-12a03.json",
+      "index": 2
+    },
+    {
+      "sourceId": "BR-CARRARO-2012",
+      "field": "doi",
+      "previous": null,
+      "value": "10.1590/S0101-20612012005000051",
+      "file": "harmonization-primary-audit-G-local-12a03.json",
+      "index": 3
+    },
+    {
+      "sourceId": "BR-FRANCOIS-2009",
+      "field": "doi",
+      "previous": null,
+      "value": "10.1590/S0103-84782009000900031",
+      "file": "harmonization-primary-audit-H-local-12a03.json",
+      "index": 3
+    },
+    {
+      "sourceId": "BR-PELEGRINI-2008",
+      "field": "doi",
+      "previous": null,
+      "value": "10.1590/S0101-20612008000500023",
+      "file": "harmonization-primary-audit-H-local-12a03.json",
+      "index": 4
+    },
+    {
+      "sourceId": "BR-CAPSICUM-BACCATUM-2022",
+      "field": "doi",
+      "previous": null,
+      "value": "10.1590/fst.09221",
+      "file": "harmonization-primary-audit-J-local-12a03.json",
+      "index": 1
+    },
+    {
+      "sourceId": "BR-NATURAL-COLORANTS-2021",
+      "field": "doi",
+      "previous": null,
+      "value": "10.1590/1678-992X-2019-0211",
+      "file": "harmonization-primary-audit-J-local-12a03.json",
+      "index": 2
+    },
+    {
+      "sourceId": "INT-NUTMEG-COOKED-2015",
+      "field": "doi",
+      "previous": null,
+      "value": "10.1016/j.foodcont.2015.02.007",
+      "file": "harmonization-primary-audit-U-local-12a03.json",
+      "index": 1
+    }
+  ],
+  "metadataConflicts": [],
+  "precedence": [
+    {
+      "sourceId": "BR-THESIS-2024",
+      "rule": "K supplements J; year 2023, deposit 2024"
+    },
+    {
+      "sourceId": "BR-BORTOLOTTO-2018",
+      "rule": "L supersedes J pending review"
+    },
+    {
+      "sourceId": "BR-BONACINA-2020",
+      "rule": "O fills N panel size"
+    },
+    {
+      "sourceId": "BR-BUSATTA-2007",
+      "rule": "P resolves F method and table"
+    },
+    {
+      "sourceId": "BR-MATOS-2015",
+      "rule": "O results and P formula complement F"
+    },
+    {
+      "sourceId": "INT-PAPRIKA-CHORIZO-2019",
+      "rule": "S supersedes R methods"
+    },
+    {
+      "sourceId": "INT-TURKISH-BAY-SUCUK-2024",
+      "rule": "S supersedes R methods"
+    },
+    {
+      "sourceId": "BR-MARANGONI-MOURA-2011-ANTIOX",
+      "rule": "Companion; independent replication not established"
+    }
+  ],
+  "promotedAssociations": [],
+  "approvedDosages": [],
+  "scienceValidated": false,
+  "safetyValidation": false,
+  "operationalUse": false
+}

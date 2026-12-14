@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="pt-BR">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Protótipo de pesquisa — acompanhamento gravimétrico</title>
+<style>
+body{max-width:760px;margin:0 auto;padding:1.5rem;font:1rem/1.55 system-ui,sans-serif;color:#24332e;background:#f8f7f2}
+main{background:#fff;padding:1.5rem;border:1px solid #d5d5d5;border-radius:14px}
+label{display:block;margin:1rem 0}input,select,button{font:inherit;padding:.6rem;border:1px solid #747474;border-radius:6px;max-width:100%;box-sizing:border-box}
+button{background:#244c3d;color:#fff;cursor:pointer}button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #a56c12;outline-offset:3px}
+.warning{border-left:4px solid #806020;background:#faf5e6;padding:1rem}output{display:block;white-space:pre-wrap;overflow-wrap:anywhere}
+@media(max-width:520px){body{padding:.5rem}main{padding:1rem}}
+</style></head><body><main>
+<h1>Acompanhamento documental de maturação</h1>
+<p class="warning" role="note"><strong>Protótipo de pesquisa — não operacional.</strong> Não valida segurança alimentar, não prevê atividade de água (aw), não estabelece validade nem determina se um alimento está pronto para consumo. Os valores introduzidos são apenas demonstrativos; <strong>não são armazenados</strong>.</p>
+<form id="record">
+<label for="batch">Identificador de exemplo de lote</label><input id="batch" name="batch" required maxlength="80" pattern="[A-Za-z0-9._-]{1,80}" value="EXEMPLO-001">
+<label for="family">Família tecnológica</label><select id="family" name="family"><option value="F01">F01 — Carne salgada desidratada</option><option value="F02">F02 — Músculo inteiro curado</option><option value="F03">F03 — Salame fermentado</option><option value="F04">F04 — Cozidos refrigerados</option><option value="F05">F05 — Aves</option><option value="F06">F06 — Manta ovina</option><option value="F07">F07 — Defumados</option><option value="F08">F08 — Frescos destinados à cocção</option></select>
+<label for="pieceId">Identificador da peça</label><input id="pieceId" name="pieceId" required maxlength="80" pattern="[A-Za-z0-9._-]{1,80}" value="PECA-001">
+<label for="initial">Massa inicial medida (g; opcional)</label><input id="initial" name="initial" type="number" step="any" min="0.01" placeholder="Não medida">
+<label for="initialMeasuredAt">Data e hora da massa inicial (obrigatória se informada)</label><input id="initialMeasuredAt" name="initialMeasuredAt" type="datetime-local">
+<label for="initialInstrument">Instrumento da massa inicial (obrigatório se informada)</label><input id="initialInstrument" name="initialInstrument" maxlength="160" placeholder="Identificação da balança inicial">
+<label for="current">Massa atual medida (g; opcional)</label><input id="current" name="current" type="number" step="any" min="0.01" placeholder="Não medida">
+<label for="measuredAt">Data e hora da pesagem atual (obrigatória quando houver massa atual)</label><input id="measuredAt" name="measuredAt" type="datetime-local">
+<label for="instrument">Identificação do instrumento de pesagem (obrigatória quando houver massa atual)</label><input id="instrument" name="instrument" maxlength="160" placeholder="Identificação da balança">
+<button type="submit">Gerar relatório descritivo</button>
+</form>
+<h2>Relatório descritivo</h2><output id="report" role="status" aria-live="polite">Sem pesagens conferidas. Todas as barreiras sanitárias permanecem não verificadas.</output>
+<p>Nenhum relatório representa liberação do lote. A ausência de atividade de água, pH, temperatura central ou composição analítica significa <strong>não verificado</strong>, e não valor igual a zero.</p>
+</main><script src="../src/maturation-prototype-12a07.js"></script><script>
+(function(){'use strict';
+const form=document.getElementById('record'),out=document.getElementById('report'),api=window.CharcutariaMaturationPrototype;
+form.addEventListener('submit',function(e){
+e.preventDefault();
+const initial=document.getElementById('initial'),current=document.getElementById('current'),timestamp=document.getElementById('measuredAt'),instrument=document.getElementById('instrument');
+const hasInitial=initial.value.trim()!=='',hasCurrent=current.value.trim()!=='';
+const pieceId=document.getElementById('pieceId').value,initialDate=document.getElementById('initialMeasuredAt'),initialInstrument=document.getElementById('initialInstrument');
+try{
+if(hasCurrent&&(!timestamp.value||!instrument.value.trim()))throw new TypeError('Registre data, hora e instrumento da pesagem');
+if(hasInitial&&(!initialDate.value||!initialInstrument.value.trim()))throw new TypeError('Registre data, hora e instrumento da massa inicial');
+let readings=[];
+if(hasCurrent){
+const localValue=timestamp.value;
+const zonedTime=new Date(localValue);
+if(!Number.isFinite(zonedTime.getTime()))throw new TypeError('Data inválida');
+readings=[{pieceId,parameter:'mass_g',value:Number(current.value),unit:'g',recordSource:'manual',samplingPosition:'whole_sample',instrumentId:instrument.value.trim(),method:'pesagem manual declarada',detectionQualifier:'numeric',measuredAt:zonedTime.toISOString()}];
+}
+const report=api.buildReport({batchId:document.getElementById('batch').value,productFamilyId:document.getElementById('family').value,pieceId,initialMassG:hasInitial?Number(initial.value):null,initialMeasuredAt:hasInitial?new Date(initialDate.value).toISOString():null,initialInstrumentId:hasInitial?initialInstrument.value.trim():null,initialMethod:hasInitial?'pesagem inicial declarada':null,measurements:readings});
+out.textContent=['Identificador demonstrativo: '+report.batchId,'Peça declarada: '+(report.pieceId||'não identificada'),'Perda de massa observada: '+(report.lossPercent===null?'não calculável':report.lossPercent.toLocaleString('pt-BR')+'%'),'Medições ausentes ou não verificadas:',...report.measurementGaps.map(x=>'• '+x),'Estado: '+report.reviewState].join('\n');
+}catch(error){out.textContent='Dados inconsistentes: '+error.message+'. Nenhuma liberação sanitária foi calculada.';}
+});
+})();
+</script></body></html>

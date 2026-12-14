@@ -1,0 +1,495 @@
+{
+  "scope": "70 documentos históricos; classificação por nome, não validação científica",
+  "documents": [
+    {
+      "path": "docs/ACEITE-12A-02A.md",
+      "sha256": "02816a44a00718231c71157336fb65ff92ae836312e7b0d49e83b791e55503c1",
+      "title": "# Aceitação funcional 12A.02A — ingredientes",
+      "role": "aceite histórico",
+      "authority": "Consultar premissas vigentes; não executar instruções históricas automaticamente"
+    },
+    {
+      "path": "docs/ACEITE-12A-02B-12.md",
+      "sha256": "74f67ffb40d52e7b5dba213e048ed9e44585f3ba242019b88093e98337d7a73a",
+      "title": "# Aceite funcional restrito 12A.02B.12 — módulo de carnes",
+      "role": "aceite histórico",
+      "authority": "Consultar premissas vigentes; não executar instruções históricas automaticamente"
+    },
+    {
+      "path": "docs/AUDITORIA-12A-02B-11-E.md",
+      "sha256": "2d447b8141020f4799b4187b3a63ed23ed31219c4321a9dd045674ea80752e7e",
+      "title": "# 12A.02B.11-E — Auditoria de abrangência dos quatro grupos (incremento preliminar)",
+      "role": "auditoria histórica",
+      "authority": "Consultar premissas vigentes; não executar instruções históricas automaticamente"
+    },
+    {
+      "path": "docs/AUDITORIA-12A-02C-01.md",
+      "sha256": "e09de802cb49edff362b75e634133190b5179578ca1b60f349b7c7400b24b089",
+      "title": "# 12A.02C.01 — Sais de cura convencionais: mecanismos, riscos e limites de inferência",
+      "role": "auditoria histórica",
+      "authority": "Consultar premissas vigentes; não executar instruções históricas automaticamente"
+    },
+    {
+      "path": "docs/AUDITORIA-12A-02C-02.md",
+      "sha256": "b09e7af3369f1bea7db099156adf24baafe657ca9c224194dc5ea9b6e4c67f8b",
+      "title": "# 12A.02C.02 — RTIQ e aditivos: obrigatoriedade por identidade, não por generalização",
+      "role": "auditoria histórica",
+      "authority": "Consultar premissas vigentes; não executar instruções históricas automaticamente"
+    },
+    {
+      "path": "docs/AUDITORIA-12A-02C-03.md",
+      "sha256": "6fdae91d8db4926c6d4539b89d8fa0c8b7e9c1864c5d9eee02dd30f3c713f4fd",
+      "title": "# AUDITORIA 12A.02C.03 — Decisão documental de cura por perigo, matriz e estratégia C0–C4",
+      "role": "auditoria histórica",
+      "authority": "Consultar premissas vigentes; não executar instruções históricas automaticamente"
+    },
+    {
+      "path": "docs/AUDITORIA-12A-02D-01.md",
+      "sha256": "183c84b153d52641276821db3db68c136f9e01bf879af8b9d142cd6ee16c7712",
+      "title": "# AUDITORIA 12A.02D.01 — Fontes vegetais de nitrato/nitrito: triagem ampla comparativa",
+      "role": "auditoria histórica",
+      "authority": "Consultar premissas vigentes; não executar instruções históricas automaticamente"
+    },
+    {
+      "path": "docs/AUDITORIA-12A-02D-02.md",
+      "sha256": "6359d5706d5156bad6d22f99bd12c5283042dd08fa10e07e970083402eabaff0",
+      "title": "# AUDITORIA 12A.02D.02 — Estudos primários e comparabilidade de nitrato/nitrito vegetal",
+      "role": "auditoria histórica",
+      "authority": "Consultar premissas vigentes; não executar instruções históricas automaticamente"
+    },
+    {
+      "path": "docs/AUDITORIA-12A-02D-03.md",
+      "sha256": "bff0f93bd67079e8a57d10f422b41c17730379d6a6f071fdc377ca702a8e6d84",
+      "title": "# AUDITORIA 12A.02D.03 — Cura indireta vegetal: síntese sanitária, toxicológica e regulatória brasileira",
+      "role": "auditoria histórica",
+      "authority": "Consultar premissas vigentes; não executar instruções históricas automaticamente"
+    },
+    {
+      "path": "docs/AUDITORIA-12A-02E-01.md",
+      "sha256": "d78a263bfc89a51613a6e37bcc396b1921084b3ecb3061dcc2f32de45938658d",
+      "title": "# 12A.02E.01 — Inventário metrológico de conservação e atividade de água",
+      "role": "auditoria histórica",
+      "authority": "Consultar premissas vigentes; não executar instruções históricas automaticamente"
+    },
+    {
+      "path": "docs/AUDITORIA-12A-02E-02.md",
+      "sha256": "aa5ba5d1419542483c309a7d9660b8171a8c71aa3bcb19e2c3b08960c10c91a8",
+      "title": "# Auditoria 12A.02E.02 — água, NaCl, solutos e matriz cárnea",
+      "role": "auditoria histórica",
+      "authority": "Consultar premissas vigentes; não executar instruções históricas automaticamente"
+    },
+    {
+      "path": "docs/AUDITORIA-12A-02E-03.md",
+      "sha256": "e233efbf9400bbf2388482d6be0b6d95254bb43617faf1b738503950af4b3360",
+      "title": "# 12A.02E.03 — Matriz documental de perigos microbiológicos e barreiras",
+      "role": "auditoria histórica",
+      "authority": "Consultar premissas vigentes; não executar instruções históricas automaticamente"
+    },
+    {
+      "path": "docs/AUDITORIA-12A-02E-04.md",
+      "sha256": "fc2cb73bc5b2d5dd8a27e455f63e31ee66dfe9c7a6d73c72a18f8ebd02905d75",
+      "title": "# 12A.02E.04 — Gradientes internos e cinética de secagem",
+      "role": "auditoria histórica",
+      "authority": "Consultar premissas vigentes; não executar instruções históricas automaticamente"
+    },
+    {
+      "path": "docs/AUDITORIA-12A-02E-05.md",
+      "sha256": "07014bfb56523bb8b6c910e42f05d2e1f3787519b94fc059a89149401930110d",
+      "title": "# AUDITORIA 12A.02E.05 — Tecnologia de barreiras",
+      "role": "auditoria histórica",
+      "authority": "Consultar premissas vigentes; não executar instruções históricas automaticamente"
+    },
+    {
+      "path": "docs/AUDITORIA-12A-02E-06.md",
+      "sha256": "7571b399c8eb585f338a36891d108e094f4957711ebb8807928f88578d31aa97",
+      "title": "# 12A.02E.06 — Instrumentação e monitoramento pragmático",
+      "role": "auditoria histórica",
+      "authority": "Consultar premissas vigentes; não executar instruções históricas automaticamente"
+    },
+    {
+      "path": "docs/AUDITORIA-12A-02E-07.md",
+      "sha256": "b98ce023d6703117621279e019f33759d2234dffe0fc1511dfb145ac56781392",
+      "title": "# AUDITORIA 12A.02E.07 — Triagem da legislação brasileira sobre conservação e produtos cárneos",
+      "role": "auditoria histórica",
+      "authority": "Consultar premissas vigentes; não executar instruções históricas automaticamente"
+    },
+    {
+      "path": "docs/AUDITORIA-12A-03-01.md",
+      "sha256": "fc24c7ea88088c18d526bdad1d1e0a6b06f9e7f120dcc0c3c4d56831905fa702",
+      "title": "# AUDITORIA — 12A.03.01 Inventário e reconciliação de carnes e especiarias",
+      "role": "auditoria histórica",
+      "authority": "Consultar premissas vigentes; não executar instruções históricas automaticamente"
+    },
+    {
+      "path": "docs/AUDITORIA-12A-03-02-B.md",
+      "sha256": "6c661998755f87afe3399841123188a540f37feb430a6a304b00c2929e7c73db",
+      "title": "# AUDITORIA — 12A.03.02 — Segunda rodada documental brasileira",
+      "role": "auditoria histórica",
+      "authority": "Consultar premissas vigentes; não executar instruções históricas automaticamente"
+    },
+    {
+      "path": "docs/AUDITORIA-12A-03-02-C.md",
+      "sha256": "eb2bdf62594305502f243dd5a7222e7431e8983d1378b8b0c2f81e9622ee2d14",
+      "title": "# AUDITORIA 12A.03.02-C — Cobertura dos 37 condimentos e fontes brasileiras de matriz direta",
+      "role": "auditoria histórica",
+      "authority": "Consultar premissas vigentes; não executar instruções históricas automaticamente"
+    },
+    {
+      "path": "docs/AUDITORIA-12A-03-02-D.md",
+      "sha256": "005a87c922d51a4882f5b2d8677b13d000495d05b4ab196cb881bd1e2a794d64",
+      "title": "# AUDITORIA 12A.03.02-D — Segunda auditoria das treze lacunas e origem das evidências",
+      "role": "auditoria histórica",
+      "authority": "Consultar premissas vigentes; não executar instruções históricas automaticamente"
+    },
+    {
+      "path": "docs/AUDITORIA-12A-03-02-E.md",
+      "sha256": "aa4ce0f3a430ad1394d4fa6964b90158d751ae45a874b596c2122c58e1a05040",
+      "title": "# Auditoria 12A.03.02-E — estudos por forma e processo, sem equivalência automática",
+      "role": "auditoria histórica",
+      "authority": "Consultar premissas vigentes; não executar instruções históricas automaticamente"
+    },
+    {
+      "path": "docs/AUDITORIA-12A-03-02-F.md",
+      "sha256": "cf89b4920d2af7a4d4335b456e764c4da297894ff9df80dc430c7d75db2d59b4",
+      "title": "# AUDITORIA 12A.03.02-F — comparação de estudos sensoriais e efeitos confundidores",
+      "role": "auditoria histórica",
+      "authority": "Consultar premissas vigentes; não executar instruções históricas automaticamente"
+    },
+    {
+      "path": "docs/AUDITORIA-12A-03-02-G.md",
+      "sha256": "25cfd72c7e225798bb5b8a48846fd3a1ac572134b8a1b79de0f7de4f531672bc",
+      "title": "# AUDITORIA 12A.03.02-G — Normalização bibliográfica verificável",
+      "role": "auditoria histórica",
+      "authority": "Consultar premissas vigentes; não executar instruções históricas automaticamente"
+    },
+    {
+      "path": "docs/AUDITORIA-12A-03-02-H.md",
+      "sha256": "c143d081591672b0db5a196d28bf2c745590c917e1a38741cab4b630251df7a5",
+      "title": "# AUDITORIA 12A.03.02-H — Metadados de mostarda e feno-grego",
+      "role": "auditoria histórica",
+      "authority": "Consultar premissas vigentes; não executar instruções históricas automaticamente"
+    },
+    {
+      "path": "docs/AUDITORIA-12A-03-02-I.md",
+      "sha256": "2276c30cceace1c14d36af87cbc1a2d88d8adedc5763286cde0b09a014042dff",
+      "title": "# AUDITORIA 12A.03.02-I — conflitos de tratamento e metadados institucionais",
+      "role": "auditoria histórica",
+      "authority": "Consultar premissas vigentes; não executar instruções históricas automaticamente"
+    },
+    {
+      "path": "docs/AUDITORIA-12A-03-02-J.md",
+      "sha256": "3413df6de784c2138a355ec183a66b013eb4eb4c3373dcb19790c6549b65cd85",
+      "title": "# AUDITORIA 12A.03.02-J — Leitura integral do estudo de chouriço galego fornecido pelo usuário",
+      "role": "auditoria histórica",
+      "authority": "Consultar premissas vigentes; não executar instruções históricas automaticamente"
+    },
+    {
+      "path": "docs/AUDITORIA-12A-03-02-K.md",
+      "sha256": "14ad4808741411b5632489da02f9ea3c3a7bb3099697642a03cebfa12a5dd563",
+      "title": "# AUDITORIA 12A.03.02-K — Identificabilidade de efeitos sensoriais para a futura 12A.03.03",
+      "role": "auditoria histórica",
+      "authority": "Consultar premissas vigentes; não executar instruções históricas automaticamente"
+    },
+    {
+      "path": "docs/AUDITORIA-12A-03-02-L.md",
+      "sha256": "68bd3eb3bf78ca720b8d44e15bd06a84b56b4d545f446329543555db4e1d2e4e",
+      "title": "# AUDITORIA 12A.03.02-L — Rastreabilidade de fontes internacionais nos 37 condimentos",
+      "role": "auditoria histórica",
+      "authority": "Consultar premissas vigentes; não executar instruções históricas automaticamente"
+    },
+    {
+      "path": "docs/AUDITORIA-12A-03-02-M.md",
+      "sha256": "b801c34114198a4471d0f349437f5d495b94000b1e49dc24214dfd2376e82e4e",
+      "title": "# AUDITORIA 12A.03.02-M — Triagem dirigida das lacunas remanescentes",
+      "role": "auditoria histórica",
+      "authority": "Consultar premissas vigentes; não executar instruções históricas automaticamente"
+    },
+    {
+      "path": "docs/AUDITORIA-12A-03-02-N.md",
+      "sha256": "aa6588c93bf7935dea72a41b533315e972b9703ca3cb682b84be3e5cc6e5c967",
+      "title": "# AUDITORIA 12A.03.02-N — Anis, alcaravia e estragão em matrizes cárneas",
+      "role": "auditoria histórica",
+      "authority": "Consultar premissas vigentes; não executar instruções históricas automaticamente"
+    },
+    {
+      "path": "docs/AUDITORIA-12A-03-02-O.md",
+      "sha256": "a7494f2c6db124dfd8bbbf6156176463acb9dd365f0015d912f8efe439974c58",
+      "title": "# AUDITORIA 12A.03.02-O — Quatro entradas sem correspondência direta e regras taxonômicas",
+      "role": "auditoria histórica",
+      "authority": "Consultar premissas vigentes; não executar instruções históricas automaticamente"
+    },
+    {
+      "path": "docs/AUDITORIA-12A-03-02.md",
+      "sha256": "76e07cc6feabd496fcd0423e25956fc821c47eccd1507d885d25ef149ddd44c8",
+      "title": "# AUDITORIA — 12A.03.02 Primeira triagem da literatura científica brasileira",
+      "role": "auditoria histórica",
+      "authority": "Consultar premissas vigentes; não executar instruções históricas automaticamente"
+    },
+    {
+      "path": "docs/AUDITORIA-12A-03-03-A.md",
+      "sha256": "f88fd7ad057ad5f3236d6cedf7c9d1f43bd2c543d9260bbbb4ff862eb3c0655e",
+      "title": "# AUDITORIA 12A.03.03-A — Estrutura de avaliação de evidências sensoriais",
+      "role": "auditoria histórica",
+      "authority": "Consultar premissas vigentes; não executar instruções históricas automaticamente"
+    },
+    {
+      "path": "docs/AUDITORIA-12A-03-03-B.md",
+      "sha256": "1fc35f6bff80dba3613a75f92e00e8dde019f11a4bc3d7d4fb046a29baa60b37",
+      "title": "# AUDITORIA 12A.03.03-B — Separação de desfechos sensoriais por fonte",
+      "role": "auditoria histórica",
+      "authority": "Consultar premissas vigentes; não executar instruções históricas automaticamente"
+    },
+    {
+      "path": "docs/AUDITORIA-12A-03-03-C.md",
+      "sha256": "bc4dcd9ff67b4e73b782573e2ce9e528bd9099752c42079e4a7060f18d3b4cbc",
+      "title": "# AUDITORIA 12A.03.03-C — Métodos sensoriais brasileiros reabertos em fontes primárias",
+      "role": "auditoria histórica",
+      "authority": "Consultar premissas vigentes; não executar instruções históricas automaticamente"
+    },
+    {
+      "path": "docs/AUDITORIA-12A-05-01.md",
+      "sha256": "9084409df554a84bb1a3f348d519b848fc06d0b044c340b3732e75cd549307ee",
+      "title": "# AUDITORIA 12A.05.01 — Inventário botânico amplo de madeiras para defumação e riscos químicos",
+      "role": "auditoria histórica",
+      "authority": "Consultar premissas vigentes; não executar instruções históricas automaticamente"
+    },
+    {
+      "path": "docs/AUDITORIA-12A-05-02A.md",
+      "sha256": "e7a8e1d05192c63e8ddec70c60204cefac21e5d5d8d613b8dc67408eca1aadc3",
+      "title": "# AUDITORIA 12A.05.02A — Comparação experimental inicial",
+      "role": "auditoria histórica",
+      "authority": "Consultar premissas vigentes; não executar instruções históricas automaticamente"
+    },
+    {
+      "path": "docs/AUDITORIA-12A-05-02B.md",
+      "sha256": "bae4d3af34cab5bfdc815331de53cf922c456d85ce2459bf7cc2d9a8f8cd123f",
+      "title": "# AUDITORIA 12A.05.02B — Estudos de fumaça, atribuição bibliográfica e descritores",
+      "role": "auditoria histórica",
+      "authority": "Consultar premissas vigentes; não executar instruções históricas automaticamente"
+    },
+    {
+      "path": "docs/AUDITORIA-12A-05-02C.md",
+      "sha256": "dc6dbe9b5558ab9e7f85b49564702362ff206e513b21b3c1b942eeb29be4d76d",
+      "title": "# AUDITORIA 12A.05.02C — Brasil: fontes científicas, Tabelas recuperadas e cautela de independência",
+      "role": "auditoria histórica",
+      "authority": "Consultar premissas vigentes; não executar instruções históricas automaticamente"
+    },
+    {
+      "path": "docs/AUDITORIA-12A-05-02D.md",
+      "sha256": "383a336b7e30d52044b31315f161feac50250994ed4323261046350c1e311571",
+      "title": "# AUDITORIA 12A.05.02D — Ampliação das evidências brasileiras independentes",
+      "role": "auditoria histórica",
+      "authority": "Consultar premissas vigentes; não executar instruções históricas automaticamente"
+    },
+    {
+      "path": "docs/AUDITORIA-12A-05-03.md",
+      "sha256": "e21a88a3dfa36532182c443ebeaf7d1b8cf43fe4c2953aa3027eaa21effc780a",
+      "title": "# AUDITORIA 12A.05.03 — Regulação brasileira de defumação, HAPs e aromatizantes",
+      "role": "auditoria histórica",
+      "authority": "Consultar premissas vigentes; não executar instruções históricas automaticamente"
+    },
+    {
+      "path": "docs/AUDITORIA-12A-06-01.md",
+      "sha256": "37aa20cebadcfdd8381595de8367eb635f754bac6e0d89eb970f245534f1b816",
+      "title": "# AUDITORIA 12A.06.01 — Processos tecnológicos de charcutaria: fluxos, perigos e barreiras",
+      "role": "auditoria histórica",
+      "authority": "Consultar premissas vigentes; não executar instruções históricas automaticamente"
+    },
+    {
+      "path": "docs/AUDITORIA-12A-06-02.md",
+      "sha256": "9736300432852dcaa3b842afab3fd109a523ccb18c2cfb03401854c64901c1dd",
+      "title": "# AUDITORIA 12A.06.02 — Métodos tecnológicos, metrologia e barreiras",
+      "role": "auditoria histórica",
+      "authority": "Consultar premissas vigentes; não executar instruções históricas automaticamente"
+    },
+    {
+      "path": "docs/AUDITORIA-12A-06-03.md",
+      "sha256": "53e77e5b78e75005a0576ddb3e3dc05d546d0ba124df01a06389b72066659bd4",
+      "title": "# AUDITORIA 12A.06.03 — Rastreabilidade das 42 identidades aos fluxos tecnológicos",
+      "role": "auditoria histórica",
+      "authority": "Consultar premissas vigentes; não executar instruções históricas automaticamente"
+    },
+    {
+      "path": "docs/AUDITORIA-12A-07-01.md",
+      "sha256": "ea5ab3af975ca24c5bb43b2f3db65a62b13cf396c5812fa9f06c1d6d4cf24917",
+      "title": "# AUDITORIA 12A.07.01 — Maturação: difusão, aw, secagem e gradientes",
+      "role": "auditoria histórica",
+      "authority": "Consultar premissas vigentes; não executar instruções históricas automaticamente"
+    },
+    {
+      "path": "docs/AUDITORIA-12A-07-02.md",
+      "sha256": "f35174947bc508efa09a8ed6dcb6762a9010dbe6aad9e9d73b7748736c5f6e09",
+      "title": "# AUDITORIA 12A.07.02 — Maturação por família e critérios de instrumentação",
+      "role": "auditoria histórica",
+      "authority": "Consultar premissas vigentes; não executar instruções históricas automaticamente"
+    },
+    {
+      "path": "docs/AUDITORIA-12A-07-03.md",
+      "sha256": "c72055ae366016efd59b5a46fbb15b42be2ae43e4969e07f08ba999dc6587e23",
+      "title": "# AUDITORIA 12A.07.03 — Especificação documental de acompanhamento da maturação",
+      "role": "auditoria histórica",
+      "authority": "Consultar premissas vigentes; não executar instruções históricas automaticamente"
+    },
+    {
+      "path": "docs/AUDITORIA-12A-07-04.md",
+      "sha256": "8bec767ba54da17787b9bdf9b423ea2f031648f4bfaf3b79fc1b22fa8d378f5c",
+      "title": "# AUDITORIA 12A.07.04 — Protótipo isolado de acompanhamento descritivo",
+      "role": "auditoria histórica",
+      "authority": "Consultar premissas vigentes; não executar instruções históricas automaticamente"
+    },
+    {
+      "path": "docs/AUDITORIA-12A-07-05.md",
+      "sha256": "c16930095ddd81029f63e22979d40cafb69c43fd3b8b7a50e07d93544faefa8d",
+      "title": "# AUDITORIA 12A.07.05 — Revisão crítica e fortalecimento do protótipo isolado",
+      "role": "auditoria histórica",
+      "authority": "Consultar premissas vigentes; não executar instruções históricas automaticamente"
+    },
+    {
+      "path": "docs/AUDITORIA-12A-07-06.md",
+      "sha256": "160e75fa0da0355c38d7046c7c7ec66b00b1dcc0541e5d8ff9c46dc8a6988866",
+      "title": "# AUDITORIA 12A.07.06 — Vínculo individual da peça e pesagens rastreáveis",
+      "role": "auditoria histórica",
+      "authority": "Consultar premissas vigentes; não executar instruções históricas automaticamente"
+    },
+    {
+      "path": "docs/AUDITORIA-12A-07-07.md",
+      "sha256": "ad2f0658dcaba53902f0add913bd852a0da180acc163eab270834789565bdf61",
+      "title": "# AUDITORIA 12A.07.07 — Duplicidade de pesagens e coerência temporal",
+      "role": "auditoria histórica",
+      "authority": "Consultar premissas vigentes; não executar instruções históricas automaticamente"
+    },
+    {
+      "path": "docs/AUDITORIA-12A-07-08.md",
+      "sha256": "bd97cae4ba67800d30e5f0582b4d0dd1f0780e615223e6842dd4222ea947263b",
+      "title": "# AUDITORIA 12A.07.08 — Datas impossíveis e qualificação espacial da amostra",
+      "role": "auditoria histórica",
+      "authority": "Consultar premissas vigentes; não executar instruções históricas automaticamente"
+    },
+    {
+      "path": "docs/Biblioteca.md",
+      "sha256": "616b4f93ccb7f8359e1e9d31a29d0fbfa2ed8597f6e632a633a021a7bd0e26a6",
+      "title": "# Biblioteca técnica — Charcutaria só NaCl",
+      "role": "referência técnica histórica",
+      "authority": "Consultar premissas vigentes; não executar instruções históricas automaticamente"
+    },
+    {
+      "path": "docs/EVIDENCIAS.md",
+      "sha256": "606404f24d7cb04827d4120c8a56da7c65dc68c47f518ee0f828feb8e3dd2fbe",
+      "title": "# Protocolo de evidências",
+      "role": "referência técnica histórica",
+      "authority": "Consultar premissas vigentes; não executar instruções históricas automaticamente"
+    },
+    {
+      "path": "docs/MARCO-12A-02B.md",
+      "sha256": "ba518d4425f06c8fe924004a4acf01014ba49c249974e1e6248a20451d22d193",
+      "title": "# Marco 12A.02B — carnes, cortes e produtos cárneos",
+      "role": "marco histórico com cláusulas preservadas",
+      "authority": "Consultar premissas vigentes; não executar instruções históricas automaticamente"
+    },
+    {
+      "path": "docs/MARCO-12A-02C.md",
+      "sha256": "e3970a5f2cad1f1cd47a5421eb56c557cd5f61a60c4a76ce098c27d348af3cfc",
+      "title": "# MARCO — 12A.02C: sais de cura convencionais",
+      "role": "marco histórico com cláusulas preservadas",
+      "authority": "Consultar premissas vigentes; não executar instruções históricas automaticamente"
+    },
+    {
+      "path": "docs/MARCO-12A-02D.md",
+      "sha256": "9102c38e81d6d3aabc0df1d69653103909285faeb465224d93ac02cbe51b6f1d",
+      "title": "# MARCO — 12A.02D: fontes vegetais e cura indireta",
+      "role": "marco histórico com cláusulas preservadas",
+      "authority": "Consultar premissas vigentes; não executar instruções históricas automaticamente"
+    },
+    {
+      "path": "docs/MARCO-12A-02E.md",
+      "sha256": "50a1c5ac1ad679cfe258cd7b7311f34ac017752de63d210aa18d7b6238a35e67",
+      "title": "# 12A.02E — Abertura da pesquisa sobre conservação e tecnologia de barreiras",
+      "role": "marco histórico com cláusulas preservadas",
+      "authority": "Consultar premissas vigentes; não executar instruções históricas automaticamente"
+    },
+    {
+      "path": "docs/MARCO-12A-03.md",
+      "sha256": "2825dbc517c2bdb58dbe5433292e35207960d623a070a5e45653376685d9ca51",
+      "title": "# MARCO — 12A.03 Harmonização de carnes e especiarias",
+      "role": "marco histórico com cláusulas preservadas",
+      "authority": "Consultar premissas vigentes; não executar instruções históricas automaticamente"
+    },
+    {
+      "path": "docs/MARCO-12A-05.md",
+      "sha256": "ffd62118adfb3773fabe4f412afcfae6a549d4d334cd31b481127c93d8314f4a",
+      "title": "# MARCO — 12A.05: madeiras, fumaça e perigos de defumação",
+      "role": "marco histórico com cláusulas preservadas",
+      "authority": "Consultar premissas vigentes; não executar instruções históricas automaticamente"
+    },
+    {
+      "path": "docs/MARCO-12A-06.md",
+      "sha256": "9af68f9d340c430c3608f1ab63db65eecdb0ae3458e1873524ef5bee2afecee9",
+      "title": "# MARCO — 12A.06: processos tecnológicos e tecnologia de barreiras",
+      "role": "marco histórico com cláusulas preservadas",
+      "authority": "Consultar premissas vigentes; não executar instruções históricas automaticamente"
+    },
+    {
+      "path": "docs/MARCO-12A-07.md",
+      "sha256": "f55da2e25a0dd1a6e7d389b5eb1e370aa2cefdbfe0e4629367fbfd525178a1c5",
+      "title": "# MARCO — 12A.07 Maturação, cinética de secagem e monitoramento",
+      "role": "marco histórico com cláusulas preservadas",
+      "authority": "Consultar premissas vigentes; não executar instruções históricas automaticamente"
+    },
+    {
+      "path": "docs/MARCO-12A-CONSERVACAO-BARREIRAS-2026-12-01.md",
+      "sha256": "ba8a5805bbcb9617c566b771fa883cc26789c189b5bf3fff055c253108c65eb0",
+      "title": "# Marco complementar 12A — Conservação, atividade de água e sequência tecnológica",
+      "role": "marco histórico com cláusulas preservadas",
+      "authority": "Consultar premissas vigentes; não executar instruções históricas automaticamente"
+    },
+    {
+      "path": "docs/MARCO-12A.md",
+      "sha256": "2f249b4f7901203bcb092a160642167901743ea0838e25a1c90e44fa83958e5c",
+      "title": "# Marco 12A — escopo e matriz inicial (12A.01)",
+      "role": "marco histórico com cláusulas preservadas",
+      "authority": "Consultar premissas vigentes; não executar instruções históricas automaticamente"
+    },
+    {
+      "path": "docs/MARCO-ESCOPO-CURA-2026-12-01.md",
+      "sha256": "7b1d3e639f677918cd1c8ef398fa60476429097074baef950ef4b5091ee3c02d",
+      "title": "# MARCO — Revisão de escopo: cura tecnicamente justificada (P34–P50)",
+      "role": "marco histórico com cláusulas preservadas",
+      "authority": "Consultar premissas vigentes; não executar instruções históricas automaticamente"
+    },
+    {
+      "path": "docs/MARCO-TRANSICAO-12A-02E-2026-12-01.md",
+      "sha256": "6216f2af40ee1c9421f5d4a4ad22e5ba0c0a8aedd72d4ceeda8ac9ca280cc022",
+      "title": "# MARCO DE TRANSIÇÃO — Charcutaria Científica — 12A.02E.04 → 12A.02E.05",
+      "role": "marco histórico com cláusulas preservadas",
+      "authority": "Consultar premissas vigentes; não executar instruções históricas automaticamente"
+    },
+    {
+      "path": "docs/MARCO-TRANSICAO-12A-07-12A-03-2026-12-01.md",
+      "sha256": "265d94b8f10a2941f26207523419fb4f2cee487dd6bfe80d02b82f95757893e5",
+      "title": "# MARCO DE TRANSIÇÃO — Charcutaria Científica — 12A.07 → 12A.03",
+      "role": "marco histórico com cláusulas preservadas",
+      "authority": "Consultar premissas vigentes; não executar instruções históricas automaticamente"
+    },
+    {
+      "path": "docs/PERSISTENCIA.md",
+      "sha256": "2fae9c8ecba7abf4de70aaa84948666f2a67342cd9588eb7a3330cddaa9f9511",
+      "title": "# Persistência local",
+      "role": "referência técnica histórica",
+      "authority": "Consultar premissas vigentes; não executar instruções históricas automaticamente"
+    },
+    {
+      "path": "docs/PROMPT-RETOMADA-12A-02E-2026-12-01.md",
+      "sha256": "b16d1bc05ce5f54c8b9b85369041c69fbf54ebde60d3c6f80fae803047f5478b",
+      "title": "# PROMPT DE RETOMADA — Charcutaria Científica (novo chat, 12A.02E.05)",
+      "role": "retomada histórica",
+      "authority": "Consultar premissas vigentes; não executar instruções históricas automaticamente"
+    },
+    {
+      "path": "docs/PROMPT-RETOMADA-12A-03-2026-12-01.md",
+      "sha256": "ff5d0eae8c145704c2856a15890bd489b5d91b2ef0c76b91f1ab0bff24f86955",
+      "title": "# PROMPT DE RETOMADA — 12A.03",
+      "role": "retomada histórica",
+      "authority": "Consultar premissas vigentes; não executar instruções históricas automaticamente"
+    }
+  ]
+}

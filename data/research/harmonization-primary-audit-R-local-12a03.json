@@ -1,0 +1,150 @@
+{
+  "stage": "12A.03.03-R",
+  "records": [
+    {
+      "sourceId": "INT-GERMAN-COOKED-SPICES-2020",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/32031675/",
+      "sourceLocator": "abstract",
+      "details": {
+        "author": "Huynh, Krickmeier, Schnaeckel (2020)",
+        "mixtures": [
+          [
+            "black mustard",
+            "onion",
+            "cumin"
+          ],
+          [
+            "onion",
+            "marjoram",
+            "parsley"
+          ],
+          [
+            "black pepper",
+            "lemon balm",
+            "parsley"
+          ],
+          [
+            "black pepper",
+            "cumin",
+            "lovage"
+          ]
+        ],
+        "panelSize": null,
+        "scale": null,
+        "result": "Higher tested mixture concentration received better overall sensory evaluation; individual interactions not isolated."
+      },
+      "sourceSpecificSensoryReviewComplete": false,
+      "safetyValidation": false,
+      "synergyConfirmed": false,
+      "approvedDosages": []
+    },
+    {
+      "sourceId": "INT-TURKISH-BAY-SUCUK-2024",
+      "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11016401/",
+      "sourceLocator": "sections 2.10, 2.11, 3.8; Figure 4",
+      "details": {
+        "author": "Benli, Şahin, Ağçam (2024)",
+        "panelSize": 10,
+        "sessions": 2,
+        "samePanel": true,
+        "scale": [
+          1,
+          9
+        ],
+        "formulations": 5,
+        "form": "hydroethanolic leaf extract",
+        "cookedSamples": true,
+        "statistics": "randomized complete block ANOVA; treatment fixed, panelist random",
+        "meanRanges": {
+          "appearance": [
+            6.8,
+            7.7
+          ],
+          "color": [
+            7.1,
+            7.5
+          ],
+          "flavor": [
+            6.5,
+            7.3
+          ],
+          "taste": [
+            6.2,
+            7.1
+          ],
+          "texture": [
+            6,
+            6.7
+          ],
+          "overall": [
+            6.6,
+            7.2
+          ]
+        },
+        "significantSensoryDifferences": false
+      },
+      "sourceSpecificSensoryReviewComplete": false,
+      "safetyValidation": false,
+      "synergyConfirmed": false,
+      "approvedDosages": []
+    },
+    {
+      "sourceId": "INT-MUSTARD-DEODORIZED-2013",
+      "sourceUrl": "https://ift.onlinelibrary.wiley.com/doi/10.1111/1750-3841.12252",
+      "sourceLocator": "abstract",
+      "details": {
+        "author": "Li, Aliani, Holley (2013)",
+        "form": "ground deodorized yellow mustard",
+        "panelSize": null,
+        "scale": null,
+        "result": "Higher experimental concentrations reduced consumer acceptance; no equivalence to culinary mustard."
+      },
+      "sourceSpecificSensoryReviewComplete": false,
+      "safetyValidation": false,
+      "synergyConfirmed": false,
+      "approvedDosages": []
+    },
+    {
+      "sourceId": "INT-PAPRIKA-CHORIZO-2019",
+      "sourceUrl": "https://www.tandfonline.com/doi/full/10.1080/19476337.2019.1668861",
+      "sourceLocator": "sections 2.1, 2.2; color results excerpt",
+      "details": {
+        "author": "Pereira et al. (2019)",
+        "taxon": "Capsicum annuum L.",
+        "pungency": "non-pungent",
+        "forms": [
+          "smoked",
+          "oven-dried",
+          "sun-dried"
+        ],
+        "brandsPerType": 5,
+        "batches": 3,
+        "units": 180,
+        "addedNitriteNitrateListed": false,
+        "sensoryMethodsPending": true,
+        "confounding": "commercial origin and brand differ; one batch per type reported"
+      },
+      "sourceSpecificSensoryReviewComplete": false,
+      "safetyValidation": false,
+      "synergyConfirmed": false,
+      "approvedDosages": []
+    },
+    {
+      "sourceId": "INT-SERBIA-CARAWAY-2022",
+      "sourceUrl": "https://onlinelibrary.wiley.com/doi/10.1111/jfpp.15786",
+      "sourceLocator": "abstract",
+      "details": {
+        "taxon": "Carum carvi L.",
+        "form": "essential oil",
+        "result": "Atypical flavor at highest tested concentration; oxidative stability is not botulism control.",
+        "panelSize": null,
+        "scale": null,
+        "authorPending": true
+      },
+      "sourceSpecificSensoryReviewComplete": false,
+      "safetyValidation": false,
+      "synergyConfirmed": false,
+      "approvedDosages": []
+    }
+  ]
+}

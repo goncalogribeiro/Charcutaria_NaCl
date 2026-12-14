@@ -1,0 +1,373 @@
+{
+  "schemaVersion": 1,
+  "status": "research_only",
+  "safetyValidation": false,
+  "operationalUse": false,
+  "method": "Descriptive secant slopes, early 2–6 h and late 6–9 h; no inference or extrapolation",
+  "records": [
+    {
+      "id": "RAC-KIN-Beech-BaP",
+      "sourceId": "RAC2020",
+      "wood": "Beech",
+      "analyte": "BaP",
+      "sourceRecordIds": [
+        "RAC2020-S1-Beech-0",
+        "RAC2020-S2-Beech-0",
+        "RAC2020-S3-Beech-0",
+        "RAC2020-S4-Beech-0",
+        "RAC2020-S5-Beech-0",
+        "RAC2020-S6-Beech-0"
+      ],
+      "earlySlope": 1.4,
+      "lateSlope": 0.13333333333333344,
+      "intervalSlopes": [
+        1.3000000000000003,
+        1.4499999999999997,
+        1.4000000000000004,
+        0.04999999999999982,
+        0.3000000000000007
+      ],
+      "unit": "µg/kg/h",
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "RAC-KIN-Beech-PAH4",
+      "sourceId": "RAC2020",
+      "wood": "Beech",
+      "analyte": "PAH4",
+      "sourceRecordIds": [
+        "RAC2020-S1-Beech-4",
+        "RAC2020-S2-Beech-4",
+        "RAC2020-S3-Beech-4",
+        "RAC2020-S4-Beech-4",
+        "RAC2020-S5-Beech-4",
+        "RAC2020-S6-Beech-4"
+      ],
+      "earlySlope": 4.325,
+      "lateSlope": 2.233333333333332,
+      "intervalSlopes": [
+        4.5,
+        4.25,
+        4.300000000000001,
+        2.4499999999999993,
+        1.7999999999999972
+      ],
+      "unit": "µg/kg/h",
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "RAC-KIN-Oak-BaP",
+      "sourceId": "RAC2020",
+      "wood": "Oak",
+      "analyte": "BaP",
+      "sourceRecordIds": [
+        "RAC2020-S1-Oak-0",
+        "RAC2020-S2-Oak-0",
+        "RAC2020-S3-Oak-0",
+        "RAC2020-S4-Oak-0",
+        "RAC2020-S5-Oak-0",
+        "RAC2020-S6-Oak-0"
+      ],
+      "earlySlope": 1.425,
+      "lateSlope": 0.20000000000000018,
+      "intervalSlopes": [
+        1.2999999999999998,
+        1.3000000000000003,
+        1.7999999999999998,
+        0.1499999999999999,
+        0.3000000000000007
+      ],
+      "unit": "µg/kg/h",
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "RAC-KIN-Oak-PAH4",
+      "sourceId": "RAC2020",
+      "wood": "Oak",
+      "analyte": "PAH4",
+      "sourceRecordIds": [
+        "RAC2020-S1-Oak-4",
+        "RAC2020-S2-Oak-4",
+        "RAC2020-S3-Oak-4",
+        "RAC2020-S4-Oak-4",
+        "RAC2020-S5-Oak-4",
+        "RAC2020-S6-Oak-4"
+      ],
+      "earlySlope": 5.3500000000000005,
+      "lateSlope": 1.3999999999999986,
+      "intervalSlopes": [
+        5.699999999999999,
+        4.5,
+        6.700000000000003,
+        1.1999999999999993,
+        1.7999999999999972
+      ],
+      "unit": "µg/kg/h",
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "RAC-KIN-Alder-BaP",
+      "sourceId": "RAC2020",
+      "wood": "Alder",
+      "analyte": "BaP",
+      "sourceRecordIds": [
+        "RAC2020-S1-Alder-0",
+        "RAC2020-S2-Alder-0",
+        "RAC2020-S3-Alder-0",
+        "RAC2020-S4-Alder-0",
+        "RAC2020-S5-Alder-0",
+        "RAC2020-S6-Alder-0"
+      ],
+      "earlySlope": 2.1750000000000003,
+      "lateSlope": 0.8333333333333334,
+      "intervalSlopes": [
+        1.7000000000000002,
+        2.1999999999999997,
+        2.6000000000000014,
+        0.8999999999999995,
+        0.7000000000000011
+      ],
+      "unit": "µg/kg/h",
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "RAC-KIN-Alder-PAH4",
+      "sourceId": "RAC2020",
+      "wood": "Alder",
+      "analyte": "PAH4",
+      "sourceRecordIds": [
+        "RAC2020-S1-Alder-4",
+        "RAC2020-S2-Alder-4",
+        "RAC2020-S3-Alder-4",
+        "RAC2020-S4-Alder-4",
+        "RAC2020-S5-Alder-4",
+        "RAC2020-S6-Alder-4"
+      ],
+      "earlySlope": 7.575000000000001,
+      "lateSlope": 3.3333333333333335,
+      "intervalSlopes": [
+        6.200000000000003,
+        6.399999999999999,
+        11.300000000000004,
+        3.099999999999998,
+        3.8000000000000043
+      ],
+      "unit": "µg/kg/h",
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "RAC-KIN-Birch-BaP",
+      "sourceId": "RAC2020",
+      "wood": "Birch",
+      "analyte": "BaP",
+      "sourceRecordIds": [
+        "RAC2020-S1-Birch-0",
+        "RAC2020-S2-Birch-0",
+        "RAC2020-S3-Birch-0",
+        "RAC2020-S4-Birch-0",
+        "RAC2020-S5-Birch-0",
+        "RAC2020-S6-Birch-0"
+      ],
+      "earlySlope": 2.1,
+      "lateSlope": 0.5666666666666664,
+      "intervalSlopes": [
+        1.1999999999999993,
+        2.45,
+        2.3000000000000007,
+        0.25,
+        1.1999999999999993
+      ],
+      "unit": "µg/kg/h",
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "RAC-KIN-Birch-PAH4",
+      "sourceId": "RAC2020",
+      "wood": "Birch",
+      "analyte": "PAH4",
+      "sourceRecordIds": [
+        "RAC2020-S1-Birch-4",
+        "RAC2020-S2-Birch-4",
+        "RAC2020-S3-Birch-4",
+        "RAC2020-S4-Birch-4",
+        "RAC2020-S5-Birch-4",
+        "RAC2020-S6-Birch-4"
+      ],
+      "earlySlope": 7.374999999999999,
+      "lateSlope": 3.633333333333335,
+      "intervalSlopes": [
+        6.800000000000001,
+        6.349999999999998,
+        10,
+        2.200000000000003,
+        6.5
+      ],
+      "unit": "µg/kg/h",
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "RAC-KIN-Walnut-BaP",
+      "sourceId": "RAC2020",
+      "wood": "Walnut",
+      "analyte": "BaP",
+      "sourceRecordIds": [
+        "RAC2020-S1-Walnut-0",
+        "RAC2020-S2-Walnut-0",
+        "RAC2020-S3-Walnut-0",
+        "RAC2020-S4-Walnut-0",
+        "RAC2020-S5-Walnut-0",
+        "RAC2020-S6-Walnut-0"
+      ],
+      "earlySlope": 1.225,
+      "lateSlope": 0.8666666666666666,
+      "intervalSlopes": [
+        0.8999999999999999,
+        1.2,
+        1.6000000000000005,
+        1.2999999999999998,
+        0
+      ],
+      "unit": "µg/kg/h",
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "RAC-KIN-Walnut-PAH4",
+      "sourceId": "RAC2020",
+      "wood": "Walnut",
+      "analyte": "PAH4",
+      "sourceRecordIds": [
+        "RAC2020-S1-Walnut-4",
+        "RAC2020-S2-Walnut-4",
+        "RAC2020-S3-Walnut-4",
+        "RAC2020-S4-Walnut-4",
+        "RAC2020-S5-Walnut-4",
+        "RAC2020-S6-Walnut-4"
+      ],
+      "earlySlope": 5.550000000000001,
+      "lateSlope": 2.566666666666665,
+      "intervalSlopes": [
+        6.600000000000001,
+        4.85,
+        5.900000000000002,
+        2.9499999999999993,
+        1.7999999999999972
+      ],
+      "unit": "µg/kg/h",
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "RAC-KIN-Plum-BaP",
+      "sourceId": "RAC2020",
+      "wood": "Plum",
+      "analyte": "BaP",
+      "sourceRecordIds": [
+        "RAC2020-S1-Plum-0",
+        "RAC2020-S2-Plum-0",
+        "RAC2020-S3-Plum-0",
+        "RAC2020-S4-Plum-0",
+        "RAC2020-S5-Plum-0",
+        "RAC2020-S6-Plum-0"
+      ],
+      "earlySlope": 4.4,
+      "lateSlope": 2.166666666666668,
+      "intervalSlopes": [
+        1.700000000000001,
+        5.449999999999999,
+        5,
+        1.950000000000001,
+        2.6000000000000014
+      ],
+      "unit": "µg/kg/h",
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "RAC-KIN-Plum-PAH4",
+      "sourceId": "RAC2020",
+      "wood": "Plum",
+      "analyte": "PAH4",
+      "sourceRecordIds": [
+        "RAC2020-S1-Plum-4",
+        "RAC2020-S2-Plum-4",
+        "RAC2020-S3-Plum-4",
+        "RAC2020-S4-Plum-4",
+        "RAC2020-S5-Plum-4",
+        "RAC2020-S6-Plum-4"
+      ],
+      "earlySlope": 38.45,
+      "lateSlope": 14.333333333333334,
+      "intervalSlopes": [
+        24,
+        43.35,
+        43.099999999999994,
+        17.75,
+        7.5
+      ],
+      "unit": "µg/kg/h",
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "RAC-KIN-Apple-BaP",
+      "sourceId": "RAC2020",
+      "wood": "Apple",
+      "analyte": "BaP",
+      "sourceRecordIds": [
+        "RAC2020-S1-Apple-0",
+        "RAC2020-S2-Apple-0",
+        "RAC2020-S3-Apple-0",
+        "RAC2020-S4-Apple-0",
+        "RAC2020-S5-Apple-0",
+        "RAC2020-S6-Apple-0"
+      ],
+      "earlySlope": 0.9249999999999999,
+      "lateSlope": 0.03333333333333351,
+      "intervalSlopes": [
+        0.6000000000000001,
+        0.9499999999999997,
+        1.2000000000000002,
+        -0.10000000000000009,
+        0.3000000000000007
+      ],
+      "unit": "µg/kg/h",
+      "safetyValidation": false,
+      "operationalUse": false
+    },
+    {
+      "id": "RAC-KIN-Apple-PAH4",
+      "sourceId": "RAC2020",
+      "wood": "Apple",
+      "analyte": "PAH4",
+      "sourceRecordIds": [
+        "RAC2020-S1-Apple-4",
+        "RAC2020-S2-Apple-4",
+        "RAC2020-S3-Apple-4",
+        "RAC2020-S4-Apple-4",
+        "RAC2020-S5-Apple-4",
+        "RAC2020-S6-Apple-4"
+      ],
+      "earlySlope": 3.9750000000000005,
+      "lateSlope": 1.4666666666666661,
+      "intervalSlopes": [
+        3.700000000000001,
+        3.3500000000000005,
+        5.5,
+        1.1999999999999993,
+        2
+      ],
+      "unit": "µg/kg/h",
+      "safetyValidation": false,
+      "operationalUse": false
+    }
+  ]
+}

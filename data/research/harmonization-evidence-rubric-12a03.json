@@ -1,0 +1,1702 @@
+{
+  "schemaVersion": 1,
+  "stage": "12A.03.03-C",
+  "status": "source_specific_primary_method_review_partial_nonoperational",
+  "baselineCommit": "763a7c5f6269b0bee575de805fee620bb42cdfad",
+  "scope": "37-spice catalog; 38 research records (not independent experiment count)",
+  "evidenceSources": {
+    "brazil": "data/research/harmonization-sources-12a03.json",
+    "international": "data/research/harmonization-international-12a03.json",
+    "catalogCrosswalk": "data/research/spice-literature-crosswalk-12a03.json",
+    "existingConceptualGates": "data/research/harmonization-sensory-evidence-gates-12a03.json"
+  },
+  "methodReferences": [
+    {
+      "standard": "ISO 13299:2016",
+      "purpose": "perfil sensorial e avaliação descritiva",
+      "url": "https://www.iso.org/standard/58042.html"
+    },
+    {
+      "standard": "ISO 11136:2014",
+      "purpose": "teste hedônico de consumidores",
+      "url": "https://www.iso.org/standard/50125.html"
+    },
+    {
+      "article": "Review on characteristics of trained sensory panels in food science",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34085719/"
+    },
+    {
+      "standard": "ISO 8586:2023",
+      "purpose": "seleção e treinamento de provadores para painéis sensoriais",
+      "url": "https://www.iso.org/standard/76667.html"
+    }
+  ],
+  "screeningFields": [
+    "taxon",
+    "part",
+    "form",
+    "matrix_species",
+    "cut_or_product",
+    "technological_process",
+    "sensory_outcome",
+    "panel_and_sample",
+    "experimental_unit",
+    "replication",
+    "contrast_and_interaction_identifiability",
+    "statistical_uncertainty",
+    "source_provenance",
+    "curing_class",
+    "food_safety_independent"
+  ],
+  "promotableOnlyIf": [
+    "artigo primário integral com método verificável para desfecho reivindicado",
+    "ingrediente e forma botânica confirmados",
+    "matriz cárnea e etapa de processo comparáveis",
+    "efeito sensorial com contraste identificável e incerteza reportada",
+    "não confundir intensidade de perfil com aceitação hedônica",
+    "nunca extrair autorização sanitária de estudos sensoriais"
+  ],
+  "records": [
+    {
+      "sourceId": "BR-RODRIGUES-2011",
+      "origin": "Brazil",
+      "year": 2011,
+      "evidenceTypeRecorded": "hedonic_acceptance_test",
+      "scientificRole": "sensory_comparison_requires_method_specific_review",
+      "panelAndOutcomeClass": "mixed_or_ambiguous_verify_each_outcome",
+      "studyMatrix": "caldo com frango cozido",
+      "formsAsRecorded": [],
+      "brazilianFormAsRecorded": "plantas condimentares individualmente no caldo",
+      "ingredientNames": [
+        "Tomilho",
+        "Sálvia",
+        "Manjerona"
+      ],
+      "sourceVerification": "documentary_screening_no_global_fulltext_claim",
+      "independentExperimentalReplication": null,
+      "derivedFromSameStudy": null,
+      "usableForCrossStudyQuantitativeScoring": false,
+      "hasVerifiedComparableDescriptor": false,
+      "sourceSpecificSensoryReviewComplete": false,
+      "promotedToHarmonyPairing": false,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false,
+      "methodSeparation": {
+        "status": "manual_source_record_review_with_explicit_outcome_split",
+        "methods": [
+          {
+            "kind": "hedonic_scale_with_trained_panel",
+            "panelists": 10,
+            "endpoint": "liking_of_cooked_chicken_broth",
+            "outcomeVerifiedInCatalog": true
+          }
+        ],
+        "description": "Escala hedônica com dez avaliadores treinados não representa amostragem de consumidores; matriz frango cozido em caldo e 'anis verde' Ocimum selloi não equivalem a anis Pimpinella anisum.",
+        "reviewBasis": "recorded_methods_requires_full_text_crosscheck",
+        "studyContext": "caldo com frango cozido",
+        "hedonicConsumerInference": false,
+        "descriptiveNotHedonic": false,
+        "synergyConfirmed": false
+      }
+    },
+    {
+      "sourceId": "BR-BORBA-2012",
+      "origin": "Brazil",
+      "year": 2012,
+      "evidenceTypeRecorded": "experimental_sensory_comparison",
+      "scientificRole": "sensory_comparison_requires_method_specific_review",
+      "panelAndOutcomeClass": "panel_method_not_resolved",
+      "studyMatrix": "embutido fresco de aves de postura de descarte",
+      "formsAsRecorded": [],
+      "brazilianFormAsRecorded": "condimentos; apresentação detalhada pendente de conferência no texto integral",
+      "ingredientNames": [
+        "Alecrim",
+        "Cravo",
+        "Orégano"
+      ],
+      "sourceVerification": "documentary_screening_no_global_fulltext_claim",
+      "independentExperimentalReplication": null,
+      "derivedFromSameStudy": null,
+      "usableForCrossStudyQuantitativeScoring": false,
+      "hasVerifiedComparableDescriptor": false,
+      "sourceSpecificSensoryReviewComplete": false,
+      "promotedToHarmonyPairing": false,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false,
+      "methodSeparation": {
+        "status": "requires_article_specific_method_extraction",
+        "methods": [],
+        "description": "O método resumido não estabelece classe e independência de desfechos; texto integral e tabelas devem ser conferidos.",
+        "reviewBasis": "existing_registry_only",
+        "hedonicConsumerInference": false,
+        "descriptiveNotHedonic": false,
+        "synergyConfirmed": false
+      }
+    },
+    {
+      "sourceId": "BR-AMARAL-2025",
+      "origin": "Brazil",
+      "year": 2025,
+      "evidenceTypeRecorded": "experimental_sensory_comparison",
+      "scientificRole": "sensory_comparison_requires_method_specific_review",
+      "panelAndOutcomeClass": "hedonic_or_consumer_recruitment_needs_audit",
+      "studyMatrix": "linguiça fresca refrigerada, embalada a vácuo",
+      "formsAsRecorded": [],
+      "brazilianFormAsRecorded": "extrato comercial de alecrim; outros ingredientes tecnológicos",
+      "ingredientNames": [
+        "Alecrim"
+      ],
+      "sourceVerification": "documentary_screening_no_global_fulltext_claim",
+      "independentExperimentalReplication": null,
+      "derivedFromSameStudy": null,
+      "usableForCrossStudyQuantitativeScoring": false,
+      "hasVerifiedComparableDescriptor": false,
+      "sourceSpecificSensoryReviewComplete": false,
+      "promotedToHarmonyPairing": false,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false,
+      "methodSeparation": {
+        "status": "requires_article_specific_method_extraction",
+        "methods": [],
+        "description": "O método resumido não estabelece classe e independência de desfechos; texto integral e tabelas devem ser conferidos.",
+        "reviewBasis": "existing_registry_only",
+        "hedonicConsumerInference": false,
+        "descriptiveNotHedonic": false,
+        "synergyConfirmed": false
+      }
+    },
+    {
+      "sourceId": "BR-BONACINA-2020",
+      "origin": "Brazil",
+      "year": 2020,
+      "evidenceTypeRecorded": "consumer_profile_process_context",
+      "scientificRole": "matrix_process_context_not_spice_causality",
+      "panelAndOutcomeClass": "consumer_characterization_not_hedonic_by_default",
+      "studyMatrix": "salame tipo italiano e linguiça colonial",
+      "formsAsRecorded": [],
+      "brazilianFormAsRecorded": null,
+      "ingredientNames": [],
+      "sourceVerification": "documentary_screening_no_global_fulltext_claim",
+      "independentExperimentalReplication": null,
+      "derivedFromSameStudy": null,
+      "usableForCrossStudyQuantitativeScoring": false,
+      "hasVerifiedComparableDescriptor": false,
+      "sourceSpecificSensoryReviewComplete": false,
+      "promotedToHarmonyPairing": false,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false,
+      "methodSeparation": {
+        "status": "manual_source_record_review_with_explicit_outcome_split",
+        "methods": [
+          {
+            "kind": "cata",
+            "panelists": null,
+            "endpoint": "check_all_that_apply_characterization",
+            "outcomeVerifiedInCatalog": true
+          }
+        ],
+        "description": "CATA descreve atributos assinalados; não comprova aceitação hedônica, salvo módulo separado identificado.",
+        "reviewBasis": "recorded_methods_only",
+        "studyContext": "contexto de consumidores e processamento",
+        "hedonicConsumerInference": false,
+        "descriptiveNotHedonic": false,
+        "synergyConfirmed": false
+      }
+    },
+    {
+      "sourceId": "BR-THESIS-2024",
+      "origin": "Brazil",
+      "year": 2024,
+      "evidenceTypeRecorded": "academic_experimental_sensory_and_microbiology",
+      "scientificRole": "sensory_comparison_requires_method_specific_review",
+      "panelAndOutcomeClass": "panel_method_not_resolved",
+      "studyMatrix": "linguiça experimental",
+      "formsAsRecorded": [],
+      "brazilianFormAsRecorded": "óleos essenciais; não condimentos íntegros",
+      "ingredientNames": [
+        "Cravo",
+        "Gengibre"
+      ],
+      "sourceVerification": "documentary_screening_no_global_fulltext_claim",
+      "independentExperimentalReplication": null,
+      "derivedFromSameStudy": null,
+      "usableForCrossStudyQuantitativeScoring": false,
+      "hasVerifiedComparableDescriptor": false,
+      "sourceSpecificSensoryReviewComplete": false,
+      "promotedToHarmonyPairing": false,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false,
+      "methodSeparation": {
+        "status": "requires_article_specific_method_extraction",
+        "methods": [],
+        "description": "O método resumido não estabelece classe e independência de desfechos; texto integral e tabelas devem ser conferidos.",
+        "reviewBasis": "existing_registry_only",
+        "hedonicConsumerInference": false,
+        "descriptiveNotHedonic": false,
+        "synergyConfirmed": false
+      }
+    },
+    {
+      "sourceId": "BR-PREPARACOES-2015",
+      "origin": "Brazil",
+      "year": 2015,
+      "evidenceTypeRecorded": "condiment_mixture_acceptance_context",
+      "scientificRole": "sensory_comparison_requires_method_specific_review",
+      "panelAndOutcomeClass": "hedonic_or_consumer_recruitment_needs_audit",
+      "studyMatrix": "preparações condimentares alimentares, não carne curada",
+      "formsAsRecorded": [],
+      "brazilianFormAsRecorded": "misturas condimentares",
+      "ingredientNames": [
+        "Orégano",
+        "Alho",
+        "Cebola",
+        "Coentro",
+        "Alecrim"
+      ],
+      "sourceVerification": "documentary_screening_no_global_fulltext_claim",
+      "independentExperimentalReplication": null,
+      "derivedFromSameStudy": null,
+      "usableForCrossStudyQuantitativeScoring": false,
+      "hasVerifiedComparableDescriptor": false,
+      "sourceSpecificSensoryReviewComplete": false,
+      "promotedToHarmonyPairing": false,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false,
+      "methodSeparation": {
+        "status": "requires_article_specific_method_extraction",
+        "methods": [],
+        "description": "O método resumido não estabelece classe e independência de desfechos; texto integral e tabelas devem ser conferidos.",
+        "reviewBasis": "existing_registry_only",
+        "hedonicConsumerInference": false,
+        "descriptiveNotHedonic": false,
+        "synergyConfirmed": false
+      }
+    },
+    {
+      "sourceId": "BR-EMBRAPA-2002",
+      "origin": "Brazil",
+      "year": 2002,
+      "evidenceTypeRecorded": "process_matrix_confounder",
+      "scientificRole": "matrix_process_context_not_spice_causality",
+      "panelAndOutcomeClass": "hedonic_or_consumer_recruitment_needs_audit",
+      "studyMatrix": "embutido fermentado caprino",
+      "formsAsRecorded": [],
+      "brazilianFormAsRecorded": null,
+      "ingredientNames": [],
+      "sourceVerification": "documentary_screening_no_global_fulltext_claim",
+      "independentExperimentalReplication": null,
+      "derivedFromSameStudy": null,
+      "usableForCrossStudyQuantitativeScoring": false,
+      "hasVerifiedComparableDescriptor": false,
+      "sourceSpecificSensoryReviewComplete": false,
+      "promotedToHarmonyPairing": false,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false,
+      "methodSeparation": {
+        "status": "requires_article_specific_method_extraction",
+        "methods": [],
+        "description": "O método resumido não estabelece classe e independência de desfechos; texto integral e tabelas devem ser conferidos.",
+        "reviewBasis": "existing_registry_only",
+        "hedonicConsumerInference": false,
+        "descriptiveNotHedonic": false,
+        "synergyConfirmed": false
+      }
+    },
+    {
+      "sourceId": "BR-PONSANO-BURGER-2020",
+      "origin": "Brazil",
+      "year": 2020,
+      "evidenceTypeRecorded": "experimental_sensory_comparison",
+      "scientificRole": "sensory_comparison_requires_method_specific_review",
+      "panelAndOutcomeClass": "hedonic_or_consumer_recruitment_needs_audit",
+      "studyMatrix": "hambúrguer bovino",
+      "formsAsRecorded": [],
+      "brazilianFormAsRecorded": "gengibre e outros condimentos em formulações de hambúrguer",
+      "ingredientNames": [
+        "Gengibre"
+      ],
+      "sourceVerification": "documentary_screening_no_global_fulltext_claim",
+      "independentExperimentalReplication": null,
+      "derivedFromSameStudy": null,
+      "usableForCrossStudyQuantitativeScoring": false,
+      "hasVerifiedComparableDescriptor": false,
+      "sourceSpecificSensoryReviewComplete": false,
+      "promotedToHarmonyPairing": false,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false,
+      "methodSeparation": {
+        "status": "requires_article_specific_method_extraction",
+        "methods": [],
+        "description": "O método resumido não estabelece classe e independência de desfechos; texto integral e tabelas devem ser conferidos.",
+        "reviewBasis": "existing_registry_only",
+        "hedonicConsumerInference": false,
+        "descriptiveNotHedonic": false,
+        "synergyConfirmed": false
+      }
+    },
+    {
+      "sourceId": "BR-CARVALHO-2013",
+      "origin": "Brazil",
+      "year": 2013,
+      "evidenceTypeRecorded": "process_matrix_confounder",
+      "scientificRole": "matrix_process_context_not_spice_causality",
+      "panelAndOutcomeClass": "panel_method_not_resolved",
+      "studyMatrix": "carnes bovina e de frango marinadas",
+      "formsAsRecorded": [],
+      "brazilianFormAsRecorded": "marinada com ervas e especiarias, variando NaCl/KCl",
+      "ingredientNames": [],
+      "sourceVerification": "documentary_screening_no_global_fulltext_claim",
+      "independentExperimentalReplication": null,
+      "derivedFromSameStudy": null,
+      "usableForCrossStudyQuantitativeScoring": false,
+      "hasVerifiedComparableDescriptor": false,
+      "sourceSpecificSensoryReviewComplete": false,
+      "promotedToHarmonyPairing": false,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false,
+      "methodSeparation": {
+        "status": "requires_article_specific_method_extraction",
+        "methods": [],
+        "description": "O método resumido não estabelece classe e independência de desfechos; texto integral e tabelas devem ser conferidos.",
+        "reviewBasis": "existing_registry_only",
+        "hedonicConsumerInference": false,
+        "descriptiveNotHedonic": false,
+        "synergyConfirmed": false
+      }
+    },
+    {
+      "sourceId": "BR-CARRARO-2012",
+      "origin": "Brazil",
+      "year": 2012,
+      "evidenceTypeRecorded": "experimental_sensory_comparison",
+      "scientificRole": "sensory_comparison_requires_method_specific_review",
+      "panelAndOutcomeClass": "hedonic_or_consumer_recruitment_needs_audit",
+      "studyMatrix": "mortadela emulsionada",
+      "formsAsRecorded": [],
+      "brazilianFormAsRecorded": "misturas de especiarias associadas a substituição parcial de NaCl por KCl",
+      "ingredientNames": [
+        "Coentro",
+        "Cebola",
+        "Pimenta-branca",
+        "Cardamomo",
+        "Pimenta-da-jamaica"
+      ],
+      "sourceVerification": "documentary_screening_no_global_fulltext_claim",
+      "independentExperimentalReplication": null,
+      "derivedFromSameStudy": null,
+      "usableForCrossStudyQuantitativeScoring": false,
+      "hasVerifiedComparableDescriptor": false,
+      "sourceSpecificSensoryReviewComplete": false,
+      "promotedToHarmonyPairing": false,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false,
+      "methodSeparation": {
+        "status": "requires_article_specific_method_extraction",
+        "methods": [],
+        "description": "O método resumido não estabelece classe e independência de desfechos; texto integral e tabelas devem ser conferidos.",
+        "reviewBasis": "existing_registry_only",
+        "hedonicConsumerInference": false,
+        "descriptiveNotHedonic": false,
+        "synergyConfirmed": false
+      }
+    },
+    {
+      "sourceId": "BR-FRANCOIS-2009",
+      "origin": "Brazil",
+      "year": 2009,
+      "evidenceTypeRecorded": "process_matrix_confounder",
+      "scientificRole": "matrix_process_context_not_spice_causality",
+      "panelAndOutcomeClass": "panel_method_not_resolved",
+      "studyMatrix": "salame fermentado misto ovino/suíno",
+      "formsAsRecorded": [],
+      "brazilianFormAsRecorded": "mistura de carnes em diferentes proporções; condimentos não isolados",
+      "ingredientNames": [],
+      "sourceVerification": "documentary_screening_no_global_fulltext_claim",
+      "independentExperimentalReplication": null,
+      "derivedFromSameStudy": null,
+      "usableForCrossStudyQuantitativeScoring": false,
+      "hasVerifiedComparableDescriptor": false,
+      "sourceSpecificSensoryReviewComplete": false,
+      "promotedToHarmonyPairing": false,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false,
+      "methodSeparation": {
+        "status": "requires_article_specific_method_extraction",
+        "methods": [],
+        "description": "O método resumido não estabelece classe e independência de desfechos; texto integral e tabelas devem ser conferidos.",
+        "reviewBasis": "existing_registry_only",
+        "hedonicConsumerInference": false,
+        "descriptiveNotHedonic": false,
+        "synergyConfirmed": false
+      }
+    },
+    {
+      "sourceId": "BR-PELEGRINI-2008",
+      "origin": "Brazil",
+      "year": 2008,
+      "evidenceTypeRecorded": "process_matrix_confounder",
+      "scientificRole": "matrix_process_context_not_spice_causality",
+      "panelAndOutcomeClass": "hedonic_or_consumer_recruitment_needs_audit",
+      "studyMatrix": "embutido fermentado ovino/suíno",
+      "formsAsRecorded": [],
+      "brazilianFormAsRecorded": "80% ovino e 20% suíno; condimentos não isolados",
+      "ingredientNames": [],
+      "sourceVerification": "documentary_screening_no_global_fulltext_claim",
+      "independentExperimentalReplication": null,
+      "derivedFromSameStudy": null,
+      "usableForCrossStudyQuantitativeScoring": false,
+      "hasVerifiedComparableDescriptor": false,
+      "sourceSpecificSensoryReviewComplete": false,
+      "promotedToHarmonyPairing": false,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false,
+      "methodSeparation": {
+        "status": "requires_article_specific_method_extraction",
+        "methods": [],
+        "description": "O método resumido não estabelece classe e independência de desfechos; texto integral e tabelas devem ser conferidos.",
+        "reviewBasis": "existing_registry_only",
+        "hedonicConsumerInference": false,
+        "descriptiveNotHedonic": false,
+        "synergyConfirmed": false
+      }
+    },
+    {
+      "sourceId": "BR-MARANGONI-MOURA-2011",
+      "origin": "Brazil",
+      "year": 2011,
+      "evidenceTypeRecorded": "experimental_sensory_comparison",
+      "scientificRole": "sensory_comparison_requires_method_specific_review",
+      "panelAndOutcomeClass": "trained_or_descriptive_not_consumer_representative",
+      "studyMatrix": "salame tipo italiano maturado",
+      "formsAsRecorded": [],
+      "brazilianFormAsRecorded": "óleo essencial de coentro; não fruto integral",
+      "ingredientNames": [
+        "Coentro"
+      ],
+      "sourceVerification": "primary_full_text_methods_results_and_companion_crosschecked_abstract_error",
+      "independentExperimentalReplication": null,
+      "derivedFromSameStudy": null,
+      "usableForCrossStudyQuantitativeScoring": false,
+      "hasVerifiedComparableDescriptor": false,
+      "sourceSpecificSensoryReviewComplete": false,
+      "promotedToHarmonyPairing": false,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false,
+      "methodSeparation": {
+        "status": "manual_source_record_review_with_explicit_outcome_split",
+        "methods": [
+          {
+            "kind": "trained_descriptive",
+            "panelists": 12,
+            "endpoint": "quantitative_descriptive_analysis",
+            "outcomeVerifiedInCatalog": true
+          }
+        ],
+        "description": "ADQ com 12 julgadores e descritores; tratamento de coentro é T2 segundo método/resultados, resumo identifica incorretamente T3; estudo acompanhante não constitui replicação.",
+        "reviewBasis": "primary_full_text_methods_results",
+        "studyContext": "salame italiano com óleo essencial de coentro; ausência de transferência para sementes",
+        "hedonicConsumerInference": false,
+        "descriptiveNotHedonic": true,
+        "synergyConfirmed": false
+      }
+    },
+    {
+      "sourceId": "BR-BUSATTA-2007",
+      "origin": "Brazil",
+      "year": 2007,
+      "evidenceTypeRecorded": "experimental_sensory_comparison",
+      "scientificRole": "sensory_comparison_requires_method_specific_review",
+      "panelAndOutcomeClass": "panel_method_not_resolved",
+      "studyMatrix": "linguiça fresca",
+      "formsAsRecorded": [],
+      "brazilianFormAsRecorded": "óleo essencial de Origanum vulgare, concentração experimental específica",
+      "ingredientNames": [
+        "Orégano"
+      ],
+      "sourceVerification": "primary_full_text_reviewed",
+      "independentExperimentalReplication": null,
+      "derivedFromSameStudy": null,
+      "usableForCrossStudyQuantitativeScoring": false,
+      "hasVerifiedComparableDescriptor": false,
+      "sourceSpecificSensoryReviewComplete": false,
+      "promotedToHarmonyPairing": false,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false,
+      "methodSeparation": {
+        "status": "primary_full_text_method_outcome_review",
+        "methods": [
+          {
+            "kind": "difference_from_control",
+            "panelists": 30,
+            "endpoint": "avaliação global em relação ao controle",
+            "outcomeVerifiedInCatalog": true
+          }
+        ],
+        "experimentalDesign": {
+          "kind": "difference_from_control",
+          "panelists": 30,
+          "panelPopulation": "estudantes de pós-graduação, recrutamento local",
+          "scalePoints": 9,
+          "anchors": {
+            "1": "extremamente pior que o controle",
+            "5": "igual ao controle",
+            "9": "extremamente melhor que o controle"
+          },
+          "outcomes": [
+            "avaliação global em relação ao controle"
+          ],
+          "statisticalTest": "ANOVA e Dunnett, 95% de confiança",
+          "experimentalMatrix": "linguiça fresca refrigerada com óleo essencial de Origanum vulgare",
+          "independentConsumerPopulationSample": false
+        },
+        "description": "Método de diferença do controle não mede liking absoluto em escala hedônica. A amostra B, menor concentração investigada, não diferiu significativamente do controle; demais tratamentos apresentaram diferenças no contexto observado. Ensaio bacteriostático sobre bactérias aeróbias/E. coli não avalia C. botulinum.",
+        "studyContext": "linguiça fresca refrigerada com óleo essencial de Origanum vulgare",
+        "sourceLocator": "Materials and Methods > Sensory analysis; Results and discussion > Sensory analysis; Table 5",
+        "sourceUrl": "https://www.scielo.br/j/bjm/a/4ydfrHj4y5hZFrDQnFCHq8n/?format=html&lang=en",
+        "reviewBasis": "primary_publisher_html_methods_and_results_reopened_2026-12-02",
+        "hedonicConsumerInference": false,
+        "descriptiveNotHedonic": false,
+        "synergyConfirmed": false,
+        "foodSafetyClaimValidated": false,
+        "curingWarning": "Produto fresco refrigerado, sem estudo de segurança de charcutaria curada; óleo essencial não equivale a orégano desidratado."
+      }
+    },
+    {
+      "sourceId": "BR-KAWSKI-2017",
+      "origin": "Brazil",
+      "year": 2017,
+      "evidenceTypeRecorded": "experimental_sensory_comparison",
+      "scientificRole": "sensory_comparison_requires_method_specific_review",
+      "panelAndOutcomeClass": "hedonic_or_consumer_recruitment_needs_audit",
+      "studyMatrix": "salame colonial suíno, fermentado e maturado",
+      "formsAsRecorded": [],
+      "brazilianFormAsRecorded": "extrato oleoso desodorizado de alecrim; ingredientes comerciais Veg 503/504 à base de aipo e sal marinho, fontes de nitrato/nitrito",
+      "ingredientNames": [
+        "Alecrim"
+      ],
+      "sourceVerification": "full_html_methods_checked",
+      "independentExperimentalReplication": null,
+      "derivedFromSameStudy": null,
+      "usableForCrossStudyQuantitativeScoring": false,
+      "hasVerifiedComparableDescriptor": false,
+      "sourceSpecificSensoryReviewComplete": false,
+      "promotedToHarmonyPairing": false,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false,
+      "methodSeparation": {
+        "status": "primary_full_text_method_outcome_review",
+        "methods": [
+          {
+            "kind": "ranking_preference_and_multiple_comparison",
+            "panelists": 30,
+            "endpoint": "aparência; odor; sabor; textura; conjunto de atributos",
+            "outcomeVerifiedInCatalog": true
+          }
+        ],
+        "experimentalDesign": {
+          "kind": "ranking_preference_and_multiple_comparison",
+          "panelists": 30,
+          "panelPopulation": "provadores recrutados por questionário; não alegar representatividade populacional",
+          "replicatedBatchesPerTreatment": 4,
+          "samplingDaysSensory": [
+            12,
+            18,
+            24,
+            30
+          ],
+          "outcomes": [
+            "aparência",
+            "odor",
+            "sabor",
+            "textura",
+            "conjunto de atributos"
+          ],
+          "statisticalTest": "qui-quadrado para comparação por tempo de maturação",
+          "experimentalMatrix": "salame colonial suíno fermentado e maturado",
+          "independentConsumerPopulationSample": false
+        },
+        "description": "Preferência ordenada não equivale à intensidade descritiva. Nos tempos iniciais, controle recebeu mais preferência em alguns atributos; aos 30 dias sem diferenças sensoriais entre tratamentos. Quatro lotes/tto não equivalem a independência de avaliações repetidas no tempo.",
+        "studyContext": "salame colonial suíno fermentado e maturado",
+        "sourceLocator": "Materials and Methods > Preparation of salamis, Sensory analysis, Statistical analysis; Results > Table 2",
+        "sourceUrl": "https://www.scielo.br/j/cr/a/7VGfdcrw44mvr7DNYvXHRRQ/?lang=en",
+        "reviewBasis": "primary_publisher_html_methods_and_results_reopened_2026-12-02",
+        "hedonicConsumerInference": false,
+        "descriptiveNotHedonic": false,
+        "synergyConfirmed": false,
+        "foodSafetyClaimValidated": false,
+        "curingWarning": "Controle contém sal de cura; tratamento com alecrim ainda usa sal de cura reduzido; tratamento alecrim+aipo utiliza extratos com nitrato/nitrito. Não classificar como cura sem nitrito/nitrato."
+      }
+    },
+    {
+      "sourceId": "BR-BORTOLOTTO-2018",
+      "origin": "Brazil",
+      "year": 2018,
+      "evidenceTypeRecorded": "process_matrix_confounder",
+      "scientificRole": "matrix_process_context_not_spice_causality",
+      "panelAndOutcomeClass": "hedonic_or_consumer_recruitment_needs_audit",
+      "studyMatrix": "linguiça suína fresca experimental refrigerada",
+      "formsAsRecorded": [],
+      "brazilianFormAsRecorded": "óleo essencial de alho + isotiocianato de alila (substância isolada, não mostarda de cozinha)",
+      "ingredientNames": [
+        "Alho"
+      ],
+      "sourceVerification": "abstract_and_pdf_opened",
+      "independentExperimentalReplication": null,
+      "derivedFromSameStudy": null,
+      "usableForCrossStudyQuantitativeScoring": false,
+      "hasVerifiedComparableDescriptor": false,
+      "sourceSpecificSensoryReviewComplete": false,
+      "promotedToHarmonyPairing": false,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false,
+      "methodSeparation": {
+        "status": "requires_article_specific_method_extraction",
+        "methods": [],
+        "description": "O método resumido não estabelece classe e independência de desfechos; texto integral e tabelas devem ser conferidos.",
+        "reviewBasis": "existing_registry_only",
+        "hedonicConsumerInference": false,
+        "descriptiveNotHedonic": false,
+        "synergyConfirmed": false
+      }
+    },
+    {
+      "sourceId": "BR-MATOS-2015",
+      "origin": "Brazil",
+      "year": 2015,
+      "evidenceTypeRecorded": "process_matrix_confounder",
+      "scientificRole": "matrix_process_context_not_spice_causality",
+      "panelAndOutcomeClass": "hedonic_or_consumer_recruitment_needs_audit",
+      "studyMatrix": "salsicha cozida de carne de frango",
+      "formsAsRecorded": [],
+      "brazilianFormAsRecorded": "alho desidratado e cebola in natura presentes nas formulações, mas não randomizados como fatores individuais",
+      "ingredientNames": [
+        "Alho seco",
+        "Cebola"
+      ],
+      "sourceVerification": "full_html_sensory_section_checked",
+      "independentExperimentalReplication": null,
+      "derivedFromSameStudy": null,
+      "usableForCrossStudyQuantitativeScoring": false,
+      "hasVerifiedComparableDescriptor": false,
+      "sourceSpecificSensoryReviewComplete": false,
+      "promotedToHarmonyPairing": false,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false,
+      "methodSeparation": {
+        "status": "primary_full_text_method_outcome_review",
+        "methods": [
+          {
+            "kind": "untrained_panel_hedonic_acceptance",
+            "panelists": 60,
+            "endpoint": "sabor; textura; cor; aroma; aceitação global",
+            "outcomeVerifiedInCatalog": true
+          }
+        ],
+        "experimentalDesign": {
+          "kind": "untrained_panel_hedonic_acceptance",
+          "panelists": 60,
+          "panelPopulation": "avaliadores não treinados; amostra do experimento sem demonstração de representatividade nacional",
+          "outcomes": [
+            "sabor",
+            "textura",
+            "cor",
+            "aroma",
+            "aceitação global"
+          ],
+          "experimentalMatrix": "salsicha tipo frankfurter de carne de frango, cozida",
+          "treatments": [
+            "vitamina C livre",
+            "vitamina C encapsulada por spray chilling",
+            "controle sem vitamina C"
+          ],
+          "independentConsumerPopulationSample": false
+        },
+        "description": "O ensaio compara apresentações da vitamina C. Alho desidratado e cebola permaneceram ingredientes de base sem contraste isolado; a ausência de diferença significativa entre tratamentos não é evidência de harmonização do alho ou cebola.",
+        "studyContext": "salsicha tipo frankfurter de carne de frango, cozida",
+        "sourceLocator": "Resumo e seção 2 (análise sensorial) e resultados/conclusão; texto HTML SciELO",
+        "sourceUrl": "https://www.scielo.br/j/bjft/a/Yqn5HbrtK7zSVwFfQH85Vhw/?lang=pt",
+        "reviewBasis": "primary_publisher_html_methods_and_results_reopened_2026-12-02",
+        "hedonicConsumerInference": true,
+        "descriptiveNotHedonic": false,
+        "synergyConfirmed": false,
+        "foodSafetyClaimValidated": false,
+        "curingWarning": "Não valida segurança de salsicha fora das condições do estudo, nem dose de especiarias, nem substituição de agentes de cura."
+      }
+    },
+    {
+      "sourceId": "BR-CAPSICUM-BACCATUM-2022",
+      "origin": "Brazil",
+      "year": 2022,
+      "evidenceTypeRecorded": "experimental_sensory_comparison",
+      "scientificRole": "sensory_comparison_requires_method_specific_review",
+      "panelAndOutcomeClass": "mixed_or_ambiguous_verify_each_outcome",
+      "studyMatrix": "linguiças suínas frescais e defumadas experimentais",
+      "formsAsRecorded": [],
+      "brazilianFormAsRecorded": "extrato aquoso dos frutos de Capsicum baccatum var. pendulum, não pimenta calabresa em flocos",
+      "ingredientNames": [],
+      "sourceVerification": "full_html_and_table_checked",
+      "independentExperimentalReplication": null,
+      "derivedFromSameStudy": null,
+      "usableForCrossStudyQuantitativeScoring": false,
+      "hasVerifiedComparableDescriptor": false,
+      "sourceSpecificSensoryReviewComplete": false,
+      "promotedToHarmonyPairing": false,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false,
+      "methodSeparation": {
+        "status": "manual_source_record_review_with_explicit_outcome_split",
+        "methods": [
+          {
+            "kind": "consumer_hedonic",
+            "panelists": 51,
+            "endpoint": "consumer_hedonic_acceptance",
+            "outcomeVerifiedInCatalog": true
+          }
+        ],
+        "description": "51 consumidores não treinados recrutados na UENF; não generalizar às populações brasileiras e não confundir Capsicum baccatum var. pendulum com pimenta-calabresa comercial em flocos.",
+        "reviewBasis": "recorded_methods_only",
+        "studyContext": "linguiça suína fresca e defumada",
+        "hedonicConsumerInference": true,
+        "descriptiveNotHedonic": false,
+        "synergyConfirmed": false
+      }
+    },
+    {
+      "sourceId": "BR-CLEAN-LABEL-LINGUICA-2024",
+      "origin": "Brazil",
+      "year": 2024,
+      "evidenceTypeRecorded": "experimental_sensory_comparison",
+      "scientificRole": "sensory_comparison_requires_method_specific_review",
+      "panelAndOutcomeClass": "panel_method_not_resolved",
+      "studyMatrix": "linguiça suína frescal refrigerada; indústria no Paraná",
+      "formsAsRecorded": [],
+      "brazilianFormAsRecorded": "extrato fermentado de aipo com nitrito; extrato/resina de alecrim com curry; alho e pimenta-do-reino na formulação de base",
+      "ingredientNames": [
+        "Alecrim",
+        "Alho",
+        "Pimenta-do-reino"
+      ],
+      "sourceVerification": "full_html_methods_checked",
+      "independentExperimentalReplication": null,
+      "derivedFromSameStudy": null,
+      "usableForCrossStudyQuantitativeScoring": false,
+      "hasVerifiedComparableDescriptor": false,
+      "sourceSpecificSensoryReviewComplete": false,
+      "promotedToHarmonyPairing": false,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false,
+      "methodSeparation": {
+        "status": "requires_article_specific_method_extraction",
+        "methods": [],
+        "description": "O método resumido não estabelece classe e independência de desfechos; texto integral e tabelas devem ser conferidos.",
+        "reviewBasis": "existing_registry_only",
+        "hedonicConsumerInference": false,
+        "descriptiveNotHedonic": false,
+        "synergyConfirmed": false
+      }
+    },
+    {
+      "sourceId": "BR-NATURAL-COLORANTS-2021",
+      "origin": "Brazil",
+      "year": 2021,
+      "evidenceTypeRecorded": "process_matrix_confounder",
+      "scientificRole": "matrix_process_context_not_spice_causality",
+      "panelAndOutcomeClass": "hedonic_or_consumer_recruitment_needs_audit",
+      "studyMatrix": "linguiça suína congelada, submetida a cocção para análise sensorial",
+      "formsAsRecorded": [],
+      "brazilianFormAsRecorded": "alho natural e pimenta-branca constantes em todos os tratamentos; fatores experimentais: corantes e nitrito",
+      "ingredientNames": [
+        "Pimenta-branca"
+      ],
+      "sourceVerification": "full_html_methods_checked",
+      "independentExperimentalReplication": null,
+      "derivedFromSameStudy": null,
+      "usableForCrossStudyQuantitativeScoring": false,
+      "hasVerifiedComparableDescriptor": false,
+      "sourceSpecificSensoryReviewComplete": false,
+      "promotedToHarmonyPairing": false,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false,
+      "methodSeparation": {
+        "status": "manual_source_record_review_with_explicit_outcome_split",
+        "methods": [
+          {
+            "kind": "consumer_hedonic",
+            "panelists": 80,
+            "endpoint": "consumer_hedonic_acceptance",
+            "outcomeVerifiedInCatalog": true
+          }
+        ],
+        "description": "80 consumidores avaliaram aceitação de tratamentos de coloração/extração; não isolam efeito de pimenta-branca nem autorizam retirar agentes de cura.",
+        "reviewBasis": "recorded_methods_only",
+        "studyContext": "embutido suíno com corantes naturais",
+        "hedonicConsumerInference": true,
+        "descriptiveNotHedonic": false,
+        "synergyConfirmed": false
+      }
+    },
+    {
+      "sourceId": "BR-ALMEIDA-2024-VOLATILES",
+      "origin": "Brazil",
+      "year": 2024,
+      "evidenceTypeRecorded": "process_matrix_confounder",
+      "scientificRole": "matrix_process_context_not_spice_causality",
+      "panelAndOutcomeClass": "hedonic_or_consumer_recruitment_needs_audit",
+      "studyMatrix": "salame tipo italiano fermentado, seis tratamentos de sais cloretos",
+      "formsAsRecorded": [],
+      "brazilianFormAsRecorded": "substituição parcial de NaCl por KCl e CaCl2; especiarias não isoladas como fatores",
+      "ingredientNames": [],
+      "sourceVerification": "publisher_html_full_text_checked",
+      "independentExperimentalReplication": null,
+      "derivedFromSameStudy": null,
+      "usableForCrossStudyQuantitativeScoring": false,
+      "hasVerifiedComparableDescriptor": false,
+      "sourceSpecificSensoryReviewComplete": false,
+      "promotedToHarmonyPairing": false,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false,
+      "methodSeparation": {
+        "status": "requires_article_specific_method_extraction",
+        "methods": [],
+        "description": "O método resumido não estabelece classe e independência de desfechos; texto integral e tabelas devem ser conferidos.",
+        "reviewBasis": "existing_registry_only",
+        "hedonicConsumerInference": false,
+        "descriptiveNotHedonic": false,
+        "synergyConfirmed": false
+      }
+    },
+    {
+      "sourceId": "BR-MARANGONI-MOURA-2011-ANTIOX",
+      "origin": "Brazil",
+      "year": 2011,
+      "evidenceTypeRecorded": "experimental_sensory_comparison",
+      "scientificRole": "sensory_comparison_requires_method_specific_review",
+      "panelAndOutcomeClass": "panel_method_not_resolved",
+      "studyMatrix": "salame tipo italiano; mesmo grupo de pesquisa e série de tratamentos do estudo ADQ",
+      "formsAsRecorded": [],
+      "brazilianFormAsRecorded": "óleo essencial de Coriandrum sativum, controle e BHT",
+      "ingredientNames": [
+        "Coentro"
+      ],
+      "sourceVerification": "publisher_full_text_methods_and_results_checked",
+      "independentExperimentalReplication": false,
+      "derivedFromSameStudy": "BR-MARANGONI-MOURA-2011",
+      "usableForCrossStudyQuantitativeScoring": false,
+      "hasVerifiedComparableDescriptor": false,
+      "sourceSpecificSensoryReviewComplete": false,
+      "promotedToHarmonyPairing": false,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false,
+      "methodSeparation": {
+        "status": "manual_source_record_review_with_explicit_outcome_split",
+        "methods": [
+          {
+            "kind": "instrumental_oxidation_with_limited_sensory",
+            "panelists": null,
+            "endpoint": "peroxide_and_TBARS_primary",
+            "outcomeVerifiedInCatalog": true
+          }
+        ],
+        "description": "Publicação relacionada aos mesmos tratamentos da ADQ, sem replicação independente; oxidação lipídica não é avaliação hedônica ou segurança.",
+        "reviewBasis": "primary_full_text_methods_results",
+        "studyContext": "salame tipo italiano; coentro T2, BHT T3",
+        "hedonicConsumerInference": false,
+        "descriptiveNotHedonic": false,
+        "synergyConfirmed": false
+      }
+    },
+    {
+      "sourceId": "BR-SILVEIRA-2012-EO",
+      "origin": "Brazil",
+      "year": 2012,
+      "evidenceTypeRecorded": "in_vitro_antimicrobial_not_meat",
+      "scientificRole": "laboratory_antimicrobial_not_meat_or_sensory",
+      "panelAndOutcomeClass": "not_reported",
+      "studyMatrix": "ensaios microbiológicos in vitro; não testou produto cárneo nesta publicação",
+      "formsAsRecorded": [],
+      "brazilianFormAsRecorded": "óleos essenciais de folhas de louro e canela, entre outros, extraídos de ervas cultivadas no Sul do Brasil",
+      "ingredientNames": [
+        "Louro",
+        "Canela"
+      ],
+      "sourceVerification": "scielo_html_abstract_and_methods_checked",
+      "independentExperimentalReplication": null,
+      "derivedFromSameStudy": null,
+      "usableForCrossStudyQuantitativeScoring": false,
+      "hasVerifiedComparableDescriptor": false,
+      "sourceSpecificSensoryReviewComplete": false,
+      "promotedToHarmonyPairing": false,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false,
+      "methodSeparation": {
+        "status": "requires_article_specific_method_extraction",
+        "methods": [],
+        "description": "O método resumido não estabelece classe e independência de desfechos; texto integral e tabelas devem ser conferidos.",
+        "reviewBasis": "existing_registry_only",
+        "hedonicConsumerInference": false,
+        "descriptiveNotHedonic": false,
+        "synergyConfirmed": false
+      }
+    },
+    {
+      "sourceId": "INT-WOJCIAK-DOLATOWSKI-2016",
+      "origin": "international",
+      "year": 2016,
+      "evidenceTypeRecorded": "experimental_sensory_comparison",
+      "scientificRole": "sensory_comparison_requires_method_specific_review",
+      "panelAndOutcomeClass": "panel_method_not_resolved",
+      "studyMatrix": "embutido fermentado modelo",
+      "formsAsRecorded": [
+        {
+          "catalogName": "Mostarda em semente",
+          "studiedForm": "extrato etanólico de sementes secas",
+          "matchingCommercialForm": false
+        },
+        {
+          "catalogName": "Zimbro",
+          "studiedForm": "extrato de gálbulos secos",
+          "matchingCommercialForm": false
+        },
+        {
+          "catalogName": "Alecrim",
+          "studiedForm": "extrato de folhas secas",
+          "matchingCommercialForm": false
+        }
+      ],
+      "brazilianFormAsRecorded": null,
+      "ingredientNames": [
+        "Mostarda em semente",
+        "Zimbro",
+        "Alecrim"
+      ],
+      "sourceVerification": "abstract_or_metadata_or_incomplete",
+      "independentExperimentalReplication": null,
+      "derivedFromSameStudy": null,
+      "usableForCrossStudyQuantitativeScoring": false,
+      "hasVerifiedComparableDescriptor": false,
+      "sourceSpecificSensoryReviewComplete": false,
+      "promotedToHarmonyPairing": false,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false,
+      "methodSeparation": {
+        "status": "requires_article_specific_method_extraction",
+        "methods": [],
+        "description": "O método resumido não estabelece classe e independência de desfechos; texto integral e tabelas devem ser conferidos.",
+        "reviewBasis": "existing_registry_only",
+        "hedonicConsumerInference": false,
+        "descriptiveNotHedonic": false,
+        "synergyConfirmed": false
+      }
+    },
+    {
+      "sourceId": "INT-GOK-CAGLAR-TOMAR-2021",
+      "origin": "international",
+      "year": 2021,
+      "evidenceTypeRecorded": "chemical_characterization_only",
+      "scientificRole": "chemistry_or_technology_not_direct_sensory",
+      "panelAndOutcomeClass": "not_reported",
+      "studyMatrix": "sementes de mostarda moídas; sem produto cárneo",
+      "formsAsRecorded": [
+        {
+          "catalogName": "Mostarda em semente",
+          "studiedForm": "sementes moídas, autoclavadas ou não",
+          "matchingCommercialForm": null
+        }
+      ],
+      "brazilianFormAsRecorded": null,
+      "ingredientNames": [
+        "Mostarda em semente"
+      ],
+      "sourceVerification": "abstract_or_metadata_or_incomplete",
+      "independentExperimentalReplication": null,
+      "derivedFromSameStudy": null,
+      "usableForCrossStudyQuantitativeScoring": false,
+      "hasVerifiedComparableDescriptor": false,
+      "sourceSpecificSensoryReviewComplete": false,
+      "promotedToHarmonyPairing": false,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false,
+      "methodSeparation": {
+        "status": "requires_article_specific_method_extraction",
+        "methods": [],
+        "description": "O método resumido não estabelece classe e independência de desfechos; texto integral e tabelas devem ser conferidos.",
+        "reviewBasis": "existing_registry_only",
+        "hedonicConsumerInference": false,
+        "descriptiveNotHedonic": false,
+        "synergyConfirmed": false
+      }
+    },
+    {
+      "sourceId": "INT-MUSTARD-DEODORIZED-2013",
+      "origin": "international",
+      "year": 2013,
+      "evidenceTypeRecorded": "experimental_sensory_comparison",
+      "scientificRole": "sensory_comparison_requires_method_specific_review",
+      "panelAndOutcomeClass": "hedonic_or_consumer_recruitment_needs_audit",
+      "studyMatrix": "embutido seco fermentado",
+      "formsAsRecorded": [
+        {
+          "catalogName": "Mostarda em semente",
+          "studiedForm": "mostarda amarela moída e desodorizada",
+          "matchingCommercialForm": false
+        }
+      ],
+      "brazilianFormAsRecorded": null,
+      "ingredientNames": [
+        "Mostarda em semente"
+      ],
+      "sourceVerification": "abstract_or_metadata_or_incomplete",
+      "independentExperimentalReplication": null,
+      "derivedFromSameStudy": null,
+      "usableForCrossStudyQuantitativeScoring": false,
+      "hasVerifiedComparableDescriptor": false,
+      "sourceSpecificSensoryReviewComplete": false,
+      "promotedToHarmonyPairing": false,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false,
+      "methodSeparation": {
+        "status": "requires_article_specific_method_extraction",
+        "methods": [],
+        "description": "O método resumido não estabelece classe e independência de desfechos; texto integral e tabelas devem ser conferidos.",
+        "reviewBasis": "existing_registry_only",
+        "hedonicConsumerInference": false,
+        "descriptiveNotHedonic": false,
+        "synergyConfirmed": false
+      }
+    },
+    {
+      "sourceId": "INT-FENUGREEK-EMULSION-2022",
+      "origin": "international",
+      "year": 2022,
+      "evidenceTypeRecorded": "chemical_characterization_only",
+      "scientificRole": "chemistry_or_technology_not_direct_sensory",
+      "panelAndOutcomeClass": "not_reported",
+      "studyMatrix": "sistema de emulsão de carne com azeite",
+      "formsAsRecorded": [
+        {
+          "catalogName": "Feno-grego",
+          "studiedForm": "pó de sementes",
+          "matchingCommercialForm": null
+        }
+      ],
+      "brazilianFormAsRecorded": null,
+      "ingredientNames": [
+        "Feno-grego"
+      ],
+      "sourceVerification": "abstract_or_metadata_or_incomplete",
+      "independentExperimentalReplication": null,
+      "derivedFromSameStudy": null,
+      "usableForCrossStudyQuantitativeScoring": false,
+      "hasVerifiedComparableDescriptor": false,
+      "sourceSpecificSensoryReviewComplete": false,
+      "promotedToHarmonyPairing": false,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false,
+      "methodSeparation": {
+        "status": "manual_source_record_review_with_explicit_outcome_split",
+        "methods": [
+          {
+            "kind": "physicochemical_instrumental",
+            "panelists": null,
+            "endpoint": "emulsion_physicochemical_texture_color",
+            "outcomeVerifiedInCatalog": true
+          }
+        ],
+        "description": "Sem teste hedônico registrado; não descrever como aceitação de basturma.",
+        "reviewBasis": "abstract_bibliographic",
+        "studyContext": "emulsão cárnea com azeite e pó de feno-grego",
+        "hedonicConsumerInference": false,
+        "descriptiveNotHedonic": false,
+        "synergyConfirmed": false
+      }
+    },
+    {
+      "sourceId": "INT-PAPRIKA-CHORIZO-2019",
+      "origin": "international",
+      "year": 2019,
+      "evidenceTypeRecorded": "experimental_sensory_comparison",
+      "scientificRole": "sensory_comparison_requires_method_specific_review",
+      "panelAndOutcomeClass": "hedonic_or_consumer_recruitment_needs_audit",
+      "studyMatrix": "chorizo ibérico",
+      "formsAsRecorded": [
+        {
+          "catalogName": "Páprica defumada",
+          "studiedForm": "páprica defumada versus tipos secos ao forno/sol",
+          "matchingCommercialForm": null
+        },
+        {
+          "catalogName": "Páprica doce",
+          "studiedForm": "tipo de páprica e processo de secagem diferenciados, mas doçura não confirmada",
+          "matchingCommercialForm": false
+        }
+      ],
+      "brazilianFormAsRecorded": null,
+      "ingredientNames": [
+        "Páprica defumada",
+        "Páprica doce"
+      ],
+      "sourceVerification": "full_text_or_manuscript_available",
+      "independentExperimentalReplication": null,
+      "derivedFromSameStudy": null,
+      "usableForCrossStudyQuantitativeScoring": false,
+      "hasVerifiedComparableDescriptor": false,
+      "sourceSpecificSensoryReviewComplete": false,
+      "promotedToHarmonyPairing": false,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false,
+      "methodSeparation": {
+        "status": "requires_article_specific_method_extraction",
+        "methods": [],
+        "description": "O método resumido não estabelece classe e independência de desfechos; texto integral e tabelas devem ser conferidos.",
+        "reviewBasis": "existing_registry_only",
+        "hedonicConsumerInference": false,
+        "descriptiveNotHedonic": false,
+        "synergyConfirmed": false
+      }
+    },
+    {
+      "sourceId": "INT-ORANGE-REDUCING-2025",
+      "origin": "international",
+      "year": 2025,
+      "evidenceTypeRecorded": "chemical_characterization_only",
+      "scientificRole": "chemistry_or_technology_not_direct_sensory",
+      "panelAndOutcomeClass": "not_reported",
+      "studyMatrix": "linguiça suína curada com pó vegetal pré-convertido fornecedor de nitrito",
+      "formsAsRecorded": [
+        {
+          "catalogName": "Casca de laranja",
+          "studiedForm": "pó de extrato de casca, não casca culinária",
+          "matchingCommercialForm": false
+        }
+      ],
+      "brazilianFormAsRecorded": null,
+      "ingredientNames": [
+        "Casca de laranja"
+      ],
+      "sourceVerification": "full_text_or_manuscript_available",
+      "independentExperimentalReplication": null,
+      "derivedFromSameStudy": null,
+      "usableForCrossStudyQuantitativeScoring": false,
+      "hasVerifiedComparableDescriptor": false,
+      "sourceSpecificSensoryReviewComplete": false,
+      "promotedToHarmonyPairing": false,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false,
+      "methodSeparation": {
+        "status": "requires_article_specific_method_extraction",
+        "methods": [],
+        "description": "O método resumido não estabelece classe e independência de desfechos; texto integral e tabelas devem ser conferidos.",
+        "reviewBasis": "existing_registry_only",
+        "hedonicConsumerInference": false,
+        "descriptiveNotHedonic": false,
+        "synergyConfirmed": false
+      }
+    },
+    {
+      "sourceId": "INT-SUSTAINABLE-SALAMI-2023",
+      "origin": "international",
+      "year": 2023,
+      "evidenceTypeRecorded": "experimental_sensory_comparison",
+      "scientificRole": "sensory_comparison_requires_method_specific_review",
+      "panelAndOutcomeClass": "mixed_or_ambiguous_verify_each_outcome",
+      "studyMatrix": "salame cacciatore com javali e suíno em proporções distintas",
+      "formsAsRecorded": [
+        {
+          "catalogName": "Erva-doce",
+          "studiedForm": "sementes de erva-doce em mistura com pimenta picante",
+          "matchingCommercialForm": null
+        },
+        {
+          "catalogName": "Pimenta-do-reino",
+          "studiedForm": "pimenta-preta em formulações comparativas",
+          "matchingCommercialForm": null
+        },
+        {
+          "catalogName": "Alho fresco",
+          "studiedForm": "dentes de alho macerados em vinho, não alho fresco diretamente adicionado",
+          "matchingCommercialForm": false
+        }
+      ],
+      "brazilianFormAsRecorded": null,
+      "ingredientNames": [
+        "Erva-doce",
+        "Pimenta-do-reino",
+        "Alho fresco"
+      ],
+      "sourceVerification": "full_text_or_manuscript_available",
+      "independentExperimentalReplication": null,
+      "derivedFromSameStudy": null,
+      "usableForCrossStudyQuantitativeScoring": false,
+      "hasVerifiedComparableDescriptor": false,
+      "sourceSpecificSensoryReviewComplete": false,
+      "promotedToHarmonyPairing": false,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false,
+      "methodSeparation": {
+        "status": "manual_source_record_review_with_explicit_outcome_split",
+        "methods": [
+          {
+            "kind": "trained_descriptive",
+            "panelists": 10,
+            "endpoint": "descriptive_attribute_intensity",
+            "outcomeVerifiedInCatalog": true
+          },
+          {
+            "kind": "consumer_hedonic",
+            "panelists": 78,
+            "endpoint": "consumer_acceptance",
+            "outcomeVerifiedInCatalog": true
+          }
+        ],
+        "description": "O mesmo artigo contém métodos distintos; hedônica não é equivalente a painel descritivo; nitrito adicionado nas formulações.",
+        "reviewBasis": "publisher_full_text",
+        "studyContext": "salame com javali/suíno, dez formulações e três repetições",
+        "hedonicConsumerInference": true,
+        "descriptiveNotHedonic": true,
+        "synergyConfirmed": false
+      }
+    },
+    {
+      "sourceId": "INT-KOREAN-SEASONINGS-2016",
+      "origin": "international",
+      "year": 2016,
+      "evidenceTypeRecorded": "experimental_sensory_comparison",
+      "scientificRole": "sensory_comparison_requires_method_specific_review",
+      "panelAndOutcomeClass": "hedonic_or_consumer_recruitment_needs_audit",
+      "studyMatrix": "embutido fermentado modelo em seis tratamentos",
+      "formsAsRecorded": [
+        {
+          "catalogName": "Alho fresco",
+          "studiedForm": "alho fresco moído (tabela de tratamentos)",
+          "matchingCommercialForm": null
+        },
+        {
+          "catalogName": "Pimenta-calabresa",
+          "studiedForm": "pimentas verdes/vermelhas de ardência média/alta moídas; não flocos de calabresa",
+          "matchingCommercialForm": false
+        }
+      ],
+      "brazilianFormAsRecorded": null,
+      "ingredientNames": [
+        "Alho fresco",
+        "Pimenta-calabresa"
+      ],
+      "sourceVerification": "full_text_or_manuscript_available",
+      "independentExperimentalReplication": null,
+      "derivedFromSameStudy": null,
+      "usableForCrossStudyQuantitativeScoring": false,
+      "hasVerifiedComparableDescriptor": false,
+      "sourceSpecificSensoryReviewComplete": false,
+      "promotedToHarmonyPairing": false,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false,
+      "methodSeparation": {
+        "status": "requires_article_specific_method_extraction",
+        "methods": [],
+        "description": "O método resumido não estabelece classe e independência de desfechos; texto integral e tabelas devem ser conferidos.",
+        "reviewBasis": "existing_registry_only",
+        "hedonicConsumerInference": false,
+        "descriptiveNotHedonic": false,
+        "synergyConfirmed": false
+      }
+    },
+    {
+      "sourceId": "INT-GALICIAN-CHORIZO-2025",
+      "origin": "international",
+      "year": 2025,
+      "evidenceTypeRecorded": "experimental_sensory_comparison",
+      "scientificRole": "sensory_comparison_requires_method_specific_review",
+      "panelAndOutcomeClass": "trained_or_descriptive_not_consumer_representative",
+      "studyMatrix": "chouriço galego fermentado/maturado",
+      "formsAsRecorded": [
+        {
+          "catalogName": "Páprica doce",
+          "studiedForm": "fruto maduro desidratado/moído, base constante",
+          "matchingCommercialForm": true
+        },
+        {
+          "catalogName": "Alho",
+          "studiedForm": "dentes frescos finamente picados",
+          "matchingCommercialForm": true
+        },
+        {
+          "catalogName": "Alho fresco",
+          "studiedForm": "dentes frescos finamente picados",
+          "matchingCommercialForm": true
+        },
+        {
+          "catalogName": "Orégano",
+          "studiedForm": "material desidratado, sem especificação adicional de folha/caule no lote",
+          "matchingCommercialForm": true
+        },
+        {
+          "catalogName": "Pimenta-calabresa",
+          "studiedForm": "páprica picante em pó, NÃO flocos de pimenta-calabresa",
+          "matchingCommercialForm": false
+        }
+      ],
+      "brazilianFormAsRecorded": null,
+      "ingredientNames": [
+        "Páprica doce",
+        "Alho",
+        "Alho fresco",
+        "Orégano",
+        "Pimenta-calabresa"
+      ],
+      "sourceVerification": "full_text_or_manuscript_available",
+      "independentExperimentalReplication": null,
+      "derivedFromSameStudy": null,
+      "usableForCrossStudyQuantitativeScoring": false,
+      "hasVerifiedComparableDescriptor": false,
+      "sourceSpecificSensoryReviewComplete": false,
+      "promotedToHarmonyPairing": false,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false,
+      "methodSeparation": {
+        "status": "manual_source_record_review_with_explicit_outcome_split",
+        "methods": [
+          {
+            "kind": "trained_sensory",
+            "panelists": 15,
+            "endpoint": "attribute_intensity_and_quality",
+            "outcomeVerifiedInCatalog": true
+          }
+        ],
+        "description": "Julgadores treinados, escala 0–9 e 8 atributos; pontuações de qualidade não são aceitação populacional. Cinco células de oito no fatorial impedem estimar todas as interações.",
+        "reviewBasis": "user_uploaded_primary_pdf",
+        "studyContext": "chouriço suíno maturado; alho fresco vs páprica picante em pó vs orégano seco",
+        "hedonicConsumerInference": false,
+        "descriptiveNotHedonic": false,
+        "synergyConfirmed": false
+      }
+    },
+    {
+      "sourceId": "INT-TURKISH-BAY-SUCUK-2024",
+      "origin": "international",
+      "year": 2024,
+      "evidenceTypeRecorded": "experimental_sensory_comparison",
+      "scientificRole": "sensory_comparison_requires_method_specific_review",
+      "panelAndOutcomeClass": "panel_method_not_resolved",
+      "studyMatrix": "sucuk fermentado bovino",
+      "formsAsRecorded": [
+        {
+          "catalogName": "Louro",
+          "studiedForm": "extratos aquosos/etanólicos concentrados de folhas secas",
+          "matchingCommercialForm": false
+        }
+      ],
+      "brazilianFormAsRecorded": null,
+      "ingredientNames": [
+        "Louro"
+      ],
+      "sourceVerification": "full_text_or_manuscript_available",
+      "independentExperimentalReplication": null,
+      "derivedFromSameStudy": null,
+      "usableForCrossStudyQuantitativeScoring": false,
+      "hasVerifiedComparableDescriptor": false,
+      "sourceSpecificSensoryReviewComplete": false,
+      "promotedToHarmonyPairing": false,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false,
+      "methodSeparation": {
+        "status": "requires_article_specific_method_extraction",
+        "methods": [],
+        "description": "O método resumido não estabelece classe e independência de desfechos; texto integral e tabelas devem ser conferidos.",
+        "reviewBasis": "existing_registry_only",
+        "hedonicConsumerInference": false,
+        "descriptiveNotHedonic": false,
+        "synergyConfirmed": false
+      }
+    },
+    {
+      "sourceId": "INT-GERMAN-COOKED-SPICES-2020",
+      "origin": "international",
+      "year": 2020,
+      "evidenceTypeRecorded": "experimental_sensory_comparison",
+      "scientificRole": "sensory_comparison_requires_method_specific_review",
+      "panelAndOutcomeClass": "panel_method_not_resolved",
+      "studyMatrix": "linguiças suínas cozidas a 78 °C",
+      "formsAsRecorded": [
+        {
+          "catalogName": "Cominho",
+          "studiedForm": "condimento moído seco, em misturas com mostarda-preta e cebola ou pimenta-preta e levístico",
+          "matchingCommercialForm": null
+        },
+        {
+          "catalogName": "Mostarda",
+          "studiedForm": "condimento moído seco em mistura com cebola e cominho",
+          "matchingCommercialForm": null
+        },
+        {
+          "catalogName": "Pimenta-do-reino",
+          "studiedForm": "pimenta moída em misturas com melissa e salsa ou cominho e levístico",
+          "matchingCommercialForm": null
+        },
+        {
+          "catalogName": "Cebola",
+          "studiedForm": "cebola desidratada moída",
+          "matchingCommercialForm": null
+        }
+      ],
+      "brazilianFormAsRecorded": null,
+      "ingredientNames": [
+        "Cominho",
+        "Mostarda",
+        "Pimenta-do-reino",
+        "Cebola"
+      ],
+      "sourceVerification": "abstract_or_metadata_or_incomplete",
+      "independentExperimentalReplication": null,
+      "derivedFromSameStudy": null,
+      "usableForCrossStudyQuantitativeScoring": false,
+      "hasVerifiedComparableDescriptor": false,
+      "sourceSpecificSensoryReviewComplete": false,
+      "promotedToHarmonyPairing": false,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false,
+      "methodSeparation": {
+        "status": "requires_article_specific_method_extraction",
+        "methods": [],
+        "description": "O método resumido não estabelece classe e independência de desfechos; texto integral e tabelas devem ser conferidos.",
+        "reviewBasis": "existing_registry_only",
+        "hedonicConsumerInference": false,
+        "descriptiveNotHedonic": false,
+        "synergyConfirmed": false
+      }
+    },
+    {
+      "sourceId": "INT-NUTMEG-COOKED-2015",
+      "origin": "international",
+      "year": 2015,
+      "evidenceTypeRecorded": "experimental_sensory_comparison",
+      "scientificRole": "sensory_comparison_requires_method_specific_review",
+      "panelAndOutcomeClass": "panel_method_not_resolved",
+      "studyMatrix": "linguiça cozida refrigerada",
+      "formsAsRecorded": [
+        {
+          "catalogName": "Noz-moscada",
+          "studiedForm": "óleo essencial, não noz-moscada ralada/pó",
+          "matchingCommercialForm": false
+        }
+      ],
+      "brazilianFormAsRecorded": null,
+      "ingredientNames": [
+        "Noz-moscada"
+      ],
+      "sourceVerification": "abstract_or_metadata_or_incomplete",
+      "independentExperimentalReplication": null,
+      "derivedFromSameStudy": null,
+      "usableForCrossStudyQuantitativeScoring": false,
+      "hasVerifiedComparableDescriptor": false,
+      "sourceSpecificSensoryReviewComplete": false,
+      "promotedToHarmonyPairing": false,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false,
+      "methodSeparation": {
+        "status": "requires_article_specific_method_extraction",
+        "methods": [],
+        "description": "O método resumido não estabelece classe e independência de desfechos; texto integral e tabelas devem ser conferidos.",
+        "reviewBasis": "existing_registry_only",
+        "hedonicConsumerInference": false,
+        "descriptiveNotHedonic": false,
+        "synergyConfirmed": false
+      }
+    },
+    {
+      "sourceId": "INT-IRAN-ANISE-CHICKEN-2021",
+      "origin": "international",
+      "year": 2021,
+      "evidenceTypeRecorded": "experimental_sensory_comparison",
+      "scientificRole": "sensory_comparison_requires_method_specific_review",
+      "panelAndOutcomeClass": "panel_method_not_resolved",
+      "studyMatrix": "filés de frango refrigerados em filmes ativos de gelatina",
+      "formsAsRecorded": [
+        {
+          "catalogName": "Anis",
+          "studiedForm": "óleo essencial de fruto incorporado ao filme de gelatina; não fruto seco adicionado diretamente",
+          "matchingCommercialForm": false
+        }
+      ],
+      "brazilianFormAsRecorded": null,
+      "ingredientNames": [
+        "Anis"
+      ],
+      "sourceVerification": "abstract_or_metadata_or_incomplete",
+      "independentExperimentalReplication": null,
+      "derivedFromSameStudy": null,
+      "usableForCrossStudyQuantitativeScoring": false,
+      "hasVerifiedComparableDescriptor": false,
+      "sourceSpecificSensoryReviewComplete": false,
+      "promotedToHarmonyPairing": false,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false,
+      "methodSeparation": {
+        "status": "requires_article_specific_method_extraction",
+        "methods": [],
+        "description": "O método resumido não estabelece classe e independência de desfechos; texto integral e tabelas devem ser conferidos.",
+        "reviewBasis": "existing_registry_only",
+        "hedonicConsumerInference": false,
+        "descriptiveNotHedonic": false,
+        "synergyConfirmed": false
+      }
+    },
+    {
+      "sourceId": "INT-SERBIA-CARAWAY-2022",
+      "origin": "international",
+      "year": 2022,
+      "evidenceTypeRecorded": "experimental_sensory_comparison",
+      "scientificRole": "sensory_comparison_requires_method_specific_review",
+      "panelAndOutcomeClass": "panel_method_not_resolved",
+      "studyMatrix": "embutidos fermentados secos de diferentes teores de gordura e nitrito",
+      "formsAsRecorded": [
+        {
+          "catalogName": "Alcaravia",
+          "studiedForm": "óleo essencial de alcaravia, não fruto inteiro/moído",
+          "matchingCommercialForm": false
+        }
+      ],
+      "brazilianFormAsRecorded": null,
+      "ingredientNames": [
+        "Alcaravia"
+      ],
+      "sourceVerification": "abstract_or_metadata_or_incomplete",
+      "independentExperimentalReplication": null,
+      "derivedFromSameStudy": null,
+      "usableForCrossStudyQuantitativeScoring": false,
+      "hasVerifiedComparableDescriptor": false,
+      "sourceSpecificSensoryReviewComplete": false,
+      "promotedToHarmonyPairing": false,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false,
+      "methodSeparation": {
+        "status": "requires_article_specific_method_extraction",
+        "methods": [],
+        "description": "O método resumido não estabelece classe e independência de desfechos; texto integral e tabelas devem ser conferidos.",
+        "reviewBasis": "existing_registry_only",
+        "hedonicConsumerInference": false,
+        "descriptiveNotHedonic": false,
+        "synergyConfirmed": false
+      }
+    },
+    {
+      "sourceId": "INT-TURKEY-TARRAGON-2019",
+      "origin": "international",
+      "year": 2019,
+      "evidenceTypeRecorded": "experimental_sensory_comparison",
+      "scientificRole": "sensory_comparison_requires_method_specific_review",
+      "panelAndOutcomeClass": "hedonic_or_consumer_recruitment_needs_audit",
+      "studyMatrix": "salsicha tipo frankfurter cozida",
+      "formsAsRecorded": [
+        {
+          "catalogName": "Estragão",
+          "studiedForm": "óleo essencial de folhas frescas obtido por hidrodestilação, não folhas secas/frescas culinárias",
+          "matchingCommercialForm": false
+        }
+      ],
+      "brazilianFormAsRecorded": null,
+      "ingredientNames": [
+        "Estragão"
+      ],
+      "sourceVerification": "abstract_or_metadata_or_incomplete",
+      "independentExperimentalReplication": null,
+      "derivedFromSameStudy": null,
+      "usableForCrossStudyQuantitativeScoring": false,
+      "hasVerifiedComparableDescriptor": false,
+      "sourceSpecificSensoryReviewComplete": false,
+      "promotedToHarmonyPairing": false,
+      "safetyValidation": false,
+      "legalApproval": false,
+      "operationalUse": false,
+      "methodSeparation": {
+        "status": "requires_article_specific_method_extraction",
+        "methods": [],
+        "description": "O método resumido não estabelece classe e independência de desfechos; texto integral e tabelas devem ser conferidos.",
+        "reviewBasis": "existing_registry_only",
+        "hedonicConsumerInference": false,
+        "descriptiveNotHedonic": false,
+        "synergyConfirmed": false
+      }
+    }
+  ],
+  "counts": {
+    "sourceRecords": 38,
+    "brazilianRecords": 23,
+    "internationalRecords": 15,
+    "scientificRoles": {
+      "sensory_comparison_requires_method_specific_review": 25,
+      "matrix_process_context_not_spice_causality": 9,
+      "laboratory_antimicrobial_not_meat_or_sensory": 1,
+      "chemistry_or_technology_not_direct_sensory": 3
+    },
+    "panelClasses": {
+      "mixed_or_ambiguous_verify_each_outcome": 3,
+      "panel_method_not_resolved": 13,
+      "hedonic_or_consumer_recruitment_needs_audit": 15,
+      "consumer_characterization_not_hedonic_by_default": 1,
+      "trained_or_descriptive_not_consumer_representative": 2,
+      "not_reported": 4
+    },
+    "approvedComparisons": 0,
+    "independentSourceReplicationsDemonstrated": 0,
+    "recordedOutcomeSplits": 12,
+    "pendingIndividualMethodReview": 26,
+    "consumerHedonicSourceProfiles": 3,
+    "trainedDescriptiveSourceProfiles": 2,
+    "primaryPublisherMethodReviewsThisRound": 3,
+    "primaryFullTextMethodProfilesToDate": 3
+  },
+  "analysisNotes": [
+    "Os níveis não constituem ranking numérico ou pesos arbitrários para harmonização.",
+    "Classificação automática por texto é apenas triagem e pode marcar método ambíguo; revisão humana do artigo integral é necessária.",
+    "Um estudo pode medir simultaneamente ADQ e aceitação; classificações de painel não devem ser utilizadas para ponderar sem verificar desfechos separados.",
+    "No estudo galego cinco células experimentais não identificam todas as interações fatoriais entre três ingredientes.",
+    "Dois artigos de Marangoni e Moura (2011) vinculados não são replicações independentes.",
+    "Composição química de um óleo, OAV ou atividade in vitro não demonstra preferência nem segurança de carne curada.",
+    "Nenhum campo do catálogo operacional é alterado.",
+    "12A.03.03-B: nove fontes tiveram seus desfechos declarados separados; os demais 29 permanecem exigindo extração individual de artigos/tabelas. O status é triagem metodológica, não auditoria experimental exaustiva.",
+    "12A.03.03-C: fontes primárias SciELO de Busatta et al. 2007, Kawski et al. 2017, Matos Junior et al. 2015 reabertas em HTML; diferença do controle ≠ hedônico absoluto, preferência ordenada ≠ perfil, vitamina C ≠ ingrediente condimentar isolado."
+  ],
+  "scienceValidated": false,
+  "safetyValidation": false,
+  "legalApproval": false,
+  "operationalUse": false,
+  "promotedAssociations": [],
+  "approvedDosages": []
+}

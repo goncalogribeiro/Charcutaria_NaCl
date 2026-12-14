@@ -1,0 +1,3613 @@
+{
+  "schemaVersion": 1,
+  "scope": "Derived structural classification only; original JSON authoritative",
+  "scienceValidated": false,
+  "safetyValidation": false,
+  "operationalUse": false,
+  "files": [
+    {
+      "file": "apiaceae-onder-11a.json",
+      "path": "data/research/apiaceae-onder-11a.json",
+      "sha256": "297227be948e2d96500dc53de62d4f15794ce5b5edd4f88221346cd343339585",
+      "bytes": 25540,
+      "role": "documentary_evidence_or_context",
+      "stage": "11A",
+      "status": "research_only",
+      "classification": null,
+      "sourceFields": [
+        "schemaVersion",
+        "status",
+        "stage",
+        "sources",
+        "records",
+        "limitations"
+      ],
+      "declaredRestrictions": {}
+    },
+    {
+      "file": "audit-contaminants-10g.json",
+      "path": "data/research/audit-contaminants-10g.json",
+      "sha256": "733d890c45d167a17919ddb49d418e9a848f6f46157a84a48e633c4c5a4665f7",
+      "bytes": 3362,
+      "role": "audit_reconciliation",
+      "stage": "10G",
+      "status": "research_only",
+      "classification": null,
+      "sourceFields": [
+        "schemaVersion",
+        "stage",
+        "status",
+        "deduplication",
+        "sources",
+        "records"
+      ],
+      "declaredRestrictions": {}
+    },
+    {
+      "file": "baky-audit-11b.json",
+      "path": "data/research/baky-audit-11b.json",
+      "sha256": "aa50bdf1c726f3e3a82a748f28fbe2b88559e9b4510f10b0bcff01ffdab3ad84",
+      "bytes": 2919,
+      "role": "audit_reconciliation",
+      "stage": null,
+      "status": "research_only",
+      "classification": null,
+      "sourceFields": [
+        "schemaVersion",
+        "status",
+        "safetyValidation",
+        "operationalUse",
+        "records"
+      ],
+      "declaredRestrictions": {
+        "safetyValidation": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "file": "blank-tabanelli-11a.json",
+      "path": "data/research/blank-tabanelli-11a.json",
+      "sha256": "633f86981e94a39a761dfc344569771150696176b6d069ab382bccd5b6e8f28d",
+      "bytes": 5479,
+      "role": "documentary_evidence_or_context",
+      "stage": null,
+      "status": "research_only",
+      "classification": null,
+      "sourceFields": [
+        "schemaVersion",
+        "status",
+        "safetyValidation",
+        "operationalUse",
+        "records"
+      ],
+      "declaredRestrictions": {
+        "safetyValidation": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "file": "botillo-context-11a.json",
+      "path": "data/research/botillo-context-11a.json",
+      "sha256": "e2b633684b82c784adcaa3b8236cfa264e3fd4f79c08a894a812f84ef73e2a5d",
+      "bytes": 3952,
+      "role": "documentary_evidence_or_context",
+      "stage": null,
+      "status": "research_only",
+      "classification": null,
+      "sourceFields": [
+        "schemaVersion",
+        "status",
+        "safetyValidation",
+        "operationalUse",
+        "records"
+      ],
+      "declaredRestrictions": {
+        "safetyValidation": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "file": "botillo-design-reference-11a.json",
+      "path": "data/research/botillo-design-reference-11a.json",
+      "sha256": "0780e44f7e35153a14b948a51add3cd5fac9ed797592f6e02b3f61693b017685",
+      "bytes": 4926,
+      "role": "documentary_evidence_or_context",
+      "stage": null,
+      "status": "research_only",
+      "classification": null,
+      "sourceFields": [
+        "schemaVersion",
+        "status",
+        "safetyValidation",
+        "operationalUse",
+        "records"
+      ],
+      "declaredRestrictions": {
+        "safetyValidation": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "file": "botillo-pepper-audit-11a.json",
+      "path": "data/research/botillo-pepper-audit-11a.json",
+      "sha256": "848ceaadc9226469fde4ea33b6bcc7526b44647c51bc0f73c4fbbef8bd9ff555",
+      "bytes": 13234,
+      "role": "audit_reconciliation",
+      "stage": null,
+      "status": "research_only",
+      "classification": null,
+      "sourceFields": [
+        "schemaVersion",
+        "status",
+        "safetyValidation",
+        "operationalUse",
+        "notes",
+        "records"
+      ],
+      "declaredRestrictions": {
+        "safetyValidation": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "file": "botillo-recheck-11a.json",
+      "path": "data/research/botillo-recheck-11a.json",
+      "sha256": "ff38a37e88364bffb44b06e8ad3d363c55a02338ef8bc938bfb64ab5d7e51348",
+      "bytes": 1023,
+      "role": "audit_reconciliation",
+      "stage": null,
+      "status": "research_only",
+      "classification": null,
+      "sourceFields": [
+        "schemaVersion",
+        "status",
+        "safetyValidation",
+        "operationalUse",
+        "records"
+      ],
+      "declaredRestrictions": {
+        "safetyValidation": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "file": "botillo-validation-temporal-11a.json",
+      "path": "data/research/botillo-validation-temporal-11a.json",
+      "sha256": "6150ce3aa06b9f7b09b3af695b84171bd69ba5a6b972351d8711d00d42d9f1f4",
+      "bytes": 15662,
+      "role": "audit_reconciliation",
+      "stage": null,
+      "status": "research_only",
+      "classification": null,
+      "sourceFields": [
+        "schemaVersion",
+        "status",
+        "safetyValidation",
+        "operationalUse",
+        "notes",
+        "records"
+      ],
+      "declaredRestrictions": {
+        "safetyValidation": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "file": "botulinum-abstracts-11a.json",
+      "path": "data/research/botulinum-abstracts-11a.json",
+      "sha256": "5b4f99d09801686379d89bbf72159fcf75e6d244479cc2b595c91622f793da83",
+      "bytes": 1598,
+      "role": "documentary_evidence_or_context",
+      "stage": null,
+      "status": "research_only",
+      "classification": null,
+      "sourceFields": [
+        "schemaVersion",
+        "status",
+        "safetyValidation",
+        "operationalUse",
+        "records"
+      ],
+      "declaredRestrictions": {
+        "safetyValidation": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "file": "cecchi-flavonols-11a.json",
+      "path": "data/research/cecchi-flavonols-11a.json",
+      "sha256": "c24a6e7aef6e30ba5ca9debbc2645f0cfe7d8dd2c82a3a3a7f0d85b514307386",
+      "bytes": 10956,
+      "role": "documentary_evidence_or_context",
+      "stage": null,
+      "status": "research_only",
+      "classification": null,
+      "sourceFields": [
+        "schemaVersion",
+        "status",
+        "source",
+        "note",
+        "records",
+        "safetyValidation",
+        "operationalUse"
+      ],
+      "declaredRestrictions": {
+        "safetyValidation": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "file": "cecchi-onion-11a.json",
+      "path": "data/research/cecchi-onion-11a.json",
+      "sha256": "80db95e34a684cf0192690ea48bbb6c9c70e5c2dfe8e755837d5eebef9e50eee",
+      "bytes": 188673,
+      "role": "documentary_evidence_or_context",
+      "stage": null,
+      "status": "quarantined",
+      "classification": null,
+      "sourceFields": [
+        "schemaVersion",
+        "status",
+        "source",
+        "method",
+        "safetyValidation",
+        "operationalUse",
+        "records"
+      ],
+      "declaredRestrictions": {
+        "safetyValidation": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "file": "chourico-patarata-10e.json",
+      "path": "data/research/chourico-patarata-10e.json",
+      "sha256": "16548b95db4c0faf56e738185b915349113cc18235a68f012508966096cf3696",
+      "bytes": 33727,
+      "role": "documentary_evidence_or_context",
+      "stage": "10E",
+      "status": "research_only",
+      "classification": null,
+      "sourceFields": [
+        "schemaVersion",
+        "stage",
+        "status",
+        "sources",
+        "limitations",
+        "records"
+      ],
+      "declaredRestrictions": {}
+    },
+    {
+      "file": "complementary-dose-12a.json",
+      "path": "data/research/complementary-dose-12a.json",
+      "sha256": "a9fa775d6a0088c2b56ed6674eb1d41f2261d935e821bffa17905b26979fc1d8",
+      "bytes": 1135,
+      "role": "documentary_evidence_or_context",
+      "stage": null,
+      "status": "research_only",
+      "classification": null,
+      "sourceFields": [
+        "schemaVersion",
+        "status",
+        "safetyValidation",
+        "operationalUse",
+        "sources",
+        "records"
+      ],
+      "declaredRestrictions": {
+        "safetyValidation": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "file": "conservation-brazilian-regulation-12a02e.json",
+      "path": "data/research/conservation-brazilian-regulation-12a02e.json",
+      "sha256": "6e2e7c4c1332663df7462a1d9a3df0dd6ca38ffe2c72051792297d365f7e885c",
+      "bytes": 15727,
+      "role": "methodology_context_governance",
+      "stage": "12A.02E.07",
+      "status": "first_pass_brazilian_regulatory_screen_not_legal_opinion",
+      "classification": null,
+      "sourceFields": [
+        "schemaVersion",
+        "stage",
+        "asOf",
+        "baselineCommit",
+        "status",
+        "sources",
+        "gates",
+        "cases",
+        "scope",
+        "normVersionConfirmedForProduct",
+        "safetyValidation",
+        "legalApproval",
+        "operationalUse",
+        "scienceValidated",
+        "validatedLegalDosage",
+        "validatedMandatoryCuringAgent",
+        "validatedShelfLifeDays",
+        "approvedProcess",
+        "approvedProductIdentity",
+        "criticalMicrobiologicalLimits",
+        "additiveAnnexVersion",
+        "unverifiedAmendments",
+        "nextStage",
+        "openQuestions"
+      ],
+      "declaredRestrictions": {
+        "safetyValidation": false,
+        "legalApproval": false,
+        "operationalUse": false,
+        "scienceValidated": false
+      }
+    },
+    {
+      "file": "conservation-drying-12a02e.json",
+      "path": "data/research/conservation-drying-12a02e.json",
+      "sha256": "07088b30749a76c11d8963405acf98a67c28b8cda08b7e252c511e8aacbfaee9",
+      "bytes": 11023,
+      "role": "methodology_context_governance",
+      "stage": "12A.02E.04",
+      "status": "documentary_kinetics_screening_not_process_validation",
+      "classification": null,
+      "sourceFields": [
+        "schemaVersion",
+        "stage",
+        "date",
+        "baselineCommit",
+        "status",
+        "sources",
+        "relations",
+        "monitoring",
+        "requiredResearchDescriptors",
+        "safetyValidation",
+        "legalApproval",
+        "operationalUse",
+        "validatedDryingEndpoint",
+        "validatedTimeTemperature",
+        "modeledWaterActivity",
+        "validatedShelfLife",
+        "openQuestions"
+      ],
+      "declaredRestrictions": {
+        "safetyValidation": false,
+        "legalApproval": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "file": "conservation-hazards-12a02e.json",
+      "path": "data/research/conservation-hazards-12a02e.json",
+      "sha256": "ebf761b6c1768c0b2e7e3245b90b4c7bff09ded29cf28725fbd683ce52719d01",
+      "bytes": 14555,
+      "role": "methodology_context_governance",
+      "stage": "12A.02E.03",
+      "status": "documentary_hazard_screening_not_HACCP_validation",
+      "classification": null,
+      "sourceFields": [
+        "schemaVersion",
+        "stage",
+        "date",
+        "baselineCommit",
+        "status",
+        "sources",
+        "hazards",
+        "steps",
+        "distinctions",
+        "regulatoryScope",
+        "safetyValidation",
+        "legalApproval",
+        "operationalUse",
+        "validatedCriticalLimits",
+        "shelfLifeDays",
+        "curingDose",
+        "remainingGaps"
+      ],
+      "declaredRestrictions": {
+        "safetyValidation": false,
+        "legalApproval": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "file": "conservation-hurdles-12a02e.json",
+      "path": "data/research/conservation-hurdles-12a02e.json",
+      "sha256": "bd85795bf4e68d23caa108973fdce1f101c28d04a5f6f0f8e3ec7e8258608c9e",
+      "bytes": 15789,
+      "role": "methodology_context_governance",
+      "stage": "12A.02E.05",
+      "status": "initial_documentary_hurdle_matrix_not_process_validation",
+      "classification": null,
+      "sourceFields": [
+        "schemaVersion",
+        "stage",
+        "date",
+        "baselineCommit",
+        "status",
+        "scope",
+        "sources",
+        "barriers",
+        "scenarios",
+        "distinctions",
+        "validationRequired",
+        "safetyValidation",
+        "legalApproval",
+        "operationalUse",
+        "validatedCriticalLimits",
+        "validatedDose",
+        "validatedShelfLifeDays",
+        "validatedAwLimit",
+        "validatedPhLimit",
+        "validatedRelativeHumidity",
+        "validatedTimeTemperature",
+        "openQuestions"
+      ],
+      "declaredRestrictions": {
+        "safetyValidation": false,
+        "legalApproval": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "file": "conservation-instrumentation-12a02e.json",
+      "path": "data/research/conservation-instrumentation-12a02e.json",
+      "sha256": "0142bf2781b26919534dea41164f6b0626231c681343cb2087e4eb1efabc7f90",
+      "bytes": 13818,
+      "role": "methodology_context_governance",
+      "stage": "12A.02E.06",
+      "status": "documentary_instrumentation_protocol_not_process_validation",
+      "classification": null,
+      "sourceFields": [
+        "schemaVersion",
+        "stage",
+        "date",
+        "baselineCommit",
+        "status",
+        "scope",
+        "sources",
+        "instruments",
+        "decisionRules",
+        "measurementTraceability",
+        "semanticGuards",
+        "safetyValidation",
+        "legalApproval",
+        "operationalUse",
+        "validatedCriticalLimits",
+        "validatedShelfLifeDays",
+        "validatedTimeTemperature",
+        "validatedAw",
+        "validatedPh",
+        "estimatedAwFromWeightLoss",
+        "approvedEquipmentList",
+        "calibrationIntervalDays",
+        "requiredSamplingFrequency",
+        "openQuestions"
+      ],
+      "declaredRestrictions": {
+        "safetyValidation": false,
+        "legalApproval": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "file": "conservation-metrology-12a02e.json",
+      "path": "data/research/conservation-metrology-12a02e.json",
+      "sha256": "2428d154182ba4ae1a5e913f43a232d8c778d48817c3b8a642c6380633b7b9a3",
+      "bytes": 12009,
+      "role": "methodology_context_governance",
+      "stage": "12A.02E.01",
+      "status": null,
+      "classification": "documentary_terminology_not_process_validation",
+      "sourceFields": [
+        "schemaVersion",
+        "stage",
+        "asOf",
+        "baselineCommit",
+        "classification",
+        "safetyValidation",
+        "legalApproval",
+        "operationalUse",
+        "definitions",
+        "sourceRegistry",
+        "interpretationRules",
+        "researchGaps"
+      ],
+      "declaredRestrictions": {
+        "safetyValidation": false,
+        "legalApproval": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "file": "conservation-solutes-12a02e.json",
+      "path": "data/research/conservation-solutes-12a02e.json",
+      "sha256": "dee38a04bac958b50ef113fa160fe5eccf1dd5b497381393c7b0b86de7797386",
+      "bytes": 10070,
+      "role": "methodology_context_governance",
+      "stage": "12A.02E.02",
+      "status": "documentary_mechanisms_reviewed_not_operational",
+      "classification": null,
+      "sourceFields": [
+        "schemaVersion",
+        "stage",
+        "asOf",
+        "baseCommit",
+        "status",
+        "sources",
+        "relations",
+        "conditionsToRecord",
+        "nonEquivalences",
+        "safetyValidation",
+        "legalApproval",
+        "operationalUse",
+        "awPredicted",
+        "shelfLifePredicted",
+        "validatedDosage",
+        "referenceLimits",
+        "openGaps"
+      ],
+      "declaredRestrictions": {
+        "safetyValidation": false,
+        "legalApproval": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "file": "curing-risk-decision-12a02c.json",
+      "path": "data/research/curing-risk-decision-12a02c.json",
+      "sha256": "ffdacd3a80abcbd8b2d97d06a365d79f8d997d6601116e454dd2e46a2a444135",
+      "bytes": 24643,
+      "role": "methodology_context_governance",
+      "stage": "12A.02C.03",
+      "status": "first_pass_documentary_risk_matrix_no_formulation_authority",
+      "classification": null,
+      "sourceFields": [
+        "schemaVersion",
+        "stage",
+        "asOf",
+        "baselineCommit",
+        "status",
+        "scope",
+        "sources",
+        "strategies",
+        "hazards",
+        "variants",
+        "globalGates",
+        "misinterpretationGuards",
+        "safetyValidation",
+        "scienceValidated",
+        "legalApproval",
+        "operationalUse",
+        "approvedRecipe",
+        "validatedDose",
+        "validatedShelfLife",
+        "validatedCriticalLimits",
+        "validatedAw",
+        "validatedPh",
+        "legalProductMapping",
+        "approvedCuringStrategy",
+        "productSpecificHazardValidation",
+        "openQuestions",
+        "taxonomySource",
+        "taxonomyReconciledAt",
+        "taxonomyCorrection"
+      ],
+      "declaredRestrictions": {
+        "safetyValidation": false,
+        "scienceValidated": false,
+        "legalApproval": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "file": "curing-rtiq-additives-12a02c.json",
+      "path": "data/research/curing-rtiq-additives-12a02c.json",
+      "sha256": "bf6b83ef60da3081fc8a2079e4fa5e05aecd0e45545b6d7a29bc25124400cf91",
+      "bytes": 18698,
+      "role": "methodology_context_governance",
+      "stage": "12A.02C.02",
+      "status": "article_level_initial_mapa_anvisa_curing_review_not_product_approval",
+      "classification": null,
+      "sourceFields": [
+        "schemaVersion",
+        "stage",
+        "date",
+        "baselineCommit",
+        "status",
+        "sources",
+        "rtiqFindings",
+        "additiveCategories",
+        "amendmentFindings",
+        "reviewedRoles",
+        "assertionGuards",
+        "safetyValidation",
+        "scienceValidated",
+        "legalApproval",
+        "operationalUse",
+        "validatedLegalDose",
+        "validatedSafetyEndpoint",
+        "approvedProductIdentity",
+        "verifiedIngredientDose",
+        "verifiedNitriteAddedToResidualConversion",
+        "approvedCuringStrategy",
+        "catalogMappedProducts",
+        "legalVersionFullyReconciled",
+        "nextStage",
+        "pending"
+      ],
+      "declaredRestrictions": {
+        "safetyValidation": false,
+        "scienceValidated": false,
+        "legalApproval": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "file": "curing-salts-conventional-12a02c.json",
+      "path": "data/research/curing-salts-conventional-12a02c.json",
+      "sha256": "dcfae637a2fcb8c15ee43644a534ac79fc2a3e0918d5120bf306f4107d9042b7",
+      "bytes": 15223,
+      "role": "methodology_context_governance",
+      "stage": "12A.02C.01",
+      "status": "initial_scientific_chemical_legal_screen_not_approval",
+      "classification": null,
+      "sourceFields": [
+        "schemaVersion",
+        "stage",
+        "date",
+        "baselineCommit",
+        "status",
+        "sources",
+        "compounds",
+        "mechanisms",
+        "cases",
+        "curingClass",
+        "scientificScope",
+        "safetyValidation",
+        "scienceValidated",
+        "legalApproval",
+        "operationalUse",
+        "validatedDosage",
+        "validatedShelfLife",
+        "validatedCriticalLimits",
+        "validatedNitriteResidual",
+        "validatedNitrosamineExposure",
+        "validatedSaltsSubstitution",
+        "legalCategoryApproval",
+        "universalNitriteRequirement",
+        "openQuestions"
+      ],
+      "declaredRestrictions": {
+        "safetyValidation": false,
+        "scienceValidated": false,
+        "legalApproval": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "file": "deduplication-10i.json",
+      "path": "data/research/deduplication-10i.json",
+      "sha256": "fa0e2fcfba1dee8b42f641b0db3d3d6e614fc65a871fe62b29e4d434d85a70f4",
+      "bytes": 9665,
+      "role": "audit_reconciliation",
+      "stage": "10I",
+      "status": "research_only",
+      "classification": null,
+      "sourceFields": [
+        "schemaVersion",
+        "stage",
+        "status",
+        "paths",
+        "matched",
+        "conflicts",
+        "unique",
+        "links",
+        "policy",
+        "superseded"
+      ],
+      "declaredRestrictions": {}
+    },
+    {
+      "file": "fenugreek-11a.json",
+      "path": "data/research/fenugreek-11a.json",
+      "sha256": "4f5b1fe5c0e0b418b4999896765dae48ab8aea54afc05064bfdfe5889d9d8dea",
+      "bytes": 4950,
+      "role": "documentary_evidence_or_context",
+      "stage": null,
+      "status": "research_only",
+      "classification": null,
+      "sourceFields": [
+        "schemaVersion",
+        "status",
+        "safetyValidation",
+        "operationalUse",
+        "records"
+      ],
+      "declaredRestrictions": {
+        "safetyValidation": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "file": "fenugreek-olfactometry-11a.json",
+      "path": "data/research/fenugreek-olfactometry-11a.json",
+      "sha256": "67b7d10b3408f1f946847354ad802389df9a0a8e6c22617e0c6eea1a76d118c8",
+      "bytes": 7518,
+      "role": "documentary_evidence_or_context",
+      "stage": null,
+      "status": "research_only",
+      "classification": null,
+      "sourceFields": [
+        "schemaVersion",
+        "status",
+        "note",
+        "safetyValidation",
+        "operationalUse",
+        "records"
+      ],
+      "declaredRestrictions": {
+        "safetyValidation": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "file": "galician-chorizo-factorial-estimability-12a03.json",
+      "path": "data/research/galician-chorizo-factorial-estimability-12a03.json",
+      "sha256": "67a1d479830f463a4466c5dac7a46be9b9838321650511a7172b5d559a41a7c4",
+      "bytes": 4167,
+      "role": "methodology_context_governance",
+      "stage": "12A.03.03",
+      "status": "methodology_preparation_only_not_gate_approved",
+      "classification": null,
+      "sourceFields": [
+        "schemaVersion",
+        "stage",
+        "status",
+        "sourceId",
+        "sourcePrimaryExtraction",
+        "sourceSha256",
+        "baselineMatrix",
+        "factors",
+        "designType",
+        "completeFactorialCellCount",
+        "observedCellCount",
+        "missingCellCount",
+        "observedCells",
+        "missingCells",
+        "contrastAssumptions",
+        "identifiableDescriptiveContrasts",
+        "nonEstimableInteractionParameters",
+        "fullFactorialDesignMatrixColumns",
+        "qualifyingIndependentBatchReplicatesPerObservedCell",
+        "measurementCaveats",
+        "experimentalDosesApproved",
+        "operationalRecipeApproved",
+        "sourcePDFRead",
+        "scienceValidated",
+        "safetyValidation",
+        "legalApproval",
+        "operationalUse",
+        "promotedAssociations",
+        "approvedDosages"
+      ],
+      "declaredRestrictions": {
+        "scienceValidated": false,
+        "safetyValidation": false,
+        "legalApproval": false,
+        "operationalUse": false,
+        "promotedAssociations": [],
+        "approvedDosages": []
+      }
+    },
+    {
+      "file": "galician-chorizo-primary-extraction-12a03.json",
+      "path": "data/research/galician-chorizo-primary-extraction-12a03.json",
+      "sha256": "39ba74ef3399ca356fdbcf4df8db60abc21bfe395ad8f9ec9d632984efbc50c0",
+      "bytes": 6427,
+      "role": "documentary_evidence_or_context",
+      "stage": "12A.03.02-J",
+      "status": "primary_source_read_research_only",
+      "classification": null,
+      "sourceFields": [
+        "schemaVersion",
+        "stage",
+        "status",
+        "studyId",
+        "source",
+        "design",
+        "results",
+        "citations",
+        "provenanceWarnings",
+        "promotedAssociations",
+        "approvedDosages",
+        "scienceValidated",
+        "safetyValidation",
+        "legalApproval",
+        "operationalUse"
+      ],
+      "declaredRestrictions": {
+        "promotedAssociations": [],
+        "approvedDosages": [],
+        "scienceValidated": false,
+        "safetyValidation": false,
+        "legalApproval": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "file": "garlic-citrus-11a.json",
+      "path": "data/research/garlic-citrus-11a.json",
+      "sha256": "93b29627dac4a5348bc923c29585fbefcd942ae31b7c47870ed775267fe07fc2",
+      "bytes": 12826,
+      "role": "documentary_evidence_or_context",
+      "stage": null,
+      "status": "research_only",
+      "classification": null,
+      "sourceFields": [
+        "schemaVersion",
+        "status",
+        "safetyValidation",
+        "operationalUse",
+        "records"
+      ],
+      "declaredRestrictions": {
+        "safetyValidation": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "file": "guava-11a.json",
+      "path": "data/research/guava-11a.json",
+      "sha256": "d4e0bfb3b47589ccac3bf1374f1c5be6a4d2500f043ab5d6fa3c67b91fad45d1",
+      "bytes": 168015,
+      "role": "documentary_evidence_or_context",
+      "stage": "11A",
+      "status": "research_only",
+      "classification": null,
+      "sourceFields": [
+        "schemaVersion",
+        "stage",
+        "status",
+        "sources",
+        "records",
+        "relationships",
+        "limitations"
+      ],
+      "declaredRestrictions": {}
+    },
+    {
+      "file": "harmonization-audit-F-local-12a03.json",
+      "path": "data/research/harmonization-audit-F-local-12a03.json",
+      "sha256": "e96f440cba7ef2d8e151d91b702970a9670bb3b126398cdb74e8a75b186c132b",
+      "bytes": 2792,
+      "role": "audit_reconciliation",
+      "stage": "12A.03.03-F",
+      "status": "overlay_pending_reconciliation",
+      "classification": null,
+      "sourceFields": [
+        "stage",
+        "date",
+        "baseline",
+        "status",
+        "records",
+        "missingCheckpoints"
+      ],
+      "declaredRestrictions": {}
+    },
+    {
+      "file": "harmonization-brazilian-reconciliation-M-local-12a03.json",
+      "path": "data/research/harmonization-brazilian-reconciliation-M-local-12a03.json",
+      "sha256": "7367aa5a17dbe635fc727d56b0bc73887851a9128d98756b78fafa53ed9e2680",
+      "bytes": 13609,
+      "role": "audit_reconciliation",
+      "stage": "12A.03.03-M",
+      "status": null,
+      "classification": null,
+      "sourceFields": [
+        "stage",
+        "counts",
+        "records",
+        "scienceValidated",
+        "promotedAssociations",
+        "approvedDosages"
+      ],
+      "declaredRestrictions": {
+        "scienceValidated": false,
+        "promotedAssociations": [],
+        "approvedDosages": []
+      }
+    },
+    {
+      "file": "harmonization-evidence-rubric-12a03.json",
+      "path": "data/research/harmonization-evidence-rubric-12a03.json",
+      "sha256": "4b0bdde0f8b8614beddd972e36d87222b4857c6c48c83cea948b5c95723677d5",
+      "bytes": 72983,
+      "role": "methodology_context_governance",
+      "stage": "12A.03.03-C",
+      "status": "source_specific_primary_method_review_partial_nonoperational",
+      "classification": null,
+      "sourceFields": [
+        "schemaVersion",
+        "stage",
+        "status",
+        "baselineCommit",
+        "scope",
+        "evidenceSources",
+        "methodReferences",
+        "screeningFields",
+        "promotableOnlyIf",
+        "records",
+        "counts",
+        "analysisNotes",
+        "scienceValidated",
+        "safetyValidation",
+        "legalApproval",
+        "operationalUse",
+        "promotedAssociations",
+        "approvedDosages"
+      ],
+      "declaredRestrictions": {
+        "scienceValidated": false,
+        "safetyValidation": false,
+        "legalApproval": false,
+        "operationalUse": false,
+        "promotedAssociations": [],
+        "approvedDosages": []
+      }
+    },
+    {
+      "file": "harmonization-global-reconciliation-V-local-12a03.json",
+      "path": "data/research/harmonization-global-reconciliation-V-local-12a03.json",
+      "sha256": "57ebce84311c4157634fa411c7c86557a402591acb4942a2656a6fe953b68ebf",
+      "bytes": 53276,
+      "role": "audit_reconciliation",
+      "stage": "12A.03.03-V",
+      "status": null,
+      "classification": null,
+      "sourceFields": [
+        "stage",
+        "scope",
+        "counts",
+        "records",
+        "metadataChanges",
+        "metadataConflicts",
+        "precedence",
+        "promotedAssociations",
+        "approvedDosages",
+        "scienceValidated",
+        "safetyValidation",
+        "operationalUse"
+      ],
+      "declaredRestrictions": {
+        "promotedAssociations": [],
+        "approvedDosages": [],
+        "scienceValidated": false,
+        "safetyValidation": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "file": "harmonization-international-12a03.json",
+      "path": "data/research/harmonization-international-12a03.json",
+      "sha256": "0f7a3438f81daa99fea2badeb4fb2fd53fb3b1e51fb86fce1d3a7bb8e93cfbbc",
+      "bytes": 37941,
+      "role": "inventory_matrix_source_registry",
+      "stage": "12A.03.02",
+      "status": "research_only",
+      "classification": null,
+      "sourceFields": [
+        "schemaVersion",
+        "stage",
+        "status",
+        "searchDate",
+        "scope",
+        "sources",
+        "sourceCount",
+        "countryRule",
+        "promotedAssociations",
+        "approvedDosages",
+        "scienceValidated",
+        "safetyValidation",
+        "legalApproval",
+        "operationalUse",
+        "metadataAudit"
+      ],
+      "declaredRestrictions": {
+        "promotedAssociations": [],
+        "approvedDosages": [],
+        "scienceValidated": false,
+        "safetyValidation": false,
+        "legalApproval": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "file": "harmonization-inventory-12a03.json",
+      "path": "data/research/harmonization-inventory-12a03.json",
+      "sha256": "c9ac00a39efdbdb46ec51aea952966305deff048749983e5fe709374e1bcb6fb",
+      "bytes": 4620,
+      "role": "inventory_matrix_source_registry",
+      "stage": "12A.03.01",
+      "status": "research_only",
+      "classification": null,
+      "sourceFields": [
+        "schemaVersion",
+        "stage",
+        "status",
+        "baselineCommit",
+        "scope",
+        "sourceFiles",
+        "counts",
+        "productsByGroup",
+        "ingredientNamesInLegacyProducts",
+        "taxonomicReconciliation",
+        "sourceScreening",
+        "promotedAssociations",
+        "approvedDosages",
+        "compatibilityScores",
+        "synergyClaims",
+        "unknownPolicy",
+        "safetyStrategy",
+        "scienceValidated",
+        "safetyValidation",
+        "legalApproval",
+        "operationalUse",
+        "recipeApproved",
+        "prototypeIntegrated",
+        "nextStage"
+      ],
+      "declaredRestrictions": {
+        "promotedAssociations": [],
+        "approvedDosages": [],
+        "scienceValidated": false,
+        "safetyValidation": false,
+        "legalApproval": false,
+        "operationalUse": false,
+        "recipeApproved": false
+      }
+    },
+    {
+      "file": "harmonization-method-screening-E-reconstructed-12a03.json",
+      "path": "data/research/harmonization-method-screening-E-reconstructed-12a03.json",
+      "sha256": "645c5204703d998fffba63e293c3f9e50b6b2498c414b2b6c23d765e05e36fb4",
+      "bytes": 41974,
+      "role": "methodology_context_governance",
+      "stage": "12A.03.03-E-reconstructed",
+      "status": "reconstructed_from_baseline_not_original_E",
+      "classification": null,
+      "sourceFields": [
+        "stage",
+        "baseline",
+        "status",
+        "records",
+        "counts",
+        "scienceValidated",
+        "safetyValidation",
+        "approvedDosages"
+      ],
+      "declaredRestrictions": {
+        "scienceValidated": false,
+        "safetyValidation": false,
+        "approvedDosages": []
+      }
+    },
+    {
+      "file": "harmonization-primary-audit-G-local-12a03.json",
+      "path": "data/research/harmonization-primary-audit-G-local-12a03.json",
+      "sha256": "dfb3c904f6099e49cbce7387eb589a805414feb8465a4f56e6aac84d59c19610",
+      "bytes": 4528,
+      "role": "audit_reconciliation",
+      "stage": "12A.03.03-G",
+      "status": null,
+      "classification": null,
+      "sourceFields": [
+        "stage",
+        "records",
+        "scienceValidated"
+      ],
+      "declaredRestrictions": {
+        "scienceValidated": false
+      }
+    },
+    {
+      "file": "harmonization-primary-audit-H-local-12a03.json",
+      "path": "data/research/harmonization-primary-audit-H-local-12a03.json",
+      "sha256": "42aa838ffe4a3a1ee4eabfd3e633060d8e2c7ffd57294b5556a15c6ef0d84ba3",
+      "bytes": 3572,
+      "role": "audit_reconciliation",
+      "stage": "12A.03.03-H",
+      "status": null,
+      "classification": null,
+      "sourceFields": [
+        "stage",
+        "records"
+      ],
+      "declaredRestrictions": {}
+    },
+    {
+      "file": "harmonization-primary-audit-I-local-12a03.json",
+      "path": "data/research/harmonization-primary-audit-I-local-12a03.json",
+      "sha256": "c8d9d75291be4af4d5de417ebedd0f65d8b11545bab669fcf83c2ac75e3f5d31",
+      "bytes": 2696,
+      "role": "audit_reconciliation",
+      "stage": "12A.03.03-I",
+      "status": null,
+      "classification": null,
+      "sourceFields": [
+        "stage",
+        "records"
+      ],
+      "declaredRestrictions": {}
+    },
+    {
+      "file": "harmonization-primary-audit-J-local-12a03.json",
+      "path": "data/research/harmonization-primary-audit-J-local-12a03.json",
+      "sha256": "e3a7b0ab47f2da578e4425910157561a5a925b4ab5e9339771301632b0163564",
+      "bytes": 2918,
+      "role": "audit_reconciliation",
+      "stage": "12A.03.03-J",
+      "status": null,
+      "classification": null,
+      "sourceFields": [
+        "stage",
+        "records"
+      ],
+      "declaredRestrictions": {}
+    },
+    {
+      "file": "harmonization-primary-audit-K-local-12a03.json",
+      "path": "data/research/harmonization-primary-audit-K-local-12a03.json",
+      "sha256": "39f7ec584798cc9b503a8724aa5a5c623b971fc659ae5ec67fc2df6035f90afa",
+      "bytes": 2301,
+      "role": "audit_reconciliation",
+      "stage": "12A.03.03-K",
+      "status": null,
+      "classification": null,
+      "sourceFields": [
+        "stage",
+        "records"
+      ],
+      "declaredRestrictions": {}
+    },
+    {
+      "file": "harmonization-primary-audit-L-local-12a03.json",
+      "path": "data/research/harmonization-primary-audit-L-local-12a03.json",
+      "sha256": "1fd50f827930b195858bed4f2e9b237a6ac69600ad0b9de11e994e71a96dc281",
+      "bytes": 2175,
+      "role": "audit_reconciliation",
+      "stage": "12A.03.03-L",
+      "status": null,
+      "classification": null,
+      "sourceFields": [
+        "stage",
+        "records"
+      ],
+      "declaredRestrictions": {}
+    },
+    {
+      "file": "harmonization-primary-audit-N-local-12a03.json",
+      "path": "data/research/harmonization-primary-audit-N-local-12a03.json",
+      "sha256": "421268959ab8d3d7f2e2cfee7879dc34cc77e7db5c6a5a4b91461985ab64f82b",
+      "bytes": 3308,
+      "role": "audit_reconciliation",
+      "stage": "12A.03.03-N",
+      "status": null,
+      "classification": null,
+      "sourceFields": [
+        "stage",
+        "records",
+        "scope",
+        "promotedAssociations"
+      ],
+      "declaredRestrictions": {
+        "promotedAssociations": []
+      }
+    },
+    {
+      "file": "harmonization-primary-audit-O-local-12a03.json",
+      "path": "data/research/harmonization-primary-audit-O-local-12a03.json",
+      "sha256": "80fc9ad182bc36073e7ab2acdec6e58ccd8ada449e95a0db65742a0a528b4258",
+      "bytes": 4008,
+      "role": "audit_reconciliation",
+      "stage": "12A.03.03-O",
+      "status": null,
+      "classification": null,
+      "sourceFields": [
+        "stage",
+        "records",
+        "pending",
+        "scope"
+      ],
+      "declaredRestrictions": {}
+    },
+    {
+      "file": "harmonization-primary-audit-P-local-12a03.json",
+      "path": "data/research/harmonization-primary-audit-P-local-12a03.json",
+      "sha256": "a121292b212c478b09845959095a10f2bbaa47555a25987cde1f86aaae74a194",
+      "bytes": 2335,
+      "role": "audit_reconciliation",
+      "stage": "12A.03.03-P",
+      "status": null,
+      "classification": null,
+      "sourceFields": [
+        "stage",
+        "records",
+        "pending"
+      ],
+      "declaredRestrictions": {}
+    },
+    {
+      "file": "harmonization-primary-audit-Q-local-12a03.json",
+      "path": "data/research/harmonization-primary-audit-Q-local-12a03.json",
+      "sha256": "dbe3531bf1724bfbc0586bad220bc03c546bc32ca63c7d04b38ffc14d074da10",
+      "bytes": 4764,
+      "role": "audit_reconciliation",
+      "stage": "12A.03.03-Q",
+      "status": null,
+      "classification": null,
+      "sourceFields": [
+        "stage",
+        "records",
+        "pending",
+        "brazilianMetadataConsolidation"
+      ],
+      "declaredRestrictions": {}
+    },
+    {
+      "file": "harmonization-primary-audit-R-local-12a03.json",
+      "path": "data/research/harmonization-primary-audit-R-local-12a03.json",
+      "sha256": "ef736b323d093d7dcd7089c052d0497b21a23e6a03b5eb2a1e24281aa699156a",
+      "bytes": 4362,
+      "role": "audit_reconciliation",
+      "stage": "12A.03.03-R",
+      "status": null,
+      "classification": null,
+      "sourceFields": [
+        "stage",
+        "records"
+      ],
+      "declaredRestrictions": {}
+    },
+    {
+      "file": "harmonization-primary-audit-S-local-12a03.json",
+      "path": "data/research/harmonization-primary-audit-S-local-12a03.json",
+      "sha256": "ecd8dd5efff159a91b4d0d2839816701c88ca1efbc989f53126fd373fb908128",
+      "bytes": 2649,
+      "role": "audit_reconciliation",
+      "stage": "12A.03.03-S",
+      "status": null,
+      "classification": null,
+      "sourceFields": [
+        "stage",
+        "records",
+        "supersedes"
+      ],
+      "declaredRestrictions": {}
+    },
+    {
+      "file": "harmonization-primary-audit-T-local-12a03.json",
+      "path": "data/research/harmonization-primary-audit-T-local-12a03.json",
+      "sha256": "97c563c3d4839394d2ee8e617a781e3ba63fbc25f9d1a9bd2e70895ca1a8b418",
+      "bytes": 1881,
+      "role": "audit_reconciliation",
+      "stage": "12A.03.03-T",
+      "status": null,
+      "classification": null,
+      "sourceFields": [
+        "stage",
+        "records"
+      ],
+      "declaredRestrictions": {}
+    },
+    {
+      "file": "harmonization-primary-audit-U-local-12a03.json",
+      "path": "data/research/harmonization-primary-audit-U-local-12a03.json",
+      "sha256": "6e6db5779a8a21317523fd6d8425117e6f5e6173c32557d4e6503ad472f041f4",
+      "bytes": 3656,
+      "role": "audit_reconciliation",
+      "stage": "12A.03.03-U",
+      "status": null,
+      "classification": null,
+      "sourceFields": [
+        "stage",
+        "records",
+        "promotedAssociations"
+      ],
+      "declaredRestrictions": {
+        "promotedAssociations": []
+      }
+    },
+    {
+      "file": "harmonization-primary-methods-12a03.json",
+      "path": "data/research/harmonization-primary-methods-12a03.json",
+      "sha256": "f763ad8b277b843d0464a83b940956bea7916462f8b1cbcb839649f2c87b4cc3",
+      "bytes": 5401,
+      "role": "methodology_context_governance",
+      "stage": "12A.03.03-C",
+      "status": "primary_html_methods_checked_only",
+      "classification": null,
+      "sourceFields": [
+        "schemaVersion",
+        "stage",
+        "status",
+        "baselineCommit",
+        "reviewDate",
+        "studies",
+        "counts",
+        "limitations",
+        "scienceValidated",
+        "safetyValidation",
+        "legalApproval",
+        "operationalUse",
+        "promotedAssociations",
+        "approvedDosages"
+      ],
+      "declaredRestrictions": {
+        "scienceValidated": false,
+        "safetyValidation": false,
+        "legalApproval": false,
+        "operationalUse": false,
+        "promotedAssociations": [],
+        "approvedDosages": []
+      }
+    },
+    {
+      "file": "harmonization-sensory-evidence-gates-12a03.json",
+      "path": "data/research/harmonization-sensory-evidence-gates-12a03.json",
+      "sha256": "f6e10518ac25548b59faefc02aa4acf1f524d57c86d49eb4489d7782a199433b",
+      "bytes": 4043,
+      "role": "methodology_context_governance",
+      "stage": "12A.03.02",
+      "status": "research_only",
+      "classification": null,
+      "sourceFields": [
+        "schemaVersion",
+        "stage",
+        "status",
+        "baselineCommit",
+        "concepts",
+        "disallowedInference",
+        "sourceIds",
+        "promotedAssociations",
+        "approvedDosages",
+        "scienceValidated",
+        "safetyValidation",
+        "legalApproval",
+        "operationalUse",
+        "reviewStatus"
+      ],
+      "declaredRestrictions": {
+        "promotedAssociations": [],
+        "approvedDosages": [],
+        "scienceValidated": false,
+        "safetyValidation": false,
+        "legalApproval": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "file": "harmonization-sources-12a03.json",
+      "path": "data/research/harmonization-sources-12a03.json",
+      "sha256": "1dd67c4dca95a79a4158cf280cbab3cc13f2a5d2e4dec50ffb24e9d724e5c753",
+      "bytes": 43453,
+      "role": "inventory_matrix_source_registry",
+      "stage": "12A.03.02",
+      "status": "research_only",
+      "classification": null,
+      "sourceFields": [
+        "schemaVersion",
+        "stage",
+        "status",
+        "baselineCommit",
+        "searchDate",
+        "scope",
+        "databases",
+        "queryFamilies",
+        "coverage",
+        "evidenceRecords",
+        "excludedExtrapolations",
+        "promotedAssociations",
+        "operationalDosages",
+        "safetyValidation",
+        "legalApproval",
+        "operationalUse",
+        "scienceValidated",
+        "nextAction",
+        "searchRounds"
+      ],
+      "declaredRestrictions": {
+        "promotedAssociations": [],
+        "safetyValidation": false,
+        "legalApproval": false,
+        "operationalUse": false,
+        "scienceValidated": false
+      }
+    },
+    {
+      "file": "harmonization-study-dependency-12a03.json",
+      "path": "data/research/harmonization-study-dependency-12a03.json",
+      "sha256": "121f7781ede5593e3d091f0fc58c4bd4e6d1495d9b45a5060f671a2db7589b6d",
+      "bytes": 1384,
+      "role": "methodology_context_governance",
+      "stage": "12A.03.02",
+      "status": "research_only",
+      "classification": null,
+      "sourceFields": [
+        "schemaVersion",
+        "stage",
+        "status",
+        "baselineCommit",
+        "studyPair",
+        "galicianStudy",
+        "promotedAssociations",
+        "approvedDosages",
+        "scienceValidated",
+        "safetyValidation",
+        "legalApproval",
+        "operationalUse"
+      ],
+      "declaredRestrictions": {
+        "promotedAssociations": [],
+        "approvedDosages": [],
+        "scienceValidated": false,
+        "safetyValidation": false,
+        "legalApproval": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "file": "ingredient-dose-context-12a.json",
+      "path": "data/research/ingredient-dose-context-12a.json",
+      "sha256": "37cf43823e33abfaaee758729d985975f2873a3f3cffc7f630fedbfe80c5cd93",
+      "bytes": 1004,
+      "role": "documentary_evidence_or_context",
+      "stage": null,
+      "status": "research_only",
+      "classification": null,
+      "sourceFields": [
+        "schemaVersion",
+        "status",
+        "operationalUse",
+        "safetyValidation",
+        "sources",
+        "records"
+      ],
+      "declaredRestrictions": {
+        "operationalUse": false,
+        "safetyValidation": false
+      }
+    },
+    {
+      "file": "integrated-10a.json",
+      "path": "data/research/integrated-10a.json",
+      "sha256": "28abb0f05f2bad9d61567cfe203efe6f1c94afe00e879a8dd8e3f9a7e785c74a",
+      "bytes": 11174,
+      "role": "documentary_evidence_or_context",
+      "stage": null,
+      "status": "research_only",
+      "classification": null,
+      "sourceFields": [
+        "schemaVersion",
+        "status",
+        "sources",
+        "records"
+      ],
+      "declaredRestrictions": {}
+    },
+    {
+      "file": "juniper-11b.json",
+      "path": "data/research/juniper-11b.json",
+      "sha256": "82c89fbdeff24eb32fd8acedb82db602775795fdcd26da6c527aad5b77b03c39",
+      "bytes": 6748,
+      "role": "documentary_evidence_or_context",
+      "stage": null,
+      "status": "research_only",
+      "classification": null,
+      "sourceFields": [
+        "schemaVersion",
+        "status",
+        "safetyValidation",
+        "operationalUse",
+        "ingredient",
+        "species",
+        "records",
+        "limitations",
+        "sources"
+      ],
+      "declaredRestrictions": {
+        "safetyValidation": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "file": "loin-challenge-10d.json",
+      "path": "data/research/loin-challenge-10d.json",
+      "sha256": "11952a0bb5c79a936ccfee91ad4a5a7049bbf441a6c6dd65bdd724b97a45dc4d",
+      "bytes": 28431,
+      "role": "documentary_evidence_or_context",
+      "stage": "10D",
+      "status": "research_only",
+      "classification": null,
+      "sourceFields": [
+        "schemaVersion",
+        "stage",
+        "status",
+        "sources",
+        "limitations",
+        "records"
+      ],
+      "declaredRestrictions": {}
+    },
+    {
+      "file": "maturation-drying-12a07.json",
+      "path": "data/research/maturation-drying-12a07.json",
+      "sha256": "bfe76b8ae736b880c8ea8fdf301fa843963643b236c6d2b82373a9df3989c835",
+      "bytes": 19046,
+      "role": "methodology_context_governance",
+      "stage": "12A.07.01",
+      "status": "12A.07.01_table1_source_reconciled_in_12A.07.02",
+      "classification": null,
+      "sourceFields": [
+        "schemaVersion",
+        "stage",
+        "asOf",
+        "baselineCommit",
+        "status",
+        "sources",
+        "variables",
+        "mechanisms",
+        "gates",
+        "brazilEvidence",
+        "brasilSaltStudy",
+        "guardrails",
+        "scienceValidated",
+        "safetyValidation",
+        "legalApproval",
+        "operationalUse",
+        "approvedProcess",
+        "approvedAw",
+        "approvedHumidity",
+        "approvedTemperature",
+        "approvedTime",
+        "approvedWeightLoss",
+        "approvedShelfLife",
+        "validatedModel",
+        "nextStage"
+      ],
+      "declaredRestrictions": {
+        "scienceValidated": false,
+        "safetyValidation": false,
+        "legalApproval": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "file": "maturation-duplicate-audit-12a07.json",
+      "path": "data/research/maturation-duplicate-audit-12a07.json",
+      "sha256": "d4b3ed99b6cc90a89ea0574c529c8a18a4d188b0b6eb4d3cd0fef92b1f5b79cb",
+      "bytes": 1113,
+      "role": "audit_reconciliation",
+      "stage": "12A.07.07",
+      "status": "duplicate_timestamp_and_conflicting_baseline_blocked",
+      "classification": null,
+      "sourceFields": [
+        "schemaVersion",
+        "stage",
+        "asOf",
+        "baselineCommit",
+        "status",
+        "checks",
+        "previousRuns",
+        "prototypeOnly",
+        "mainAppModified",
+        "pwaModified",
+        "persistenceEnabled",
+        "scienceValidated",
+        "safetyValidation",
+        "legalApproval",
+        "operationalUse",
+        "autoRelease",
+        "approvedWeightLoss",
+        "approvedAw",
+        "approvedShelfLife",
+        "remainingRisks"
+      ],
+      "declaredRestrictions": {
+        "scienceValidated": false,
+        "safetyValidation": false,
+        "legalApproval": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "file": "maturation-family-gates-12a07.json",
+      "path": "data/research/maturation-family-gates-12a07.json",
+      "sha256": "c15f33d1aae13ece0dc918ca8dc92f372825519a6827e0670dfed324fe53126f",
+      "bytes": 18861,
+      "role": "methodology_context_governance",
+      "stage": "12A.07.02",
+      "status": "Brazil_focused_family_specific_evidence_and_instrument_gates",
+      "classification": null,
+      "sourceFields": [
+        "schemaVersion",
+        "stage",
+        "asOf",
+        "baselineCommit",
+        "status",
+        "sources",
+        "families",
+        "instruments",
+        "table1Reconciliation",
+        "specialBrazilFindings",
+        "exposureModel",
+        "guardrails",
+        "scienceValidated",
+        "safetyValidation",
+        "legalApproval",
+        "operationalUse",
+        "approvedProcess",
+        "approvedWeightLoss",
+        "approvedAw",
+        "approvedPh",
+        "approvedShelfLife",
+        "validatedLethality",
+        "nextStage"
+      ],
+      "declaredRestrictions": {
+        "scienceValidated": false,
+        "safetyValidation": false,
+        "legalApproval": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "file": "maturation-monitoring-spec-12a07.json",
+      "path": "data/research/maturation-monitoring-spec-12a07.json",
+      "sha256": "6f078364945010627b82f007d692e7c131fd3a525a2f751c8e1fa20c4d1ce38d",
+      "bytes": 12701,
+      "role": "methodology_context_governance",
+      "stage": "12A.07.03",
+      "status": "documentary_specification_only_no_operational_deployment",
+      "classification": null,
+      "sourceFields": [
+        "schemaVersion",
+        "stage",
+        "asOf",
+        "baselineCommit",
+        "status",
+        "type",
+        "supportsFamilies",
+        "premises",
+        "documents",
+        "calculations",
+        "missingMeasurements",
+        "forbiddenComputedFields",
+        "displayStates",
+        "statuses",
+        "sourceTrace",
+        "safetyPolicy",
+        "nextStage"
+      ],
+      "declaredRestrictions": {}
+    },
+    {
+      "file": "maturation-piece-traceability-12a07.json",
+      "path": "data/research/maturation-piece-traceability-12a07.json",
+      "sha256": "e2af2c039e9b9d493fda7a07b9a1037ff1463bd54b63f6b1b8774e6858cef3d7",
+      "bytes": 933,
+      "role": "methodology_context_governance",
+      "stage": "12A.07.06",
+      "status": null,
+      "classification": null,
+      "sourceFields": [
+        "schemaVersion",
+        "stage",
+        "asOf",
+        "baselineCommit",
+        "scope",
+        "requirements",
+        "prototypeOnly",
+        "mainAppModified",
+        "pwaModified",
+        "persistenceEnabled",
+        "scienceValidated",
+        "safetyValidation",
+        "legalApproval",
+        "operationalUse",
+        "autoRelease",
+        "approvedWeightLoss",
+        "approvedAw",
+        "approvedShelfLife",
+        "openIssues"
+      ],
+      "declaredRestrictions": {
+        "scienceValidated": false,
+        "safetyValidation": false,
+        "legalApproval": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "file": "maturation-prototype-12a07.json",
+      "path": "data/research/maturation-prototype-12a07.json",
+      "sha256": "ad8a669d9945df231d0dbb4d8f5a3d30c6bfb1e339ff5a3ddeeecfc13cd921b5",
+      "bytes": 1236,
+      "role": "methodology_context_governance",
+      "stage": "12A.07.04",
+      "status": null,
+      "classification": null,
+      "sourceFields": [
+        "schemaVersion",
+        "stage",
+        "date",
+        "baselineCommit",
+        "scope",
+        "files",
+        "mainAppModified",
+        "pwaAssetsModified",
+        "persistentStorage",
+        "batchStorageIntegration",
+        "allowedComputedValues",
+        "forbiddenComputedFields",
+        "requiredMeasurementGaps",
+        "scienceValidated",
+        "safetyValidation",
+        "legalApproval",
+        "operationalUse",
+        "recipeApproved",
+        "approvedAw",
+        "approvedWeightLoss",
+        "approvedProcess",
+        "approvedShelfLife",
+        "nextStage"
+      ],
+      "declaredRestrictions": {
+        "scienceValidated": false,
+        "safetyValidation": false,
+        "legalApproval": false,
+        "operationalUse": false,
+        "recipeApproved": false
+      }
+    },
+    {
+      "file": "maturation-prototype-audit-12a07.json",
+      "path": "data/research/maturation-prototype-audit-12a07.json",
+      "sha256": "c32d80decfd0efb575f37d1ff2ac39c4853cc9e341a4eb8217432f0e7e648cb5",
+      "bytes": 1443,
+      "role": "audit_reconciliation",
+      "stage": "12A.07.05",
+      "status": "isolated_prototype_security_and_accessibility_code_review",
+      "classification": null,
+      "sourceFields": [
+        "schemaVersion",
+        "stage",
+        "asOf",
+        "baselineCommit",
+        "status",
+        "findings",
+        "stillUnverified",
+        "noMainAppModification",
+        "noPwaModification",
+        "noPersistence",
+        "autoRelease",
+        "scienceValidated",
+        "safetyValidation",
+        "legalApproval",
+        "operationalUse",
+        "recipeApproved",
+        "approvedProcess",
+        "approvedAw",
+        "approvedShelfLife",
+        "nextStage"
+      ],
+      "declaredRestrictions": {
+        "scienceValidated": false,
+        "safetyValidation": false,
+        "legalApproval": false,
+        "operationalUse": false,
+        "recipeApproved": false
+      }
+    },
+    {
+      "file": "maturation-sample-timestamp-audit-12a07.json",
+      "path": "data/research/maturation-sample-timestamp-audit-12a07.json",
+      "sha256": "037a96d2f7dde034f2de39317cb4ffc3fb7161a2ab2ea295cb1efe414e4c535b",
+      "bytes": 1075,
+      "role": "audit_reconciliation",
+      "stage": "12A.07.08",
+      "status": null,
+      "classification": null,
+      "sourceFields": [
+        "schemaVersion",
+        "stage",
+        "asOf",
+        "baselineCommit",
+        "scope",
+        "previousRuns",
+        "rules",
+        "prototypeOnly",
+        "mainAppModified",
+        "pwaModified",
+        "persistenceEnabled",
+        "scienceValidated",
+        "safetyValidation",
+        "legalApproval",
+        "operationalUse",
+        "autoRelease",
+        "approvedAw",
+        "approvedWeightLoss",
+        "approvedShelfLife",
+        "remainingRisks"
+      ],
+      "declaredRestrictions": {
+        "scienceValidated": false,
+        "safetyValidation": false,
+        "legalApproval": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "file": "meat-process-flows-12a06.json",
+      "path": "data/research/meat-process-flows-12a06.json",
+      "sha256": "6534adcb7851bcc5fc1aeb7086e20e2fb1cdb6cc918ae9b38d05df11799407d5",
+      "bytes": 27411,
+      "role": "methodology_context_governance",
+      "stage": "12A.06.01",
+      "status": "documentary_process_flow_hazard_mapping_without_process_parameters",
+      "classification": null,
+      "sourceFields": [
+        "schemaVersion",
+        "stage",
+        "date",
+        "baselineCommit",
+        "status",
+        "taxonomy",
+        "sources",
+        "operations",
+        "flowFamilies",
+        "gates",
+        "crossCuttingGuards",
+        "safetyValidation",
+        "scienceValidated",
+        "legalApproval",
+        "operationalUse",
+        "validatedTemperature",
+        "validatedTime",
+        "validatedAw",
+        "validatedPh",
+        "validatedSaltWaterPhase",
+        "validatedMassLoss",
+        "validatedShelfLife",
+        "approvedHazardControl",
+        "approvedProcessFlow",
+        "processSpecificLegalClearance",
+        "nextStage",
+        "openQuestions"
+      ],
+      "declaredRestrictions": {
+        "safetyValidation": false,
+        "scienceValidated": false,
+        "legalApproval": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "file": "meat-process-technology-12a06.json",
+      "path": "data/research/meat-process-technology-12a06.json",
+      "sha256": "58a4cfc7585c56cb3b32d65b38d1d00330b044fa5043431f4ad784ec7a4fbeb4",
+      "bytes": 15666,
+      "role": "methodology_context_governance",
+      "stage": "12A.06.02",
+      "status": "documentary_comparison_of_technological_operations_not_process_approval",
+      "classification": null,
+      "sourceFields": [
+        "schemaVersion",
+        "stage",
+        "date",
+        "baselineCommit",
+        "status",
+        "sources",
+        "modules",
+        "instruments",
+        "comparability",
+        "safetyValidation",
+        "scienceValidated",
+        "legalApproval",
+        "operationalUse",
+        "validatedRecipe",
+        "validatedCriticalLimits",
+        "validatedAw",
+        "validatedPh",
+        "validatedWaterPhaseSalt",
+        "validatedThermalHistory",
+        "validatedShelfLife",
+        "approvedHACCP",
+        "approvedCoolingProcedure",
+        "approvedProcess",
+        "guards",
+        "nextStage",
+        "openGaps"
+      ],
+      "declaredRestrictions": {
+        "safetyValidation": false,
+        "scienceValidated": false,
+        "legalApproval": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "file": "meat-process-traceability-12a06.json",
+      "path": "data/research/meat-process-traceability-12a06.json",
+      "sha256": "741f5b06cd0c5ec301c791ad2bfab700dbf1fa32f037e55275ffa0e643db5e84",
+      "bytes": 74176,
+      "role": "methodology_context_governance",
+      "stage": "12A.06.03",
+      "status": "live_catalog_reconciled_research_only_no_recipe_or_method_assignment",
+      "classification": null,
+      "sourceFields": [
+        "schemaVersion",
+        "stage",
+        "asOf",
+        "baselineCommit",
+        "status",
+        "catalogPath",
+        "catalogSignature",
+        "sources",
+        "familyDefinitionsRef",
+        "technologyDefinitionsRef",
+        "links",
+        "priorities",
+        "guardrails",
+        "scienceValidated",
+        "safetyValidation",
+        "legalApproval",
+        "operationalUse",
+        "approvedRecipe",
+        "approvedProcess",
+        "validatedAw",
+        "validatedPh",
+        "validatedTimeTemperature",
+        "validatedShelfLife",
+        "validatedCuringStrategy",
+        "validatedHazardControl",
+        "approvedProductPromotion",
+        "nextStage",
+        "remainingGaps"
+      ],
+      "declaredRestrictions": {
+        "scienceValidated": false,
+        "safetyValidation": false,
+        "legalApproval": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "file": "merlo-design-11b.json",
+      "path": "data/research/merlo-design-11b.json",
+      "sha256": "0aefddb1ec96d6e506b14069cd26c2a2f421497806f4b9d6d9b61faf6aae1aff",
+      "bytes": 3573,
+      "role": "documentary_evidence_or_context",
+      "stage": null,
+      "status": "research_only",
+      "classification": null,
+      "sourceFields": [
+        "schemaVersion",
+        "status",
+        "safetyValidation",
+        "operationalUse",
+        "records",
+        "limitations"
+      ],
+      "declaredRestrictions": {
+        "safetyValidation": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "file": "merlo-faa-11b.json",
+      "path": "data/research/merlo-faa-11b.json",
+      "sha256": "39757cef8f3d4b147130a8cba5d4f23be9729726bec564b22c1514ad1b5f2c8f",
+      "bytes": 68171,
+      "role": "documentary_evidence_or_context",
+      "stage": null,
+      "status": "quarantined",
+      "classification": null,
+      "sourceFields": [
+        "schemaVersion",
+        "status",
+        "safetyValidation",
+        "operationalUse",
+        "records",
+        "audit",
+        "limitations"
+      ],
+      "declaredRestrictions": {
+        "safetyValidation": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "file": "merlo-microbiology-11b.json",
+      "path": "data/research/merlo-microbiology-11b.json",
+      "sha256": "7c185cefa9d5033445dbc5be99312df46893d524fdbe420a59c79ce7cbae3591",
+      "bytes": 34147,
+      "role": "documentary_evidence_or_context",
+      "stage": null,
+      "status": "research_only",
+      "classification": null,
+      "sourceFields": [
+        "schemaVersion",
+        "status",
+        "safetyValidation",
+        "operationalUse",
+        "records",
+        "limitations"
+      ],
+      "declaredRestrictions": {
+        "safetyValidation": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "file": "merlo-pah-11b.json",
+      "path": "data/research/merlo-pah-11b.json",
+      "sha256": "077f6cbf835361e5f48d6c56e27d6b41371940e8635d0bd8f54756f136618fc4",
+      "bytes": 17591,
+      "role": "documentary_evidence_or_context",
+      "stage": null,
+      "status": "research_only",
+      "classification": null,
+      "sourceFields": [
+        "schemaVersion",
+        "status",
+        "safetyValidation",
+        "operationalUse",
+        "records",
+        "limitations"
+      ],
+      "declaredRestrictions": {
+        "safetyValidation": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "file": "merlo-pah-validation-11b.json",
+      "path": "data/research/merlo-pah-validation-11b.json",
+      "sha256": "04dce9e5cce5dac04cdad9c269e1ea563722620f525f5f0fa8f6e8ebde0ebac8",
+      "bytes": 18648,
+      "role": "audit_reconciliation",
+      "stage": null,
+      "status": "research_only",
+      "classification": null,
+      "sourceFields": [
+        "schemaVersion",
+        "status",
+        "safetyValidation",
+        "operationalUse",
+        "records"
+      ],
+      "declaredRestrictions": {
+        "safetyValidation": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "file": "merlo-physchem-11b.json",
+      "path": "data/research/merlo-physchem-11b.json",
+      "sha256": "74f861396d645976fd1fbc8760735bb67d18bb4f0625cffa4c16852227291159",
+      "bytes": 32942,
+      "role": "documentary_evidence_or_context",
+      "stage": null,
+      "status": "research_only",
+      "classification": null,
+      "sourceFields": [
+        "schemaVersion",
+        "status",
+        "safetyValidation",
+        "operationalUse",
+        "records",
+        "limitations"
+      ],
+      "declaredRestrictions": {
+        "safetyValidation": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "file": "merlo-sensory-11b.json",
+      "path": "data/research/merlo-sensory-11b.json",
+      "sha256": "41203b7eb2a12ad2553288c3423cae248f85db266c62b4dd7c991278a8c7c750",
+      "bytes": 37863,
+      "role": "documentary_evidence_or_context",
+      "stage": null,
+      "status": "research_only",
+      "classification": null,
+      "sourceFields": [
+        "schemaVersion",
+        "status",
+        "safetyValidation",
+        "operationalUse",
+        "records",
+        "limitations"
+      ],
+      "declaredRestrictions": {
+        "safetyValidation": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "file": "merlo-voc-aggregates-11b.json",
+      "path": "data/research/merlo-voc-aggregates-11b.json",
+      "sha256": "a436c469495c1df269de4f49b62735dfd45715ee88c5de3680d474299f18329b",
+      "bytes": 43735,
+      "role": "methodology_context_governance",
+      "stage": null,
+      "status": "research_only",
+      "classification": null,
+      "sourceFields": [
+        "schemaVersion",
+        "status",
+        "safetyValidation",
+        "operationalUse",
+        "records",
+        "audit",
+        "limitations"
+      ],
+      "declaredRestrictions": {
+        "safetyValidation": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "file": "merlo-woods-11b.json",
+      "path": "data/research/merlo-woods-11b.json",
+      "sha256": "1f603206aed297162982e09a80a9e73e80a735c456d8ea3f6c965900ece8f31a",
+      "bytes": 3280,
+      "role": "documentary_evidence_or_context",
+      "stage": null,
+      "status": "research_only",
+      "classification": null,
+      "sourceFields": [
+        "schemaVersion",
+        "status",
+        "safetyValidation",
+        "operationalUse",
+        "records",
+        "limitations"
+      ],
+      "declaredRestrictions": {
+        "safetyValidation": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "file": "mustard-pepper-primary-11a.json",
+      "path": "data/research/mustard-pepper-primary-11a.json",
+      "sha256": "85dffc16a8f0c1d57fe21137676c2e2b6e3b29a83125dde60253b12d148839da",
+      "bytes": 4223,
+      "role": "documentary_evidence_or_context",
+      "stage": null,
+      "status": "research_only",
+      "classification": null,
+      "sourceFields": [
+        "schemaVersion",
+        "status",
+        "safetyValidation",
+        "operationalUse",
+        "records"
+      ],
+      "declaredRestrictions": {
+        "safetyValidation": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "file": "oliveira-matrix-aromatic-mono-11a.json",
+      "path": "data/research/oliveira-matrix-aromatic-mono-11a.json",
+      "sha256": "e8648e005e3fd93db78662c6fb61fe29443c159469845c43abd8259147bce0a5",
+      "bytes": 3984,
+      "role": "inventory_matrix_source_registry",
+      "stage": null,
+      "status": "research_only",
+      "classification": null,
+      "sourceFields": [
+        "schemaVersion",
+        "status",
+        "safetyValidation",
+        "operationalUse",
+        "source",
+        "originalUnit",
+        "denominator",
+        "seasonings",
+        "chromatographyColumns",
+        "verificationStatus",
+        "records"
+      ],
+      "declaredRestrictions": {
+        "safetyValidation": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "file": "oliveira-matrix-hydrocarbon-mono-11a.json",
+      "path": "data/research/oliveira-matrix-hydrocarbon-mono-11a.json",
+      "sha256": "1309941bf527732c89d16cb064ea474dc7eb29be7ede3f2d381a7aa416b8fcc9",
+      "bytes": 12928,
+      "role": "inventory_matrix_source_registry",
+      "stage": null,
+      "status": "research_only",
+      "classification": null,
+      "sourceFields": [
+        "schemaVersion",
+        "status",
+        "safetyValidation",
+        "operationalUse",
+        "source",
+        "originalUnit",
+        "denominator",
+        "seasonings",
+        "chromatographyColumns",
+        "verificationStatus",
+        "records"
+      ],
+      "declaredRestrictions": {
+        "safetyValidation": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "file": "oliveira-matrix-hydrocarbon-sesqui-11a.json",
+      "path": "data/research/oliveira-matrix-hydrocarbon-sesqui-11a.json",
+      "sha256": "d7f70c9cbddf043e1c62a0a09e8047b8dc40a442be90af4b2ab0bf749960a451",
+      "bytes": 29258,
+      "role": "inventory_matrix_source_registry",
+      "stage": null,
+      "status": "research_only",
+      "classification": null,
+      "sourceFields": [
+        "schemaVersion",
+        "status",
+        "safetyValidation",
+        "operationalUse",
+        "source",
+        "originalUnit",
+        "denominator",
+        "seasonings",
+        "chromatographyColumns",
+        "verificationStatus",
+        "records"
+      ],
+      "declaredRestrictions": {
+        "safetyValidation": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "file": "oliveira-matrix-oxygenated-mono-11a.json",
+      "path": "data/research/oliveira-matrix-oxygenated-mono-11a.json",
+      "sha256": "09c201c3ba2242a08733d6c94503b3e74a4fbfebdef9bf2b51d57afa828d9391",
+      "bytes": 22329,
+      "role": "inventory_matrix_source_registry",
+      "stage": null,
+      "status": "research_only",
+      "classification": null,
+      "sourceFields": [
+        "schemaVersion",
+        "status",
+        "safetyValidation",
+        "operationalUse",
+        "source",
+        "originalUnit",
+        "denominator",
+        "seasonings",
+        "chromatographyColumns",
+        "verificationStatus",
+        "records"
+      ],
+      "declaredRestrictions": {
+        "safetyValidation": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "file": "oliveira-matrix-oxygenated-sesqui-11a.json",
+      "path": "data/research/oliveira-matrix-oxygenated-sesqui-11a.json",
+      "sha256": "89e84ea5f2a6e2d2b375c50d653b5efa099a083a6060fa4ec342a1b915ccf8d9",
+      "bytes": 27733,
+      "role": "inventory_matrix_source_registry",
+      "stage": null,
+      "status": "research_only",
+      "classification": null,
+      "sourceFields": [
+        "schemaVersion",
+        "status",
+        "safetyValidation",
+        "operationalUse",
+        "source",
+        "originalUnit",
+        "denominator",
+        "seasonings",
+        "chromatographyColumns",
+        "verificationStatus",
+        "records"
+      ],
+      "declaredRestrictions": {
+        "safetyValidation": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "file": "oliveira-odor-thresholds-11a.json",
+      "path": "data/research/oliveira-odor-thresholds-11a.json",
+      "sha256": "00991f6aae13c4bd33c88120008a68163c0351248c9813d99305f3379d325e60",
+      "bytes": 21797,
+      "role": "documentary_evidence_or_context",
+      "stage": null,
+      "status": "research_only",
+      "classification": null,
+      "sourceFields": [
+        "schemaVersion",
+        "status",
+        "safetyValidation",
+        "operationalUse",
+        "source",
+        "scope",
+        "limitations",
+        "records"
+      ],
+      "declaredRestrictions": {
+        "safetyValidation": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "file": "oliveira-range-audit-11a.json",
+      "path": "data/research/oliveira-range-audit-11a.json",
+      "sha256": "dd858f69f5ceb463f0b1f08a53edec94c6737ef1d347240500c7402c19131023",
+      "bytes": 5569,
+      "role": "audit_reconciliation",
+      "stage": null,
+      "status": "quarantined",
+      "classification": null,
+      "sourceFields": [
+        "schemaVersion",
+        "status",
+        "safetyValidation",
+        "operationalUse",
+        "source",
+        "scope",
+        "matrixCounts",
+        "records"
+      ],
+      "declaredRestrictions": {
+        "safetyValidation": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "file": "oliveira-sample-counts-11a.json",
+      "path": "data/research/oliveira-sample-counts-11a.json",
+      "sha256": "a600028ccb382f966ff74dd723cd7d65460cf6edd4780c67a3ed35a9b5837448",
+      "bytes": 7312,
+      "role": "documentary_evidence_or_context",
+      "stage": null,
+      "status": "research_only",
+      "classification": null,
+      "sourceFields": [
+        "schemaVersion",
+        "status",
+        "safetyValidation",
+        "operationalUse",
+        "source",
+        "scope",
+        "records"
+      ],
+      "declaredRestrictions": {
+        "safetyValidation": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "file": "oliveira-validation-11a.json",
+      "path": "data/research/oliveira-validation-11a.json",
+      "sha256": "39919cc97bc0d84862d9b89233408951abecc335ca33ae49b61954ea45905ac4",
+      "bytes": 8528,
+      "role": "audit_reconciliation",
+      "stage": null,
+      "status": "research_only",
+      "classification": null,
+      "sourceFields": [
+        "schemaVersion",
+        "status",
+        "safetyValidation",
+        "operationalUse",
+        "source",
+        "method",
+        "records"
+      ],
+      "declaredRestrictions": {
+        "safetyValidation": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "file": "paprika-glucosinolates-11a.json",
+      "path": "data/research/paprika-glucosinolates-11a.json",
+      "sha256": "2c6602703f0c8ba096cde9045403bc1481f8909b1460b2f3c03997b32fa15986",
+      "bytes": 4057,
+      "role": "documentary_evidence_or_context",
+      "stage": null,
+      "status": "research_only",
+      "classification": null,
+      "sourceFields": [
+        "schemaVersion",
+        "status",
+        "safetyValidation",
+        "operationalUse",
+        "records"
+      ],
+      "declaredRestrictions": {
+        "safetyValidation": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "file": "paprika-mustard-11a.json",
+      "path": "data/research/paprika-mustard-11a.json",
+      "sha256": "b5d2c1d98a4b885bbcea0e03cf18512319b15d987a83421f2c8fbe317e2c9efc",
+      "bytes": 7031,
+      "role": "documentary_evidence_or_context",
+      "stage": null,
+      "status": "research_only",
+      "classification": null,
+      "sourceFields": [
+        "schemaVersion",
+        "status",
+        "safetyValidation",
+        "operationalUse",
+        "records"
+      ],
+      "declaredRestrictions": {
+        "safetyValidation": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "file": "patarata-2020-tables.json",
+      "path": "data/research/patarata-2020-tables.json",
+      "sha256": "be28bf9885c3f606b2bd538ace03e5b0b0686f4f0e2b8ef3d68fa5ad26ba1724",
+      "bytes": 53497,
+      "role": "documentary_evidence_or_context",
+      "stage": null,
+      "status": "research_only",
+      "classification": null,
+      "sourceFields": [
+        "schemaVersion",
+        "status",
+        "sources",
+        "records",
+        "limitations"
+      ],
+      "declaredRestrictions": {}
+    },
+    {
+      "file": "patarata-paired-recheck-11a.json",
+      "path": "data/research/patarata-paired-recheck-11a.json",
+      "sha256": "f098be884facf6843885ef476e15acf1a31403d92825c2951f7ad22bc103ddaa",
+      "bytes": 4762,
+      "role": "audit_reconciliation",
+      "stage": null,
+      "status": "research_only",
+      "classification": null,
+      "sourceFields": [
+        "schemaVersion",
+        "status",
+        "safetyValidation",
+        "operationalUse",
+        "source",
+        "order",
+        "mcnemar",
+        "microbiology",
+        "purchaseCounts",
+        "limitations"
+      ],
+      "declaredRestrictions": {
+        "safetyValidation": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "file": "patarata-residual-reconciliation-11a.json",
+      "path": "data/research/patarata-residual-reconciliation-11a.json",
+      "sha256": "306f4dc376b6c62ce9c26cbb7ab0f7747683d5e259b6adb3e3bbfc96e51aeda6",
+      "bytes": 2538,
+      "role": "audit_reconciliation",
+      "stage": null,
+      "status": "research_only",
+      "classification": null,
+      "sourceFields": [
+        "schemaVersion",
+        "status",
+        "source",
+        "safetyValidation",
+        "operationalUse",
+        "unit",
+        "records",
+        "supersedes",
+        "limitations"
+      ],
+      "declaredRestrictions": {
+        "safetyValidation": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "file": "patarata-supplement-audit-11a.json",
+      "path": "data/research/patarata-supplement-audit-11a.json",
+      "sha256": "1292076af2cca1f63e65fe59cf31d4189ef5cda6bf243a78631a6a5a538e549c",
+      "bytes": 2932,
+      "role": "audit_reconciliation",
+      "stage": null,
+      "status": "research_only",
+      "classification": null,
+      "sourceFields": [
+        "schemaVersion",
+        "status",
+        "source",
+        "safetyValidation",
+        "hedonic",
+        "waterActivity",
+        "microbiology",
+        "limitations"
+      ],
+      "declaredRestrictions": {
+        "safetyValidation": false
+      }
+    },
+    {
+      "file": "patarata-supplement-physchem-11a.json",
+      "path": "data/research/patarata-supplement-physchem-11a.json",
+      "sha256": "bdd190602aae4c3b01214b9d6f993c0b87f9f07e19d3277157c7c4b3f266cdf2",
+      "bytes": 4427,
+      "role": "documentary_evidence_or_context",
+      "stage": null,
+      "status": "research_only",
+      "classification": null,
+      "sourceFields": [
+        "schemaVersion",
+        "status",
+        "source",
+        "safetyValidation",
+        "operationalUse",
+        "stageSummary",
+        "finalSummary",
+        "limitations"
+      ],
+      "declaredRestrictions": {
+        "safetyValidation": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "file": "patarata-supplement-sensory-11a.json",
+      "path": "data/research/patarata-supplement-sensory-11a.json",
+      "sha256": "e088b8e3518693b6dbe6ad68609f92cf27d6e80b5b9e07e93af3eb451ef0af46",
+      "bytes": 5622,
+      "role": "documentary_evidence_or_context",
+      "stage": null,
+      "status": "research_only",
+      "classification": null,
+      "sourceFields": [
+        "schemaVersion",
+        "status",
+        "safetyValidation",
+        "operationalUse",
+        "source",
+        "design",
+        "order",
+        "friedman",
+        "wilcoxon",
+        "cata",
+        "intentions",
+        "limitations"
+      ],
+      "declaredRestrictions": {
+        "safetyValidation": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "file": "racovita-2020-s1-11a.json",
+      "path": "data/research/racovita-2020-s1-11a.json",
+      "sha256": "50a54f1853eabf1371a6026ea36f75b8dd4b80dfd1070d95ecbd843923d0d7b7",
+      "bytes": 130011,
+      "role": "documentary_evidence_or_context",
+      "stage": "11A",
+      "status": "research_only",
+      "classification": null,
+      "sourceFields": [
+        "schemaVersion",
+        "stage",
+        "status",
+        "sources",
+        "records",
+        "limitations",
+        "safetyValidation",
+        "operationalUse",
+        "audit"
+      ],
+      "declaredRestrictions": {
+        "safetyValidation": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "file": "racovita-kinetics-11a.json",
+      "path": "data/research/racovita-kinetics-11a.json",
+      "sha256": "0d4651d35b565a6b01cd51f1d734e83d196055d0b95ac14d6c576fc0af7af580",
+      "bytes": 9352,
+      "role": "documentary_evidence_or_context",
+      "stage": null,
+      "status": "research_only",
+      "classification": null,
+      "sourceFields": [
+        "schemaVersion",
+        "status",
+        "safetyValidation",
+        "operationalUse",
+        "method",
+        "records"
+      ],
+      "declaredRestrictions": {
+        "safetyValidation": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "file": "racovita-models-11a.json",
+      "path": "data/research/racovita-models-11a.json",
+      "sha256": "b94d713f7a4acde84929f362271e6b3e21f044a695b926f88a2cb3fdd4727e6a",
+      "bytes": 19351,
+      "role": "documentary_evidence_or_context",
+      "stage": null,
+      "status": "research_only",
+      "classification": null,
+      "sourceFields": [
+        "schemaVersion",
+        "status",
+        "safetyValidation",
+        "operationalUse",
+        "sourceBlob",
+        "method",
+        "records"
+      ],
+      "declaredRestrictions": {
+        "safetyValidation": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "file": "ribeiro-11a.json",
+      "path": "data/research/ribeiro-11a.json",
+      "sha256": "5ca1cd98a9a046f98f18a65086686b668a88dcf4a497aa74cf3187d0ac4fbceb",
+      "bytes": 21552,
+      "role": "documentary_evidence_or_context",
+      "stage": null,
+      "status": "research_only",
+      "classification": null,
+      "sourceFields": [
+        "schemaVersion",
+        "status",
+        "sources",
+        "records"
+      ],
+      "declaredRestrictions": {}
+    },
+    {
+      "file": "silva-concentrations-11b.json",
+      "path": "data/research/silva-concentrations-11b.json",
+      "sha256": "9df83fb4e4578f2f9b39229ce89b2ab5bf75047680b2f6165a731baeaa989936",
+      "bytes": 135526,
+      "role": "documentary_evidence_or_context",
+      "stage": null,
+      "status": "quarantined",
+      "classification": null,
+      "sourceFields": [
+        "schemaVersion",
+        "status",
+        "safetyValidation",
+        "operationalUse",
+        "records",
+        "limitations"
+      ],
+      "declaredRestrictions": {
+        "safetyValidation": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "file": "silva-conflicts-11b.json",
+      "path": "data/research/silva-conflicts-11b.json",
+      "sha256": "ce26585df2af76fe1d86dc3868116adf227ce923f0db6fecd8b18ded03c34feb",
+      "bytes": 1139,
+      "role": "audit_reconciliation",
+      "stage": null,
+      "status": "quarantined",
+      "classification": null,
+      "sourceFields": [
+        "schemaVersion",
+        "status",
+        "safetyValidation",
+        "operationalUse",
+        "records"
+      ],
+      "declaredRestrictions": {
+        "safetyValidation": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "file": "silva-frequency-11b.json",
+      "path": "data/research/silva-frequency-11b.json",
+      "sha256": "14648d38565300b948c537661c7bb3fa5434ea094f2a1cffd828221f09ed9ae2",
+      "bytes": 53193,
+      "role": "documentary_evidence_or_context",
+      "stage": null,
+      "status": "quarantined",
+      "classification": null,
+      "sourceFields": [
+        "schemaVersion",
+        "status",
+        "safetyValidation",
+        "operationalUse",
+        "records",
+        "checks",
+        "limitations"
+      ],
+      "declaredRestrictions": {
+        "safetyValidation": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "file": "silva-pah-brasil-11b.json",
+      "path": "data/research/silva-pah-brasil-11b.json",
+      "sha256": "35d7fa614730fb6693db31d67cd5d62f686ec9911c3842fe9f6880569b2a125e",
+      "bytes": 8555,
+      "role": "documentary_evidence_or_context",
+      "stage": null,
+      "status": "research_only",
+      "classification": null,
+      "sourceFields": [
+        "schemaVersion",
+        "status",
+        "safetyValidation",
+        "operationalUse",
+        "records",
+        "limitations"
+      ],
+      "declaredRestrictions": {
+        "safetyValidation": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "file": "silva-pah-extent-11b.json",
+      "path": "data/research/silva-pah-extent-11b.json",
+      "sha256": "11986ed108fd7f0ee85cd0189a0a5ab99a78bab1bd4bc88cc6dd586945f14323",
+      "bytes": 3602,
+      "role": "documentary_evidence_or_context",
+      "stage": null,
+      "status": "research_only",
+      "classification": null,
+      "sourceFields": [
+        "schemaVersion",
+        "status",
+        "safetyValidation",
+        "operationalUse",
+        "records",
+        "limitations"
+      ],
+      "declaredRestrictions": {
+        "safetyValidation": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "file": "silva-risk-11b.json",
+      "path": "data/research/silva-risk-11b.json",
+      "sha256": "435bfe684b2a6cb5c85b03bcc340f082477143f0441cdc6665b6349f5b6eaa08",
+      "bytes": 42339,
+      "role": "documentary_evidence_or_context",
+      "stage": null,
+      "status": "quarantined",
+      "classification": null,
+      "sourceFields": [
+        "schemaVersion",
+        "status",
+        "safetyValidation",
+        "operationalUse",
+        "sourceSha256",
+        "records",
+        "checks",
+        "limitations"
+      ],
+      "declaredRestrictions": {
+        "safetyValidation": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "file": "silva-tables-11b.json",
+      "path": "data/research/silva-tables-11b.json",
+      "sha256": "a5236de4d5142e81eb143b8d1ff6b7eae228a543629642bb5d3ffd7b406454bc",
+      "bytes": 20300,
+      "role": "documentary_evidence_or_context",
+      "stage": null,
+      "status": "research_only",
+      "classification": null,
+      "sourceFields": [
+        "schemaVersion",
+        "status",
+        "safetyValidation",
+        "operationalUse",
+        "sourceSha256",
+        "records"
+      ],
+      "declaredRestrictions": {
+        "safetyValidation": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "file": "smoking-09k.json",
+      "path": "data/research/smoking-09k.json",
+      "sha256": "5d12524d3d201ad3c98652a433f8db68935e398876d87e3090f57b545a2d62ff",
+      "bytes": 5589,
+      "role": "documentary_evidence_or_context",
+      "stage": "09K",
+      "status": "research_only",
+      "classification": null,
+      "sourceFields": [
+        "schemaVersion",
+        "stage",
+        "date",
+        "status",
+        "sources",
+        "records"
+      ],
+      "declaredRestrictions": {}
+    },
+    {
+      "file": "smoking-11a-hitzel-pohlmann.json",
+      "path": "data/research/smoking-11a-hitzel-pohlmann.json",
+      "sha256": "6eab5cec081390c14ac2cad2e28818b3e88c18a1118eaf4bc76dc023643cac3b",
+      "bytes": 6805,
+      "role": "documentary_evidence_or_context",
+      "stage": "11A",
+      "status": "research_only",
+      "classification": null,
+      "sourceFields": [
+        "schemaVersion",
+        "stage",
+        "status",
+        "sources",
+        "records",
+        "limitations"
+      ],
+      "declaredRestrictions": {}
+    },
+    {
+      "file": "smoking-brazil-evidence-12a05.json",
+      "path": "data/research/smoking-brazil-evidence-12a05.json",
+      "sha256": "2ea631b2326c2239e9260cba699fa8d5627ee7b4d4f70a5ee7c22c50a06f66a9",
+      "bytes": 25362,
+      "role": "documentary_evidence_or_context",
+      "stage": "12A.05.02C",
+      "status": "Brazilian_evidence_extended_historical_regional_and_2024_monitoring",
+      "classification": null,
+      "sourceFields": [
+        "schemaVersion",
+        "stage",
+        "date",
+        "baselineCommit",
+        "status",
+        "scope",
+        "sourceCount",
+        "sources",
+        "studyIndependenceGroups",
+        "thesisTable4",
+        "conferenceTable1",
+        "marketStudy",
+        "corrections",
+        "coverageGaps",
+        "negativeGuards",
+        "scienceValidated",
+        "safetyValidation",
+        "legalApproval",
+        "operationalUse",
+        "approvedWood",
+        "approvedProcess",
+        "validatedShelfLife",
+        "validatedBaP",
+        "validatedPah4",
+        "validatedLethality",
+        "nextStage",
+        "additionalBrazilianFindings",
+        "nonBrazilianStudyPublishedInBrazil",
+        "deduplicationRules"
+      ],
+      "declaredRestrictions": {
+        "scienceValidated": false,
+        "safetyValidation": false,
+        "legalApproval": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "file": "smoking-experimental-comparison-12a05.json",
+      "path": "data/research/smoking-experimental-comparison-12a05.json",
+      "sha256": "c9ecced3e8b3dafc677f8fe9e9ce8aba4896093957c904e6f6faaf79134f6baa",
+      "bytes": 5513,
+      "role": "documentary_evidence_or_context",
+      "stage": "12A.05.02",
+      "status": "partial_primary_experimental_comparison",
+      "classification": null,
+      "sourceFields": [
+        "schemaVersion",
+        "stage",
+        "baselineCommit",
+        "status",
+        "sources",
+        "experiment",
+        "priorRecordReferences",
+        "comparability",
+        "pah4Components",
+        "guards",
+        "scienceValidated",
+        "safetyValidation",
+        "legalApproval",
+        "operationalUse",
+        "approvedWood",
+        "approvedProcess",
+        "validatedPah4",
+        "nextStage",
+        "remaining"
+      ],
+      "declaredRestrictions": {
+        "scienceValidated": false,
+        "safetyValidation": false,
+        "legalApproval": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "file": "smoking-regulatory-brazil-12a05.json",
+      "path": "data/research/smoking-regulatory-brazil-12a05.json",
+      "sha256": "cca063a58361c0cc594bc43f51b76e296dce8e85b81d5920955991c21934b7f7",
+      "bytes": 11166,
+      "role": "methodology_context_governance",
+      "stage": "12A.05.03",
+      "status": "official_Brazil_smoking_contaminants_regulatory_review_nonoperational",
+      "classification": null,
+      "sourceFields": [
+        "schemaVersion",
+        "stage",
+        "asOf",
+        "baselineCommit",
+        "status",
+        "sources",
+        "decisions",
+        "observations",
+        "guardrails",
+        "scienceValidated",
+        "safetyValidation",
+        "legalApproval",
+        "operationalUse",
+        "validatedPAH4",
+        "validatedBaP",
+        "approvedWood",
+        "approvedSmokeProcess",
+        "legalProductSpecificCompliance",
+        "approvedShelfLife",
+        "nextStage",
+        "openQuestions"
+      ],
+      "declaredRestrictions": {
+        "scienceValidated": false,
+        "safetyValidation": false,
+        "legalApproval": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "file": "smoking-studies-evidence-12a05.json",
+      "path": "data/research/smoking-studies-evidence-12a05.json",
+      "sha256": "c2225c167d9c749a7b68a402943ca865805b6f70e4748125e02cdd68d6a3e23f",
+      "bytes": 20347,
+      "role": "documentary_evidence_or_context",
+      "stage": "12A.05.02B",
+      "status": "qualitative_primary_study_reconciliation_and_sensory_descriptor_bridge",
+      "classification": null,
+      "sourceFields": [
+        "schemaVersion",
+        "stage",
+        "date",
+        "baselineCommit",
+        "status",
+        "supersedesNoPrimaryRecords",
+        "correctedBibliography",
+        "sources",
+        "studySummaries",
+        "odourDescriptors",
+        "woodEvidenceCoverage",
+        "unretrievedSupplementaryTables",
+        "openQuestions",
+        "noAutoConclusions",
+        "scienceValidated",
+        "safetyValidation",
+        "legalApproval",
+        "operationalUse",
+        "approvedWood",
+        "approvedProcess",
+        "validatedPah4",
+        "validatedSensoryIntensity",
+        "validatedSmokeTime",
+        "validatedSmokeTemperature",
+        "validatedShelfLife",
+        "nextStage"
+      ],
+      "declaredRestrictions": {
+        "scienceValidated": false,
+        "safetyValidation": false,
+        "legalApproval": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "file": "smoking-woods-pah-12a05.json",
+      "path": "data/research/smoking-woods-pah-12a05.json",
+      "sha256": "b6b453a8d0bcbec1d0f68282a743e32f833ef410c2ddf65f5e0e5035072a7ef3",
+      "bytes": 23663,
+      "role": "documentary_evidence_or_context",
+      "stage": "12A.05.01",
+      "status": "wide_wood_species_screen_and_pah_chemistry_research_only",
+      "classification": null,
+      "sourceFields": [
+        "schemaVersion",
+        "stage",
+        "asOf",
+        "baselineCommit",
+        "status",
+        "sources",
+        "woodCandidates",
+        "dimensions",
+        "priorProjectArtifacts",
+        "evidenceGuards",
+        "scienceValidated",
+        "safetyValidation",
+        "legalApproval",
+        "operationalUse",
+        "approvedWood",
+        "validatedPah4",
+        "validatedBap",
+        "validatedTemperature",
+        "validatedSmokeTime",
+        "validatedLethality",
+        "validatedShelfLife",
+        "approvedSmokeProcedure",
+        "regulatoryComplianceConcluded",
+        "nextStage",
+        "openQuestions"
+      ],
+      "declaredRestrictions": {
+        "scienceValidated": false,
+        "safetyValidation": false,
+        "legalApproval": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "file": "spice-anise-caraway-tarragon-12a03.json",
+      "path": "data/research/spice-anise-caraway-tarragon-12a03.json",
+      "sha256": "c373701144f2fc62d31205e3967ec563b41e2f3ad7fc95e4133a755b7cdb2a0f",
+      "bytes": 1881,
+      "role": "documentary_evidence_or_context",
+      "stage": "12A.03.02-N",
+      "status": "research_only",
+      "classification": null,
+      "sourceFields": [
+        "schemaVersion",
+        "stage",
+        "status",
+        "baseCommit",
+        "sourceIds",
+        "sourceQuality",
+        "taxonomyControls",
+        "unlinkedAfterRound",
+        "counts",
+        "unvalidatedSensoryAndOperationalScores",
+        "promotedAssociations",
+        "approvedDosages",
+        "scienceValidated",
+        "safetyValidation",
+        "legalApproval",
+        "operationalUse"
+      ],
+      "declaredRestrictions": {
+        "promotedAssociations": [],
+        "approvedDosages": [],
+        "scienceValidated": false,
+        "safetyValidation": false,
+        "legalApproval": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "file": "spice-coverage-11a.json",
+      "path": "data/research/spice-coverage-11a.json",
+      "sha256": "74858198c25a93be04e582ecd68317a402daa8fd0d1ea1fe239115263b09d0b2",
+      "bytes": 35459,
+      "role": "inventory_matrix_source_registry",
+      "stage": null,
+      "status": "research_only",
+      "classification": null,
+      "sourceFields": [
+        "schemaVersion",
+        "status",
+        "safetyValidation",
+        "operationalUse",
+        "scope",
+        "records",
+        "limitations",
+        "unmatchedDosage"
+      ],
+      "declaredRestrictions": {
+        "safetyValidation": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "file": "spice-coverage-matrix-12a03.json",
+      "path": "data/research/spice-coverage-matrix-12a03.json",
+      "sha256": "e66dab11667cd076b5aa5bd7eec13f48a42878b946a45728be43c6ec5db8845c",
+      "bytes": 34414,
+      "role": "inventory_matrix_source_registry",
+      "stage": "12A.03.02",
+      "status": "research_only",
+      "classification": null,
+      "sourceFields": [
+        "schemaVersion",
+        "stage",
+        "status",
+        "sourceCommit",
+        "description",
+        "catalogPaths",
+        "counts",
+        "entries",
+        "notes",
+        "promotedAssociations",
+        "approvedDosages",
+        "safetyValidation",
+        "scienceValidated",
+        "legalApproval",
+        "operationalUse"
+      ],
+      "declaredRestrictions": {
+        "promotedAssociations": [],
+        "approvedDosages": [],
+        "safetyValidation": false,
+        "scienceValidated": false,
+        "legalApproval": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "file": "spice-dosage-10d.json",
+      "path": "data/research/spice-dosage-10d.json",
+      "sha256": "c9f4e906a26c734ca65c7125b078c2e9370a14cb46f3f740cb411a3821ad7b55",
+      "bytes": 21376,
+      "role": "documentary_evidence_or_context",
+      "stage": null,
+      "status": "research_only",
+      "classification": null,
+      "sourceFields": [
+        "schemaVersion",
+        "status",
+        "sources",
+        "limitations",
+        "records"
+      ],
+      "declaredRestrictions": {}
+    },
+    {
+      "file": "spice-form-crosswalk-12a03.json",
+      "path": "data/research/spice-form-crosswalk-12a03.json",
+      "sha256": "b5b6321d99edcbb05b7865a185fc71603613ae31fc8aff173b33e8222529f6f1",
+      "bytes": 3343,
+      "role": "inventory_matrix_source_registry",
+      "stage": "12A.03.02",
+      "status": "research_only",
+      "classification": null,
+      "sourceFields": [
+        "schemaVersion",
+        "stage",
+        "status",
+        "sourceCommit",
+        "scope",
+        "records",
+        "counts",
+        "promotedAssociations",
+        "approvedDosages",
+        "scienceValidated",
+        "safetyValidation",
+        "legalApproval",
+        "operationalUse"
+      ],
+      "declaredRestrictions": {
+        "promotedAssociations": [],
+        "approvedDosages": [],
+        "scienceValidated": false,
+        "safetyValidation": false,
+        "legalApproval": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "file": "spice-gap-reconciliation-12a03.json",
+      "path": "data/research/spice-gap-reconciliation-12a03.json",
+      "sha256": "c394c4ab6bbcc0eac3a52279aa13d446a77dc6568a4056f5e0447f260cea25af",
+      "bytes": 10454,
+      "role": "audit_reconciliation",
+      "stage": "12A.03.02",
+      "status": "research_only",
+      "classification": null,
+      "sourceFields": [
+        "schemaVersion",
+        "stage",
+        "status",
+        "baselineCommit",
+        "scope",
+        "originalGaps",
+        "records",
+        "counts",
+        "promotedAssociations",
+        "approvedDosages",
+        "safetyValidation",
+        "legalApproval",
+        "operationalUse",
+        "scienceValidated",
+        "followUpCrosswalkPath",
+        "followUpRound"
+      ],
+      "declaredRestrictions": {
+        "promotedAssociations": [],
+        "approvedDosages": [],
+        "safetyValidation": false,
+        "legalApproval": false,
+        "operationalUse": false,
+        "scienceValidated": false
+      }
+    },
+    {
+      "file": "spice-generic-form-resolution-12a03.json",
+      "path": "data/research/spice-generic-form-resolution-12a03.json",
+      "sha256": "362d06dd02c2dd06225501a0a6b4445f1adb04455c062cc8ae8d5cd7743d846e",
+      "bytes": 4886,
+      "role": "inventory_matrix_source_registry",
+      "stage": "12A.03.02-O",
+      "status": "taxonomy_form_and_source_name_resolution_only",
+      "classification": null,
+      "sourceFields": [
+        "schemaVersion",
+        "stage",
+        "status",
+        "baselineCommit",
+        "scope",
+        "entries",
+        "counts",
+        "sourceMappingOnly",
+        "operationalRecipesApproved",
+        "scientificSynergyConfirmed",
+        "scienceValidated",
+        "safetyValidation",
+        "legalApproval",
+        "operationalUse",
+        "promotedAssociations",
+        "approvedDosages"
+      ],
+      "declaredRestrictions": {
+        "scienceValidated": false,
+        "safetyValidation": false,
+        "legalApproval": false,
+        "operationalUse": false,
+        "promotedAssociations": [],
+        "approvedDosages": []
+      }
+    },
+    {
+      "file": "spice-literature-crosswalk-12a03.json",
+      "path": "data/research/spice-literature-crosswalk-12a03.json",
+      "sha256": "c4541f3e461379dabb3911345821b363f79862caba9e0af4cc4a8783262a56a8",
+      "bytes": 46882,
+      "role": "inventory_matrix_source_registry",
+      "stage": "12A.03.02-L",
+      "status": "documentary_crosswalk_only",
+      "classification": null,
+      "sourceFields": [
+        "schemaVersion",
+        "stage",
+        "status",
+        "baselineCommit",
+        "catalog",
+        "sourceCatalog",
+        "sources",
+        "sourceScope",
+        "taxonomyGuard",
+        "rows",
+        "counts",
+        "unlinkedCatalogNames",
+        "independentStudiesNotDeduplicated",
+        "strictSafetyAndSensorySeparation",
+        "scienceValidated",
+        "safetyValidation",
+        "legalApproval",
+        "operationalUse",
+        "promotedAssociations",
+        "approvedDosages",
+        "latestResearchRound",
+        "taxonomyReviewPath"
+      ],
+      "declaredRestrictions": {
+        "scienceValidated": false,
+        "safetyValidation": false,
+        "legalApproval": false,
+        "operationalUse": false,
+        "promotedAssociations": [],
+        "approvedDosages": []
+      }
+    },
+    {
+      "file": "spice-targeted-round-12a03.json",
+      "path": "data/research/spice-targeted-round-12a03.json",
+      "sha256": "1778327a6e92950a7eff63bd988264449de137de7ecd70239e41ddd2b293d5ed",
+      "bytes": 3171,
+      "role": "documentary_evidence_or_context",
+      "stage": "12A.03.02-M",
+      "status": "research_only_unchanged_gates",
+      "classification": null,
+      "sourceFields": [
+        "schemaVersion",
+        "stage",
+        "baselineCommit",
+        "status",
+        "entries",
+        "unlinkedAfterRound",
+        "counts",
+        "pending",
+        "scienceValidated",
+        "safetyValidation",
+        "legalApproval",
+        "operationalUse",
+        "promotedAssociations",
+        "approvedDosages"
+      ],
+      "declaredRestrictions": {
+        "scienceValidated": false,
+        "safetyValidation": false,
+        "legalApproval": false,
+        "operationalUse": false,
+        "promotedAssociations": [],
+        "approvedDosages": []
+      }
+    },
+    {
+      "file": "transversal-11a.json",
+      "path": "data/research/transversal-11a.json",
+      "sha256": "1c2ef914e709059bc49a211ca81fe5cc96cc17acf787b2a202f98a97d72c210d",
+      "bytes": 3778,
+      "role": "documentary_evidence_or_context",
+      "stage": null,
+      "status": "research_only",
+      "classification": null,
+      "sourceFields": [
+        "schemaVersion",
+        "status",
+        "safetyValidation",
+        "operationalUse",
+        "sources",
+        "records",
+        "limitations"
+      ],
+      "declaredRestrictions": {
+        "safetyValidation": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "file": "vegetable-curing-regulatory-risk-12a02d.json",
+      "path": "data/research/vegetable-curing-regulatory-risk-12a02d.json",
+      "sha256": "d19995ced839d7d38ca8547afc82f663650280d068439b0b5406bae4b9803651",
+      "bytes": 24528,
+      "role": "methodology_context_governance",
+      "stage": "12A.02D.03",
+      "status": "initial_regulatory_microbiological_toxicological_synthesis_not_authorization",
+      "classification": null,
+      "sourceFields": [
+        "schemaVersion",
+        "stage",
+        "asOf",
+        "baselineCommit",
+        "status",
+        "curingStrategy",
+        "sourceBasis",
+        "sources",
+        "legalClaims",
+        "hazards",
+        "scenarios",
+        "approvalGates",
+        "legalGuideFinalPublicationVerified",
+        "officialGuideDraftIsBinding",
+        "productSpecificVegetalAuthorizationVerified",
+        "claimsOfAbsoluteProhibitionSupported",
+        "scienceValidated",
+        "safetyValidation",
+        "legalApproval",
+        "operationalUse",
+        "approvedVegetalIngredient",
+        "approvedCuringDose",
+        "confirmedNitriteEquivalence",
+        "validatedBotulinumInhibition",
+        "validatedNnitrosamineExposure",
+        "validatedShelfLife",
+        "confirmedRTIQSubstitution",
+        "fullRegulatoryConsolidation",
+        "validationLaboratoryPlan",
+        "limitations",
+        "nextStage",
+        "openQuestions"
+      ],
+      "declaredRestrictions": {
+        "scienceValidated": false,
+        "safetyValidation": false,
+        "legalApproval": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "file": "vegetable-nitrate-curing-12a02d.json",
+      "path": "data/research/vegetable-nitrate-curing-12a02d.json",
+      "sha256": "37b28a27814f88d92e5f287816a991b5f84cd68396738d771b1e87435b055ef1",
+      "bytes": 32761,
+      "role": "methodology_context_governance",
+      "stage": "12A.02D.01",
+      "status": "broad_qualitative_botanical_screen_not_ingredient_implementation",
+      "classification": null,
+      "sourceFields": [
+        "schemaVersion",
+        "stage",
+        "date",
+        "baselineCommit",
+        "status",
+        "scope",
+        "sources",
+        "plantCandidates",
+        "screeningVariables",
+        "productApplication",
+        "sampleAnalyses",
+        "validatedProcess",
+        "validatedVegetableDose",
+        "validatedResidualNitrite",
+        "validatedShelfLife",
+        "validatedNitrateConversion",
+        "legalClassificationOfExtract",
+        "safetyValidation",
+        "scienceValidated",
+        "legalApproval",
+        "operationalUse",
+        "botanicalScopeNote",
+        "evidenceGuards",
+        "nextStage",
+        "openQuestions"
+      ],
+      "declaredRestrictions": {
+        "safetyValidation": false,
+        "scienceValidated": false,
+        "legalApproval": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "file": "vegetable-nitrate-evidence-12a02d.json",
+      "path": "data/research/vegetable-nitrate-evidence-12a02d.json",
+      "sha256": "5281febc6b036ea4d5611ced9e0f1e06b2eb944c17665261e622fc6e216e193b",
+      "bytes": 19703,
+      "role": "methodology_context_governance",
+      "stage": "12A.02D.02",
+      "status": "primary_studies_comparability_documented_without_operational_dose",
+      "classification": null,
+      "sourceFields": [
+        "schemaVersion",
+        "stage",
+        "asOf",
+        "baselineCommit",
+        "status",
+        "sources",
+        "studies",
+        "comparability",
+        "botanicalCoverage",
+        "noAutoPromotion",
+        "criticalEvidence",
+        "safetyValidation",
+        "scienceValidated",
+        "legalApproval",
+        "operationalUse",
+        "approvedIngredient",
+        "validatedDose",
+        "validatedNitriteResidual",
+        "validatedShelfLife",
+        "validatedNitrateConversion",
+        "validatedMicrobiologicalControl",
+        "approvedFormulation",
+        "legallyApprovedIndirectCure",
+        "remainingGaps"
+      ],
+      "declaredRestrictions": {
+        "safetyValidation": false,
+        "scienceValidated": false,
+        "legalApproval": false,
+        "operationalUse": false
+      }
+    },
+    {
+      "file": "wood-microbiology-09k.json",
+      "path": "data/research/wood-microbiology-09k.json",
+      "sha256": "30f1d3a6d1f9d4fcc209522f7ff6c577ba2a58651e5932e3ee334362428b0a99",
+      "bytes": 4774,
+      "role": "documentary_evidence_or_context",
+      "stage": "09K",
+      "status": "research_only",
+      "classification": null,
+      "sourceFields": [
+        "schemaVersion",
+        "stage",
+        "status",
+        "sources",
+        "records"
+      ],
+      "declaredRestrictions": {}
+    },
+    {
+      "file": "zastrow-2023-10h.json",
+      "path": "data/research/zastrow-2023-10h.json",
+      "sha256": "3a302324a235cc51681c43fec597d57593720db339936be99917b9bbc1b0e2b8",
+      "bytes": 27163,
+      "role": "documentary_evidence_or_context",
+      "stage": "10H",
+      "status": "research_only",
+      "classification": null,
+      "sourceFields": [
+        "schemaVersion",
+        "stage",
+        "status",
+        "source",
+        "supersedes",
+        "records",
+        "models",
+        "concentrations",
+        "limitations"
+      ],
+      "declaredRestrictions": {}
+    }
+  ],
+  "counts": {
+    "files": 131,
+    "roles": {
+      "audit_reconciliation": 34,
+      "documentary_evidence_or_context": 55,
+      "inventory_matrix_source_registry": 13,
+      "methodology_context_governance": 29
+    }
+  }
+}

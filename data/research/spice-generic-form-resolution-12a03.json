@@ -1,0 +1,122 @@
+{
+  "schemaVersion": 1,
+  "stage": "12A.03.02-O",
+  "status": "taxonomy_form_and_source_name_resolution_only",
+  "baselineCommit": "5bb232408baa24fc15ce9f5290b40a28c8a399a4",
+  "scope": "four catalog names with no direct literature link in the crosswalk; not four taxa lacking scientific literature",
+  "entries": [
+    {
+      "catalogName": "Pimenta-do-reino preta ou branca",
+      "state": "disjunction_requires_form_resolution",
+      "taxon": "Piper nigrum L.",
+      "reason": "O catálogo agrupa dois produtos derivados da mesma espécie, de processamento distinto. Não cabe transferir médias sensoriais ou efeitos tecnológicos de pimenta-preta para pimenta-branca.",
+      "candidateCatalogNames": [
+        "Pimenta-do-reino",
+        "Pimenta-branca"
+      ],
+      "candidateInternationalSourceIds": [
+        "INT-SUSTAINABLE-SALAMI-2023",
+        "INT-GERMAN-COOKED-SPICES-2020"
+      ],
+      "externalAuthority": [
+        {
+          "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/cpg-sec-525750-spices-definitions",
+          "type": "FDA_spice_definition"
+        },
+        {
+          "url": "https://www.fao.org/fao-who-codexalimentarius/sh-proxy/es/?lnk=1&url=https%253A%252F%252Fworkspace.fao.org%252Fsites%252Fcodex%252FStandards%252FCXS%2B326-2017%252FCXS_326e.pdf",
+          "type": "Codex_CXS_326_2017"
+        }
+      ],
+      "evidenceTransfer": false,
+      "requires": "Escolher preta ou branca, método de processamento, forma e matriz"
+    },
+    {
+      "catalogName": "Macis",
+      "state": "distinct_plant_part_no_direct_meat_experiment",
+      "taxon": "Myristica fragrans Houtt.",
+      "part": "arilo",
+      "reason": "Óleo essencial de noz-moscada vem do núcleo da semente, não do arilo; revisão sobre macis/nutmeg trata descritores globais, mas não oferece contraste cárneo experimental atribuído à entrada macis.",
+      "candidateCatalogNames": [
+        "Noz-moscada"
+      ],
+      "candidateInternationalSourceIds": [
+        "INT-NUTMEG-COOKED-2015"
+      ],
+      "externalAuthority": [
+        {
+          "url": "https://www.sciencedirect.com/science/article/pii/S1878450X24000696",
+          "type": "2024_nutmeg_mace_review"
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11313693/",
+          "type": "mace_in_oil_not_meat"
+        }
+      ],
+      "evidenceTransfer": false,
+      "requires": "Ensaio com macis (arilo), matriz cárnea, resposta sensorial e identificação de forma"
+    },
+    {
+      "catalogName": "Páprica não especificada",
+      "state": "underspecified_capsicum_processing",
+      "taxon": "Capsicum spp. (a confirmar)",
+      "reason": "Páprica doce, picante, defumada, processo de secagem, cultivar e origem não são categorias automaticamente equivalentes. Na fonte galega a páprica doce foi constante e não teve efeito isolado estimável.",
+      "candidateCatalogNames": [
+        "Páprica doce",
+        "Páprica defumada"
+      ],
+      "candidateInternationalSourceIds": [
+        "INT-GALICIAN-CHORIZO-2025",
+        "INT-PAPRIKA-CHORIZO-2019"
+      ],
+      "externalAuthority": [
+        {
+          "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/cpg-sec-525750-spices-definitions",
+          "type": "FDA_paprika_definition"
+        }
+      ],
+      "evidenceTransfer": false,
+      "requires": "Verificar espécie/cultivar, doçura/ardência, defumação e apresentação"
+    },
+    {
+      "catalogName": "Pimenta não especificada",
+      "state": "unresolved_multiple_botanical_families",
+      "taxon": null,
+      "reason": "A designação genérica pode representar Piper nigrum, Capsicum spp. e outros frutos não equivalentes; o nome de catálogo não permite associação taxonômica inequívoca.",
+      "candidateCatalogNames": [
+        "Pimenta-do-reino",
+        "Pimenta-calabresa",
+        "Pimenta-branca"
+      ],
+      "candidateInternationalSourceIds": [
+        "INT-KOREAN-SEASONINGS-2016",
+        "INT-GALICIAN-CHORIZO-2025"
+      ],
+      "externalAuthority": [
+        {
+          "url": "https://www.mdpi.com/1420-3049/30/9/1891",
+          "type": "pepper_different_species_review"
+        }
+      ],
+      "evidenceTransfer": false,
+      "requires": "Identificar taxon, parte, processamento, produto e forma"
+    }
+  ],
+  "counts": {
+    "catalogEntries": 37,
+    "withDirectDocumentaryLink": 33,
+    "withoutDirectDocumentaryLink": 4,
+    "taxonomicAndFormResolutionRows": 4,
+    "unresolvedMeatSensoryExperimentsForFour": 4,
+    "approvedEvidenceTransfers": 0
+  },
+  "sourceMappingOnly": true,
+  "operationalRecipesApproved": false,
+  "scientificSynergyConfirmed": false,
+  "scienceValidated": false,
+  "safetyValidation": false,
+  "legalApproval": false,
+  "operationalUse": false,
+  "promotedAssociations": [],
+  "approvedDosages": []
+}

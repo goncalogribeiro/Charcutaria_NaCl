@@ -1,0 +1,22 @@
+'use strict';
+const fs=require('node:fs'),assert=require('node:assert/strict');
+const e=JSON.parse(fs.readFileSync('data/research/galician-chorizo-primary-extraction-12a03.json','utf8'));
+const i=JSON.parse(fs.readFileSync('data/research/harmonization-international-12a03.json','utf8'));
+const dep=JSON.parse(fs.readFileSync('data/research/harmonization-study-dependency-12a03.json','utf8'));
+const x=i.sources.find(s=>s.id===e.studyId);
+assert.ok(x);assert.equal(e.source.sha256,'2224415ade28ff6dd2bf224b5ec624f29ef37d20a9fe17b066cdde0bd2133b75');
+assert.equal(e.source.pages,11);assert.equal(e.source.fullTextRead,true);
+assert.equal(x.verificationStatus,'uploaded_primary_pdf_all_11_pages_read');
+assert.equal(x.evidenceProvenance.publisherFullTextRead,true);assert.equal(x.evidenceProvenance.sha256,e.source.sha256);
+assert.equal(e.design.replicatesPerBatch,3);assert.equal(e.design.panelists,15);
+assert.deepEqual(e.design.samplingDays,[0,2,5,9,14,21,30]);
+assert.deepEqual(e.design.batches.map(b=>b.id),['A','B','C','D','E']);
+assert.equal(e.design.batches.find(b=>b.id==='E').spices.length,4);
+assert.equal(e.results.pH_30d_by_batch.E,5.76);assert.equal(e.results.pH_30d_by_batch.A,5.96);
+assert.equal(e.results.freeFattyAcids_30d_mg_per_100g_fat.E,1827.70);
+assert.ok(e.results.lipidOxidation.includes('P>0.05'));
+assert.ok(e.results.interactionLimitation.includes('não equivale'));
+assert.equal(e.design.notOperationalRecipe,true);assert.equal(e.design.experimentalValuesNotRecommendedDoses,true);
+assert.equal(dep.galicianStudy.fullTextReviewed,true);assert.equal(dep.galicianStudy.synergyDemonstrated,false);
+for(const o of [i,e,dep]){for(const k of ['scienceValidated','safetyValidation','legalApproval','operationalUse'])assert.equal(o[k],false);assert.deepEqual(o.promotedAssociations,[]);assert.deepEqual(o.approvedDosages,[]);}
+console.log('12A.03.02-J: uploaded primary PDF p1-11, five treatment design and negative safety gates verified');
