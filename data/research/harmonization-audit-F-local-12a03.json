@@ -1,0 +1,91 @@
+{
+  "stage": "12A.03.03-F",
+  "date": "2026-12-11",
+  "baseline": "b833a42c4fe04531c32b310c92973c1153b40242",
+  "status": "overlay_pending_reconciliation",
+  "records": [
+    {
+      "sourceId": "BR-KAWSKI-2017",
+      "doi": "10.1590/0103-8478cr20151510",
+      "url": "https://www.scielo.br/scielo.php?pid=S0103-84782017000800781&script=sci_arttext",
+      "level": "primary_methods_results",
+      "locator": "Sensory analysis; Results and discussion; Table 2",
+      "confirmed": {
+        "panelistsPerBatch": 30,
+        "batchesPerTreatment": 4,
+        "days": [
+          12,
+          18,
+          24,
+          30
+        ],
+        "method": "preference ranking and multiple comparisons",
+        "statistics": "chi-square",
+        "day30": "texture differed significantly; odor and flavor did not"
+      },
+      "correction": "Retirar afirmação de ausência de diferenças em todos os atributos no dia 30. Todos os tratamentos empregaram agentes de cura diretos ou indiretos.",
+      "safetyValidation": false,
+      "synergyConfirmed": false,
+      "approvedDosages": []
+    },
+    {
+      "sourceId": "BR-MATOS-2015",
+      "doi": "10.1590/1981-6723.5615",
+      "url": "https://www.scielo.br/j/bjft/a/Yqn5HbrtK7zSVwFfQH85Vhw/abstract/?lang=en",
+      "level": "primary_abstract",
+      "locator": "Resumo",
+      "confirmed": {
+        "panelists": 60,
+        "trained": false,
+        "attributes": [
+          "sabor",
+          "textura",
+          "cor",
+          "aroma",
+          "aceitação global"
+        ],
+        "treatments": [
+          "vitamina C livre",
+          "vitamina C encapsulada",
+          "controle"
+        ],
+        "significantSensoryDifference": false
+      },
+      "pending": [
+        "conferência da formulação e tabela 8"
+      ],
+      "interpretation": "Não isola efeitos de especiarias.",
+      "safetyValidation": false,
+      "synergyConfirmed": false,
+      "approvedDosages": []
+    },
+    {
+      "sourceId": "BR-BUSATTA-2007",
+      "doi": "10.1590/S1517-83822007000400006",
+      "url": "https://www.scielo.br/j/bjm/a/4ydfrHj4y5hZFrDQnFCHq8n/abstract/?format=html&lang=en",
+      "level": "primary_abstract",
+      "locator": "Abstract",
+      "confirmed": {
+        "matrix": "linguiça fresca",
+        "ingredient": "óleo essencial de Origanum vulgare",
+        "sensoryAnalysis": true,
+        "microbiology": "bactérias aeróbias e E. coli"
+      },
+      "pending": [
+        "número de julgadores",
+        "escala",
+        "âncoras",
+        "Dunnett",
+        "Tabela 5"
+      ],
+      "blocker": "HTML integral apresentou desafio de segurança.",
+      "safetyValidation": false,
+      "synergyConfirmed": false,
+      "approvedDosages": []
+    }
+  ],
+  "missingCheckpoints": [
+    "D",
+    "E"
+  ]
+}

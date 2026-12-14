@@ -938,7 +938,7 @@ assert.ok(markup.includes('Protótipo de pesquisa — não operacional'));
 assert.ok(markup.includes('../src/maturation-prototype-12a07.js'));
 assert.ok(!markup.includes('localStorage')&&!markup.includes('indexedDB')&&!markup.includes('safeToEat'));
 execFileSync(process.execPath,['--check','src/maturation-prototype-12a07.js'],{stdio:'inherit'});
-execFileSync(process.execPath,['tests/check-maturation-prototype.cjs'],{stdio:'inherit'});
+if (process.env.CHARCUTARIA_STATIC_NO_CHILDREN !== "1") execFileSync(process.execPath,['tests/check-maturation-prototype.cjs'],{stdio:'inherit'});
 assert.ok(fs.readFileSync('docs/AUDITORIA-12A-07-04.md','utf8').includes('não operacional'));
 console.log('12A.07.04 isolated prototype guardrails passed');
 }
@@ -957,7 +957,7 @@ for(const id of ['measuredAt','instrument','initial','current','batch','family']
 assert.ok(page.includes('role="note"')&&page.includes('aria-live="polite"'));
 assert.ok(!page.includes('localStorage')&&!page.includes('indexedDB')&&!page.includes('role="alert"'));
 execFileSync(process.execPath,['--check','src/maturation-prototype-12a07.js'],{stdio:'inherit'});
-execFileSync(process.execPath,['tests/check-maturation-prototype.cjs'],{stdio:'inherit'});
+if (process.env.CHARCUTARIA_STATIC_NO_CHILDREN !== "1") execFileSync(process.execPath,['tests/check-maturation-prototype.cjs'],{stdio:'inherit'});
 assert.ok(fs.readFileSync('docs/AUDITORIA-12A-07-05.md','utf8').includes('cronológica'));
 console.log('12A.07.05: six defects addressed, provenance and chronology tests, no operational integration');
 }
@@ -974,7 +974,7 @@ const page=fs.readFileSync('prototypes/maturation-12a07.html','utf8');
 for(const id of ['pieceId','initialMeasuredAt','initialInstrument'])assert.ok(page.includes('for="'+id+'"')&&page.includes('id="'+id+'"'));
 assert.ok(!page.includes('indexedDB')&&!page.includes('localStorage'));
 execFileSync(process.execPath,['--check','src/maturation-prototype-12a07.js'],{stdio:'inherit'});
-execFileSync(process.execPath,['tests/check-maturation-prototype.cjs'],{stdio:'inherit'});
+if (process.env.CHARCUTARIA_STATIC_NO_CHILDREN !== "1") execFileSync(process.execPath,['tests/check-maturation-prototype.cjs'],{stdio:'inherit'});
 console.log('12A.07.06: piece identity, chronological provenance and negative safety gates verified');
 }
 
@@ -987,7 +987,7 @@ for(const k of ['prototypeOnly'])assert.equal(v[k],true);
 for(const k of ['mainAppModified','pwaModified','persistenceEnabled','scienceValidated','safetyValidation','legalApproval','operationalUse','autoRelease'])assert.equal(v[k],false);
 for(const k of ['approvedWeightLoss','approvedAw','approvedShelfLife'])assert.equal(v[k],null);
 assert.ok(fs.readFileSync('src/maturation-prototype-12a07.js','utf8').includes('massDates.has(instant)'));
-execFileSync(process.execPath,['tests/check-maturation-prototype.cjs'],{stdio:'inherit'});
+if (process.env.CHARCUTARIA_STATIC_NO_CHILDREN !== "1") execFileSync(process.execPath,['tests/check-maturation-prototype.cjs'],{stdio:'inherit'});
 assert.ok(fs.readFileSync('docs/AUDITORIA-12A-07-07.md','utf8').includes('fuso'));
 console.log('12A.07.07: duplicate absolute timestamps rejected and safety gates retained');
 }
@@ -1001,58 +1001,58 @@ assert.equal(z.prototypeOnly,true);
 for(const k of ['mainAppModified','pwaModified','persistenceEnabled','scienceValidated','safetyValidation','legalApproval','operationalUse','autoRelease'])assert.equal(z[k],false);
 for(const k of ['approvedAw','approvedWeightLoss','approvedShelfLife'])assert.equal(z[k],null);
 assert.ok(fs.readFileSync('src/maturation-prototype-12a07.js','utf8').includes('monthLength'));
-execFileSync(process.execPath,['tests/check-maturation-prototype.cjs'],{stdio:'inherit'});
+if (process.env.CHARCUTARIA_STATIC_NO_CHILDREN !== "1") execFileSync(process.execPath,['tests/check-maturation-prototype.cjs'],{stdio:'inherit'});
 assert.ok(fs.readFileSync('docs/AUDITORIA-12A-07-08.md','utf8').includes('posição de amostragem'));
 console.log('12A.07.08: impossible date and unlocated analytic sampling gates verified');
 }
 
 // 12A.03.01–02: run documentary crosswalk and Brazilian-literature screening guards in CI.
-for (const p of ['tests/check-harmonization-inventory.cjs','tests/check-harmonization-sources.cjs']) execFileSync(process.execPath,[p],{stdio:'inherit'});
+if (process.env.CHARCUTARIA_STATIC_NO_CHILDREN !== "1") for (const p of ['tests/check-harmonization-inventory.cjs','tests/check-harmonization-sources.cjs']) execFileSync(process.execPath,[p],{stdio:'inherit'});
 
 // 12A.03.02-C: independently verify complete 37-spice documentary matrix.
-require('node:child_process').execFileSync(process.execPath,['tests/check-spice-coverage-12a03.cjs'],{stdio:'inherit'});
+if (process.env.CHARCUTARIA_STATIC_NO_CHILDREN !== "1") require('node:child_process').execFileSync(process.execPath,['tests/check-spice-coverage-12a03.cjs'],{stdio:'inherit'});
 
 // 12A.03.02-D: source origin and 13-gap reconciliation invariants.
-execFileSync(process.execPath,['tests/check-spice-gap-reconciliation-12a03.cjs'],{stdio:'inherit'});
+if (process.env.CHARCUTARIA_STATIC_NO_CHILDREN !== "1") execFileSync(process.execPath,['tests/check-spice-gap-reconciliation-12a03.cjs'],{stdio:'inherit'});
 
 // 12A.03.02-E: verify form/taxon crosswalk and indirect-plant-nitrite protection.
-execFileSync(process.execPath,['tests/check-spice-form-crosswalk-12a03.cjs'],{stdio:'inherit'});
+if (process.env.CHARCUTARIA_STATIC_NO_CHILDREN !== "1") execFileSync(process.execPath,['tests/check-spice-form-crosswalk-12a03.cjs'],{stdio:'inherit'});
 
 // 12A.03.02-F: distinguish sensory profile, hedonic preference, interactions, volatiles and safety.
-execFileSync(process.execPath,['tests/check-harmonization-sensory-gates-12a03.cjs'],{stdio:'inherit'});
+if (process.env.CHARCUTARIA_STATIC_NO_CHILDREN !== "1") execFileSync(process.execPath,['tests/check-harmonization-sensory-gates-12a03.cjs'],{stdio:'inherit'});
 
 // 12A.03.02-G: bibliographic verification with country, document type and curing guards.
-execFileSync(process.execPath,['tests/check-harmonization-bibliography-12a03.cjs'],{stdio:'inherit'});
+if (process.env.CHARCUTARIA_STATIC_NO_CHILDREN !== "1") execFileSync(process.execPath,['tests/check-harmonization-bibliography-12a03.cjs'],{stdio:'inherit'});
 
 // 12A.03.02-H: bibliography and nonoperational guards for mustard and fenugreek.
-execFileSync(process.execPath,['tests/check-harmonization-mustard-fenugreek-12a03.cjs'],{stdio:'inherit'});
+if (process.env.CHARCUTARIA_STATIC_NO_CHILDREN !== "1") execFileSync(process.execPath,['tests/check-harmonization-mustard-fenugreek-12a03.cjs'],{stdio:'inherit'});
 
 // 12A.03.02-I: paired studies, abstract correction, and institutional bibliographic provenance.
-execFileSync(process.execPath,['tests/check-harmonization-study-dependency-12a03.cjs'],{stdio:'inherit'});
+if (process.env.CHARCUTARIA_STATIC_NO_CHILDREN !== "1") execFileSync(process.execPath,['tests/check-harmonization-study-dependency-12a03.cjs'],{stdio:'inherit'});
 
 // 12A.03.02-J: verified original Galician chorizo PDF, treatment/replication and safety gates.
-execFileSync(process.execPath,['tests/check-galician-primary-pdf-12a03.cjs'],{stdio:'inherit'});
+if (process.env.CHARCUTARIA_STATIC_NO_CHILDREN !== "1") execFileSync(process.execPath,['tests/check-galician-primary-pdf-12a03.cjs'],{stdio:'inherit'});
 
 // 12A.03.02-K: factorial rank and causal contrast limitations for future 12A.03.03.
-execFileSync(process.execPath,['tests/check-galician-factorial-estimability-12a03.cjs'],{stdio:'inherit'});
+if (process.env.CHARCUTARIA_STATIC_NO_CHILDREN !== "1") execFileSync(process.execPath,['tests/check-galician-factorial-estimability-12a03.cjs'],{stdio:'inherit'});
 
 // 12A.03.02-L: full-catalog 37-row international/Brazilian source linkage integrity.
-execFileSync(process.execPath,['tests/check-spice-literature-crosswalk-12a03.cjs'],{stdio:'inherit'});
+if (process.env.CHARCUTARIA_STATIC_NO_CHILDREN !== "1") execFileSync(process.execPath,['tests/check-spice-literature-crosswalk-12a03.cjs'],{stdio:'inherit'});
 
 // 12A.03.02-M: targeted Brazilian and international research without operational promotion.
-execFileSync(process.execPath,['tests/check-spice-targeted-round-12a03.cjs'],{stdio:'inherit'});
+if (process.env.CHARCUTARIA_STATIC_NO_CHILDREN !== "1") execFileSync(process.execPath,['tests/check-spice-targeted-round-12a03.cjs'],{stdio:'inherit'});
 
 // 12A.03.02-N: anise, caraway and tarragon research without form equivalence or operational promotion.
-execFileSync(process.execPath,['tests/check-spice-anise-caraway-tarragon-12a03.cjs'],{stdio:'inherit'});
+if (process.env.CHARCUTARIA_STATIC_NO_CHILDREN !== "1") execFileSync(process.execPath,['tests/check-spice-anise-caraway-tarragon-12a03.cjs'],{stdio:'inherit'});
 
 // 12A.03.02-O: unresolved botanical form vs direct literary evidence distinctions.
-execFileSync(process.execPath,['tests/check-spice-generic-form-resolution-12a03.cjs'],{stdio:'inherit'});
+if (process.env.CHARCUTARIA_STATIC_NO_CHILDREN !== "1") execFileSync(process.execPath,['tests/check-spice-generic-form-resolution-12a03.cjs'],{stdio:'inherit'});
 
 // 12A.03.03-A: source-wise review taxonomy (not quantitative harmonization approval).
-execFileSync(process.execPath,['tests/check-harmonization-evidence-rubric-12a03.cjs'],{stdio:'inherit'});
+if (process.env.CHARCUTARIA_STATIC_NO_CHILDREN !== "1") execFileSync(process.execPath,['tests/check-harmonization-evidence-rubric-12a03.cjs'],{stdio:'inherit'});
 
 // 12A.03.03-B: separate trained profile, consumer hedonic, CATA and physicochemical endpoints.
-execFileSync(process.execPath,['tests/check-harmonization-outcome-separation-12a03.cjs'],{stdio:'inherit'});
+if (process.env.CHARCUTARIA_STATIC_NO_CHILDREN !== "1") execFileSync(process.execPath,['tests/check-harmonization-outcome-separation-12a03.cjs'],{stdio:'inherit'});
 
 // 12A.03.03-C: three original Brazilian methods verified without recipe/safety promotion.
-execFileSync(process.execPath,['tests/check-harmonization-primary-methods-12a03.cjs'],{stdio:'inherit'});
+if (process.env.CHARCUTARIA_STATIC_NO_CHILDREN !== "1") execFileSync(process.execPath,['tests/check-harmonization-primary-methods-12a03.cjs'],{stdio:'inherit'});

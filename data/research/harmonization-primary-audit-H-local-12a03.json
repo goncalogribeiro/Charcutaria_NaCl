@@ -1,0 +1,80 @@
+{
+  "stage": "12A.03.03-H",
+  "records": [
+    {
+      "sourceId": "BR-AMARAL-2025",
+      "doi": "10.1590/1809-6891v26e-80480P",
+      "sourceUrl": "https://revistas.ufg.br/vet/article/download/80480/43193",
+      "sourceLocator": "p. 6, análise sensorial e 2.8",
+      "reviewBasis": "methods_excerpt",
+      "consumerOrUntrainedPanelSize": 60,
+      "hedonicScalePoints": 9,
+      "interpretation": "Seis atributos; compra 5 pontos; ANOVA tratamento fixo e provador aleatório; Tukey 5%. Resultados específicos e composição pendentes.",
+      "synergyConfirmed": false,
+      "safetyValidation": false,
+      "operationalUse": false,
+      "approvedDosages": [],
+      "promotedAssociations": []
+    },
+    {
+      "sourceId": "BR-PREPARACOES-2015",
+      "doi": "10.1590/1983-084X/13_069",
+      "sourceUrl": "https://www.scielo.br/scielo.php?pid=S1516-05722015000200297&script=sci_arttext",
+      "sourceLocator": "Resultados e discussão, Tabelas 1–2",
+      "reviewBasis": "selected_results",
+      "consumerOrUntrainedPanelSize": null,
+      "hedonicScalePoints": 9,
+      "interpretation": "Três misturas culinárias; aceitação e escala de ação; não demonstrada transferência para charcutaria. Divergência numérica entre resumo secundário e resultados: não consolidar médias.",
+      "synergyConfirmed": false,
+      "safetyValidation": false,
+      "operationalUse": false,
+      "approvedDosages": [],
+      "promotedAssociations": []
+    },
+    {
+      "sourceId": "BR-CARVALHO-2013",
+      "doi": "10.1590/S0101-20612013000400025",
+      "sourceUrl": "https://www.scielo.br/j/cta/a/xrmb46N8nYqnQMZt9qC83Lw/",
+      "sourceLocator": "Abstract",
+      "reviewBasis": "primary_abstract",
+      "consumerOrUntrainedPanelSize": null,
+      "hedonicScalePoints": null,
+      "interpretation": "Aceitação global mantida nas carnes marinadas com substituição parcial por KCl e ervas; não isola contribuição individual dos condimentos.",
+      "synergyConfirmed": false,
+      "safetyValidation": false,
+      "operationalUse": false,
+      "approvedDosages": [],
+      "promotedAssociations": []
+    },
+    {
+      "sourceId": "BR-FRANCOIS-2009",
+      "doi": "10.1590/S0103-84782009000900031",
+      "sourceUrl": "https://www.scielo.br/scielo.php?pid=S0103-84782009000900031&script=sci_arttext",
+      "sourceLocator": "Resumo",
+      "reviewBasis": "primary_abstract",
+      "consumerOrUntrainedPanelSize": null,
+      "hedonicScalePoints": null,
+      "interpretation": "Cinco proporções de carne; tratamento com 15% ovina superior ao exclusivamente suíno em cor, sabor e textura, sem diferença dos demais com ovina. Contexto de matriz, não efeito de especiaria.",
+      "synergyConfirmed": false,
+      "safetyValidation": false,
+      "operationalUse": false,
+      "approvedDosages": [],
+      "promotedAssociations": []
+    },
+    {
+      "sourceId": "BR-PELEGRINI-2008",
+      "doi": "10.1590/S0101-20612008000500023",
+      "sourceUrl": "https://www.scielo.br/j/cta/a/c5wRjW8fbQhCWWwGX75cgNf/?lang=pt",
+      "sourceLocator": "Resumo",
+      "reviewBasis": "primary_abstract",
+      "consumerOrUntrainedPanelSize": null,
+      "hedonicScalePoints": 7,
+      "interpretation": "20 animais, não confundir com número de provadores; cor, odor, textura e sabor; sem diferenças detectadas entre grupos genéticos ou sistemas alimentares. Contexto de matriz.",
+      "synergyConfirmed": false,
+      "safetyValidation": false,
+      "operationalUse": false,
+      "approvedDosages": [],
+      "promotedAssociations": []
+    }
+  ]
+}

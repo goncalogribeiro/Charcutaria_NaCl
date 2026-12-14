@@ -1,0 +1,65 @@
+{
+  "stage": "12A.03.03-J",
+  "records": [
+    {
+      "sourceId": "BR-THESIS-2024",
+      "author": "Maria Gleiciane Soares Coutinho",
+      "publicationYear": 2023,
+      "repositoryDepositYear": 2024,
+      "sourceUrl": "https://www.alice.cnptia.embrapa.br/handle/doc/1160799?locale=pt_BR",
+      "sourceLocator": "Registro institucional e metadados DC",
+      "reviewBasis": "institutional_metadata_only",
+      "interpretation": "Tese de doutorado em Ciências Naturais, UECE, 103 f. Corrigir ano bibliográfico; preservar identificador legado. Métodos e resultados não reconferidos.",
+      "synergyConfirmed": false,
+      "safetyValidation": false,
+      "operationalUse": false,
+      "approvedDosages": [],
+      "promotedAssociations": []
+    },
+    {
+      "sourceId": "BR-CAPSICUM-BACCATUM-2022",
+      "author": "Cabral et al.",
+      "doi": "10.1590/fst.09221",
+      "sourceUrl": "https://www.scielo.br/j/cta/a/kJ9Wq4LVWHx4ZwTkBtYWdyJ/",
+      "sourceLocator": "PDF primeira página; seções 2.3 e 4; datas de publicação",
+      "reviewBasis": "primary_selected_methods_and_conclusion",
+      "panelCount": 51,
+      "hedonicScalePoints": 9,
+      "interpretation": "Quatro formulações; extrato aquoso, não flocos. F2 apresentou maior aceitação relatada; não inferir superioridade de todos os atributos. Sal de cura presente. Publicação online 2021, edição 2022.",
+      "synergyConfirmed": false,
+      "safetyValidation": false,
+      "operationalUse": false,
+      "approvedDosages": [],
+      "promotedAssociations": []
+    },
+    {
+      "sourceId": "BR-NATURAL-COLORANTS-2021",
+      "author": "Bellucci et al.",
+      "doi": "10.1590/1678-992X-2019-0211",
+      "sourceUrl": "https://www.scielo.br/scielo.php?pid=S0103-90162021000300902&script=sci_arttext",
+      "sourceLocator": "Materials and Methods: production and sensory analysis; abstract",
+      "reviewBasis": "primary_selected_methods_and_abstract",
+      "panelCount": 80,
+      "hedonicScalePoints": 9,
+      "treatments": 9,
+      "interpretation": "Alho natural e pimenta branca constantes; fatores corante, nitrito e água. Não atribuir efeito causal aos condimentos. Aceitação não valida segurança.",
+      "synergyConfirmed": false,
+      "safetyValidation": false,
+      "operationalUse": false,
+      "approvedDosages": [],
+      "promotedAssociations": []
+    },
+    {
+      "sourceId": "BR-BORTOLOTTO-2018",
+      "reviewBasis": "existing_registry_only_pending_primary",
+      "sourceUrl": "https://doi.org/10.1590/0103-8478cr20180233",
+      "sourceLocator": "Cadastro existente, sem nova conferência",
+      "interpretation": "Manter como contexto microbiológico; não inferir sinergia sensorial. Revisão primária pendente.",
+      "synergyConfirmed": false,
+      "safetyValidation": false,
+      "operationalUse": false,
+      "approvedDosages": [],
+      "promotedAssociations": []
+    }
+  ]
+}

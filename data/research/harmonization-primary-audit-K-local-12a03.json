@@ -1,0 +1,83 @@
+{
+  "stage": "12A.03.03-K",
+  "records": [
+    {
+      "sourceId": "BR-THESIS-2024",
+      "author": "Maria Gleiciane Soares Coutinho",
+      "publicationYear": 2023,
+      "reviewBasis": "uploaded_primary_pdf_selected_methods_tables_results",
+      "sourceFile": "TS-2024.001.pdf",
+      "sha256": "ee1e86d33f693f6194b3245cbd96e35731fa3f6b8a1bfc7868a07179baf0893b",
+      "sourceLocator": "pp. 47–49, 50–51, 55–58; Tables 1, 5, 6",
+      "panelCount": 8,
+      "panelType": "trained_descriptive",
+      "scaleCm": 10,
+      "purchaseScalePoints": 7,
+      "days": [
+        7,
+        21
+      ],
+      "formulations": 5,
+      "consumerGeneralization": false,
+      "treatmentOrder": [
+        "control",
+        "C1",
+        "C2",
+        "G1",
+        "G2"
+      ],
+      "globalScores": [
+        5.296,
+        4.681,
+        5.075,
+        4.853,
+        4.95
+      ],
+      "purchaseScores": [
+        4.395,
+        4.02,
+        4.104,
+        4.083,
+        4.187
+      ],
+      "pValues": {
+        "normalAroma": 0.0162,
+        "normalColor": 0.4026,
+        "strangeColor": 0.5076,
+        "normalFlavor": 0.175,
+        "strangeFlavor": 0.4207,
+        "salty": "<0.0001",
+        "spicy": 0.0029,
+        "juiciness": 0.0012,
+        "texture": 0.0196,
+        "global": 0.3516,
+        "purchase": 0.3559
+      },
+      "compositionPercent": {
+        "cloveOil": {
+          "eugenol": 62.81,
+          "betaCaryophyllene": 30.55
+        },
+        "gingerOil": {
+          "geranial": 22.33,
+          "neral": 18.15,
+          "1,8-cineole": 9.86
+        }
+      },
+      "curingStatus": "uncertain: no explicit nitrite/nitrate in formulation, commercial ligatari composition unspecified",
+      "limitations": [
+        "aroma narrative contradicts table p value; no pairwise letters for aroma",
+        "purchase abstract 5.5 contradicts table mean approximately 4.2",
+        "ADQ and hedonic language mixed",
+        "no combined oil treatment",
+        "frozen storage stated; no botulinum challenge",
+        "EPM 0.004 repeated across all sensory endpoints; not independently verified"
+      ],
+      "safetyValidation": false,
+      "synergyConfirmed": false,
+      "operationalUse": false,
+      "approvedDosages": [],
+      "promotedAssociations": []
+    }
+  ]
+}

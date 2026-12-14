@@ -1,0 +1,38 @@
+{
+  "stage": "12A.03.03-T",
+  "records": [
+    {
+      "sourceId": "INT-WOJCIAK-DOLATOWSKI-2016",
+      "sourceLocator": "Materials and Methods; Results and Discussion; Fig. 2; Table 5",
+      "url": "https://doi.org/10.1590/0103-9016-2015-0087",
+      "accessLevel": "selected_primary_excerpts",
+      "details": "Extratos etanólicos de mostarda branca, alecrim e zimbro com soro ácido, tratamentos separados. Qualidade global controle e mostarda 6,8; soro ácido 7,1; zimbro 6,0. Tabela 5 não inclui C. botulinum. Não extrapolar conclusão dos autores sobre substituição da cura.",
+      "sourceSpecificSensoryReviewComplete": false,
+      "safetyValidation": false,
+      "synergyConfirmed": false,
+      "approvedDosages": []
+    },
+    {
+      "sourceId": "INT-GOK-CAGLAR-TOMAR-2021",
+      "sourceLocator": "Abstract",
+      "url": "https://doi.org/10.1590/fst.09020",
+      "accessLevel": "primary_abstract",
+      "details": "Sinapis alba, Brassica nigra e Brassica juncea; autoclavagem altera capacidade antioxidante e fenólicos. Sem matriz cárnea ou painel sensorial.",
+      "sourceSpecificSensoryReviewComplete": false,
+      "safetyValidation": false,
+      "synergyConfirmed": false,
+      "approvedDosages": []
+    },
+    {
+      "sourceId": "INT-FENUGREEK-EMULSION-2022",
+      "sourceLocator": "Abstract; PubMed affiliations",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9046502/",
+      "accessLevel": "primary_abstract",
+      "details": "Seis tratamentos de emulsão com azeite; pó de feno-grego integral ou desengordurado comparado a amido. Menores perdas de cocção; maior oxidação no pó integral. Sem evidência hedônica no resumo. Afiliações gregas, periódico indiano.",
+      "sourceSpecificSensoryReviewComplete": false,
+      "safetyValidation": false,
+      "synergyConfirmed": false,
+      "approvedDosages": []
+    }
+  ]
+}

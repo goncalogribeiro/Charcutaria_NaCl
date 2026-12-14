@@ -1,0 +1,80 @@
+{
+  "stage": "12A.03.03-I",
+  "records": [
+    {
+      "sourceId": "BR-EMBRAPA-2002",
+      "authors": [
+        "Renata Tieko Nassu",
+        "Lireny Aparecida Guaraldo Gonçalves",
+        "Frederico José Beserra"
+      ],
+      "doiAliases": [
+        "10.1590/S1678-3921.pab2002.v37.6451",
+        "10.1590/S0100-204X2002000800015"
+      ],
+      "sourceUrl": "https://apct.sede.embrapa.br/pab/pt_BR/article/view/6451",
+      "additionalSourceUrls": [
+        "https://www.scielo.br/j/pab/a/9zKVdCRBDZTXzDy3Wm7Xwzq/?lang=pt",
+        "https://apct.sede.embrapa.br/pab/article/download/6451/3508/21862#page=4"
+      ],
+      "sourceLocator": "Resumo; p. 1172, Tabela 3",
+      "reviewBasis": "primary_abstract_and_selected_table",
+      "means": {
+        "global": [
+          5.1,
+          5.7,
+          5.0
+        ],
+        "appearance": [
+          5.5,
+          5.1,
+          5.7
+        ],
+        "aroma": [
+          5.3,
+          5.8,
+          5.4
+        ],
+        "flavor": [
+          6.0,
+          6.2,
+          5.7
+        ],
+        "texture": [
+          5.5,
+          5.6,
+          5.2
+        ]
+      },
+      "interpretation": "Três tratamentos de gordura, sem diferenças significativas nos atributos sensoriais; contexto de matriz, não efeito de especiarias. Dois DOI apresentados por portais para a mesma publicação; não duplicar. Painel e escala detalhada pendentes.",
+      "synergyConfirmed": false,
+      "safetyValidation": false,
+      "operationalUse": false,
+      "approvedDosages": [],
+      "promotedAssociations": []
+    },
+    {
+      "sourceId": "BR-SILVEIRA-2012-EO",
+      "doi": "10.1590/S0103-84782012000700026",
+      "sourceUrl": "https://www.scielo.br/scielo.php?pid=S0103-84782012000700026&script=sci_arttext",
+      "additionalSourceUrls": [
+        "https://www.scielo.br/j/cr/a/ks5SHYyX3LzXJFnmRLsqHHk/?lang=en"
+      ],
+      "sourceLocator": "Abstract; Materials and methods; Conclusion",
+      "reviewBasis": "primary_selected_methods_and_abstract",
+      "plantSpeciesCount": 10,
+      "bacterialStrainCount": 12,
+      "taxonomicConflict": {
+        "abstract": "Cymbopogon flexuosus",
+        "methods": "Cymbopogon winterianus",
+        "resolved": false
+      },
+      "interpretation": "Coleta em Concórdia SC, identificação e depósito de vouchers. Óleos essenciais de partes aéreas, incluindo folha de canela. Ensaios in vitro, sem painel sensorial em carnes. Divergência taxonômica interna não resolvida; conferir voucher e tabela 1.",
+      "synergyConfirmed": false,
+      "safetyValidation": false,
+      "operationalUse": false,
+      "approvedDosages": [],
+      "promotedAssociations": []
+    }
+  ]
+}

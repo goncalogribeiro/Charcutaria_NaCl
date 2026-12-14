@@ -1,0 +1,171 @@
+{
+  "stage": "12A.03.03-O",
+  "records": [
+    {
+      "sourceId": "BR-KAWSKI-2017",
+      "sourceUrl": "https://doi.org/10.1590/0103-8478cr20151510",
+      "sourceLocator": "Sensory analysis; Results and discussion referring to Table 2",
+      "details": {
+        "panelPerBatch": 30,
+        "batchesPerTreatment": 4,
+        "textureSignificantDays": [
+          12,
+          30
+        ],
+        "odorFlavorNoSignificantDifferenceDay30": true,
+        "allTreatmentsDirectOrIndirectCure": true,
+        "scope": "text discussion; table cells not independently transcribed"
+      },
+      "sourceSpecificSensoryReviewComplete": false,
+      "safetyValidation": false,
+      "synergyConfirmed": false,
+      "approvedDosages": []
+    },
+    {
+      "sourceId": "BR-BORBA-2012",
+      "sourceUrl": "https://repositorio.unesp.br/bitstreams/cd6d225b-03b2-4ee4-b691-6f46eff36e5e/download",
+      "sourceLocator": "Table 5, p. 368",
+      "details": {
+        "columns": [
+          "acceptance",
+          "texture",
+          "flavor",
+          "preference"
+        ],
+        "means": {
+          "control": [
+            6.96,
+            6.9,
+            7.2,
+            6.95
+          ],
+          "clove": [
+            6.08,
+            6.1,
+            5.92,
+            5.96
+          ],
+          "oregano": [
+            6.76,
+            8.01,
+            6.95,
+            6.65
+          ],
+          "rosemary": [
+            6.37,
+            6.34,
+            6.56,
+            6.26
+          ]
+        },
+        "groups": {
+          "control": [
+            "a",
+            "b",
+            "a",
+            "a"
+          ],
+          "clove": [
+            "b",
+            "b",
+            "b",
+            "b"
+          ],
+          "oregano": [
+            "a",
+            "a",
+            "a",
+            "ab"
+          ],
+          "rosemary": [
+            "ab",
+            "b",
+            "ab",
+            "ab"
+          ]
+        },
+        "interactionF": [
+          0.25,
+          0.89,
+          0.51,
+          0.47
+        ],
+        "interactionSignificant": false,
+        "abstractConflict": true
+      },
+      "sourceSpecificSensoryReviewComplete": false,
+      "safetyValidation": false,
+      "synergyConfirmed": false,
+      "approvedDosages": []
+    },
+    {
+      "sourceId": "BR-MATOS-2015",
+      "sourceUrl": "https://doi.org/10.1590/1981-6723.5615",
+      "sourceLocator": "Table 8; section 3.3",
+      "details": {
+        "columns": [
+          "aroma",
+          "color",
+          "flavor",
+          "texture",
+          "overall"
+        ],
+        "means": {
+          "free": [
+            7.21,
+            4.61,
+            6.73,
+            5.27,
+            6.72
+          ],
+          "encapsulated": [
+            7.43,
+            4.68,
+            6.67,
+            5.46,
+            6.61
+          ],
+          "control": [
+            7.17,
+            4.97,
+            6.84,
+            5.64,
+            6.85
+          ]
+        },
+        "significantDifferences": false,
+        "individualSpiceEffect": false,
+        "formulationRecheckPending": true
+      },
+      "sourceSpecificSensoryReviewComplete": false,
+      "safetyValidation": false,
+      "synergyConfirmed": false,
+      "approvedDosages": []
+    },
+    {
+      "sourceId": "BR-BONACINA-2020",
+      "sourceUrl": "https://www.scielo.br/j/cr/a/W9JsKzxfD4s6T58LTjp9yZc/?lang=en",
+      "sourceLocator": "Consumer panel; Results",
+      "details": {
+        "panelSize": 50,
+        "ageRange": [
+          20,
+          55
+        ],
+        "location": "Erechim, RS",
+        "minimumConsumption": "monthly",
+        "individualSpiceEffect": false
+      },
+      "sourceSpecificSensoryReviewComplete": false,
+      "safetyValidation": false,
+      "synergyConfirmed": false,
+      "approvedDosages": []
+    }
+  ],
+  "pending": [
+    "BR-BUSATTA-2007",
+    "BR-MATOS-2015 formulation",
+    "BR-KAWSKI-2017 table cells"
+  ],
+  "scope": "selected primary excerpts"
+}
